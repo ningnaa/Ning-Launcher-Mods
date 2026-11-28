@@ -2841,6 +2841,38 @@
       "size": 5442401,
       "originalSha256": "6e75533994a986253704311f645c835457c3ab1912d5fcb525ec7f33ab22effd",
       "scope": "verified-standalone-assets"
+    },
+    {
+      "uid": "7c1d2b4e-5a93-4f6e-9b1a-2e8d40c7a115",
+      "id": "maxluck",
+      "name": "满幸运",
+      "baseVersion": "1.1.0",
+      "version": "1.1.0-r.1",
+      "tag": "mod-maxluck-v1.1.0-r.1",
+      "file": "maxluck-1.1.0-r.1.bl",
+      "size": 123226,
+      "sha256": "e4566e49d89fe989094ab58f1fc6679cf5c10e0494aba75773ec08cd3f84ca71",
+      "originalSha256": "413e7772af4afcf16d806316835e1d8d88a4c3f8d24a6bd346836a105fab2c37",
+      "upstreamCommit": "19046ae0f2e2b3198a926a25df07485a5f8e6f8a",
+      "upstreamRelease": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/tag/mod-maxluck-v1.1.0",
+      "license": "MIT",
+      "change": "移动版汉化与柠版 0.5.4.5 兼容验证，附 MIT 许可全文"
+    },
+    {
+      "uid": "7c1e5a52-3b0d-4c8e-9a41-5f2d6b8e1a93",
+      "id": "spawncharm",
+      "name": "刷怪护符",
+      "baseVersion": "1.0.0",
+      "version": "1.0.0-r.1",
+      "tag": "mod-spawncharm-v1.0.0-r.1",
+      "file": "spawncharm-1.0.0-r.1.bl",
+      "size": 131109,
+      "sha256": "955b711b8cf6f23c1aa168ccdfb46da92de5777084604009a8773ee43244c9da",
+      "originalSha256": "749b17f77091788acc85c3c8d034b9db1116522c03ee13a421170fa02e080878",
+      "upstreamCommit": "19046ae0f2e2b3198a926a25df07485a5f8e6f8a",
+      "upstreamRelease": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/tag/mod-spawncharm-v1.0.0",
+      "license": "MIT",
+      "change": "移动版汉化与柠版 0.5.4.5 兼容验证，附 MIT 许可全文"
     }
   ],
   "authorChineseSources": {

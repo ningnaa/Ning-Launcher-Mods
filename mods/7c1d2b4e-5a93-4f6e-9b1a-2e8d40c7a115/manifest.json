@@ -1,0 +1,38 @@
+{
+  "uid": "7c1d2b4e-5a93-4f6e-9b1a-2e8d40c7a115",
+  "id": "maxluck",
+  "name": "满幸运",
+  "version": "1.1.0-r.1",
+  "authors": [
+    {
+      "name": "amogus",
+      "role": "Dev",
+      "avatar": "amogus.png",
+      "color": "#E8C170"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
+    }
+  ],
+  "category": "Cheat",
+  "summary": "将玩家幸运值设为 1，并让支持的怪物掉落规则按必掉概率计算。",
+  "license": "MIT",
+  "featured": false,
+  "updated": "2026-11-03",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": [],
+  "links": [],
+  "pages": [],
+  "localizedNames": {
+    "en-US": "Max Luck",
+    "zh-Hans": "满幸运"
+  },
+  "localizedSummaries": {
+    "zh-Hans": "将玩家幸运值设为 1，并让支持的怪物掉落规则按必掉概率计算。"
+  }
+}

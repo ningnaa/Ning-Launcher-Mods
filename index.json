@@ -10308,6 +10308,133 @@
         ]
       },
       "updatedAt": "2026-11-26T15:21:38Z"
+    },
+    {
+      "uid": "7c1d2b4e-5a93-4f6e-9b1a-2e8d40c7a115",
+      "id": "maxluck",
+      "name": "满幸运",
+      "version": "1.1.0-r.1",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-maxluck-v1.1.0-r.1/maxluck-1.1.0-r.1.bl",
+        "sha256": "e4566e49d89fe989094ab58f1fc6679cf5c10e0494aba75773ec08cd3f84ca71",
+        "size": 123226
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md",
+        "authors/amogus.png",
+        "LICENSE-MIT.txt"
+      ],
+      "manifest": {
+        "uid": "7c1d2b4e-5a93-4f6e-9b1a-2e8d40c7a115",
+        "id": "maxluck",
+        "name": "满幸运",
+        "version": "1.1.0-r.1",
+        "authors": [
+          {
+            "name": "amogus",
+            "role": "Dev",
+            "avatar": "amogus.png",
+            "color": "#E8C170"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "category": "Cheat",
+        "summary": "将玩家幸运值设为 1，并让支持的怪物掉落规则按必掉概率计算。",
+        "license": "MIT",
+        "featured": false,
+        "updated": "2026-11-03",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": [],
+        "links": [],
+        "pages": [],
+        "localizedNames": {
+          "en-US": "Max Luck",
+          "zh-Hans": "满幸运"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "将玩家幸运值设为 1，并让支持的怪物掉落规则按必掉概率计算。"
+        }
+      },
+      "runtime": "csharp",
+      "publishedAt": "2026-11-28T18:16:22Z",
+      "updatedAt": "2026-11-28T18:16:22Z"
+    },
+    {
+      "uid": "7c1e5a52-3b0d-4c8e-9a41-5f2d6b8e1a93",
+      "id": "spawncharm",
+      "name": "刷怪护符",
+      "version": "1.0.0-r.1",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-spawncharm-v1.0.0-r.1/spawncharm-1.0.0-r.1.bl",
+        "sha256": "955b711b8cf6f23c1aa168ccdfb46da92de5777084604009a8773ee43244c9da",
+        "size": 131109
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md",
+        "authors/amogus.png",
+        "LICENSE-MIT.txt"
+      ],
+      "manifest": {
+        "uid": "7c1e5a52-3b0d-4c8e-9a41-5f2d6b8e1a93",
+        "id": "spawncharm",
+        "name": "刷怪护符",
+        "version": "1.0.0-r.1",
+        "authors": [
+          {
+            "name": "amogus",
+            "role": "Dev",
+            "avatar": "amogus.png",
+            "color": "#FF7A59"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "category": "Cheat",
+        "summary": "把护符放入背包即可提高刷怪频率，可在模组配置中调节 1 至 100 倍。",
+        "license": "MIT",
+        "updated": "2026-11-02",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": [],
+        "theme": {
+          "accent": "#FF7A59",
+          "panel": "#3A2320",
+          "heading": "#FFE0D6"
+        },
+        "localizedNames": {
+          "en-US": "SpawnCharm",
+          "zh-Hans": "刷怪护符"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "把护符放入背包即可提高刷怪频率，可在模组配置中调节 1 至 100 倍。"
+        }
+      },
+      "runtime": "csharp",
+      "publishedAt": "2026-11-28T18:16:22Z",
+      "updatedAt": "2026-11-28T18:16:22Z"
     }
   ],
   "featured": [

@@ -1,0 +1,40 @@
+{
+  "uid": "7c1e5a52-3b0d-4c8e-9a41-5f2d6b8e1a93",
+  "id": "spawncharm",
+  "name": "刷怪护符",
+  "version": "1.0.0-r.1",
+  "authors": [
+    {
+      "name": "amogus",
+      "role": "Dev",
+      "avatar": "amogus.png",
+      "color": "#FF7A59"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
+    }
+  ],
+  "category": "Cheat",
+  "summary": "把护符放入背包即可提高刷怪频率，可在模组配置中调节 1 至 100 倍。",
+  "license": "MIT",
+  "updated": "2026-11-02",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": [],
+  "theme": {
+    "accent": "#FF7A59",
+    "panel": "#3A2320",
+    "heading": "#FFE0D6"
+  },
+  "localizedNames": {
+    "en-US": "SpawnCharm",
+    "zh-Hans": "刷怪护符"
+  },
+  "localizedSummaries": {
+    "zh-Hans": "把护符放入背包即可提高刷怪频率，可在模组配置中调节 1 至 100 倍。"
+  }
+}

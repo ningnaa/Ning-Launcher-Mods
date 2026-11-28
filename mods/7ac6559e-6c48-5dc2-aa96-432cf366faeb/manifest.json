@@ -2,7 +2,7 @@
   "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
   "id": "ImproveGame",
   "name": "更好的体验",
-  "version": "1.8.2-r.14",
+  "version": "1.8.2-r.15",
   "blVersion": 3,
   "entry": "ImproveGame.cs",
   "gameVersion": [
@@ -38,5 +38,9 @@
     "zh-Hans": "关闭灾厄等依赖模组后，大背包会保留暂时不可用的物品，角色列表与其他库存照常读取。重新启用对应模组后，会把这些物品恢复到可用格子。"
   },
   "modRuntime": "csharp",
-  "license": "MIT"
+  "license": "MIT",
+  "changelog": "## 更好的体验 1.8.2-r.15（2026-11-29）\n\n整理背包、增益控制器与性能选项的说明。\n\n适用于 Terraria Build 301720。\n\n制作人员：局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）、柠版泰拉启动器（移动版汉化与维护）。",
+  "localizedChangelogs": {
+    "zh-Hans": "## 更好的体验 1.8.2-r.15（2026-11-29）\n\n整理背包、增益控制器与性能选项的说明。\n\n适用于 Terraria Build 301720。\n\n制作人员：局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）、柠版泰拉启动器（移动版汉化与维护）。"
+  }
 }

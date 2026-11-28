@@ -2,7 +2,7 @@
   "uid": "633c85b4-3c35-52ae-8033-8a170fe1360c",
   "id": "shorterrespawn",
   "name": "更短复活时间",
-  "version": "1.2.1.1-ningzh.3",
+  "version": "1.2.1.1-r.4",
   "blVersion": 2,
   "entry": "main.js",
   "gameVersion": [
@@ -10,7 +10,7 @@
     301720
   ],
   "category": "玩法",
-  "updated": "2026-11-01",
+  "updated": "2026-11-29",
   "author": "jopojelly",
   "authors": [
     {
@@ -23,7 +23,7 @@
     }
   ],
   "license": "",
-  "description": "自定义普通、专家及 Boss 战的复活时间，支持倍率、精确秒数和 Boss 离场后缩短倒计时。联机采用房主设置。\n",
+  "description": "自定义普通、专家及 Boss 战的复活时间，支持倍率、精确秒数和 Boss 离场后缩短倒计时。联机采用房主设置。",
   "localizedNames": {
     "zh-Hans": "更短复活时间"
   },
@@ -43,5 +43,9 @@
   "summary": "调整普通、专家及 Boss 战的复活时间，联机采用房主设置。",
   "localizedSummaries": {
     "zh-Hans": "调整普通、专家及 Boss 战的复活时间，联机采用房主设置。"
+  },
+  "changelog": "## 更短复活时间 1.2.1.1-r.4（2026-11-29）\n\n厘清联机房主设置和 HERO 联动的使用条件。\n\n适用于 Terraria Build 301720。\n\n制作人员：jopojelly（原作者）、柠娜（Bunny Loader 移植者）。",
+  "localizedChangelogs": {
+    "zh-Hans": "## 更短复活时间 1.2.1.1-r.4（2026-11-29）\n\n厘清联机房主设置和 HERO 联动的使用条件。\n\n适用于 Terraria Build 301720。\n\n制作人员：jopojelly（原作者）、柠娜（Bunny Loader 移植者）。"
   }
 }

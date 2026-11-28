@@ -2927,11 +2927,11 @@
       "uid": "b22b17d1-185c-481d-9033-eb1ebaf3b397",
       "id": "orycto",
       "name": "Orycto（Alpha）",
-      "version": "1.2-r.2",
+      "version": "1.2-r.3",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-orycto-v1.2-r.2/orycto-1.2-r.2.bl",
-        "sha256": "c4d6779de235eb7f2e7ed410b6b21f0c97dca84fb7a36b197e3bd0242b5daf70",
-        "size": 85072
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-orycto-v1.2-r.3/orycto-1.2-r.3.bl",
+        "sha256": "a9a9ec87a6423d8acac7e327b85e62d6c8ce447c6663c2aada054414490cb601",
+        "size": 84997
       },
       "files": [
         "manifest.json",
@@ -2946,14 +2946,14 @@
         "uid": "b22b17d1-185c-481d-9033-eb1ebaf3b397",
         "id": "orycto",
         "name": "Orycto（Alpha）",
-        "version": "1.2-r.2",
+        "version": "1.2-r.3",
         "author": "vowtz",
         "category": "性能优化",
         "summary": "帧率解锁修复版：避免目标帧率未达到时游戏变慢；高帧率需在运行环境中同步开启。",
         "description": "# Orycto（Alpha）帧率解锁修复版\n\n原作者：vowtz。维护者：柠娜。\n\n提供帧率解锁、平滑移动、光照和特效等配置。本版修复高帧率目标未达到时，世界更新被过度跳过、人物和敌人出现慢动作的问题。更新改为按实际经过时间调度，保留触摸输入和原有配置。\n\n## 如何开启高帧率\n\n1. 在模组配置中开启“解锁帧率”，选择目标帧率；需要主菜单也解锁时，另开启“菜单中启用帧率解锁”。\n2. 在设备或运行环境中开启高刷新率，并将帧率上限设为所需值。\n3. 模组目标、系统显示模式和设备性能共同决定实际帧率。外部上限为 60 帧时，仅把模组目标改为 144 不会得到 144 帧。\n4. 安装或更新后完全退出并重新启动游戏。\n\n## 使用限制\n\n高帧率不会加速世界逻辑。此修复不保证所有设备或场景稳定达到目标帧率；大量模组、实体裁剪和平滑处理可能增加开销。出现性能下降时，可逐项关闭平滑和实体裁剪，或禁用本模组后重启。\n\n当前移动运行库中部分 NPC、地图、液体和电路节流选项尚不能正常生效。Alpha 版本。保留原 UID、作者署名和配置。\n",
         "blVersion": 2,
         "entry": "main.js",
-        "updated": "2026-11-27",
+        "updated": "2026-11-29",
         "authors": [
           {
             "name": "vowtz",
@@ -2979,9 +2979,13 @@
           "language": "zh-Hans",
           "revision": 3,
           "baseVersion": "1.2"
+        },
+        "changelog": "## Orycto（Alpha） 1.2-r.3（2026-11-29）\n\n整理帧率设置与移动端节流限制的说明。\n\n适用范围与原版相同。\n\n制作人员：vowtz（原作者）、柠娜（维护者）。",
+        "localizedChangelogs": {
+          "zh-Hans": "## Orycto（Alpha） 1.2-r.3（2026-11-29）\n\n整理帧率设置与移动端节流限制的说明。\n\n适用范围与原版相同。\n\n制作人员：vowtz（原作者）、柠娜（维护者）。"
         }
       },
-      "updatedAt": "2026-11-28T19:31:31Z",
+      "updatedAt": "2026-11-28T20:51:55Z",
       "runtime": "js"
     },
     {
@@ -5557,11 +5561,11 @@
       "uid": "633c85b4-3c35-52ae-8033-8a170fe1360c",
       "id": "shorterrespawn",
       "name": "更短复活时间",
-      "version": "1.2.1.1-ningzh.3",
+      "version": "1.2.1.1-r.4",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-shorterrespawn-v1.2.1.1-ningzh.3/shorterrespawn-1.2.1.1-ningzh.3.bl",
-        "sha256": "7860327a5e3306f95aa7201f3cf2b3d8dcdc71a830f00b45405b1f1c5a861e05",
-        "size": 14880
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-shorterrespawn-v1.2.1.1-r.4/shorterrespawn-1.2.1.1-r.4.bl",
+        "sha256": "5dde4288e852986d5f9e303d7e88fe6cb1d8d7d0c60838199726c5ae4cb4d22a",
+        "size": 15169
       },
       "files": [
         "manifest.json",
@@ -5575,7 +5579,7 @@
         "uid": "633c85b4-3c35-52ae-8033-8a170fe1360c",
         "id": "shorterrespawn",
         "name": "更短复活时间",
-        "version": "1.2.1.1-ningzh.3",
+        "version": "1.2.1.1-r.4",
         "blVersion": 2,
         "entry": "main.js",
         "gameVersion": [
@@ -5583,7 +5587,7 @@
           301720
         ],
         "category": "玩法",
-        "updated": "2026-11-01",
+        "updated": "2026-11-29",
         "author": "jopojelly",
         "authors": [
           {
@@ -5616,9 +5620,13 @@
         "summary": "调整普通、专家及 Boss 战的复活时间，联机采用房主设置。",
         "localizedSummaries": {
           "zh-Hans": "调整普通、专家及 Boss 战的复活时间，联机采用房主设置。"
+        },
+        "changelog": "## 更短复活时间 1.2.1.1-r.4（2026-11-29）\n\n厘清联机房主设置和 HERO 联动的使用条件。\n\n适用于 Terraria Build 301720。\n\n制作人员：jopojelly（原作者）、柠娜（Bunny Loader 移植者）。",
+        "localizedChangelogs": {
+          "zh-Hans": "## 更短复活时间 1.2.1.1-r.4（2026-11-29）\n\n厘清联机房主设置和 HERO 联动的使用条件。\n\n适用于 Terraria Build 301720。\n\n制作人员：jopojelly（原作者）、柠娜（Bunny Loader 移植者）。"
         }
       },
-      "updatedAt": "2026-11-02T18:42:56Z",
+      "updatedAt": "2026-11-28T20:51:55Z",
       "publishedAt": "2026-11-02T16:43:28Z",
       "runtime": "js"
     },
@@ -6102,11 +6110,11 @@
       "uid": "3f4a2442-23f6-58be-ae18-3aa1ac0e405f",
       "id": "lifesourceslight",
       "name": "生命水晶与生命果发光",
-      "version": "1.3.0-ningzh.3",
+      "version": "1.3.0-r.4",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-lifesourceslight-v1.3.0-ningzh.3/lifesourceslight-1.3.0-ningzh.3.bl",
-        "sha256": "6aa25dccf48fbd9756fe767d8d93654cf3b43f3e30b120e6b2d476fd2113d02c",
-        "size": 22823
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-lifesourceslight-v1.3.0-r.4/lifesourceslight-1.3.0-r.4.bl",
+        "sha256": "b7bc2d7df1da9c85aab2c4c82bb1c94f8fc263c6463a58501e23c180f979f5ee",
+        "size": 23147
       },
       "files": [
         "manifest.json",
@@ -6121,7 +6129,7 @@
         "uid": "3f4a2442-23f6-58be-ae18-3aa1ac0e405f",
         "id": "lifesourceslight",
         "name": "生命水晶与生命果发光",
-        "version": "1.3.0-ningzh.3",
+        "version": "1.3.0-r.4",
         "blVersion": 2,
         "entry": "main.js",
         "gameVersion": [
@@ -6129,7 +6137,7 @@
           301720
         ],
         "category": "视觉",
-        "updated": "2026-11-01",
+        "updated": "2026-11-29",
         "author": "Chev",
         "authors": [
           {
@@ -6164,9 +6172,13 @@
         "summary": "让生命水晶和生命果发光，两种效果可分别开关。",
         "localizedSummaries": {
           "zh-Hans": "让生命水晶和生命果发光，两种效果可分别开关。"
+        },
+        "changelog": "## 生命水晶与生命果发光 1.3.0-r.4（2026-11-29）\n\n整理光照特效的适用版本和使用说明。\n\n适用于 Terraria Build 301720。\n\n制作人员：Chev（原作者）、柠娜（Bunny Loader 移植者）。",
+        "localizedChangelogs": {
+          "zh-Hans": "## 生命水晶与生命果发光 1.3.0-r.4（2026-11-29）\n\n整理光照特效的适用版本和使用说明。\n\n适用于 Terraria Build 301720。\n\n制作人员：Chev（原作者）、柠娜（Bunny Loader 移植者）。"
         }
       },
-      "updatedAt": "2026-11-02T18:42:56Z",
+      "updatedAt": "2026-11-28T20:51:55Z",
       "publishedAt": "2026-11-02T16:43:28Z",
       "runtime": "js"
     },
@@ -7388,11 +7400,11 @@
       "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
       "id": "ImproveGame",
       "name": "更好的体验",
-      "version": "1.8.2-r.14",
+      "version": "1.8.2-r.15",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.14/ImproveGame-1.8.2-r.14.bl",
-        "size": 9233082,
-        "sha256": "ab0a058a18ba47c66cad685ecf87b2b953761f5d2183d1ea742dbf5629935bb2"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.15/ImproveGame-1.8.2-r.15.bl",
+        "size": 9232989,
+        "sha256": "44028d5213ebaec48ee28981dfde2cbf63dd4005f5bbaa0a7c5773c0392c347e"
       },
       "files": [
         "manifest.json",
@@ -7409,7 +7421,7 @@
         "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
         "id": "ImproveGame",
         "name": "更好的体验",
-        "version": "1.8.2-r.14",
+        "version": "1.8.2-r.15",
         "blVersion": 3,
         "entry": "ImproveGame.cs",
         "gameVersion": [
@@ -7445,9 +7457,13 @@
           "zh-Hans": "关闭灾厄等依赖模组后，大背包会保留暂时不可用的物品，角色列表与其他库存照常读取。重新启用对应模组后，会把这些物品恢复到可用格子。"
         },
         "modRuntime": "csharp",
-        "license": "MIT"
+        "license": "MIT",
+        "changelog": "## 更好的体验 1.8.2-r.15（2026-11-29）\n\n整理背包、增益控制器与性能选项的说明。\n\n适用于 Terraria Build 301720。\n\n制作人员：局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）、柠版泰拉启动器（移动版汉化与维护）。",
+        "localizedChangelogs": {
+          "zh-Hans": "## 更好的体验 1.8.2-r.15（2026-11-29）\n\n整理背包、增益控制器与性能选项的说明。\n\n适用于 Terraria Build 301720。\n\n制作人员：局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）、柠版泰拉启动器（移动版汉化与维护）。"
+        }
       },
-      "updatedAt": "2026-11-28T19:31:31Z",
+      "updatedAt": "2026-11-28T20:51:55Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z",
       "summary": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。"
@@ -7456,11 +7472,11 @@
       "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
       "id": "MagicStorage",
       "name": "魔法存储",
-      "version": "0.7.0.11-r.10",
+      "version": "0.7.0.11-r.11",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MagicStorage-v0.7.0.11-r.10/MagicStorage-0.7.0.11-r.10.bl",
-        "sha256": "ca557ec57e8e9ac4d57de97629676e908e2ed21a5019bf560cc177b490ab28e3",
-        "size": 1338442
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MagicStorage-v0.7.0.11-r.11/MagicStorage-0.7.0.11-r.11.bl",
+        "sha256": "0885e51d8aa80020577e5d0168ca5e0c582f3c404d43e586d0b6bdea470f9935",
+        "size": 1338481
       },
       "files": [
         "manifest.json",
@@ -7477,7 +7493,7 @@
         "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
         "id": "MagicStorage",
         "name": "魔法存储",
-        "version": "0.7.0.11-r.10",
+        "version": "0.7.0.11-r.11",
         "blVersion": 3,
         "entry": "MagicStorage.cs",
         "gameVersion": [
@@ -7513,7 +7529,7 @@
           }
         ],
         "description": "用存储核心和存储单元集中管理物品，通过制作界面使用库存合成，并可通过微光界面转化物品。\n\n- 修复联机物品提取、带自定义数据的大库存快照及存储核心升级和还原。修复私有存储的操作权限与创造单元状态同步。\n- 修复移动房主合成和微光操作后库存不变的问题，以及制作站装入或取回不同步、取回重复入包的问题。\n- 修复制作页容量显示、数量与稀有度升降序、微光结果区高度及普通物品预览报错。\n\n适用于柠版泰拉启动器 0.5.4.3（415）及 Terraria Build 1720，需要 absoluteAquarian Utilities。联机请使用相同版本。递归合成烈焰箭可能卡住游戏，此问题仍在排查。\n\nabsoluteAquarian & Contributors（原模组作者）；柠版泰拉启动器（移动版汉化与维护）；Bloa（JS 版移动界面参考）；Titan camera（JS 版移植与界面参考）。许可为 MIT。\n\n### 0.7.0.11-r.6 更新\n\n关闭存储界面时停止插入常驻界面图层，仍会完成界面关闭和鼠标状态恢复。\n\n此版本适用于柠版泰拉启动器 0.5.4.3（415）和 Terraria Build 1720。 需要 absoluteAquarian Utilities。\n\n递归合成烈焰箭仍可能卡住游戏。联机时请让房主和玩家使用相同版本。\n\n0.7.0.11-r.10　修复蓝色叶绿、泰拉等升级存储单元放置后外壳变黑或消失，分别加载方块贴图与背包图标。",
-        "updated": "2026-11-28",
+        "updated": "2026-11-29",
         "localizedNames": {
           "zh-Hans": "魔法存储"
         },
@@ -7521,9 +7537,13 @@
           "zh-Hans": "用存储核心和存储单元集中管理物品，并通过制作界面查询和制作配方。需要 absoluteAquarian Utilities。"
         },
         "modRuntime": "csharp",
-        "license": "MIT"
+        "license": "MIT",
+        "changelog": "## 魔法存储 0.7.0.11-r.11（2026-11-29）\n\n整理存储单元、库存和前置库的说明。\n\n适用于 Terraria Build 301720。\n\n制作人员：absoluteAquarian & Contributors（原模组作者）、柠版泰拉启动器（移动版汉化与维护）、Bloa（JS 版移动界面参考）、Titan camera（JS 版移植与界面参考）。",
+        "localizedChangelogs": {
+          "zh-Hans": "## 魔法存储 0.7.0.11-r.11（2026-11-29）\n\n整理存储单元、库存和前置库的说明。\n\n适用于 Terraria Build 301720。\n\n制作人员：absoluteAquarian & Contributors（原模组作者）、柠版泰拉启动器（移动版汉化与维护）、Bloa（JS 版移动界面参考）、Titan camera（JS 版移植与界面参考）。"
+        }
       },
-      "updatedAt": "2026-11-28T19:31:31Z",
+      "updatedAt": "2026-11-28T20:51:55Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -10581,12 +10601,12 @@
       "uid": "4fe0ed6f-fcf1-4d80-8ca7-5b521b192da5",
       "id": "fatechoice",
       "name": "命运三选一",
-      "version": "1.3.1",
+      "version": "1.3.1-r.1",
       "runtime": "js",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-fatechoice-v1.3.1/fatechoice-1.3.1.bl",
-        "size": 223061,
-        "sha256": "2f48cf80fd5e87a5a77f3ee796253ae3ac8ced9350a757b08c0b73fea0c1f32f"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-fatechoice-v1.3.1-r.1/fatechoice-1.3.1-r.1.bl",
+        "size": 223213,
+        "sha256": "01a1ffa7a3663d1eeff3ce6c0ec5dd34d164ac043387b574b94e44527fa8f57e"
       },
       "files": [
         "manifest.json",
@@ -10603,7 +10623,7 @@
         "uid": "4fe0ed6f-fcf1-4d80-8ca7-5b521b192da5",
         "id": "fatechoice",
         "name": "命运三选一",
-        "version": "1.3.1",
+        "version": "1.3.1-r.1",
         "authors": [
           {
             "name": "孳",
@@ -10615,15 +10635,19 @@
         "category": "玩法",
         "summary": "以「抉择」为核心的随机构筑：到点亮起抽奖按钮，点了才抽，可跳过；16 张普通卡无限叠加、10 张金色超能卡，带图鉴与单卡开关。",
         "license": "Personal-use",
-        "updated": "2026-11-28",
+        "updated": "2026-11-29",
         "blVersion": 2,
         "entry": "main.js",
         "description": "《命运三选一》为泰拉瑞亚手机版带来以「抉择」为核心的随机构筑玩法：每隔一段时间（10 秒～30 分钟可调），画面上的「抽」按钮亮起，点它才会摊开三张卡——不会自动弹出，也不会替你选择；这一轮不想要可以点「跳过」，不占卡池并重新计时。16 张普通卡分常见 / 稀有 / 珍稀三档，可重复获得、效果无限叠加（狂怒抽到 3 张就是 +24%）；10 张金色超能卡每人限一张，可一键关闭，默认 3% 概率、5 次保底。「抽」按钮下方的「图鉴」可查看全部 26 张卡与叠加层数，并单独关闭 / 开启某张卡的效果；抉择时单人自动暂停，按钮位置、大小、界面缩放与倒计时显示均可调整，进度与计时按角色存档。命令：/fate 状态、/fate now 立即抽、/fate cards 图鉴、/fate pick 1-3 选卡、/fate skip 跳过、/fate reset 重置。\n\n超能卡每个角色限一张，可在配置中关闭。进度及计时按角色保存。\n\n孳（作者 / 维护）。\n",
         "localizedDescriptions": {
           "zh-Hans": "《命运三选一》为泰拉瑞亚手机版带来以「抉择」为核心的随机构筑玩法：每隔一段时间（10 秒～30 分钟可调），画面上的「抽」按钮亮起，点它才会摊开三张卡——不会自动弹出，也不会替你选择；这一轮不想要可以点「跳过」，不占卡池并重新计时。16 张普通卡分常见 / 稀有 / 珍稀三档，可重复获得、效果无限叠加（狂怒抽到 3 张就是 +24%）；10 张金色超能卡每人限一张，可一键关闭，默认 3% 概率、5 次保底。「抽」按钮下方的「图鉴」可查看全部 26 张卡与叠加层数，并单独关闭 / 开启某张卡的效果；抉择时单人自动暂停，按钮位置、大小、界面缩放与倒计时显示均可调整，进度与计时按角色存档。命令：/fate 状态、/fate now 立即抽、/fate cards 图鉴、/fate pick 1-3 选卡、/fate skip 跳过、/fate reset 重置。\n\n超能卡每个角色限一张，可在配置中关闭。进度及计时按角色保存。\n\n孳（作者 / 维护）。\n"
+        },
+        "changelog": "## 命运三选一 1.3.1-r.1（2026-11-29）\n\n沿用作者的 1.3.1 内容，整理抽卡按钮与图鉴说明。\n\n适用范围与原版相同。\n\n制作人员：孳（作者 / 维护）。",
+        "localizedChangelogs": {
+          "zh-Hans": "## 命运三选一 1.3.1-r.1（2026-11-29）\n\n沿用作者的 1.3.1 内容，整理抽卡按钮与图鉴说明。\n\n适用范围与原版相同。\n\n制作人员：孳（作者 / 维护）。"
         }
       },
-      "updatedAt": "2026-11-28T19:31:31Z",
+      "updatedAt": "2026-11-28T20:51:55Z",
       "publishedAt": "2026-11-28T19:31:31Z"
     },
     {

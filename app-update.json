@@ -1,8 +1,8 @@
 {
   "format": 1,
   "applicationId": "com.ningloader.mods",
-  "versionCode": 416,
-  "versionName": "0.5.4.4",
+  "versionCode": 417,
+  "versionName": "0.5.4.5",
   "enabled": true,
-  "description": "新增首次启动声明，修复小地图保存、切换世界时的模组绘制报错和模组菜单搜索崩溃。"
+  "description": "模组菜单支持中文搜索，优化手机界面触控和首次启动的界面比例。修复模组墙纸存箱重进后数量异常，以及缺少模组时的角色列表读档问题。新增世界掉落物、残留特效和普通怪物清理。"
 }

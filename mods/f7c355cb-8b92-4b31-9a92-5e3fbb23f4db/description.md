@@ -1,45 +1,24 @@
-The **Split Mod** is a Terraria expansion that brings a fresh experience without losing the game's charm: fun weapons, bosses with bizarre personalities, new world structures and much more. This package is the **Bunny Loader port** of Split 1.0.11, with all the content **up to Paraffin**.
+# 裂痕（Split）
 
-> [!TIP]
-> Start in the Corruption or the Crimson: the **Twilight Walker** shows up there and sells the ![](content/Content/Items/PreOneShot/SpiritGizmo.png) item that calls the **Spirit** at night.
+一款泰拉瑞亚内容扩展。探索地下雪原的**搁浅冰帆**和地狱上方的**冥域**，用相机收集怪物照片，或试试魔力过载和带架势、蓄力挥击的重近战武器。
 
-## Bosses
+## 从哪里开始
 
-| Boss | How to fight it |
-|:---|:---|
-| ![](content/Bosses/TheSpirit/TheSpirit_Head_Boss.png) **Spirit** | At night, with the Twilight Walker's item, in the evil biome |
-| ![](content/Content/NPCs/Bosses/OneShot/OneShot_Head_Boss.png) **One-Shot** | Destroy the Ice Prison on the Stranded Ship |
-| ![](content/Bosses/Menace/Menace_Head_Boss.png) **Menace** | At night, challenge the Menacing Person or let the Menace possess the Astrologist |
-| ![](content/Content/Bosses/Paraffin/Paraffin_Head_Boss.png) **Paraffin** | Free the creature trapped in the Underworld, or use the ![](content/Content/Items/Bosses/Paraffin/SinisterCandle.png) Sinister Candle |
+在腐化之地或猩红之地找到**暮光行者**，买下召唤道具，夜晚就能挑战**诡影幽灵**。在搁浅冰帆摧毁冰封监牢可挑战**冰封神枪手**。**灾星雷云**可通过夜晚挑战危险人物或让她附身占星家来遇见。进入冥域后，可以释放囚笼中的**帕蜡芬**，也可使用相应召唤物直接挑战。
 
-Mini-bosses: **Colossus** (Blood Moon), **Fairyfly** (rain in the Hallow) and **Breathtaker** (throw an ![](content/Content/Misc/AwesomeLookingMatch.png) Awesome Looking Match into the lava of the Underworld Domain).
+还可以邀请摄影爱好者入住，把稀有怪物的照片收入相册并领取奖励，和收藏家杰诺希交换物品，或寻找困难模式夜间来访的魔术师。
 
-## World
+## 安装与配置
 
-- **Stranded Ship**: in the Underground Snow, with enemies, fishing, chests and ![](content/Content/Tiles/StrandedShip/FrostbiteWood.png) Frostbite Wood furniture.
-- **Underworld Domain**: right above the Underworld, with ![](content/Content/Materials/Basaltite.png) Basaltite, rooms, the Champion Chest and the Blast Forge.
+在柠版泰拉启动器的探索目录安装并启用，完全退出后重启游戏。目标游戏运行库为 **301720（Terraria 1.4.5.8.6）**。在游戏的「模组配置」中可调整粒子数量、弹幕光照、拖尾、辉光、震动、闪光、画面对比度和 Boss 镜头聚焦。重近战和部分套装的额外动作可在触控设置中绑定。
 
-## Systems
 
-- **Photography**: bring the Shutterbug to town, take pictures of monsters and complete the album.
-- **Mana Overload** ![](content/Icons/ManaOverloadStar.png): mana above the maximum becomes a reserve for mages.
-- **Heavy melee**: greatswords and hammers with stances and charged swings.
+原作由 Doctor Hummer、Instrex、Cloud、Lunatix 和 Jackspy 创作，Mantovani 负责 Bunny Loader 移植。电脑版简中译文来自 Yee苍棱（YeePalearris），移动版文本由柠版泰拉启动器补译、维护。模组内容和素材归原作者所有，保留原包许可。
 
-## NPCs
+**1.0.5-ningzh.2** · 彩色落月额外生成，原版落星仍会着陆并掉落坠落之星。
 
-- ![](content/Content/NPCs/Town/Genoshi/Collector_Head.png) **Genoshi**, the collector, with his trades.
-- ![](content/Content/NPCs/Town/Astrologist/Astrologist_Head.png) **Astrologist** and **Shutterbug**, town residents.
-- **Twilight Walker**, in the evil lands, and the ![](content/Content/NPCs/Town/Magician/Magician_Head.png) **Magician**, who visits on some hardmode nights.
+本移植版模组由柠娜维护。
 
-## Items
+适用于 Terraria 运行库 301720。
 
-Hundreds of weapons (racquets, heavy greatswords, minions, sentries, whips, yoyos), armor, accessories, potions, pets, mounts like the ![](content/Content/Sheep/SheepItem.png) **Sheep**, furniture, paintings and music boxes.
-
-> [!NOTE]
-> What comes after Paraffin (Mirage, Insurgent, Seth and the Unchained) is still being ported. The shops are ready for it: the items show up on their own when they arrive.
-
-## Credits
-
-Split belongs to its original authors: **Doctor Hummer, Instrex, Cloud, Lunatix and Jackspy**. This port is a fan project for Bunny Loader, and all credit for the content goes to them. Enjoyed it? Support the original Split through the buttons at the top of the page.
-
-**1.0.5-ningzh.2** · Colored moons now spawn alongside normal falling stars, so vanilla Fallen Stars can still land and drop.
+Mantovani（Bunny Loader 移植）、Split Team（原作团队）、Yee苍棱（YeePalearris）（电脑版简中译文）、柠版泰拉启动器（移动版汉化与维护）。

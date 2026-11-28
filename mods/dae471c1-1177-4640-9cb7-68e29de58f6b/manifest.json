@@ -2,7 +2,7 @@
   "uid": "dae471c1-1177-4640-9cb7-68e29de58f6b",
   "id": "consolaria",
   "name": "主机独占内容回归",
-  "version": "1.0.2-ningzh.1.fix.2",
+  "version": "1.0.2-r.2",
   "authors": [
     {
       "name": "Consolaria Team",
@@ -16,10 +16,10 @@
       "role": "移动版汉化与维护"
     }
   ],
-  "category": "内容扩展",
+  "category": "Content",
   "summary": "Tons of exclusive content from the legacy and old-gen versions, reworked and rebalanced for modern Terraria.",
   "license": "MIT",
-  "updated": "2026-11-08",
+  "updated": "2026-11-26",
   "blVersion": 2,
   "gameVersion": [
     301720,
@@ -29,15 +29,15 @@
   "dependencies": [],
   "links": [
     {
-      "title": "官方 Wiki",
+      "title": "Official Wiki",
       "url": "https://terrariamods.wiki.gg/wiki/Consolaria"
     },
     {
-      "title": "Discord 社区",
+      "title": "Discord Server",
       "url": "https://discord.gg/DTABXbd"
     },
     {
-      "title": "GitHub 页面",
+      "title": "Github Page",
       "url": "https://github.com/has2r/Consolaria-2.0"
     }
   ],

@@ -1,8 +1,24 @@
+## 裂痕 1.0.5-r.4（2026-11-28）
+
+- 洞穴小鬼站在地面时不再持续生成脚下的火焰弹，减少弹幕堆积及其光照和绘制开销。
+
+适用于 Terraria 运行库 301720。
+
+Mantovani（Bunny Loader 移植）、Split Team（原作团队）、Yee苍棱（YeePalearris）（电脑版简中译文）、柠版泰拉启动器（移动版汉化与维护）。
+
 ## 裂痕 1.0.5-ningzh.2（2026-11-17）
 
 彩色落月额外生成，原版落星仍会着陆并掉落坠落之星。
 
 适用于柠版泰拉启动器 0.5.1 与 Terraria 运行库 301720。更新后请完全退出并重启游戏。联机兼容性尚未充分验证。
+
+Mantovani（Bunny Loader 移植）、Split Team（原作团队）、Yee苍棱（YeePalearris）（电脑版简中译文）、柠版泰拉启动器（移动版汉化与维护）
+
+# 1.0.5-ningzh.2 · 2026-11-17
+
+彩色落月作为额外掉落生成，保留原版落星的着陆及坠落之星掉落。
+
+泰拉瑞亚 1.4.5.8.1 Build 1720。
 
 Mantovani（Bunny Loader 移植）、Split Team（原作团队）、Yee苍棱（YeePalearris）（电脑版简中译文）、柠版泰拉启动器（移动版汉化与维护）
 
@@ -13,4 +29,4 @@ Mantovani（Bunny Loader 移植）、Split Team（原作团队）、Yee苍棱（
 - 包含上游 1.0.3 和 1.0.4 的修复，包括召唤部分原版 Boss 时崩溃、武器和哨兵异常、部分音效不播放，并减少密集弹幕和联机时的重复处理。
 - 适用 Terraria 运行库 301720。移动版内容开放至帕蜡芬。联机兼容性尚未充分验证，更新后请完全退出并重启游戏。
 
-原作：Doctor Hummer、Instrex、Cloud、Lunatix、Jackspy。Bunny Loader 移植：Mantovani。电脑版简中：Yee苍棱（YeePalearris）。移动版汉化与维护：柠版泰拉启动器。
+原作：Doctor Hummer、Instrex、Cloud、Lunatix、Jackspy。Bunny Loader 移植：Mantovani。电脑版简中：Yee苍棱（YeePalearris）。移动版补译与维护：柠版泰拉启动器。

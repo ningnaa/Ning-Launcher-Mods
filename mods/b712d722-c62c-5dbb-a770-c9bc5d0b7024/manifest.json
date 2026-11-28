@@ -2,7 +2,7 @@
   "uid": "b712d722-c62c-5dbb-a770-c9bc5d0b7024",
   "id": "Lights",
   "name": "光影",
-  "version": "1.5-ningcs.1.fix.2",
+  "version": "1.5-r.3",
   "blVersion": 3,
   "entry": "Lights.cs",
   "gameVersion": [
@@ -34,6 +34,6 @@
   "localizedSummaries": {
     "zh-Hans": "提供可配置的光照和阴影效果。"
   },
-  "updated": "2026-11-19",
+  "updated": "2026-11-27",
   "modRuntime": "csharp"
 }

@@ -2,7 +2,7 @@
   "uid": "48ca24c7-5faf-599d-b624-5c08939c28f7",
   "id": "SerousCommonLib",
   "name": "absoluteAquarian Utilities",
-  "version": "1.0.6.2-ningcs.1.fix.20261117",
+  "version": "1.0.6.2-r.2",
   "blVersion": 3,
   "entry": "SerousCommonLib.cs",
   "gameVersion": [
@@ -28,7 +28,7 @@
     }
   ],
   "description": "供魔法存储等模组使用的通用工具前置库，提供界面、文本输入与其他辅助接口。",
-  "updated": "2026-11-19",
+  "updated": "2026-11-26",
   "localizedNames": {
     "zh-Hans": "absoluteAquarian Utilities"
   },

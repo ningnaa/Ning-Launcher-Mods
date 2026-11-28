@@ -776,11 +776,11 @@
       "uid": "dae471c1-1177-4640-9cb7-68e29de58f6b",
       "id": "consolaria",
       "name": "主机独占内容回归",
-      "version": "1.0.2-ningzh.1.fix.2",
+      "version": "1.0.2-r.2",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-consolaria-v1.0.2-ningzh.1.fix.2/consolaria-1.0.2-ningzh.1.fix.2.bl",
-        "sha256": "c77c5636819e948ac182826456b4ff49c9ec32d9552a6ac591d9b36710d30823",
-        "size": 27397394
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-consolaria-v1.0.2-r.2/consolaria-1.0.2-r.2.bl",
+        "sha256": "2828c0999b1f96eba9f6e738233587653a94a29e6ad911868b4712bd27c1ad73",
+        "size": 27397476
       },
       "files": [
         "manifest.json",
@@ -789,6 +789,8 @@
         "description.md",
         "changelog.md",
         "license.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md",
         "authors/consolaria_team.png",
         "thumbnails/0.webp",
         "thumbnails/1.jpeg",
@@ -799,15 +801,13 @@
         "thumbnails/6.jpeg",
         "thumbnails/7.jpeg",
         "thumbnails/8.jpeg",
-        "assets/bg.png",
-        "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "assets/bg.png"
       ],
       "manifest": {
         "uid": "dae471c1-1177-4640-9cb7-68e29de58f6b",
         "id": "consolaria",
         "name": "主机独占内容回归",
-        "version": "1.0.2-ningzh.1.fix.2",
+        "version": "1.0.2-r.2",
         "authors": [
           {
             "name": "Consolaria Team",
@@ -821,10 +821,10 @@
             "role": "移动版汉化与维护"
           }
         ],
-        "category": "内容扩展",
+        "category": "Content",
         "summary": "Tons of exclusive content from the legacy and old-gen versions, reworked and rebalanced for modern Terraria.",
         "license": "MIT",
-        "updated": "2026-11-08",
+        "updated": "2026-11-26",
         "blVersion": 2,
         "gameVersion": [
           301720,
@@ -834,15 +834,15 @@
         "dependencies": [],
         "links": [
           {
-            "title": "官方 Wiki",
+            "title": "Official Wiki",
             "url": "https://terrariamods.wiki.gg/wiki/Consolaria"
           },
           {
-            "title": "Discord 社区",
+            "title": "Discord Server",
             "url": "https://discord.gg/DTABXbd"
           },
           {
-            "title": "GitHub 页面",
+            "title": "Github Page",
             "url": "https://github.com/has2r/Consolaria-2.0"
           }
         ],
@@ -875,7 +875,9 @@
           "parentSha256": "f372fabd38b6e1c64e696cea9a11496e9518cbf5b5e4e6ca93ab847f3da86f1a"
         }
       },
-      "runtime": "js"
+      "runtime": "js",
+      "updatedAt": "2026-11-28T19:31:31Z",
+      "publishedAt": "2026-11-28T19:31:31Z"
     },
     {
       "uid": "a4f0d04b-f2f0-499b-b4b8-6d89e4bcbd6a",
@@ -2925,16 +2927,18 @@
       "uid": "b22b17d1-185c-481d-9033-eb1ebaf3b397",
       "id": "orycto",
       "name": "Orycto（Alpha）",
-      "version": "1.2-ningzh.1.fix.1",
+      "version": "1.2-r.2",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-orycto-v1.2-ningzh.1.fix.1/orycto-1.2-ningzh.1.fix.1.bl",
-        "sha256": "0be9257d6a85718aa0829b37a62204de182793fb1ce81282dc65b925b9c28417",
-        "size": 84806
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-orycto-v1.2-r.2/orycto-1.2-r.2.bl",
+        "sha256": "c4d6779de235eb7f2e7ed410b6b21f0c97dca84fb7a36b197e3bd0242b5daf70",
+        "size": 85072
       },
       "files": [
         "manifest.json",
         "icon.png",
         "banner.png",
+        "description.md",
+        "changelog.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md"
       ],
@@ -2942,14 +2946,14 @@
         "uid": "b22b17d1-185c-481d-9033-eb1ebaf3b397",
         "id": "orycto",
         "name": "Orycto（Alpha）",
-        "version": "1.2-ningzh.1.fix.1",
+        "version": "1.2-r.2",
         "author": "vowtz",
         "category": "性能优化",
         "summary": "帧率解锁修复版：避免目标帧率未达到时游戏变慢；高帧率需系统或模拟器同步开启。",
         "description": "# Orycto（Alpha）帧率解锁修复版\n\n原作者：vowtz。维护者：柠娜。\n\n提供帧率解锁、平滑移动、光照和特效等配置。本版修复高帧率目标未达到时，世界更新被过度跳过、人物和敌人出现慢动作的问题。更新改为按实际经过时间调度，保留触摸输入和原有配置。\n\n## 如何开启高帧率\n\n1. 在模组配置中开启“解锁帧率”，选择目标帧率；需要主菜单也解锁时，另开启“菜单中启用帧率解锁”。\n2. 手机需开启系统高刷新率模式；使用雷电模拟器时，需同时开启模拟器的高帧率选项，并提高模拟器帧率上限。\n3. 模组目标、系统显示模式和设备性能共同决定实际帧率。外部上限为 60 帧时，仅把模组目标改为 144 不会得到 144 帧。\n4. 安装或更新后完全退出并重新启动游戏。\n\n## 使用限制\n\n高帧率不会加速世界逻辑。此修复不保证所有设备或场景稳定达到目标帧率；大量模组、实体裁剪和平滑处理可能增加开销。出现性能下降时，可逐项关闭平滑和实体裁剪，或禁用本模组后重启。\n\n当前移动运行库中部分 NPC、地图、液体和电路节流选项尚不能正常生效。Alpha 版本，真机及联机兼容性尚未充分验证。保留原 UID、作者署名和配置。\n",
         "blVersion": 2,
         "entry": "main.js",
-        "updated": "2026-11-05",
+        "updated": "2026-11-27",
         "authors": [
           {
             "name": "vowtz",
@@ -2977,7 +2981,7 @@
           "baseVersion": "1.2"
         }
       },
-      "updatedAt": "2026-11-05T15:37:08.301839Z",
+      "updatedAt": "2026-11-28T19:31:31Z",
       "runtime": "js"
     },
     {
@@ -3787,38 +3791,35 @@
       "uid": "7b1e9c52-3f4a-4d6e-9a18-5c2d8e0f41a7",
       "id": "topdownmode",
       "name": "Top-Down Mode (teste)",
-      "version": "0.31.0-ningzh.1",
+      "version": "0.31.0-r.2",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-topdownmode-v0.31.0-ningzh.1/topdownmode-0.31.0-ningzh.1.bl",
-        "sha256": "64b53eed88c53a38b47bb540e92fc2f22dd1b2838f4a910562682b5fe38a8b6d",
-        "size": 2867366
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-topdownmode-v0.31.0-r.2/topdownmode-0.31.0-r.2.bl",
+        "sha256": "cb473286e71b0f3f44e62aa8002cafdaa52a2ef928bb4a66277dafe39df6f97d",
+        "size": 2867880
       },
       "files": [
         "manifest.json",
         "icon.png",
         "banner.png",
+        "changelog.md",
+        "description_zh-Hans.md",
         "authors/castorzeira.png",
-        "docs/background.jpg",
-        "description_zh-Hans.md"
+        "docs/background.jpg"
       ],
       "manifest": {
         "uid": "7b1e9c52-3f4a-4d6e-9a18-5c2d8e0f41a7",
         "id": "topdownmode",
         "name": "Top-Down Mode (teste)",
-        "version": "0.31.0-ningzh.1",
+        "version": "0.31.0-r.2",
         "authors": [
           {
             "name": "Castorzeira",
             "avatar": "castorzeira.png"
-          },
-          {
-            "name": "柠版泰拉启动器",
-            "role": "移动版汉化与维护"
           }
         ],
-        "category": "玩法",
+        "category": "Gameplay",
         "summary": "Teste top-down: sem gravidade, 8 direções, golpe na direção do mouse e mundo top-down em ilha com os biomas do Terraria.",
-        "description": "VERSÃO BETA: este mod ainda não está completo e pode ter erros, bugs e comportamentos inesperados. Use por sua conta e risco e, de preferência, em mundos de teste (faça backup dos seus saves). O Top-Down Mode transforma o Terraria em um jogo de visão de cima: sem gravidade, com movimento em 8 direções, golpe de espada na direção do mouse, mundos novos gerados como ilha com os biomas do Terraria (rios, lagos, árvores, cactos, pedras e mato), água em movimento com nado, ciclo de dia e noite, profundidade (y-sort) de árvores, móveis e NPCs, e cavernas com minérios acessadas por escada. Novidades ainda estão sendo adicionadas e alguns sistemas podem mudar nas próximas versões.",
+        "description": "VERSÃO BETA: este mod ainda não está completo e pode ter erros, bugs e comportamentos inesperados. Use por sua conta e risco e, de preferência, em mundos de teste (faça backup dos seus saves). O Top-Down Mode transforma o Terraria em um jogo de visão de cima: sem gravidade, com movimento em 8 direções, golpe de espada na direção do mouse, mundos novos gerados como ilha com os biomas do Terraria (rios, lagos, árvores, cactos, pedras e mato), água em movimento com nado, ciclo de dia e noite, profundidade (y-sort) de árvores, móveis e NPCs, e cavernas com minérios acessadas por escada. Novidades ainda estão sendo adicionadas e alguns sistemas podem mudar nas próximas versões.\n\n## 0.31.0-r.2\n\n- 洞穴过渡界面仅在透明度或提示文字变化时更新对应 UI 属性，停止空闲时的重复写入。\n- 保留原转场、存档行为和作者署名。\n",
         "updated": "2026-10-25",
         "blVersion": 2,
         "entry": "main.js",
@@ -3840,7 +3841,8 @@
         }
       },
       "publishedAt": "2026-10-26T17:28:54Z",
-      "runtime": "js"
+      "runtime": "js",
+      "updatedAt": "2026-11-28T19:31:31Z"
     },
     {
       "uid": "2465f295-e293-4742-93fe-73d86b92c6e5",
@@ -6987,11 +6989,11 @@
       "uid": "f7c355cb-8b92-4b31-9a92-5e3fbb23f4db",
       "id": "split",
       "name": "裂痕",
-      "version": "1.0.5-ningzh.2",
+      "version": "1.0.5-r.4",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-split-v1.0.5-ningzh.2/split-1.0.5-ningzh.2.bl",
-        "sha256": "9b42efbed39795df0a8db59eb18c6c80b51a3c2211a1388ead3da59cd453fafd",
-        "size": 42409781
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-split-v1.0.5-r.4/split-1.0.5-r.4.bl",
+        "sha256": "8f720118171349181dbf94a50b5ef5877f9664a0b82c53419dea3e331d9e2539",
+        "size": 42407128
       },
       "files": [
         "manifest.json",
@@ -7025,10 +7027,10 @@
         "uid": "f7c355cb-8b92-4b31-9a92-5e3fbb23f4db",
         "id": "split",
         "name": "裂痕",
-        "version": "1.0.5-ningzh.2",
+        "version": "1.0.5-r.4",
         "category": "内容扩展",
         "summary": "探索搁浅冰帆和冥域，挑战诡影幽灵、冰封神枪手、灾星雷云与帕蜡芬，体验摄影、魔力过载和重近战。",
-        "updated": "2026-11-17",
+        "updated": "2026-11-28",
         "blVersion": 2,
         "gameVersion": [
           301720,
@@ -7057,7 +7059,8 @@
           },
           {
             "name": "柠版泰拉启动器",
-            "role": "移动版汉化与维护"
+            "role": "移动版汉化与维护",
+            "link": "https://github.com/ningnaa/Ning-Launcher-Mods"
           }
         ],
         "localizedSummaries": {
@@ -7094,9 +7097,13 @@
           "pt-BR": "Split",
           "zh-Hans": "裂痕"
         },
-        "runtime": "js"
+        "runtime": "js",
+        "localizedDescriptions": {
+          "zh-Hans": "# 裂痕（Split）\n\n一款泰拉瑞亚内容扩展。探索地下雪原的**搁浅冰帆**和地狱上方的**冥域**，用相机收集怪物照片，或试试魔力过载和带架势、蓄力挥击的重近战武器。\n\n## 从哪里开始\n\n在腐化之地或猩红之地找到**暮光行者**，买下召唤道具，夜晚就能挑战**诡影幽灵**。在搁浅冰帆摧毁冰封监牢可挑战**冰封神枪手**。**灾星雷云**可通过夜晚挑战危险人物或让她附身占星家来遇见。进入冥域后，可以释放囚笼中的**帕蜡芬**，也可使用相应召唤物直接挑战。\n\n还可以邀请摄影爱好者入住，把稀有怪物的照片收入相册并领取奖励，和收藏家杰诺希交换物品，或寻找困难模式夜间来访的魔术师。\n\n## 安装与配置\n\n在柠版泰拉启动器的探索目录安装并启用，完全退出后重启游戏。目标游戏运行库为 **301720（Terraria 1.4.5.8.6）**。在游戏的「模组配置」中可调整粒子数量、弹幕光照、拖尾、辉光、震动、闪光、画面对比度和 Boss 镜头聚焦。重近战和部分套装的额外动作可在触控设置中绑定。\n\n\n原作由 Doctor Hummer、Instrex、Cloud、Lunatix 和 Jackspy 创作，Mantovani 负责 Bunny Loader 移植。电脑版简中译文来自 Yee苍棱（YeePalearris），移动版文本由柠版泰拉启动器补译、维护。模组内容和素材归原作者所有，保留原包许可。\n\n**1.0.5-ningzh.2** · 彩色落月额外生成，原版落星仍会着陆并掉落坠落之星。\n\n本移植版模组由柠娜维护。\n\n适用于 Terraria 运行库 301720。\n\nMantovani（Bunny Loader 移植）、Split Team（原作团队）、Yee苍棱（YeePalearris）（电脑版简中译文）、柠版泰拉启动器（移动版汉化与维护）。"
+        },
+        "description": "# 裂痕（Split）\n\n一款泰拉瑞亚内容扩展。探索地下雪原的**搁浅冰帆**和地狱上方的**冥域**，用相机收集怪物照片，或试试魔力过载和带架势、蓄力挥击的重近战武器。\n\n## 从哪里开始\n\n在腐化之地或猩红之地找到**暮光行者**，买下召唤道具，夜晚就能挑战**诡影幽灵**。在搁浅冰帆摧毁冰封监牢可挑战**冰封神枪手**。**灾星雷云**可通过夜晚挑战危险人物或让她附身占星家来遇见。进入冥域后，可以释放囚笼中的**帕蜡芬**，也可使用相应召唤物直接挑战。\n\n还可以邀请摄影爱好者入住，把稀有怪物的照片收入相册并领取奖励，和收藏家杰诺希交换物品，或寻找困难模式夜间来访的魔术师。\n\n## 安装与配置\n\n在柠版泰拉启动器的探索目录安装并启用，完全退出后重启游戏。目标游戏运行库为 **301720（Terraria 1.4.5.8.6）**。在游戏的「模组配置」中可调整粒子数量、弹幕光照、拖尾、辉光、震动、闪光、画面对比度和 Boss 镜头聚焦。重近战和部分套装的额外动作可在触控设置中绑定。\n\n\n原作由 Doctor Hummer、Instrex、Cloud、Lunatix 和 Jackspy 创作，Mantovani 负责 Bunny Loader 移植。电脑版简中译文来自 Yee苍棱（YeePalearris），移动版文本由柠版泰拉启动器补译、维护。模组内容和素材归原作者所有，保留原包许可。\n\n**1.0.5-ningzh.2** · 彩色落月额外生成，原版落星仍会着陆并掉落坠落之星。\n\n本移植版模组由柠娜维护。\n\n适用于 Terraria 运行库 301720。\n\nMantovani（Bunny Loader 移植）、Split Team（原作团队）、Yee苍棱（YeePalearris）（电脑版简中译文）、柠版泰拉启动器（移动版汉化与维护）。"
       },
-      "updatedAt": "2026-11-17T03:33:38Z",
+      "updatedAt": "2026-11-28T19:31:31Z",
       "publishedAt": "2026-11-17T03:33:38Z",
       "runtime": "js"
     },
@@ -7306,11 +7313,11 @@
       "uid": "d30bf135-6abd-586d-b1be-25212bffb475",
       "id": "AutoReroll",
       "name": "自动重铸",
-      "version": "2024.8.31-ningcs.1.fix.20261117.2.mobile2",
+      "version": "2024.8.31-r.2",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AutoReroll-v2024.8.31-ningcs.1.fix.20261117.2.mobile2/AutoReroll-2024.8.31-ningcs.1.fix.20261117.2.mobile2.bl",
-        "size": 73114,
-        "sha256": "8286ba2480be089e9658433f88a5b36650d6d7a5ba0443b881fe1d190624ed31"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AutoReroll-v2024.8.31-r.2/AutoReroll-2024.8.31-r.2.bl",
+        "size": 73909,
+        "sha256": "a593707269c3f2216d8d00be0c495900c642e81f178fc557595f7ed2aeb1c803"
       },
       "files": [
         "manifest.json",
@@ -7320,13 +7327,14 @@
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
         "credits.md",
+        "LICENSE.md",
         "license.md"
       ],
       "manifest": {
         "uid": "d30bf135-6abd-586d-b1be-25212bffb475",
         "id": "AutoReroll",
         "name": "自动重铸",
-        "version": "2024.8.31-ningcs.1.fix.20261117.2.mobile2",
+        "version": "2024.8.31-r.2",
         "blVersion": 3,
         "entry": "AutoReroll.cs",
         "gameVersion": [
@@ -7352,7 +7360,7 @@
           }
         ],
         "description": "与哥布林工匠交谈后可按目标词缀自动重铸，设置保留金额并查看最近一次属性变化。",
-        "updated": "2026-11-19",
+        "updated": "2026-11-26",
         "pages": [
           {
             "title": "更新日志",
@@ -7372,7 +7380,7 @@
         },
         "modRuntime": "csharp"
       },
-      "updatedAt": "2026-11-19T00:00:00Z",
+      "updatedAt": "2026-11-28T19:31:31Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -7380,28 +7388,28 @@
       "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
       "id": "ImproveGame",
       "name": "更好的体验",
-      "version": "1.8.2-r.8",
+      "version": "1.8.2-r.14",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.8/ImproveGame-1.8.2-r.8.bl",
-        "size": 9202246,
-        "sha256": "1175b5f6b58327e4794094629bb2b9deb4a01230bebc867f796cf0d386d51d6d"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.14/ImproveGame-1.8.2-r.14.bl",
+        "size": 9233082,
+        "sha256": "ab0a058a18ba47c66cad685ecf87b2b953761f5d2183d1ea742dbf5629935bb2"
       },
       "files": [
         "manifest.json",
         "icon.png",
         "description.md",
         "changelog.md",
+        "license.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
         "credits.md",
-        "license.md",
         "LICENSE"
       ],
       "manifest": {
         "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
         "id": "ImproveGame",
         "name": "更好的体验",
-        "version": "1.8.2-r.8",
+        "version": "1.8.2-r.14",
         "blVersion": 3,
         "entry": "ImproveGame.cs",
         "gameVersion": [
@@ -7421,25 +7429,25 @@
             "role": "移动版汉化与维护"
           }
         ],
-        "summary": "修复增益控制器的黑窗、缩放和触点偏移，优化打开时的绘制。背包物品可正常拖入快速开袋和快速微光。",
+        "summary": "树木加速按树苗类型启停，面板关闭后休眠，背包与银行数量在查询时统计，单人保险库按访问和变更检查。",
         "links": [
           {
             "title": "Steam 原作",
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2797518634"
           }
         ],
-        "description": "# 更好的体验\n\n**重要：本模组为测试版，可能闪退。**\n\n提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能可在模组配置中开启。\n\n### 1.8.2-r.6 更新\n\n- 优化探测无人机的手持电台绘制。仅在手持且使用动画结束时绘制电台，减少日常角色渲染的额外开销。\n- 减少机械蠕虫等多节 Boss 战斗中的弹幕命中检查。训练假人仍按实际近战和弹幕伤害统计。\n- 药草加速和生命果生长规则按设置生效。生命果间距默认沿用原版规则，已设置的自定义间距继续生效。\n\n### 此前更新\n\n- 修复弹药链触屏编辑、取消编辑时串改配置，以及弹药链不同的武器错误合堆。\n- 修复药水袋和旗帜盒的触屏存取、容量检查与联机设置同步。自动收纳和合成扣料现在会同步至对端。\n- 修复大型容器和超级背包在加入联机时数据不完整的问题，保留 JS 物品的独立自定义状态。\n\n适用于柠版泰拉启动器 0.5.4.3（415）及 Terraria Build 1720，需要 SilkyUI。涉及大容器的联机请让所有玩家使用相同的启动器与模组版本。测试版仍可能出现闪退。\n\n局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）；柠版泰拉启动器（移动版汉化与维护）。许可为 MIT。\n\n### 1.8.2-r.7 更新\n\n天气彩蛋只在播放期间监听 NPC 动画，训练假人存在时才启用命中统计和地图图标。减少界面和背包列表的每帧分配。\n\n此版本适用于柠版泰拉启动器 0.5.4.3（415）和 Terraria Build 1720。 需要 SilkyUI。\n\n修复增益控制器的黑窗、缩放和触点偏移，优化打开时的绘制。背包物品可正常拖入快速开袋和快速微光。\n\n适用于柠版泰拉启动器 0.5.4.4（416）与 Terraria Build 1720。使用增益控制器时请同时更新 SilkyUI 至 0.3.0-r.4。\n\n制作人员　局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）、柠版泰拉启动器（移动版汉化与维护）。许可为 MIT。\n",
-        "updated": "2026-11-26",
+        "description": "## 1.8.2-r.14（2026-11-29）\n\n关闭灾厄等依赖模组后，大背包会保留暂时不可用的物品，角色列表与其他库存照常读取。重新启用对应模组后，会把这些物品恢复到可用格子。\n\n## 1.8.2-r.13（2026-11-28）\n\n配方搜索默认关闭，可在配置中开启。手机增益搜索页支持中文名称、清空、开关和收藏；满足原有条件时可调刷怪倍率。\n\n## 1.8.2-r.12（2026-11-28）\n\n手机大背包和增益控制器新增左右分栏和跨栏拖放。药水存入角色携带的药水袋，原搜索和设置可从增益页进入。\n\n## 1.8.2-r.11（2026-11-28）\r\n\r\n配置搜索默认使用名称和拼音匹配，可手动开启近似拼写排序。爆破特效、定位球特效和多人共享便携制作站默认关闭。爆破工具的物块、背景墙和箱子目标默认全部开启，保留已保存的单项选择。钓鱼机、供饵机和储存管理器分别绑定物品图标和放置贴图。\r\n\r\n# 更好的体验\r\n\r\n### 1.8.2-r.10（2026-11-28）\r\n\r\n树木加速按树苗类型启停，面板关闭后休眠，背包与银行数量在查询时统计，单人保险库按访问和变更检查。\r\n\r\n需要同批提供的「柠版泰拉启动器 v0.5.4.5 按需更新」构建，以支持可撤销的按类型随机方块更新。\r\n\r\n### 1.8.2-r.9 站立性能修复（本地测试版）\r\n\r\n优化随身旗帜在模组较多时的场景检查。一次检查共用 NPC 与旗帜的对应关系，并在关闭随身旗帜时清理可用状态。\r\n\r\n**重要：本模组为测试版，可能闪退。**\r\n\r\n提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能可在模组配置中开启。\r\n\r\n### 1.8.2-r.6 更新\r\n\r\n- 优化探测无人机的手持电台绘制。仅在手持且使用动画结束时绘制电台，减少日常角色渲染的额外开销。\r\n- 减少机械蠕虫等多节 Boss 战斗中的弹幕命中检查。训练假人仍按实际近战和弹幕伤害统计。\r\n- 药草加速和生命果生长规则按设置生效。生命果间距默认沿用原版规则，已设置的自定义间距继续生效。\r\n\r\n### 此前更新\r\n\r\n- 修复弹药链触屏编辑、取消编辑时串改配置，以及弹药链不同的武器错误合堆。\r\n- 修复药水袋和旗帜盒的触屏存取、容量检查与联机设置同步。自动收纳和合成扣料现在会同步至对端。\r\n- 修复大型容器和超级背包在加入联机时数据不完整的问题，保留 JS 物品的独立自定义状态。\r\n\r\n适用于柠版泰拉启动器 0.5.4.3（415）及 Terraria Build 1720，需要 SilkyUI。涉及大容器的联机请让所有玩家使用相同的启动器与模组版本。测试版仍可能出现闪退。\r\n\r\n局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）；柠版泰拉启动器（移动版汉化与维护）。许可为 MIT。\r\n\r\n### 1.8.2-r.7 更新\r\n\r\n天气彩蛋只在播放期间监听 NPC 动画，训练假人存在时才启用命中统计和地图图标。减少界面和背包列表的每帧分配。\r\n\r\n此版本适用于柠版泰拉启动器 0.5.4.3（415）和 Terraria Build 1720。 需要 SilkyUI。\r\n\r\n修复增益控制器的黑窗、缩放和触点偏移，优化打开时的绘制。背包物品可正常拖入快速开袋和快速微光。\r\n\r\n适用于柠版泰拉启动器 0.5.4.4（416）与 Terraria Build 1720。使用增益控制器时请同时更新 SilkyUI 至 0.3.0-r.4。\r\n\r\n制作人员　局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）、柠版泰拉启动器（移动版汉化与维护）。许可为 MIT。\r\n",
+        "updated": "2026-11-29",
         "localizedNames": {
           "zh-Hans": "更好的体验"
         },
         "localizedSummaries": {
-          "zh-Hans": "修复增益控制器的黑窗、缩放和触点偏移，优化打开时的绘制。背包物品可正常拖入快速开袋和快速微光。"
+          "zh-Hans": "关闭灾厄等依赖模组后，大背包会保留暂时不可用的物品，角色列表与其他库存照常读取。重新启用对应模组后，会把这些物品恢复到可用格子。"
         },
         "modRuntime": "csharp",
         "license": "MIT"
       },
-      "updatedAt": "2026-11-26T03:17:17Z",
+      "updatedAt": "2026-11-28T19:31:31Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z",
       "summary": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。"
@@ -7448,11 +7456,11 @@
       "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
       "id": "MagicStorage",
       "name": "魔法存储",
-      "version": "0.7.0.11-r.6",
+      "version": "0.7.0.11-r.10",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MagicStorage-v0.7.0.11-r.6/MagicStorage-0.7.0.11-r.6.bl",
-        "sha256": "1e150e6a0e353240a674da045c17f758db6eeb7b690269c86e5a60616b2a96c9",
-        "size": 1335794
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MagicStorage-v0.7.0.11-r.10/MagicStorage-0.7.0.11-r.10.bl",
+        "sha256": "ca557ec57e8e9ac4d57de97629676e908e2ed21a5019bf560cc177b490ab28e3",
+        "size": 1338442
       },
       "files": [
         "manifest.json",
@@ -7469,7 +7477,7 @@
         "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
         "id": "MagicStorage",
         "name": "魔法存储",
-        "version": "0.7.0.11-r.6",
+        "version": "0.7.0.11-r.10",
         "blVersion": 3,
         "entry": "MagicStorage.cs",
         "gameVersion": [
@@ -7504,8 +7512,8 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2563309347"
           }
         ],
-        "description": "用存储核心和存储单元集中管理物品，通过制作界面使用库存合成，并可通过微光界面转化物品。\n\n- 修复联机物品提取、带自定义数据的大库存快照及存储核心升级和还原。修复私有存储的操作权限与创造单元状态同步。\n- 修复移动房主合成和微光操作后库存不变的问题，以及制作站装入或取回不同步、取回重复入包的问题。\n- 修复制作页容量显示、数量与稀有度升降序、微光结果区高度及普通物品预览报错。\n\n适用于柠版泰拉启动器 0.5.4.3（415）及 Terraria Build 1720，需要 absoluteAquarian Utilities。联机请使用相同版本。递归合成烈焰箭可能卡住游戏，此问题仍在排查。\n\nabsoluteAquarian & Contributors（原模组作者）；柠版泰拉启动器（移动版汉化与维护）；Bloa（JS 版移动界面参考）；Titan camera（JS 版移植与界面参考）。许可为 MIT。\n\n### 0.7.0.11-r.6 更新\n\n关闭存储界面时停止插入常驻界面图层，仍会完成界面关闭和鼠标状态恢复。\n\n此版本适用于柠版泰拉启动器 0.5.4.3（415）和 Terraria Build 1720。 需要 absoluteAquarian Utilities。\n\n递归合成烈焰箭仍可能卡住游戏。联机时请让房主和玩家使用相同版本。",
-        "updated": "2026-11-24",
+        "description": "用存储核心和存储单元集中管理物品，通过制作界面使用库存合成，并可通过微光界面转化物品。\n\n- 修复联机物品提取、带自定义数据的大库存快照及存储核心升级和还原。修复私有存储的操作权限与创造单元状态同步。\n- 修复移动房主合成和微光操作后库存不变的问题，以及制作站装入或取回不同步、取回重复入包的问题。\n- 修复制作页容量显示、数量与稀有度升降序、微光结果区高度及普通物品预览报错。\n\n适用于柠版泰拉启动器 0.5.4.3（415）及 Terraria Build 1720，需要 absoluteAquarian Utilities。联机请使用相同版本。递归合成烈焰箭可能卡住游戏，此问题仍在排查。\n\nabsoluteAquarian & Contributors（原模组作者）；柠版泰拉启动器（移动版汉化与维护）；Bloa（JS 版移动界面参考）；Titan camera（JS 版移植与界面参考）。许可为 MIT。\n\n### 0.7.0.11-r.6 更新\n\n关闭存储界面时停止插入常驻界面图层，仍会完成界面关闭和鼠标状态恢复。\n\n此版本适用于柠版泰拉启动器 0.5.4.3（415）和 Terraria Build 1720。 需要 absoluteAquarian Utilities。\n\n递归合成烈焰箭仍可能卡住游戏。联机时请让房主和玩家使用相同版本。\n\n0.7.0.11-r.10　修复蓝色叶绿、泰拉等升级存储单元放置后外壳变黑或消失，分别加载方块贴图与背包图标。",
+        "updated": "2026-11-28",
         "localizedNames": {
           "zh-Hans": "魔法存储"
         },
@@ -7515,7 +7523,7 @@
         "modRuntime": "csharp",
         "license": "MIT"
       },
-      "updatedAt": "2026-11-24T14:24:43Z",
+      "updatedAt": "2026-11-28T19:31:31Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -7523,11 +7531,11 @@
       "uid": "1ce07241-de75-5cb4-a0c5-11cc3007fdaa",
       "id": "OreExcavator",
       "name": "连锁挖矿",
-      "version": "0.8.9-ningcs.1.fix.20261117.mobile1.quiet1",
+      "version": "0.8.9-r.2",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-OreExcavator-v0.8.9-ningcs.1.fix.20261117.mobile1.quiet1/OreExcavator-0.8.9-ningcs.1.fix.20261117.mobile1.quiet1.bl",
-        "size": 224898,
-        "sha256": "c6c695c3e1fa24f276b4e3e4153ac4b59e06f3d31e0ffaf085e6e20c90ebf228"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-OreExcavator-v0.8.9-r.2/OreExcavator-0.8.9-r.2.bl",
+        "size": 225578,
+        "sha256": "4287ecb0ec10cea19419e8094b6333c1ee4322c4b6bb0fbd1eeba711ff5a81a2"
       },
       "files": [
         "manifest.json",
@@ -7542,7 +7550,7 @@
         "uid": "1ce07241-de75-5cb4-a0c5-11cc3007fdaa",
         "id": "OreExcavator",
         "name": "连锁挖矿",
-        "version": "0.8.9-ningcs.1.fix.20261117.mobile1.quiet1",
+        "version": "0.8.9-r.2",
         "blVersion": 3,
         "entry": "OreExcavator.cs",
         "gameVersion": [
@@ -7568,7 +7576,7 @@
           }
         ],
         "description": "提供连锁采矿、挖墙、播种和连锁放置。默认可用镐或钻头直接触发白名单方块的连锁采矿。",
-        "updated": "2026-11-19",
+        "updated": "2026-11-26",
         "pages": [
           {
             "title": "更新日志",
@@ -7587,7 +7595,7 @@
         },
         "modRuntime": "csharp"
       },
-      "updatedAt": "2026-11-19T00:00:00Z",
+      "updatedAt": "2026-11-28T19:31:31Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -7664,11 +7672,11 @@
       "uid": "a5ac9379-8ea2-5f80-8b0f-d2d07e919533",
       "id": "Luminance",
       "name": "Luminance 光效前置库",
-      "version": "1.0.14-ningcs.1.dev1",
+      "version": "1.0.14-r.2",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Luminance-v1.0.14-ningcs.1.dev1/Luminance-1.0.14-ningcs.1.dev1.bl",
-        "size": 2514140,
-        "sha256": "6724b43c150dd6a0a78389987595bc03315cbeb6e10f46818c50456c30f78518"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Luminance-v1.0.14-r.2/Luminance-1.0.14-r.2.bl",
+        "size": 2514053,
+        "sha256": "8457248c425ac93db93e8e0760506c9799b81f05dc673d90ff6c90dde7ac0f11"
       },
       "files": [
         "manifest.json",
@@ -7685,7 +7693,7 @@
         "id": "Luminance",
         "name": "Luminance 光效前置库",
         "author": "Lucille Karma",
-        "version": "1.0.14-ningcs.1.dev1",
+        "version": "1.0.14-r.2",
         "blVersion": 2,
         "gameVersion": [
           301720,
@@ -7715,19 +7723,19 @@
         "updated": "2026-11-19",
         "modRuntime": "csharp"
       },
-      "updatedAt": "2026-11-19T00:00:00Z",
-      "runtime": "csharp",
+      "updatedAt": "2026-11-28T19:31:31Z",
+      "runtime": "js",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
     {
       "uid": "48ca24c7-5faf-599d-b624-5c08939c28f7",
       "id": "SerousCommonLib",
       "name": "absoluteAquarian Utilities",
-      "version": "1.0.6.2-ningcs.1.fix.20261117",
+      "version": "1.0.6.2-r.2",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SerousCommonLib-v1.0.6.2-ningcs.1.fix.20261117/SerousCommonLib-1.0.6.2-ningcs.1.fix.20261117.bl",
-        "size": 426436,
-        "sha256": "7b582ae74bd422c82d55651ea629f46d379f2f0c28fa9951423fe5d65bf9f124"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SerousCommonLib-v1.0.6.2-r.2/SerousCommonLib-1.0.6.2-r.2.bl",
+        "size": 427141,
+        "sha256": "4ae46ef895b74a9ef481804a414ec95a44bf6700965aa7c03fa1e8b390249b43"
       },
       "files": [
         "manifest.json",
@@ -7744,7 +7752,7 @@
         "uid": "48ca24c7-5faf-599d-b624-5c08939c28f7",
         "id": "SerousCommonLib",
         "name": "absoluteAquarian Utilities",
-        "version": "1.0.6.2-ningcs.1.fix.20261117",
+        "version": "1.0.6.2-r.2",
         "blVersion": 3,
         "entry": "SerousCommonLib.cs",
         "gameVersion": [
@@ -7770,7 +7778,7 @@
           }
         ],
         "description": "供魔法存储等模组使用的通用工具前置库，提供界面、文本输入与其他辅助接口。",
-        "updated": "2026-11-19",
+        "updated": "2026-11-26",
         "localizedNames": {
           "zh-Hans": "absoluteAquarian Utilities"
         },
@@ -7780,7 +7788,7 @@
         "modRuntime": "csharp",
         "license": "MIT"
       },
-      "updatedAt": "2026-11-19T00:00:00Z",
+      "updatedAt": "2026-11-28T19:31:31Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -8210,11 +8218,11 @@
       "uid": "083e57c8-3d2a-5da6-abbc-0cda2f57ad2f",
       "id": "AlchemistNPCLite",
       "name": "炼金术师 NPC 精简版（C#）",
-      "version": "1.9.9-ningcs.1.fix.20261117",
+      "version": "1.9.9-r.2",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AlchemistNPCLite-v1.9.9-ningcs.1.fix.20261117/AlchemistNPCLite-1.9.9-ningcs.1.fix.20261117.bl",
-        "size": 433154,
-        "sha256": "97cb1ba1a4283969fce26e485d675c37e1057edd13ff8480d1b235b9f2ec3fab"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AlchemistNPCLite-v1.9.9-r.2/AlchemistNPCLite-1.9.9-r.2.bl",
+        "size": 433935,
+        "sha256": "9a50e380aa4eb4b6c0be6ecf16fffe0ffd65d78eb3cd7e679c6a68202c045801"
       },
       "files": [
         "manifest.json",
@@ -8229,7 +8237,7 @@
         "uid": "083e57c8-3d2a-5da6-abbc-0cda2f57ad2f",
         "id": "AlchemistNPCLite",
         "name": "炼金术师 NPC 精简版（C#）",
-        "version": "1.9.9-ningcs.1.fix.20261117",
+        "version": "1.9.9-r.2",
         "blVersion": 3,
         "entry": "AlchemistNPCLite.cs",
         "gameVersion": [
@@ -8274,7 +8282,7 @@
         },
         "modRuntime": "csharp"
       },
-      "updatedAt": "2026-11-19T00:00:00Z",
+      "updatedAt": "2026-11-28T19:31:31Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -8778,11 +8786,11 @@
       "uid": "b712d722-c62c-5dbb-a770-c9bc5d0b7024",
       "id": "Lights",
       "name": "光影",
-      "version": "1.5-ningcs.1.fix.2",
+      "version": "1.5-r.3",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Lights-v1.5-ningcs.1.fix.2/Lights-1.5-ningcs.1.fix.2.bl",
-        "size": 51981,
-        "sha256": "3a94fbe2cd1847c90e87144f75b27282012814ac0833526ef15800ea2f759e77"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Lights-v1.5-r.3/Lights-1.5-r.3.bl",
+        "size": 51236,
+        "sha256": "a25199725b1831baf19cd754da35c2c94409382de54da9bef9ca01c93aa5a0a5"
       },
       "files": [
         "manifest.json",
@@ -8797,7 +8805,7 @@
         "uid": "b712d722-c62c-5dbb-a770-c9bc5d0b7024",
         "id": "Lights",
         "name": "光影",
-        "version": "1.5-ningcs.1.fix.2",
+        "version": "1.5-r.3",
         "blVersion": 3,
         "entry": "Lights.cs",
         "gameVersion": [
@@ -8829,10 +8837,10 @@
         "localizedSummaries": {
           "zh-Hans": "提供可配置的光照和阴影效果。"
         },
-        "updated": "2026-11-19",
+        "updated": "2026-11-27",
         "modRuntime": "csharp"
       },
-      "updatedAt": "2026-11-19T00:00:00Z",
+      "updatedAt": "2026-11-28T19:31:31Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -9381,7 +9389,7 @@
       "uid": "c57ce405-d5f2-447a-81e7-7180f0d6236e",
       "id": "QianLongStar",
       "name": "星星家族",
-      "version": "1.18.272",
+      "version": "1.18.272-r.2",
       "manifest": {
         "uid": "c57ce405-d5f2-447a-81e7-7180f0d6236e",
         "id": "QianLongStar",
@@ -9394,7 +9402,7 @@
           "zh-Hans": "潜龙之星可通过七件首领遗物解锁七种能力。此版包含星族武器、捕获仆从的星星控制器、血肉培养箱和可从游戏控件打开的图鉴指南。",
           "en-US": "This mod is small; we occasionally add some fun little \"fashion\" trinkets. The Hidden Dragon Star grows stronger while you stay online, with a small star floating above; combine it with seven boss relics to unlock seven powers. Includes several star weapons, a capture-minion star controller, and a flesh cultch chamber; add this mod's in-game guide from the controls menu to open a categorized illustrated guide with item icons."
         },
-        "version": "1.18.272",
+        "version": "1.18.272-r.2",
         "authors": [
           {
             "name": "Z菌大人",
@@ -9437,12 +9445,12 @@
       ],
       "runtime": "js",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-QianLongStar-v1.18.272/QianLongStar-1.18.272.bl",
-        "size": 1263836,
-        "sha256": "2ea2311eda8176cd0ed178b055032a2f47b854e4d2f67a8e92a9080f6a7e21f1"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-QianLongStar-v1.18.272-r.2/QianLongStar-1.18.272-r.2.bl",
+        "size": 1264350,
+        "sha256": "3940855c6af542a5a0245ab6e9baff40341e9e13aca6e3f8961f14f738f665bb"
       },
       "publishedAt": "2026-11-20T11:26:38Z",
-      "updatedAt": "2026-11-25T17:24:12Z"
+      "updatedAt": "2026-11-28T19:31:31Z"
     },
     {
       "uid": "25dc986e-4c1b-496c-8679-eb599b3a2ce1",
@@ -9523,7 +9531,7 @@
       "uid": "0f5c2a41-8d3e-4b71-9a6c-2e7d41b93c58",
       "id": "growthhermesboots",
       "name": "遗魂",
-      "version": "3.0.4",
+      "version": "3.0.4-r.1",
       "manifest": {
         "uid": "0f5c2a41-8d3e-4b71-9a6c-2e7d41b93c58",
         "id": "growthhermesboots",
@@ -9532,7 +9540,7 @@
           "zh-Hans": "遗魂",
           "en-US": "Relic Soul"
         },
-        "version": "3.0.4",
+        "version": "3.0.4-r.1",
         "authors": [
           {
             "name": "p03",
@@ -9567,12 +9575,12 @@
       ],
       "runtime": "js",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-growthhermesboots-v3.0.4/growthhermesboots-3.0.4.bl",
-        "size": 562566,
-        "sha256": "f64a451fbdbaf9c17cdf4ce4f4e0ab2fc0a39f8371abd3a5897b12481f901026"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-growthhermesboots-v3.0.4-r.1/growthhermesboots-3.0.4-r.1.bl",
+        "size": 562957,
+        "sha256": "1ab3f99a3b572bfd77a3102cce108ee43f8080f61ad66b83029a929c94092b72"
       },
       "publishedAt": "2026-11-20T13:28:53Z",
-      "updatedAt": "2026-11-20T13:28:53Z"
+      "updatedAt": "2026-11-28T19:31:31Z"
     },
     {
       "uid": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
@@ -9694,12 +9702,12 @@
       "uid": "d224fff2-6731-4fe5-a726-ad3b8eb3c89a",
       "id": "MeleeWeaponEffects",
       "name": "近战特效修改",
-      "version": "1.8.60-r.1",
+      "version": "1.8.64-r.1",
       "runtime": "csharp",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MeleeWeaponEffects-v1.8.60-r.1/MeleeWeaponEffects-1.8.60-r.1.bl",
-        "size": 810871,
-        "sha256": "4027e22ffb36520ce1208a00b657dffb4970d443f935095ec20f5d54182bf031"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MeleeWeaponEffects-v1.8.64-r.1/MeleeWeaponEffects-1.8.64-r.1.bl",
+        "size": 851665,
+        "sha256": "85b9d8c41a8e5185c9e7c1f6a3309bfa2b413a4769afd38fdf4a4b538be342e2"
       },
       "files": [
         "manifest.json",
@@ -9716,14 +9724,15 @@
         "id": "MeleeWeaponEffects",
         "name": "近战特效修改",
         "localizedNames": {
-          "zh-Hans": "近战特效修改"
+          "zh-Hans": "近战特效修改",
+          "en-US": "MeleeWeaponEffects"
         },
-        "summary": "为近战武器增加刀光、命中反馈和触屏蓄力斩，提供轻量模式。",
+        "summary": "为近战武器的挥砍加上刀光、命中反馈与蓄力斩，附轻量模式。",
         "localizedSummaries": {
-          "zh-Hans": "为近战武器增加刀光、命中反馈和触屏蓄力斩，提供轻量模式。"
+          "zh-Hans": "为近战武器的挥砍加上刀光、命中反馈与蓄力斩，附轻量模式。"
         },
-        "description": "# 近战特效修改\n\n为近战武器增加刀光、命中反馈和触屏蓄力斩，提供轻量模式。\n\n长按触屏「蓄力斩」并在蓄满后松手。刀光宽度拉到 0 时保留伤害判定。气浪默认关闭，可在模组设置中开启。长矛、回旋镖、悠悠球、链球沿用原版动作。\n\n需要支持 C# 模组（Format 3）的启动器及 Terraria Build 1720。联机时双方应使用同一模组版本。\n\nWindMind（原版作者）、小绿（手机端移植）、柠版泰拉启动器（移动版汉化与维护）。许可为 MIT。\n",
-        "version": "1.8.60-r.1",
+        "description": "为近战武器加上刀光、命中顿帧与震动，另有触屏蓄力斩和轻量模式。\n\n- 刀光：能挥的剑挥一下甩出一道刀光，两刀方向交替；颜色跟手里武器的主色走（内置 412 把武器配色），想统一纯白就在设置里选「纯白」。\n- 只改剑：长矛、回旋镖、悠悠球、链球保持原版动作；永夜刃、真断钢剑、真永夜刃、泰拉刃这类真近战剑照常有刀光，原有剑气也一道不少。\n- 命中：砍中时目标顿一下、屏幕轻震，重剑顿得更久、震得更明显。\n- 蓄力斩：按住屏幕上的「蓄力斩」蓄满再松手，放出更大的一刀，伤害更高。\n- 轻量模式：手机卡就打开，只留刀光，关掉火花、尘土和抖屏；气浪特效默认关闭，需要时在设置里开启。\n- 可调：刀光宽度、颜色、边缘光、蓄力伤害、震动、推动都能改；宽度拉到 0 只关刀光，伤害照常结算。\n\n有 bug 或建议：在频道搜索移植者「小绿」，到对应的帖子下面留言（附复现步骤、机型和启动器日志）。\n交流群：1135869860\n\n需要支持 C# 模组（Format 3）的启动器及 Terraria 运行库 301720。\n\nWindMind（原版作者 / Original author）、小绿（手机端移植 / Mobile port）、柠版泰拉启动器（移动版汉化与维护）。\n",
+        "version": "1.8.64-r.1",
         "authors": [
           {
             "name": "WindMind",
@@ -9743,7 +9752,7 @@
         ],
         "category": "玩法",
         "license": "MIT",
-        "updated": "2026-11-26",
+        "updated": "2026-11-28",
         "blVersion": 3,
         "dependencies": [],
         "links": [
@@ -9753,7 +9762,7 @@
           }
         ],
         "localizedDescriptions": {
-          "zh-Hans": "# 近战特效修改\n\n为近战武器增加刀光、命中反馈和触屏蓄力斩，提供轻量模式。\n\n长按触屏「蓄力斩」并在蓄满后松手。刀光宽度拉到 0 时保留伤害判定。气浪默认关闭，可在模组设置中开启。长矛、回旋镖、悠悠球、链球沿用原版动作。\n\n需要支持 C# 模组（Format 3）的启动器及 Terraria Build 1720。联机时双方应使用同一模组版本。\n\nWindMind（原版作者）、小绿（手机端移植）、柠版泰拉启动器（移动版汉化与维护）。许可为 MIT。\n"
+          "zh-Hans": "为近战武器加上刀光、命中顿帧与震动，另有触屏蓄力斩和轻量模式。\n\n- 刀光：能挥的剑挥一下甩出一道刀光，两刀方向交替；颜色跟手里武器的主色走（内置 412 把武器配色），想统一纯白就在设置里选「纯白」。\n- 只改剑：长矛、回旋镖、悠悠球、链球保持原版动作；永夜刃、真断钢剑、真永夜刃、泰拉刃这类真近战剑照常有刀光，原有剑气也一道不少。\n- 命中：砍中时目标顿一下、屏幕轻震，重剑顿得更久、震得更明显。\n- 蓄力斩：按住屏幕上的「蓄力斩」蓄满再松手，放出更大的一刀，伤害更高。\n- 轻量模式：手机卡就打开，只留刀光，关掉火花、尘土和抖屏；气浪特效默认关闭，需要时在设置里开启。\n- 可调：刀光宽度、颜色、边缘光、蓄力伤害、震动、推动都能改；宽度拉到 0 只关刀光，伤害照常结算。\n\n有 bug 或建议：在频道搜索移植者「小绿」，到对应的帖子下面留言（附复现步骤、机型和启动器日志）。\n交流群：1135869860\n\n需要支持 C# 模组（Format 3）的启动器及 Terraria 运行库 301720。\n\nWindMind（原版作者 / Original author）、小绿（手机端移植 / Mobile port）、柠版泰拉启动器（移动版汉化与维护）。\n"
         },
         "gameVersion": [
           301720,
@@ -9766,7 +9775,8 @@
           }
         ]
       },
-      "updatedAt": "2026-11-26T12:25:09Z"
+      "updatedAt": "2026-11-28T19:31:31Z",
+      "publishedAt": "2026-11-28T19:31:31Z"
     },
     {
       "uid": "4b9e63eb-842f-44ed-8469-9df609c69645",
@@ -9892,27 +9902,27 @@
       "uid": "8f4c2a7e-1b3d-4a55-9c21-7d6b0f3a9e12",
       "id": "TableForConversionProMax",
       "name": "转换桌-不等价的交换 联机版",
-      "version": "1.1.3.PE",
+      "version": "1.1.3-r.2",
       "runtime": "js",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-TableForConversionProMax-v1.1.3.PE/TableForConversionProMax-1.1.3.PE.bl",
-        "size": 92859,
-        "sha256": "ed592108c9192fe996a703da4c9ad3ede1eed0b32380f07ec1d84df1fb7a30bc"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-TableForConversionProMax-v1.1.3-r.2/TableForConversionProMax-1.1.3-r.2.bl",
+        "size": 93304,
+        "sha256": "643b19b0c053b93723ab14144fe4c2eac3215e84f071b36522a3761eb139d468"
       },
       "files": [
         "manifest.json",
         "icon.png",
         "description.md",
-        "description_zh-Hans.md",
         "changelog.md",
+        "license.md",
         "changelog_zh-Hans.md",
-        "license.md"
+        "description_zh-Hans.md"
       ],
       "manifest": {
         "uid": "8f4c2a7e-1b3d-4a55-9c21-7d6b0f3a9e12",
         "id": "TableForConversionProMax",
         "name": "转换桌-不等价的交换 联机版",
-        "version": "1.1.3.PE",
+        "version": "1.1.3-r.2",
         "type": "mod",
         "blVersion": 2,
         "gameVersion": [
@@ -9927,7 +9937,7 @@
         ],
         "summary": "优化设置界面，修复一处可能导致物品和能量消失的问题。可学习物品、回购、合成补料和管理仓库。更新前请备份角色存档。",
         "dependencies": [],
-        "description": "# 转换桌-不等价的交换 联机版\n\n优化设置界面，修复一处可能导致物品和能量消失的问题。可学习物品、回购、合成补料和管理仓库。更新前请备份角色存档。\n\n适用于 Terraria Build 1720。适用于柠版泰拉启动器 JS 模组环境。\n\n制作人员：muyic（原作）、yy114545434（创意工坊发布）、镜心（PE 移植）。许可见包内说明。\n\n## 作者说明\n\n# 转化桌- 实用物资管理工具\n这是一个让你彻底告别翻箱倒柜的模组。它把存东西、找东西、做东西、洗装备全部整合在了一个界面里。\n\n# 怎么拿：\n\n开局就送： 只要是新建的人物，包里自动自带一个。\n\n手工作坊： 老角色可以用 15个任何铁锭 + 10个任意邪恶锭 + 5个黄玉和5个红玉 在工作台直接合成。\n\n# 好用的功能：\n\n左边那个“转化槽”： 核心功能位。把东西放进去就能“学会”它，以后就能随时回购。放材料进去，中间就会显示它能做的所有合成表。\n\n点图标找东西： 界面顶上一排大图标，分好了武器、衣服、材料等分类，点一下直接跳转。\n\n缺材料直接买（核心）： 进去合成界面，右边会清清楚楚列出合成材料清单。要是发现包里缺了几样，根本不用跑回箱子拿，缺啥直接花能量当场补齐，强行合成！\n\n买东西快： 按的时间越久速度越快\n\n多种排序： 找东西嫌乱？点一下排序按钮，可以按价格、物品ID或者名字字母来排队。\n\n无限大仓库： 切换到仓库模式，东西随便往里扔。支持无限堆叠\n",
+        "description": "# 转换桌-不等价的交换 联机版\n\n优化设置界面，修复一处可能导致物品和能量消失的问题。可学习物品、回购、合成补料和管理仓库。更新前请备份角色存档。\n\n适用于 Terraria Build 1720。适用于柠版泰拉启动器 JS 模组环境。\n\n制作人员：muyic（原作）、yy114545434（创意工坊发布）、镜心（PE 移植）。许可见包内说明。\n\n## 作者说明\n\n# 转化桌- 实用物资管理工具\n这是一个让你彻底告别翻箱倒柜的模组。它把存东西、找东西、做东西、洗装备全部整合在了一个界面里。\n\n# 怎么拿：\n\n开局就送： 只要是新建的人物，包里自动自带一个。\n\n手工作坊： 老角色可以用 15个任何铁锭 + 10个任意邪恶锭 + 5个黄玉和5个红玉 在工作台直接合成。\n\n# 好用的功能：\n\n左边那个“转化槽”： 核心功能位。把东西放进去就能“学会”它，以后就能随时回购。放材料进去，中间就会显示它能做的所有合成表。\n\n点图标找东西： 界面顶上一排大图标，分好了武器、衣服、材料等分类，点一下直接跳转。\n\n缺材料直接买（核心）： 进去合成界面，右边会清清楚楚列出合成材料清单。要是发现包里缺了几样，根本不用跑回箱子拿，缺啥直接花能量当场补齐，强行合成！\n\n买东西快： 按的时间越久速度越快\n\n多种排序： 找东西嫌乱？点一下排序按钮，可以按价格、物品ID或者名字字母来排队。\n\n无限大仓库： 切换到仓库模式，东西随便往里扔。支持无限堆叠\n\n## 1.1.3.PE-r.1（2026-11-26）\n\n- 转换桌关闭且没有智能学习任务时，暂停配方索引及刷新检查。\n- 补货项目只在设置切换或读取角色数据时更新列表，保留原补货周期与存档格式。\n- 原作者 muyic，原 PE 移植者镜心，按需运行修订由柠版泰拉启动器维护。\n",
         "localizedNames": {
           "zh-Hans": "转换桌-不等价的交换 联机版"
         },
@@ -9938,7 +9948,7 @@
           "zh-Hans": "# 转化桌- 实用物资管理工具\n这是一个让你彻底告别翻箱倒柜的模组。它把存东西、找东西、做东西、洗装备全部整合在了一个界面里。\n\n# 怎么拿：\n\n开局就送： 只要是新建的人物，包里自动自带一个。\n\n手工作坊： 老角色可以用 15个任何铁锭 + 10个任意邪恶锭 + 5个黄玉和5个红玉 在工作台直接合成。\n\n# 好用的功能：\n\n左边那个“转化槽”： 核心功能位。把东西放进去就能“学会”它，以后就能随时回购。放材料进去，中间就会显示它能做的所有合成表。\n\n点图标找东西： 界面顶上一排大图标，分好了武器、衣服、材料等分类，点一下直接跳转。\n\n缺材料直接买（核心）： 进去合成界面，右边会清清楚楚列出合成材料清单。要是发现包里缺了几样，根本不用跑回箱子拿，缺啥直接花能量当场补齐，强行合成！\n\n买东西快： 按的时间越久速度越快\n\n多种排序： 找东西嫌乱？点一下排序按钮，可以按价格、物品ID或者名字字母来排队。\n\n无限大仓库： 切换到仓库模式，东西随便往里扔。支持无限堆叠\n\n## 1.1.2.PE 更新\n\n增加数据双层备份，调整界面外观并修复已知问题，优化联机模式下的使用。\n\n适用于柠版泰拉启动器的 JS 模组环境及 Terraria Build 1720。模组会读写角色的能量、已学物品和仓库数据，更新前建议备份存档。\n\n原作署名 muyic，Steam 创意工坊发布者 yy114545434。PE 移植由镜心完成。\n"
         },
         "category": "实用工具",
-        "updated": "2026-11-26",
+        "updated": "2026-11-27",
         "links": [
           {
             "title": "Steam 创意工坊原作",
@@ -9947,7 +9957,7 @@
         ]
       },
       "publishedAt": "2026-11-25T04:57:22Z",
-      "updatedAt": "2026-11-25T17:24:12Z"
+      "updatedAt": "2026-11-28T19:31:31Z"
     },
     {
       "uid": "d7a3c9e1-5b2f-4c8a-9e14-202611240a01",
@@ -10007,28 +10017,28 @@
       "id": "arcanearsenal",
       "publishedAt": "2026-11-25T17:24:12Z",
       "name": "万象奥术 · 法师军械库",
-      "version": "1.8.0",
+      "version": "1.8.0-r.2",
       "runtime": "csharp",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-arcanearsenal-v1.8.0/arcanearsenal-1.8.0.bl",
-        "size": 1126287,
-        "sha256": "91090453a25812ef043572a53a740af6883ed47805dc23fae5a11e7c2ed65bf8"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-arcanearsenal-v1.8.0-r.2/arcanearsenal-1.8.0-r.2.bl",
+        "size": 1127656,
+        "sha256": "0e31cf7f58adb808e5abfb8cb4e24553f6173090957edd68e6d5d3ce8eabe1ea"
       },
       "files": [
         "manifest.json",
-        "changelog.md",
-        "changelog_zh-Hans.md",
-        "description.md",
-        "description_zh-Hans.md",
         "icon.png",
-        "icon_small.png",
-        "license.md"
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md",
+        "icon_small.png"
       ],
       "manifest": {
         "uid": "a8c4e2f0-7b19-4d3a-9e51-202611250002",
         "id": "arcanearsenal",
         "name": "万象奥术 · 法师军械库",
-        "version": "1.8.0",
+        "version": "1.8.0-r.2",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -10052,42 +10062,49 @@
             "name": "哈基米",
             "role": "主制作与代码实现",
             "color": "#5CE1E6"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
           }
         ],
-        "description": "# 万象奥术 · 法师军械库\n\n收录从开荒到月亮领主之后的九把法器，包括符文引爆、棱镜折射和奇点权杖。手持相应法器时可用其触控副技。\n\n适用于 Terraria Build 1720。需要支持 C# 模组的柠版泰拉启动器。\n\n制作人员：力力丝（策划构想与监制）、哈基米（主制作与代码实现）。许可：CC-BY-NC-4.0。\n\n## 作者说明\n\n# 万象奥术 · 法师军械库 (`arcanearsenal`)\n\n> **全时期 9 把机制迥异的高阶法器，重塑泰拉瑞亚 PE 端法师战斗体验！**\n\n告别单调的线性换皮法杖——从肉前开荒到月球领主之后，每一个游戏阶段都拥有 **独立获取、专属待机/收刀/施法动作组、多帧动态贴图与动态图标触控副技** 的全新法器！\n\n---\n\n## 核心特色\n\n- **专属武器动作组**：法杖待机镜像斜背身后、蚀骨符文笔缩放悬于肩后、棱镜/星仪/真理魔典环绕护主，转身与施法过渡自然丝滑。\n- **动态触控副技按键**：游戏内触控副技按钮图标随当前手持武器自动实时切换，直观显示技能状态、计数与冷却进度。\n- **PE 端深度性能优化**：全弹幕采用单次零内存分配速度流光拖尾与本地纹理指针缓存，兼顾炫酷视觉表现与高帧率流畅战斗。\n\n---\n\n## 全时期武器一览\n\n| 阶段 | 武器名称 | 合成配方 | 机制与动作组特色 |\n| :---: | :--- | :--- | :--- |\n| **开荒期** | **落星共振杖** | 金/铂金锭 × 10 + 坠落之星 × 5（铁砧） | **星弹裂变**：高举星杖发射 4 帧脉冲星弹，撞墙/命中弹跳分裂追踪星尘；副技释放奥术回蓝脉冲 |\n| **邪恶Boss后** | **蚀骨符文笔** | 魔矿/猩红锭 × 12 + 暗影鳞片/组织样本 × 8（铁砧） | **印记连锁引爆**：持笔凌空书写符文，敌人身上叠加最高 8 层 4 帧脉动印记；副技一键全屏连锁爆破并返还魔力 |\n| **地牢/肉前毕业** | **幽蓝折射棱镜** | 骨头 × 15 + 狱石锭 × 10 + 蓝宝石 × 5（铁砧） | **几何激光折射**：手持 6 帧晶体棱镜发射穿透光束，副技丢出最多 3 座悬浮棱镜，激光命中自动折射增伤并分裂 |\n| **肉后初期** | **秘银占星牌组** | 秘银/山铜锭 × 12 + 光明之魂 × 10（秘银砧） | **头顶浮游抽牌**：角色头顶常驻 5 牌阵，每次攻击随机从头顶抽走 1 张对应样式魔牌（战车/高塔/太阳/星星）亮闪飞出，5 张抽完后自动柔和复现新牌阵；满命运值副技发动【皇室齐射】 |\n| **新三王后** | **电磁特斯拉线圈** | 神圣锭 × 12 + 力量之魂 × 15 + 视域之魂 × 15（秘银砧） | **高压连锁闪电**：释放持续跳跃劈电的 4 帧高压电弧球，命中自动最多 5 连跳电；副技全屏高压超载提速 |\n| **世纪之花后** | **深渊奇点星仪** | 叶绿锭 × 14 + 灵气 × 12（秘银砧） | **黑洞吸弹 & 白洞坍缩**：主攻击发射暗物质星弹；副技召唤高速自转深渊黑洞聚怪并捕获星弹绕轨公转，再次按键引爆 2.2 倍+伤害超新星 |\n| **石巨人后** | **炽日轨道炮典** | 甲虫外壳 × 8 + 灵气 × 10 + 神圣锭 × 10（秘银砧） | **三重法阵蓄力炮**：长按蓄力在身前依次展开 3 座 6 帧炽阳法阵，轰出随准星瞄准贯通全屏的熔岩轨道激光；副技瞬间日珥过载满蓄 |\n| **月后毕业** | **创世真理魔典** | 夜明锭 × 16 + 星云碎片 × 18（远古操纵机） | **三态神谕翻页**：悬浮 6 帧翻页魔典，副技在星穹（折射星雨）/ 虚空（空间裂刃）/ 炽阳（天降陨星）三态自由切换并回蓝清场 |\n| **月后终极** | **终焉吞界·奇点权杖** | 夜明锭 × 18 + 星云碎片 × 15 + 灵气 × 10 + 深渊奇点星仪（远古操纵机） | **终焉吞界黑洞**：主攻击发射追踪引力星弹；副技召唤带引力透镜空间扭曲的终焉黑洞，**双向吞噬玩家魔法弹幕与敌人弹幕**（上限 12 颗），吸满或手动触发时急剧坍缩为炽白奇点并炸裂超新星，造成高额基础伤害 + 吸收总伤害 × 2.5 倍毁灭轰击 |\n\n---\n\n## 作者与协议\n\n- **策划构想与监制**：力力丝\n- **主制作与代码实现**：哈基米\n- **开源协议**：**CC BY-NC 4.0（署名-非商业性使用）**\n",
+        "description": "# 万象奥术 · 法师军械库\n\n收录从开荒到月亮领主之后的九把法器，包括符文引爆、棱镜折射和奇点权杖。手持相应法器时可用其触控副技。\n\n适用于 Terraria Build 1720。需要支持 C# 模组的柠版泰拉启动器。\n\n制作人员：力力丝（策划构想与监制）、哈基米（主制作与代码实现）。许可：CC-BY-NC-4.0。\n\n## 作者说明\n\n# 万象奥术 · 法师军械库 (`arcanearsenal`)\n\n> **全时期 9 把机制迥异的高阶法器，重塑泰拉瑞亚 PE 端法师战斗体验！**\n\n告别单调的线性换皮法杖——从肉前开荒到月球领主之后，每一个游戏阶段都拥有 **独立获取、专属待机/收刀/施法动作组、多帧动态贴图与动态图标触控副技** 的全新法器！\n\n---\n\n## 核心特色\n\n- **专属武器动作组**：法杖待机镜像斜背身后、蚀骨符文笔缩放悬于肩后、棱镜/星仪/真理魔典环绕护主，转身与施法过渡自然丝滑。\n- **动态触控副技按键**：游戏内触控副技按钮图标随当前手持武器自动实时切换，直观显示技能状态、计数与冷却进度。\n- **PE 端深度性能优化**：全弹幕采用单次零内存分配速度流光拖尾与本地纹理指针缓存，兼顾炫酷视觉表现与高帧率流畅战斗。\n\n---\n\n## 全时期武器一览\n\n| 阶段 | 武器名称 | 合成配方 | 机制与动作组特色 |\n| :---: | :--- | :--- | :--- |\n| **开荒期** | **落星共振杖** | 金/铂金锭 × 10 + 坠落之星 × 5（铁砧） | **星弹裂变**：高举星杖发射 4 帧脉冲星弹，撞墙/命中弹跳分裂追踪星尘；副技释放奥术回蓝脉冲 |\n| **邪恶Boss后** | **蚀骨符文笔** | 魔矿/猩红锭 × 12 + 暗影鳞片/组织样本 × 8（铁砧） | **印记连锁引爆**：持笔凌空书写符文，敌人身上叠加最高 8 层 4 帧脉动印记；副技一键全屏连锁爆破并返还魔力 |\n| **地牢/肉前毕业** | **幽蓝折射棱镜** | 骨头 × 15 + 狱石锭 × 10 + 蓝宝石 × 5（铁砧） | **几何激光折射**：手持 6 帧晶体棱镜发射穿透光束，副技丢出最多 3 座悬浮棱镜，激光命中自动折射增伤并分裂 |\n| **肉后初期** | **秘银占星牌组** | 秘银/山铜锭 × 12 + 光明之魂 × 10（秘银砧） | **头顶浮游抽牌**：角色头顶常驻 5 牌阵，每次攻击随机从头顶抽走 1 张对应样式魔牌（战车/高塔/太阳/星星）亮闪飞出，5 张抽完后自动柔和复现新牌阵；满命运值副技发动【皇室齐射】 |\n| **新三王后** | **电磁特斯拉线圈** | 神圣锭 × 12 + 力量之魂 × 15 + 视域之魂 × 15（秘银砧） | **高压连锁闪电**：释放持续跳跃劈电的 4 帧高压电弧球，命中自动最多 5 连跳电；副技全屏高压超载提速 |\n| **世纪之花后** | **深渊奇点星仪** | 叶绿锭 × 14 + 灵气 × 12（秘银砧） | **黑洞吸弹 & 白洞坍缩**：主攻击发射暗物质星弹；副技召唤高速自转深渊黑洞聚怪并捕获星弹绕轨公转，再次按键引爆 2.2 倍+伤害超新星 |\n| **石巨人后** | **炽日轨道炮典** | 甲虫外壳 × 8 + 灵气 × 10 + 神圣锭 × 10（秘银砧） | **三重法阵蓄力炮**：长按蓄力在身前依次展开 3 座 6 帧炽阳法阵，轰出随准星瞄准贯通全屏的熔岩轨道激光；副技瞬间日珥过载满蓄 |\n| **月后毕业** | **创世真理魔典** | 夜明锭 × 16 + 星云碎片 × 18（远古操纵机） | **三态神谕翻页**：悬浮 6 帧翻页魔典，副技在星穹（折射星雨）/ 虚空（空间裂刃）/ 炽阳（天降陨星）三态自由切换并回蓝清场 |\n| **月后终极** | **终焉吞界·奇点权杖** | 夜明锭 × 18 + 星云碎片 × 15 + 灵气 × 10 + 深渊奇点星仪（远古操纵机） | **终焉吞界黑洞**：主攻击发射追踪引力星弹；副技召唤带引力透镜空间扭曲的终焉黑洞，**双向吞噬玩家魔法弹幕与敌人弹幕**（上限 12 颗），吸满或手动触发时急剧坍缩为炽白奇点并炸裂超新星，造成高额基础伤害 + 吸收总伤害 × 2.5 倍毁灭轰击 |\n\n---\n\n## 作者与协议\n\n- **策划构想与监制**：力力丝\n- **主制作与代码实现**：哈基米\n- **开源协议**：**CC BY-NC 4.0（署名-非商业性使用）**\n\n\n移动版汉化与维护：柠版泰拉启动器。",
         "localizedNames": {
           "zh-Hans": "万象奥术 · 法师军械库"
         }
       },
-      "updatedAt": "2026-11-25T17:24:12Z"
+      "updatedAt": "2026-11-28T19:31:31Z"
     },
     {
       "uid": "f7c2a9e4-3b81-4d62-a519-20261125c001",
       "id": "crimsonscythe",
       "publishedAt": "2026-11-25T17:24:12Z",
       "name": "猩红噬魂魔镰 · 骸狱断生",
-      "version": "2.11.0",
+      "version": "2.11.0-r.1",
       "runtime": "csharp",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-crimsonscythe-v2.11.0/crimsonscythe-2.11.0.bl",
-        "size": 1360599,
-        "sha256": "7b915c4754ef540655f00d70c00f41f1b68b6a72d6bb4751392dd82f16a3acb3"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-crimsonscythe-v2.11.0-r.1/crimsonscythe-2.11.0-r.1.bl",
+        "size": 1361305,
+        "sha256": "83310ce0decda4b87f0f338fc9324182514e6bc000eea7cc2c3df9c63f2576fa"
       },
       "files": [
         "manifest.json",
-        "changelog.md",
-        "changelog_zh-Hans.md",
-        "description.md",
-        "description_zh-Hans.md",
         "icon.png",
-        "icon_small.png",
-        "license.md"
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md",
+        "Assets/Textures/Icon_BloodHook.png",
+        "Assets/Textures/Icon_BloodDomain_Off.png",
+        "Assets/Textures/Icon_BloodDomain_On.png",
+        "icon_small.png"
       ],
       "manifest": {
         "uid": "f7c2a9e4-3b81-4d62-a519-20261125c001",
         "id": "crimsonscythe",
         "name": "猩红噬魂魔镰 · 骸狱断生",
-        "version": "2.11.0",
+        "version": "2.11.0-r.1",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -10111,14 +10128,18 @@
             "name": "哈基米",
             "role": "主制作与代码实现",
             "color": "#FF3850"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
           }
         ],
-        "description": "# 猩红噬魂魔镰 · 骸狱断生\n\n收录随首领进度成长的十阶魔镰。一阶即可使用镰舞、血链钩魂与骸狱血域，随阶位提升伤害和攻击范围。\n\n适用于 Terraria Build 1720。需要支持 C# 模组的柠版泰拉启动器。\n\n制作人员：力力丝（策划构想与监制）、哈基米（主制作与代码实现）。许可：CC-BY-NC-4.0。\n\n## 作者说明\n\n# 猩红噬魂魔镰 · 骸狱断生 (`crimsonscythe`)\n\n> **「一镰断魂魄，十阶开血域。」**\n> 专为泰拉瑞亚 PE 端（Android Bunny-Loader Format 3）打造的 **十阶成长型非纯近战战士魔镰模组**。\n\n从肉前初醒一路伴随玩家成长至月总终焉，无需反复合成换代！**一阶合成即解锁全套机制**（完整 5 段混合镰舞、血蚀印记、三眼血晶狂潮、碎魂暴击处决、协同幻影小镰与双触控大招），1~10 阶随世界 Boss 击杀进度专注提升**真实面板伤害、暴击、攻速、武器攻击范围与纯红流光外观**，并完整兼容哥布林工匠近战词条重铸（包含「传奇」）。\n\n---\n\n## 合成方式\n\n- **工作台**：任意铁锭 / 铅锭 × 6 + 坠落之星 × 3\n\n---\n\n## 十阶成长路线一览（全技能 1 阶即解锁，阶位专注数值、范围与流光演化）\n\n| 阶位 | 称号 | 阶位基础伤害 | 暴击加成 | 攻速 / 范围 | 外观流光 | 解锁条件 |\n| :---: | :--- | :---: | :---: | :---: | :--- | :--- |\n| **一阶** | 初醒骸镰 | 9 | +2% | 1.00x / 0.88x | 深沉暗红 | 初始合成 |\n| **二阶** | 血蚀初成 | 15 | +4% | 1.05x / 0.94x | 深沉暗红 | 击败克苏鲁之眼 |\n| **三阶** | 骨链飞镰 | 23 | +6% | 1.10x / 1.00x | 深沉暗红 | 击败世吞 / 克脑 |\n| **四阶** | 骸风轮舞 | 30 | +8% | 1.16x / 1.07x | 饱和猩红 | 击败骷髅王 |\n| **五阶** | 猩红断头 | 46 | +10% | 1.22x / 1.14x | 饱和猩红 | 进入困难模式（肉山） |\n| **六阶** | 骸狱血域 | 69 | +12% | 1.28x / 1.20x | 饱和猩红 | 击败任意机械三王 |\n| **七阶** | 血蝠噬魂 | 98 | +14% | 1.34x / 1.26x | 炽亮绯红流光 | 击败世纪之花 |\n| **八阶** | 碎魂处决 | 135 | +16% | 1.40x / 1.32x | 炽亮绯红流光 | 击败石巨人 |\n| **九阶** | 拜月血祭 | 165 | +18% | 1.44x / 1.35x | 炽亮绯红流光 | 击败拜月教邪教徒 |\n| **十阶** | 终焉血神 | 265 | +22% | 1.48x / 1.40x | 炽亮绯红流光 | 击败月球领主 |\n\n---\n\n## 五段混合镰舞连招（1 阶起全段解锁，长按攻击摇杆自动衔接）\n\n1. **段 1 · 血月横刈**：230° 宽幅重斩横扫，实体血刃与 4 层纯红血焰刀光逐轮外扩，同时甩出 3 道扇形凝固血刃与协同俯冲的幻影小镰。\n2. **段 2 · 逆骨矛刺**：倒持尾端血晶骨矛向目标突刺，并释放 2 道自动索敌追踪血魂丝。\n3. **段 3 · 回旋飞镰**：单臂掷出巨镰高速旋转悬停绞杀，向四周散射 4 道追踪血魂丝并附带幻影小镰协同斩。\n4. **段 4 · 骸风轮舞**：原地 360° 双圈高速旋转聚怪，牵引周围非 Boss 敌人并席卷猩红血浪。\n5. **段 5 · 猩红断头台**：跃空蓄力重劈，召唤 1.55x 幻影巨镰同步劈下，引爆 4 层以上血蚀印记并落下交叉猩红裂隙斩痕、裂隙重波与幻影小镰。\n\n---\n\n## 核心战斗机制与双触控技（1 阶起立即可用）\n\n- **血蚀印记 & 碎魂处决**：全部招式命中均附加流血与易伤（最高 8 层），命中 6 层以上血蚀或低血敌人时触发「碎魂暴击处决」。\n- **三眼血晶魂槽 & 嗜血狂潮**：命中积攒血魂点亮脚下 3 颗血晶，集满 3 晶自动触发「嗜血狂潮」（伤害 +8%、攻速提升、命中吸血）。\n- ![](Assets/Textures/Icon_BloodHook.png) **【血链钩魂】（默认键 `Q` / 触控按钮）**：自动锁定 560px 内敌人延伸半透明猩红血丝，将最多 5 名小怪拽至身前聚怪；若范围内为 Boss，则获得短暂无敌帧高速突进贴脸追击。\n- ![](Assets/Textures/Icon_BloodDomain_Off.png) ![](Assets/Textures/Icon_BloodDomain_On.png) **【骸狱血域】（默认键 `F` / 触控按钮，支持双态图标切换）**：开关式全屏黑夜血月领域！开启时血球伴随星火自胸口升空爆裂，光波横扫全屏将世界化作猩红黑夜，屏幕上方悬起旋转猩红法阵与睁眼血月；激活期间提供伤害 +12%、暴击 +6%、攻速提升、挥砍范围扩大与攻击吸血，**击杀敌人时尸体更会化作红魂丝飞向血月触发三重反哺**（血晶魂槽 +25 或延长狂潮、缩减【血链钩魂】冷却 0.4 秒、回复 2 点生命与 3 秒 +12% 移速，且每吸收 3 名敌人积攒 1 层「血月赐刃」使下一次挥砍血刃提速扩大并 +15% 伤害）；再次点击则魔眼闭合、光波收束退散、血核归位。\n- **客户端设置页（`ScytheClientConfig`）**：可在模组配置菜单中自由调节血域入夜压暗强度、天空血月与法阵开关、击杀红魂丝特效开关与屏幕震动强度倍率（默认全开）。\n\n---\n\n## 作者与协议\n\n- **策划构想与监制**：力力丝\n- **主制作与代码实现**：哈基米\n- **开源协议**：**CC BY-NC 4.0（署名-非商业性使用）** —— 严禁任何商业用途与倒卖，其余游玩、学习、修改、二创与非商业分享全自由，详见模组「协议」页。\n",
+        "description": "# 猩红噬魂魔镰 · 骸狱断生\n\n收录随首领进度成长的十阶魔镰。一阶即可使用镰舞、血链钩魂与骸狱血域，随阶位提升伤害和攻击范围。\n\n适用于 Terraria Build 1720。需要支持 C# 模组的柠版泰拉启动器。\n\n制作人员：力力丝（策划构想与监制）、哈基米（主制作与代码实现）。许可：CC-BY-NC-4.0。\n\n## 作者说明\n\n# 猩红噬魂魔镰 · 骸狱断生 (`crimsonscythe`)\n\n> **「一镰断魂魄，十阶开血域。」**\n> 专为泰拉瑞亚 PE 端（Android Bunny-Loader Format 3）打造的 **十阶成长型非纯近战战士魔镰模组**。\n\n从肉前初醒一路伴随玩家成长至月总终焉，无需反复合成换代！**一阶合成即解锁全套机制**（完整 5 段混合镰舞、血蚀印记、三眼血晶狂潮、碎魂暴击处决、协同幻影小镰与双触控大招），1~10 阶随世界 Boss 击杀进度专注提升**真实面板伤害、暴击、攻速、武器攻击范围与纯红流光外观**，并完整兼容哥布林工匠近战词条重铸（包含「传奇」）。\n\n---\n\n## 合成方式\n\n- **工作台**：任意铁锭 / 铅锭 × 6 + 坠落之星 × 3\n\n---\n\n## 十阶成长路线一览（全技能 1 阶即解锁，阶位专注数值、范围与流光演化）\n\n| 阶位 | 称号 | 阶位基础伤害 | 暴击加成 | 攻速 / 范围 | 外观流光 | 解锁条件 |\n| :---: | :--- | :---: | :---: | :---: | :--- | :--- |\n| **一阶** | 初醒骸镰 | 9 | +2% | 1.00x / 0.88x | 深沉暗红 | 初始合成 |\n| **二阶** | 血蚀初成 | 15 | +4% | 1.05x / 0.94x | 深沉暗红 | 击败克苏鲁之眼 |\n| **三阶** | 骨链飞镰 | 23 | +6% | 1.10x / 1.00x | 深沉暗红 | 击败世吞 / 克脑 |\n| **四阶** | 骸风轮舞 | 30 | +8% | 1.16x / 1.07x | 饱和猩红 | 击败骷髅王 |\n| **五阶** | 猩红断头 | 46 | +10% | 1.22x / 1.14x | 饱和猩红 | 进入困难模式（肉山） |\n| **六阶** | 骸狱血域 | 69 | +12% | 1.28x / 1.20x | 饱和猩红 | 击败任意机械三王 |\n| **七阶** | 血蝠噬魂 | 98 | +14% | 1.34x / 1.26x | 炽亮绯红流光 | 击败世纪之花 |\n| **八阶** | 碎魂处决 | 135 | +16% | 1.40x / 1.32x | 炽亮绯红流光 | 击败石巨人 |\n| **九阶** | 拜月血祭 | 165 | +18% | 1.44x / 1.35x | 炽亮绯红流光 | 击败拜月教邪教徒 |\n| **十阶** | 终焉血神 | 265 | +22% | 1.48x / 1.40x | 炽亮绯红流光 | 击败月球领主 |\n\n---\n\n## 五段混合镰舞连招（1 阶起全段解锁，长按攻击摇杆自动衔接）\n\n1. **段 1 · 血月横刈**：230° 宽幅重斩横扫，实体血刃与 4 层纯红血焰刀光逐轮外扩，同时甩出 3 道扇形凝固血刃与协同俯冲的幻影小镰。\n2. **段 2 · 逆骨矛刺**：倒持尾端血晶骨矛向目标突刺，并释放 2 道自动索敌追踪血魂丝。\n3. **段 3 · 回旋飞镰**：单臂掷出巨镰高速旋转悬停绞杀，向四周散射 4 道追踪血魂丝并附带幻影小镰协同斩。\n4. **段 4 · 骸风轮舞**：原地 360° 双圈高速旋转聚怪，牵引周围非 Boss 敌人并席卷猩红血浪。\n5. **段 5 · 猩红断头台**：跃空蓄力重劈，召唤 1.55x 幻影巨镰同步劈下，引爆 4 层以上血蚀印记并落下交叉猩红裂隙斩痕、裂隙重波与幻影小镰。\n\n---\n\n## 核心战斗机制与双触控技（1 阶起立即可用）\n\n- **血蚀印记 & 碎魂处决**：全部招式命中均附加流血与易伤（最高 8 层），命中 6 层以上血蚀或低血敌人时触发「碎魂暴击处决」。\n- **三眼血晶魂槽 & 嗜血狂潮**：命中积攒血魂点亮脚下 3 颗血晶，集满 3 晶自动触发「嗜血狂潮」（伤害 +8%、攻速提升、命中吸血）。\n- ![](Assets/Textures/Icon_BloodHook.png) **【血链钩魂】（默认键 `Q` / 触控按钮）**：自动锁定 560px 内敌人延伸半透明猩红血丝，将最多 5 名小怪拽至身前聚怪；若范围内为 Boss，则获得短暂无敌帧高速突进贴脸追击。\n- ![](Assets/Textures/Icon_BloodDomain_Off.png) ![](Assets/Textures/Icon_BloodDomain_On.png) **【骸狱血域】（默认键 `F` / 触控按钮，支持双态图标切换）**：开关式全屏黑夜血月领域！开启时血球伴随星火自胸口升空爆裂，光波横扫全屏将世界化作猩红黑夜，屏幕上方悬起旋转猩红法阵与睁眼血月；激活期间提供伤害 +12%、暴击 +6%、攻速提升、挥砍范围扩大与攻击吸血，**击杀敌人时尸体更会化作红魂丝飞向血月触发三重反哺**（血晶魂槽 +25 或延长狂潮、缩减【血链钩魂】冷却 0.4 秒、回复 2 点生命与 3 秒 +12% 移速，且每吸收 3 名敌人积攒 1 层「血月赐刃」使下一次挥砍血刃提速扩大并 +15% 伤害）；再次点击则魔眼闭合、光波收束退散、血核归位。\n- **客户端设置页（`ScytheClientConfig`）**：可在模组配置菜单中自由调节血域入夜压暗强度、天空血月与法阵开关、击杀红魂丝特效开关与屏幕震动强度倍率（默认全开）。\n\n---\n\n## 作者与协议\n\n- **策划构想与监制**：力力丝\n- **主制作与代码实现**：哈基米\n- **开源协议**：**CC BY-NC 4.0（署名-非商业性使用）** —— 严禁任何商业用途与倒卖，其余游玩、学习、修改、二创与非商业分享全自由，详见模组「协议」页。\n\n\n移动版汉化与维护：柠版泰拉启动器。",
         "localizedNames": {
           "zh-Hans": "猩红噬魂魔镰 · 骸狱断生"
         }
       },
-      "updatedAt": "2026-11-25T17:24:12Z"
+      "updatedAt": "2026-11-28T19:31:31Z"
     },
     {
       "uid": "58c34cfc-01a3-4c97-92d8-c7c8a4e253c4",
@@ -10435,6 +10456,484 @@
       "runtime": "csharp",
       "publishedAt": "2026-11-28T18:16:22Z",
       "updatedAt": "2026-11-28T18:16:22Z"
+    },
+    {
+      "uid": "a7f3c920-4d8e-4b1a-9f5c-82e1d604b319",
+      "id": "GreenDragonBladeMod",
+      "name": "四形态·青龙偃月刀『早起』",
+      "version": "1.0.3",
+      "runtime": "csharp",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-GreenDragonBladeMod-v1.0.3/GreenDragonBladeMod-1.0.3.bl",
+        "size": 2705149,
+        "sha256": "de660052b7c126e538ae3cf8e11e8dcdb27403fc50881c9ba995f149ea607358"
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md",
+        "LICENSE-MIT.txt"
+      ],
+      "manifest": {
+        "uid": "a7f3c920-4d8e-4b1a-9f5c-82e1d604b319",
+        "id": "GreenDragonBladeMod",
+        "name": "四形态·青龙偃月刀『早起』",
+        "localizedNames": {
+          "zh-Hans": "四形态·青龙偃月刀『早起』",
+          "en-US": "Green Dragon Crescent Blade"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "「四形态·青龙偃月刀『早起』」—— 国风高燃全流程成长型神兵模组（作者：不想早起了）\n\n◆ 获取方式 · 武圣古冢拔刀\n进入世界后，凡铁青龙偃月刀将倒插于出生点附近的青雾古冢之中。靠近后按「上键」或点击刀身即可震碎石冢将其拔出（亦可在铁砧以 12 铁/铅锭 + 10 木材补铸）。\n\n◆ 四阶段形态进化 · 十阶全流程成长\n· 形态进化（自动原地蜕变保留词缀，附带 3 套专属 8 帧水墨青龙环绕冲天演出）：\n  初始凡铁 → 史莱姆王/克眼（觉醒） → 血肉墙（偃月） → 世纪之花（斩神）\n· 数值升华（对标原版阶段最强近战秒伤）：\n  骷髅王 → 机械三王 → 石巨人 → 拜月教邪教徒 → 四柱 → 月球领主\n\n◆ 核心战斗机制\n· 五段连招：下劈、横扫、旋身弹反敌方弹幕、挑空斩、跃空轰砸，头顶实时浮现「壹貳參肆伍」龙印。\n· 觉醒技「游龙」：自定义触控栏拖出圆形按键，化青龙气疾冲并在 2 秒内挥出广域雷电青龙大斩。\n· 偃月/斩神长按：3A 长按 2 秒双倍范围多层旋转龙阵弹反（CD 8秒）；5A 长按砸出三道青龙浮空并触发 7 秒全屏星尘拟时停（CD 11秒）。\n· 终极技「斩神领域」（CD 45秒 / 持续 20秒）：12 帧电影级武圣关羽斜眼瞪碎虚空与龙涡爆散展开！期间享 50% 免伤、BOSS 与弹幕威压减速、普攻化为四式疯狂乱斩（6 帧液态雷刃＋6 点上下随机真空瞬身），将单体或多体节 BOSS 斩至斩杀线（默认 10%，模组配置最高可调至 25%）时召唤巨影关羽斜向横砍与天青色「斩」字直接斩杀！",
+          "en-US": "Complete 4-form Green Dragon Crescent Blade mod: Iron, Awakened, Crescent, and Deicide forms."
+        },
+        "version": "1.0.3",
+        "authors": [
+          {
+            "name": "不想早起了",
+            "role": "设计与开发"
+          }
+        ],
+        "category": "Items",
+        "summary": "「四形态·青龙偃月刀『早起』」—— 国风高燃全流程成长型神兵模组（作者：不想早起了）\n\n◆ 获取方式 · 武圣古冢拔刀\n进入世界后，凡铁青龙偃月刀将倒插于出生点附近的青雾古冢之中。靠近后按「上键」或点击刀身即可震碎石冢将其拔出（亦可在铁砧以 12 铁/铅锭 + 10 木材补铸）。\n\n◆ 四阶段形态进化 · 十阶全流程成长\n· 形态进化（自动原地蜕变保留词缀，附带 3 套专属 8 帧水墨青龙环绕冲天演出）：\n  初始凡铁 → 史莱姆王/克眼（觉醒） → 血肉墙（偃月） → 世纪之花（斩神）\n· 数值升华（对标原版阶段最强近战秒伤）：\n  骷髅王 → 机械三王 → 石巨人 → 拜月教邪教徒 → 四柱 → 月球领主\n\n◆ 核心战斗机制\n· 五段连招：下劈、横扫、旋身弹反敌方弹幕、挑空斩、跃空轰砸，头顶实时浮现「壹貳參肆伍」龙印。\n· 觉醒技「游龙」：自定义触控栏拖出圆形按键，化青龙气疾冲并在 2 秒内挥出广域雷电青龙大斩。\n· 偃月/斩神长按：3A 长按 2 秒双倍范围多层旋转龙阵弹反（CD 8秒）；5A 长按砸出三道青龙浮空并触发 7 秒全屏星尘拟时停（CD 11秒）。\n· 终极技「斩神领域」（CD 45秒 / 持续 20秒）：12 帧电影级武圣关羽斜眼瞪碎虚空与龙涡爆散展开！期间享 50% 免伤、BOSS 与弹幕威压减速、普攻化为四式疯狂乱斩（6 帧液态雷刃＋6 点上下随机真空瞬身），将单体或多体节 BOSS 斩至斩杀线（默认 10%，模组配置最高可调至 25%）时召唤巨影关羽斜向横砍与天青色「斩」字直接斩杀！",
+        "description": "「四形态·青龙偃月刀『早起』」—— 国风高燃全流程成长型神兵模组（作者：不想早起了）\n\n◆ 获取方式 · 武圣古冢拔刀\n进入世界后，凡铁青龙偃月刀将倒插于出生点附近的青雾古冢之中。靠近后按「上键」或点击刀身即可震碎石冢将其拔出（亦可在铁砧以 12 铁/铅锭 + 10 木材补铸）。\n\n◆ 四阶段形态进化 · 十阶全流程成长\n· 形态进化（自动原地蜕变保留词缀，附带 3 套专属 8 帧水墨青龙环绕冲天演出）：\n  初始凡铁 → 史莱姆王/克眼（觉醒） → 血肉墙（偃月） → 世纪之花（斩神）\n· 数值升华（对标原版阶段最强近战秒伤）：\n  骷髅王 → 机械三王 → 石巨人 → 拜月教邪教徒 → 四柱 → 月球领主\n\n◆ 核心战斗机制\n· 五段连招：下劈、横扫、旋身弹反敌方弹幕、挑空斩、跃空轰砸，头顶实时浮现「壹貳參肆伍」龙印。\n· 觉醒技「游龙」：自定义触控栏拖出圆形按键，化青龙气疾冲并在 2 秒内挥出广域雷电青龙大斩。\n· 偃月/斩神长按：3A 长按 2 秒双倍范围多层旋转龙阵弹反（CD 8秒）；5A 长按砸出三道青龙浮空并触发 7 秒全屏星尘拟时停（CD 11秒）。\n· 终极技「斩神领域」（CD 45秒 / 持续 20秒）：12 帧电影级武圣关羽斜眼瞪碎虚空与龙涡爆散展开！期间享 50% 免伤、BOSS 与弹幕威压减速、普攻化为四式疯狂乱斩（6 帧液态雷刃＋6 点上下随机真空瞬身），将单体或多体节 BOSS 斩至斩杀线（默认 10%，模组配置最高可调至 25%）时召唤巨影关羽斜向横砍与天青色「斩」字直接斩杀！",
+        "license": "MIT",
+        "updated": "2026-11-29",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": [],
+        "entry": "GreenDragonBladeMod.cs",
+        "changelog": "## 四形态·青龙偃月刀『早起』 1.0.3（2026-11-29）\n\n- 在线目录首次收录作者的 1.0.3 版。青龙偃月刀包含四种形态与十阶成长，可随首领进度解锁能力。\n- 供奉后可在出生点附近寻找青龙鼎，献祭后获得起始武器。也可用铁锭或铅锭与木材制作起始形态。\n- 后期形态支持闪避、长按蓄力和「斩神领域」，手持相应武器时可使用技能。\n\n适用于支持 C# 模组的柠版泰拉启动器及 Terraria Build 301720，无额外前置。\n\n制作人员：不想早起了（设计与开发）。作者在包内标注 MIT 许可。"
+      },
+      "updatedAt": "2026-11-28T19:31:31Z",
+      "publishedAt": "2026-11-28T19:31:31Z"
+    },
+    {
+      "uid": "d6afe3f8-3d2a-47d0-b9b8-7d75c549d637",
+      "id": "echoes",
+      "name": "荒原余响",
+      "version": "2.0.10",
+      "runtime": "js",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-echoes-v2.0.10/echoes-2.0.10.bl",
+        "size": 1151782,
+        "sha256": "a740d29fc7bbb6b63cb9702b85feaca5a531e251ce107bed80fe704bb0d52d5c"
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "d6afe3f8-3d2a-47d0-b9b8-7d75c549d637",
+        "id": "echoes",
+        "name": "荒原余响",
+        "version": "2.0.10",
+        "type": "mod",
+        "blVersion": 2,
+        "entry": "main.js",
+        "authors": [
+          {
+            "name": "朝露品栀",
+            "role": "整合/调校"
+          }
+        ],
+        "localizedNames": {
+          "zh-Hans": "荒原余响",
+          "en-US": "Echoes of the Wilds"
+        },
+        "description": "「荒原余响」把泰拉瑞亚变成一场需要经营的生存。\n\n你不是英雄，是一个在荒原上找水、找火、找睡眠的人。\n\n【五维生存】\n口渴、饱食、体力、体温、理智。喝水、进食、烤火、睡觉，每一样都要自己张罗。\n\n【伤病会留下痕迹】\n流血会一直流；伤口放着不管会感染；骨折、腿伤、手伤、头伤各有各的代价。\n绷带、夹板、抗生素，是你和死亡之间唯一的东西。\n\n【睡眠与疲劳】\n长时间不睡，理智上限会被压低；躺进床里能回血回理智，代价是防御下降。\n\n【理智崩坏】\n黑暗、地底、夜晚、血月、日食都会磨掉你的理智。\n理智越低，画面越不安：暗角、扭曲、条带撕裂、血肉化、文字乱码、黑屏、耳鸣。\n\n【四季与光影】\n春夏秋冬各有各的光，雨、雷、冷雾、泛光都在画面里。\n\n【营地与天数】\n世界里散落着废弃营地，篝火旁有补给。每过一天，都会记下你活了多久。\n\n【为性能而设计】\n全屏特效带泄漏防护、弹幕过载自动让路、Boss 战自动收起光照增强、光影后处理降采样。\n\n\n建议放在模组列表最后一位。\n\n如同时启用其他全屏后处理模组，可将《荒原余响》排在加载列表最后。理智导致的地形变化随世界存档记录。\n\n朝露品栀（整合/调校）。\n",
+        "localizedSummaries": {
+          "zh-Hans": "生存 · 伤病 · 理智崩坏 · 四季光影：把泰拉瑞亚变成一场真正的荒原求生",
+          "en-US": "Survival, injuries, sanity collapse and seasonal light: Terraria as a true wilderness ordeal"
+        },
+        "summary": "生存 · 伤病 · 理智崩坏 · 四季光影：把泰拉瑞亚变成一场真正的荒原求生",
+        "category": "内容扩展",
+        "theme": {
+          "accent": "#E8D9B0",
+          "panel": "#221E2E",
+          "text": "#D9CCB4",
+          "heading": "#F2E6CA"
+        },
+        "localizedDescriptions": {
+          "zh-Hans": "「荒原余响」把泰拉瑞亚变成一场需要经营的生存。\n\n你不是英雄，是一个在荒原上找水、找火、找睡眠的人。\n\n【五维生存】\n口渴、饱食、体力、体温、理智。喝水、进食、烤火、睡觉，每一样都要自己张罗。\n\n【伤病会留下痕迹】\n流血会一直流；伤口放着不管会感染；骨折、腿伤、手伤、头伤各有各的代价。\n绷带、夹板、抗生素，是你和死亡之间唯一的东西。\n\n【睡眠与疲劳】\n长时间不睡，理智上限会被压低；躺进床里能回血回理智，代价是防御下降。\n\n【理智崩坏】\n黑暗、地底、夜晚、血月、日食都会磨掉你的理智。\n理智越低，画面越不安：暗角、扭曲、条带撕裂、血肉化、文字乱码、黑屏、耳鸣。\n\n【四季与光影】\n春夏秋冬各有各的光，雨、雷、冷雾、泛光都在画面里。\n\n【营地与天数】\n世界里散落着废弃营地，篝火旁有补给。每过一天，都会记下你活了多久。\n\n【为性能而设计】\n全屏特效带泄漏防护、弹幕过载自动让路、Boss 战自动收起光照增强、光影后处理降采样。\n\n\n建议放在模组列表最后一位。\n\n如同时启用其他全屏后处理模组，可将《荒原余响》排在加载列表最后。理智导致的地形变化随世界存档记录。\n\n朝露品栀（整合/调校）。\n"
+        },
+        "localizationEdition": {
+          "language": "zh-Hans",
+          "revision": 2,
+          "baseVersion": "2.0.0"
+        },
+        "updated": "2026-11-28"
+      },
+      "updatedAt": "2026-11-28T19:31:31Z",
+      "publishedAt": "2026-11-28T19:31:31Z"
+    },
+    {
+      "uid": "4fe0ed6f-fcf1-4d80-8ca7-5b521b192da5",
+      "id": "fatechoice",
+      "name": "命运三选一",
+      "version": "1.3.1",
+      "runtime": "js",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-fatechoice-v1.3.1/fatechoice-1.3.1.bl",
+        "size": 223061,
+        "sha256": "2f48cf80fd5e87a5a77f3ee796253ae3ac8ced9350a757b08c0b73fea0c1f32f"
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md",
+        "authors/zi.png"
+      ],
+      "manifest": {
+        "uid": "4fe0ed6f-fcf1-4d80-8ca7-5b521b192da5",
+        "id": "fatechoice",
+        "name": "命运三选一",
+        "version": "1.3.1",
+        "authors": [
+          {
+            "name": "孳",
+            "role": "作者 / 维护",
+            "avatar": "zi.png",
+            "color": "#9FC4E8"
+          }
+        ],
+        "category": "玩法",
+        "summary": "以「抉择」为核心的随机构筑：到点亮起抽奖按钮，点了才抽，可跳过；16 张普通卡无限叠加、10 张金色超能卡，带图鉴与单卡开关。",
+        "license": "Personal-use",
+        "updated": "2026-11-28",
+        "blVersion": 2,
+        "entry": "main.js",
+        "description": "《命运三选一》为泰拉瑞亚手机版带来以「抉择」为核心的随机构筑玩法：每隔一段时间（10 秒～30 分钟可调），画面上的「抽」按钮亮起，点它才会摊开三张卡——不会自动弹出，也不会替你选择；这一轮不想要可以点「跳过」，不占卡池并重新计时。16 张普通卡分常见 / 稀有 / 珍稀三档，可重复获得、效果无限叠加（狂怒抽到 3 张就是 +24%）；10 张金色超能卡每人限一张，可一键关闭，默认 3% 概率、5 次保底。「抽」按钮下方的「图鉴」可查看全部 26 张卡与叠加层数，并单独关闭 / 开启某张卡的效果；抉择时单人自动暂停，按钮位置、大小、界面缩放与倒计时显示均可调整，进度与计时按角色存档。命令：/fate 状态、/fate now 立即抽、/fate cards 图鉴、/fate pick 1-3 选卡、/fate skip 跳过、/fate reset 重置。\n\n超能卡每个角色限一张，可在配置中关闭。进度及计时按角色保存。\n\n孳（作者 / 维护）。\n",
+        "localizedDescriptions": {
+          "zh-Hans": "《命运三选一》为泰拉瑞亚手机版带来以「抉择」为核心的随机构筑玩法：每隔一段时间（10 秒～30 分钟可调），画面上的「抽」按钮亮起，点它才会摊开三张卡——不会自动弹出，也不会替你选择；这一轮不想要可以点「跳过」，不占卡池并重新计时。16 张普通卡分常见 / 稀有 / 珍稀三档，可重复获得、效果无限叠加（狂怒抽到 3 张就是 +24%）；10 张金色超能卡每人限一张，可一键关闭，默认 3% 概率、5 次保底。「抽」按钮下方的「图鉴」可查看全部 26 张卡与叠加层数，并单独关闭 / 开启某张卡的效果；抉择时单人自动暂停，按钮位置、大小、界面缩放与倒计时显示均可调整，进度与计时按角色存档。命令：/fate 状态、/fate now 立即抽、/fate cards 图鉴、/fate pick 1-3 选卡、/fate skip 跳过、/fate reset 重置。\n\n超能卡每个角色限一张，可在配置中关闭。进度及计时按角色保存。\n\n孳（作者 / 维护）。\n"
+        }
+      },
+      "updatedAt": "2026-11-28T19:31:31Z",
+      "publishedAt": "2026-11-28T19:31:31Z"
+    },
+    {
+      "uid": "d26b8bee-a6f3-41ea-9129-8347156e50a8",
+      "id": "slimekingcrown",
+      "name": "史莱姆王号令皇冠",
+      "version": "1.1.4",
+      "runtime": "js",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-slimekingcrown-v1.1.4/slimekingcrown-1.1.4.bl",
+        "size": 44119,
+        "sha256": "cdec26317ef0406e9da9319b395ed6a8ee86f8466fe4f075e542fd0e15a6dcf2"
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "d26b8bee-a6f3-41ea-9129-8347156e50a8",
+        "id": "slimekingcrown",
+        "name": "史莱姆王号令皇冠",
+        "version": "1.1.4",
+        "author": "3分制作🤔",
+        "category": "Accessories",
+        "summary": "打开史莱姆王宝藏袋可获得一顶能召唤史莱姆友军的皇冠。",
+        "description": "# 史莱姆王号令皇冠\n\n一个用于柠版泰拉启动器（BunnyLoader）的饰品模组。\n\n## 获取方式\n\n仅在 **专家 / 大师 / 传奇** 难度下，打开 **史莱姆王宝藏袋** 时有 **70% 概率**获得本饰品；经典与旅途难度不会掉落。\n\n## 效果\n\n佩戴 **史莱姆王号令皇冠** 后，会在你周围随机生成下列 **13 种**史莱姆作为**友军**：\n\n丛林史莱姆、史莱姆宝宝、紫史莱姆、红史莱姆、绿史莱姆、蓝史莱姆、黄史莱姆、黑史莱姆、沙史莱姆、冰雪史莱姆、**尖刺冰雪史莱姆、尖刺丛林史莱姆、尖刺史莱姆**。\n\n- 友军上限 **10 只**；**一旦召唤满 10 只，会进入 2 分钟补员冷却**——冷却期间即使有友军死亡也不会补充，冷却结束后才恢复补充。\n- 友军会**始终跟随玩家**，被限制在**以玩家为中心的 10 格方形范围内**，不会远离。\n- 友军会**主动扑向附近（约 30 格内）的敌怪和 Boss**，靠近后用原版接触伤害结算攻击。\n- **尖刺冰雪史莱姆、尖刺丛林史莱姆、尖刺史莱姆**会用各自的**原版弹幕**攻击（冰刺 / 丛林尖刺 / 史莱姆尖刺），弹幕外观与飞行均为原版。\n- **攻击力为原版的 40%**；被攻击的敌怪会反击友军。\n- 友军死亡后**不会掉落任何物品或钱币**（不影响野外同种怪的正常掉落）。\n- 友军**始终不攻击玩家、不把玩家当敌对目标**（这是召唤物的固有属性）；友军名额之间**不互相攻击**。\n- 每只友军头顶有 **▼ 金色箭头** 标记，便于区分。\n- 玩家会获得一个 **史莱姆军团** buff 图标，实时显示当前数量（x/10）。\n\n## 注意\n\n- 友军外观就是对应的原版怪物本身，头顶 ▼ 箭头用于区分。\n- 本模组面向单人游戏；多人联机下友军以本地客户端为准。\n- 友军 NPC 会占用正常刷怪名额并被计入 NPC 上限；数量维持在 10 只，对性能影响很小。\n\n## 1.1.4 - 2026-11-29 - 史莱姆王号令皇冠\n\n- 皇冠可在专家、大师和传奇难度下从史莱姆王宝藏袋获得，概率为 70%。\n- 佩戴后最多召唤 10 只指定史莱姆。满员后进入两分钟补员冷却，尖刺史莱姆使用自己的弹幕。\n\n面向单人玩法。适用于支持 Format 2 JS 模组的启动器。\n\n3分制作🤔（作者）。",
+        "blVersion": 2,
+        "entry": "main.js",
+        "localizedNames": {
+          "zh-Hans": "史莱姆王号令皇冠"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "打开史莱姆王宝藏袋可获得一顶能召唤史莱姆友军的皇冠。"
+        },
+        "updated": "2026-11-29",
+        "localizedDescriptions": {
+          "zh-Hans": "# 史莱姆王号令皇冠\n\n一个用于柠版泰拉启动器（BunnyLoader）的饰品模组。\n\n## 获取方式\n\n仅在 **专家 / 大师 / 传奇** 难度下，打开 **史莱姆王宝藏袋** 时有 **70% 概率**获得本饰品；经典与旅途难度不会掉落。\n\n## 效果\n\n佩戴 **史莱姆王号令皇冠** 后，会在你周围随机生成下列 **13 种**史莱姆作为**友军**：\n\n丛林史莱姆、史莱姆宝宝、紫史莱姆、红史莱姆、绿史莱姆、蓝史莱姆、黄史莱姆、黑史莱姆、沙史莱姆、冰雪史莱姆、**尖刺冰雪史莱姆、尖刺丛林史莱姆、尖刺史莱姆**。\n\n- 友军上限 **10 只**；**一旦召唤满 10 只，会进入 2 分钟补员冷却**——冷却期间即使有友军死亡也不会补充，冷却结束后才恢复补充。\n- 友军会**始终跟随玩家**，被限制在**以玩家为中心的 10 格方形范围内**，不会远离。\n- 友军会**主动扑向附近（约 30 格内）的敌怪和 Boss**，靠近后用原版接触伤害结算攻击。\n- **尖刺冰雪史莱姆、尖刺丛林史莱姆、尖刺史莱姆**会用各自的**原版弹幕**攻击（冰刺 / 丛林尖刺 / 史莱姆尖刺），弹幕外观与飞行均为原版。\n- **攻击力为原版的 40%**；被攻击的敌怪会反击友军。\n- 友军死亡后**不会掉落任何物品或钱币**（不影响野外同种怪的正常掉落）。\n- 友军**始终不攻击玩家、不把玩家当敌对目标**（这是召唤物的固有属性）；友军名额之间**不互相攻击**。\n- 每只友军头顶有 **▼ 金色箭头** 标记，便于区分。\n- 玩家会获得一个 **史莱姆军团** buff 图标，实时显示当前数量（x/10）。\n\n## 注意\n\n- 友军外观就是对应的原版怪物本身，头顶 ▼ 箭头用于区分。\n- 本模组面向单人游戏；多人联机下友军以本地客户端为准。\n- 友军 NPC 会占用正常刷怪名额并被计入 NPC 上限；数量维持在 10 只，对性能影响很小。\n\n## 1.1.4 - 2026-11-29 - 史莱姆王号令皇冠\n\n- 皇冠可在专家、大师和传奇难度下从史莱姆王宝藏袋获得，概率为 70%。\n- 佩戴后最多召唤 10 只指定史莱姆。满员后进入两分钟补员冷却，尖刺史莱姆使用自己的弹幕。\n\n面向单人玩法。适用于支持 Format 2 JS 模组的启动器。\n\n3分制作🤔（作者）。"
+        },
+        "changelog": "## 1.1.4 - 2026-11-29 - 史莱姆王号令皇冠\n\n- 皇冠可在专家、大师和传奇难度下从史莱姆王宝藏袋获得，概率为 70%。\n- 佩戴后最多召唤 10 只指定史莱姆。满员后进入两分钟补员冷却，尖刺史莱姆使用自己的弹幕。\n\n面向单人玩法。适用于支持 Format 2 JS 模组的启动器。\n\n3分制作🤔（作者）。"
+      },
+      "updatedAt": "2026-11-28T19:31:31Z",
+      "publishedAt": "2026-11-28T19:31:31Z"
+    },
+    {
+      "uid": "84bc6da0-25b1-51e4-ae8c-974401c5da35",
+      "id": "thoriummodbl",
+      "name": "瑟银模组（JS）· 柠版移植",
+      "version": "1.7.2.8-bl.265",
+      "runtime": "js",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-thoriummodbl-v1.7.2.8-bl.265/thoriummodbl-1.7.2.8-bl.265.bl",
+        "size": 41210474,
+        "sha256": "9d9fc95f802db36692e1c83c07aeb0c32bcfd323d612a70b9d21f9653f638d0a"
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md",
+        "authors/divermansam.png",
+        "authors/fatcat_369.png",
+        "LICENSE.txt"
+      ],
+      "manifest": {
+        "uid": "84bc6da0-25b1-51e4-ae8c-974401c5da35",
+        "id": "thoriummodbl",
+        "name": "瑟银模组（JS）· 柠版移植",
+        "localizedNames": {
+          "zh-Hans": "瑟银模组（JS）· 柠版移植"
+        },
+        "version": "1.7.2.8-bl.265",
+        "authors": [
+          {
+            "name": "DivermanSam & the Goons",
+            "role": "原作",
+            "avatar": "divermansam.png",
+            "color": "#C9A227"
+          },
+          {
+            "name": "FatCat",
+            "role": "跨平台移植者",
+            "avatar": "fatcat_369.png",
+            "color": "#7FC8FF"
+          }
+        ],
+        "category": "玩法扩展",
+        "summary": "《瑟银模组》1.7.2.8 的非官方、非盈利手机端 JS 移植。包含光辉、吟游和投掷职业，以及新群系、首领和物品。",
+        "updated": "2026-11-29",
+        "blVersion": 2,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "entry": "main.js",
+        "dependencies": [],
+        "localizedSummaries": {
+          "zh-Hans": "《瑟银模组》1.7.2.8 的非官方、非盈利手机端 JS 移植。包含光辉、吟游和投掷职业，以及新群系、首领和物品。",
+          "en-US": "Unofficial, non-profit Bunny Loader port of Thorium Mod 1.7.2.8: three new classes (Healer, Bard, Thrower), two biomes, 11 bosses, 10 town NPCs and 2500+ items, hand-ported class by class from the C# source."
+        },
+        "license": "非官方非盈利移植许可（详见 license.md）",
+        "links": [
+          {
+            "title": "Steam",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2909886416"
+          },
+          {
+            "title": "论坛",
+            "url": "https://forums.terraria.org/index.php?threads/the-thorium-mod.40788/"
+          },
+          {
+            "title": "Wiki",
+            "url": "https://thoriummod.wiki.gg/"
+          }
+        ],
+        "icon": "icon.png",
+        "description": "> [!WARNING]\n> **非官方 · 非盈利移植声明**\n> 本包是《瑟银模组》（Thorium Mod）在 **Bunny Loader / 柠版手机端 JS 运行时**上的个人移植版，**不是** Thorium 官方发布，也与原作者 DivermanSam 及 Thorium 团队没有隶属关系。\n> 原作者已在 2026-11-23 明确同意本移植，前提是页面与包内都写清「非官方、非盈利、不修改原作内容、不售卖」。本包遵守这一约定。\n> 本包**永久免费**，禁止任何电商售卖、收费进群、付费网盘、商业整合包与冒充官方。因模组或存档损坏造成的损失由使用者自行承担。\n\n# 瑟银模组（JS）\n\n《瑟银模组》是《泰拉瑞亚》体量最大的内容扩展之一，原作版本 **1.7.2.8**。本包把它的内容搬到手机端 Bunny Loader 的 JavaScript 运行时，当前移植版本 **1.7.2.8-bl.265**。\n\n## 这是一个什么样的模组\n\n- **三个完整新职业**：光辉（Healer）、吟游（Bard）、投掷（Thrower）。每个职业都有独立的武器、护甲、饰品、资源条与配套机制，不是换皮。\n- **两个新生物群系**：海底的 **渊海（Aquatic Depths）** 与自然生成的 **墓地（Graveyard）**，各自有专属地形、敌人、音乐、箱子与材料。\n- **11 个 Boss + 3 个迷你 Boss**：从肉前的 **惊惧之魂**、**大蛤**，到肉后的 **堕落注视者**、**巫妖**、**始源三王**，再到终局的 **原初灾灵**。每个 Boss 有独立 AI、阶段、弹幕与掉落。\n- **10 位城镇 NPC**：包括卖光辉法术的 **牧师**、卖乐器的 **吟游诗人**、卖投掷物的 **投掷商人**，以及 **厨师**、**铁匠**、**潜水员** 等。\n- **2500+ 物品**：武器、护甲、饰品、药水、材料、家具、旗帜、宠物、坐骑、时装、音乐盒与宝藏袋。\n- **完整的世界生成**：渊海腔体、墓地、瑟银矿脉、Boss 竞技场、专属箱子与战利品表都会在新世界生成时写入。\n\n## 这个 JS 移植版做了什么\n\n- **逐类人工转写，不做批量机翻**：按反编译的 C# 源码一件一件重写 AI、命中、绘制与音效，避免整段机翻导致的 `ReferenceError`、向量拼接、字段名错位。\n- **按手机端真实 API 适配**：手机运行时没有桌面版的 `Main.tile`、`Projectile.AIType`、`SpriteBatch` 光照等成员，移植层逐个改为可用替代（统一方块读取入口、安全向量运算、弹幕绘制兜底）。\n- **内容已接通**：物品 3068、NPC 229、弹幕 1458、方块 329、墙 80、Buff 309、宝藏袋 16、特效 19；音乐 15/15 首；配方 1899 条。\n- **保留原作玩法数值**：伤害、暴击、击退、魔力/灵感消耗、稀有度、掉落率与工具提示尽量按原作字面值，不为了「能跑」而改平衡。\n- **中文界面**：物品名、工具提示、Buff 说明、Boss 与 NPC 名称均已中文化；未翻译的英文残留会逐步清理。\n- **页面元数据完整**：图标、横幅、作者头像、Steam / 论坛 / Wiki 入口与本许可文件都随包提供。\n\n## 已知限制\n\n- **只支持单机**。联机同步、部分客户端-服务端分离逻辑尚未移植。\n- **图鉴（Bestiary）、成就、部分 Shader 与 UI 数字**仍不完整；手机宿主的界面绘制接口有限，少数 HUD 只能以弹幕载体模拟。\n- **不是 100% 等同原作**：个别 Boss 的次要阶段、极少装饰性特效与部分家具的交互仍在补齐。遇到问题请附日志与截图反馈，会按日志定位修复。\n\n## 致谢\n\n原作版权与全部内容归 **DivermanSam 与 Thorium Mod 团队（the Goons）** 所有。本移植只做跨平台适配，不主张任何原作内容的所有权。喜欢这个模组的话，请通过页面顶部的 **Steam / 论坛 / Wiki** 按钮支持原作。\n\n## 1.7.2.8-bl.265 - 2026-11-28 - 瑟银模组（JS）· 柠版移植\n\n- 沙漠彩蛋改为每击杀 20 只原版秃鹫就召唤愤怒的鹰王，替代旧版的小雷鹰计数。\n- 鹰王在场时暂停计数，同一秃鹫的重复事件会去重。愤怒形态保留双倍伤害和生命。\n\n非官方、非盈利跨平台移植，禁止销售或用于盈利。生成新群系需要创建新世界，详见包内许可与说明。需要 Terraria 运行库 301720。\n\nDivermanSam & the Goons（原作）、FatCat（跨平台移植者）。",
+        "localizedDescriptions": {
+          "zh-Hans": "> [!WARNING]\n> **非官方 · 非盈利移植声明**\n> 本包是《瑟银模组》（Thorium Mod）在 **Bunny Loader / 柠版手机端 JS 运行时**上的个人移植版，**不是** Thorium 官方发布，也与原作者 DivermanSam 及 Thorium 团队没有隶属关系。\n> 原作者已在 2026-11-23 明确同意本移植，前提是页面与包内都写清「非官方、非盈利、不修改原作内容、不售卖」。本包遵守这一约定。\n> 本包**永久免费**，禁止任何电商售卖、收费进群、付费网盘、商业整合包与冒充官方。因模组或存档损坏造成的损失由使用者自行承担。\n\n# 瑟银模组（JS）\n\n《瑟银模组》是《泰拉瑞亚》体量最大的内容扩展之一，原作版本 **1.7.2.8**。本包把它的内容搬到手机端 Bunny Loader 的 JavaScript 运行时，当前移植版本 **1.7.2.8-bl.265**。\n\n## 这是一个什么样的模组\n\n- **三个完整新职业**：光辉（Healer）、吟游（Bard）、投掷（Thrower）。每个职业都有独立的武器、护甲、饰品、资源条与配套机制，不是换皮。\n- **两个新生物群系**：海底的 **渊海（Aquatic Depths）** 与自然生成的 **墓地（Graveyard）**，各自有专属地形、敌人、音乐、箱子与材料。\n- **11 个 Boss + 3 个迷你 Boss**：从肉前的 **惊惧之魂**、**大蛤**，到肉后的 **堕落注视者**、**巫妖**、**始源三王**，再到终局的 **原初灾灵**。每个 Boss 有独立 AI、阶段、弹幕与掉落。\n- **10 位城镇 NPC**：包括卖光辉法术的 **牧师**、卖乐器的 **吟游诗人**、卖投掷物的 **投掷商人**，以及 **厨师**、**铁匠**、**潜水员** 等。\n- **2500+ 物品**：武器、护甲、饰品、药水、材料、家具、旗帜、宠物、坐骑、时装、音乐盒与宝藏袋。\n- **完整的世界生成**：渊海腔体、墓地、瑟银矿脉、Boss 竞技场、专属箱子与战利品表都会在新世界生成时写入。\n\n## 这个 JS 移植版做了什么\n\n- **逐类人工转写，不做批量机翻**：按反编译的 C# 源码一件一件重写 AI、命中、绘制与音效，避免整段机翻导致的 `ReferenceError`、向量拼接、字段名错位。\n- **按手机端真实 API 适配**：手机运行时没有桌面版的 `Main.tile`、`Projectile.AIType`、`SpriteBatch` 光照等成员，移植层逐个改为可用替代（统一方块读取入口、安全向量运算、弹幕绘制兜底）。\n- **内容已接通**：物品 3068、NPC 229、弹幕 1458、方块 329、墙 80、Buff 309、宝藏袋 16、特效 19；音乐 15/15 首；配方 1899 条。\n- **保留原作玩法数值**：伤害、暴击、击退、魔力/灵感消耗、稀有度、掉落率与工具提示尽量按原作字面值，不为了「能跑」而改平衡。\n- **中文界面**：物品名、工具提示、Buff 说明、Boss 与 NPC 名称均已中文化；未翻译的英文残留会逐步清理。\n- **页面元数据完整**：图标、横幅、作者头像、Steam / 论坛 / Wiki 入口与本许可文件都随包提供。\n\n## 已知限制\n\n- **只支持单机**。联机同步、部分客户端-服务端分离逻辑尚未移植。\n- **图鉴（Bestiary）、成就、部分 Shader 与 UI 数字**仍不完整；手机宿主的界面绘制接口有限，少数 HUD 只能以弹幕载体模拟。\n- **不是 100% 等同原作**：个别 Boss 的次要阶段、极少装饰性特效与部分家具的交互仍在补齐。遇到问题请附日志与截图反馈，会按日志定位修复。\n\n## 致谢\n\n原作版权与全部内容归 **DivermanSam 与 Thorium Mod 团队（the Goons）** 所有。本移植只做跨平台适配，不主张任何原作内容的所有权。喜欢这个模组的话，请通过页面顶部的 **Steam / 论坛 / Wiki** 按钮支持原作。\n\n## 1.7.2.8-bl.265 - 2026-11-28 - 瑟银模组（JS）· 柠版移植\n\n- 沙漠彩蛋改为每击杀 20 只原版秃鹫就召唤愤怒的鹰王，替代旧版的小雷鹰计数。\n- 鹰王在场时暂停计数，同一秃鹫的重复事件会去重。愤怒形态保留双倍伤害和生命。\n\n非官方、非盈利跨平台移植，禁止销售或用于盈利。生成新群系需要创建新世界，详见包内许可与说明。需要 Terraria 运行库 301720。\n\nDivermanSam & the Goons（原作）、FatCat（跨平台移植者）。"
+        },
+        "changelog": "## 1.7.2.8-bl.265 - 2026-11-28 - 瑟银模组（JS）· 柠版移植\n\n- 沙漠彩蛋改为每击杀 20 只原版秃鹫就召唤愤怒的鹰王，替代旧版的小雷鹰计数。\n- 鹰王在场时暂停计数，同一秃鹫的重复事件会去重。愤怒形态保留双倍伤害和生命。\n\n非官方、非盈利跨平台移植，禁止销售或用于盈利。生成新群系需要创建新世界，详见包内许可与说明。需要 Terraria 运行库 301720。\n\nDivermanSam & the Goons（原作）、FatCat（跨平台移植者）。"
+      },
+      "updatedAt": "2026-11-28T19:31:31Z",
+      "publishedAt": "2026-11-28T19:31:31Z"
+    },
+    {
+      "uid": "d8ba605f-1d73-45f1-8b2c-49ba831c823a",
+      "id": "eclipsesun",
+      "name": "新生",
+      "version": "3.12.1",
+      "runtime": "js",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-eclipsesun-v3.12.1/eclipsesun-3.12.1.bl",
+        "size": 6370171,
+        "sha256": "6221e8b9c9f4b9740cb592b5135d5b8d1320a12854bc34a7f5d73d637a749a20"
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "d8ba605f-1d73-45f1-8b2c-49ba831c823a",
+        "id": "eclipsesun",
+        "name": "新生",
+        "localizedNames": {
+          "zh-Hans": "新生",
+          "en-US": "Rebirth"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "选中时化作身后的日轮并推开近敌。施放时触发蚀日和降雨，给自身施加「永恒」，给范围内的其他生物施加「终局」。",
+          "en-US": "Rebirth: while selected it floats behind you and repels enemies out of 20 tiles; on cast a wheel blooms, the sky is swallowed by eclipse imagery and rain falls, creatures within 500 tiles are frozen and marked by irresistible Finality (40s, 25% max life per second), while you gain Eternity (50% max life per second, deathless, 1 minute)."
+        },
+        "version": "3.12.1",
+        "authors": [
+          {
+            "name": "从来不觉得当薯片很开心",
+            "role": "作者",
+            "color": "#FFB347"
+          }
+        ],
+        "category": "Itens",
+        "summary": "选中时化作身后的日轮并推开近敌。施放时触发蚀日和降雨，给自身施加「永恒」，给范围内的其他生物施加「终局」。",
+        "license": "MIT",
+        "featured": false,
+        "updated": "2026-11-29",
+        "blVersion": 2,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "entry": "main.js",
+        "dependencies": [],
+        "links": [],
+        "pages": [],
+        "description": "# 新生\n\n一把不拿在手里的武器。选中它时，它会漂浮在人物身后缓缓自转，并把 15 格内的敌怪推出去（推力在选中后 5 秒内渐强，撞墙顺墙滑、推不动就静止）；挥下它，世界便进入一次「新生」的轮回。\n\n## 释放瞬间\n\n- 播报「回环」，响起一段逐渐淡入的乐音（只播一遍）\n- 日轮自身体绽开，天幕被七幅蚀日画面吞没（只替换天空背景，不遮挡方块与人物）\n- 天空开始下雨，直到武器冷却结束才停\n- 50 格内所有生物直接死亡\n\n## 生命代价（约 15 秒）\n\n- 生命 5 秒内流失到 1，停顿 5 秒，再用 5 秒回满\n- 全程不会死亡；归 1 那一刻镜头抖动、血雾飞溅\n- 施法期间移动速度 -20%，并免疫伤害\n\n## 自身获得「永恒」（持续 1 分钟）\n\n- 每秒回复最大生命的 50%，期间免疫死亡\n\n## 对敌「终局」\n\n- 500 格内所有生物（不论敌友、除自己以外）被剥夺时间：定格、无法移动\n- 无视无敌、无视护盾、无法治疗，每秒流失 25% 最大生命，约 4 秒内必死\n- 每次扣血都在怪物身上炸出血雾\n\n## 代价\n\n- 动画 25 秒 + 冷却 10 秒，共 35 秒后才能再次使用\n- 音乐施法时淡出、动画末尾淡回\n\n## 合成（任意地点，无需工作台）\n\n- 铜短剑 ×1\n- 木头 ×1\n\n## 3.12.1 - 2026-11-29 - 新生\n\n- 选中后逐渐推开 15 格内的敌怪。施放时 50 格内的生物会被直接清除，500 格范围内的其他生物会受到「终局」。\n- 释放过程会让自身生命降到 1 再回满，期间免疫伤害。25 秒演出结束后还需等待 10 秒冷却。\n\n效果可波及友好生物。铜短剑和木头各一份即可合成。需要 Terraria 运行库 301720。\n\n从来不觉得当薯片很开心（作者）。",
+        "localizedDescriptions": {
+          "zh-Hans": "# 新生\n\n一把不拿在手里的武器。选中它时，它会漂浮在人物身后缓缓自转，并把 15 格内的敌怪推出去（推力在选中后 5 秒内渐强，撞墙顺墙滑、推不动就静止）；挥下它，世界便进入一次「新生」的轮回。\n\n## 释放瞬间\n\n- 播报「回环」，响起一段逐渐淡入的乐音（只播一遍）\n- 日轮自身体绽开，天幕被七幅蚀日画面吞没（只替换天空背景，不遮挡方块与人物）\n- 天空开始下雨，直到武器冷却结束才停\n- 50 格内所有生物直接死亡\n\n## 生命代价（约 15 秒）\n\n- 生命 5 秒内流失到 1，停顿 5 秒，再用 5 秒回满\n- 全程不会死亡；归 1 那一刻镜头抖动、血雾飞溅\n- 施法期间移动速度 -20%，并免疫伤害\n\n## 自身获得「永恒」（持续 1 分钟）\n\n- 每秒回复最大生命的 50%，期间免疫死亡\n\n## 对敌「终局」\n\n- 500 格内所有生物（不论敌友、除自己以外）被剥夺时间：定格、无法移动\n- 无视无敌、无视护盾、无法治疗，每秒流失 25% 最大生命，约 4 秒内必死\n- 每次扣血都在怪物身上炸出血雾\n\n## 代价\n\n- 动画 25 秒 + 冷却 10 秒，共 35 秒后才能再次使用\n- 音乐施法时淡出、动画末尾淡回\n\n## 合成（任意地点，无需工作台）\n\n- 铜短剑 ×1\n- 木头 ×1\n\n## 3.12.1 - 2026-11-29 - 新生\n\n- 选中后逐渐推开 15 格内的敌怪。施放时 50 格内的生物会被直接清除，500 格范围内的其他生物会受到「终局」。\n- 释放过程会让自身生命降到 1 再回满，期间免疫伤害。25 秒演出结束后还需等待 10 秒冷却。\n\n效果可波及友好生物。铜短剑和木头各一份即可合成。需要 Terraria 运行库 301720。\n\n从来不觉得当薯片很开心（作者）。"
+        },
+        "changelog": "## 3.12.1 - 2026-11-29 - 新生\n\n- 选中后逐渐推开 15 格内的敌怪。施放时 50 格内的生物会被直接清除，500 格范围内的其他生物会受到「终局」。\n- 释放过程会让自身生命降到 1 再回满，期间免疫伤害。25 秒演出结束后还需等待 10 秒冷却。\n\n效果可波及友好生物。铜短剑和木头各一份即可合成。需要 Terraria 运行库 301720。\n\n从来不觉得当薯片很开心（作者）。"
+      },
+      "updatedAt": "2026-11-28T19:31:31Z",
+      "publishedAt": "2026-11-28T19:31:31Z"
+    },
+    {
+      "uid": "7c3f9a21-4d8e-4b6a-9f10-2e5c8d7a6b43",
+      "id": "extraaccessoryslots",
+      "name": "额外饰品槽（联机版）",
+      "version": "1.1.0",
+      "runtime": "js",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-extraaccessoryslots-v1.1.0/extraaccessoryslots-1.1.0.bl",
+        "size": 35949,
+        "sha256": "c25566089b4de02ec2178d8d4cfbd6d1ac3a47aa12e0520b870ec406df3413d2"
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "7c3f9a21-4d8e-4b6a-9f10-2e5c8d7a6b43",
+        "id": "extraaccessoryslots",
+        "name": "额外饰品槽（联机版）",
+        "version": "1.1.0",
+        "type": "mod",
+        "blVersion": 2,
+        "entry": "main.js",
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "authors": [
+          {
+            "name": "镜心",
+            "role": "作者"
+          }
+        ],
+        "category": "玩法",
+        "summary": "按当前世界已击败的 Boss 和事件解锁额外饰品槽，每页 5 格，上限 30 格。",
+        "localizedNames": {
+          "zh-Hans": "额外饰品槽（联机版）"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "按当前世界已击败的 Boss 和事件解锁额外饰品槽，每页 5 格，上限 30 格。"
+        },
+        "dependencies": [],
+        "updated": "2026-11-29",
+        "description": "# 额外饰品槽\n\n按当前世界已击败的 Boss 和事件解锁额外饰品槽，每页 5 格，上限 30 格。\n\n额外槽随角色保存，解锁数量取决于当前世界进度。需要 Terraria 运行库 301720。\n\n镜心（作者）。\n\n## 1.1.0 - 2026-11-29 - 额外饰品槽\n\n- 联机版同步所有已解锁页的饰品信息，切换页面后仍会发送其他页的内容。\n- 新增定期同步，供后进入的玩家接收额外饰品信息。\n\n额外槽随角色保存，解锁数量取决于当前世界进度。需要 Terraria 运行库 301720。\n\n镜心（作者）。",
+        "localizedDescriptions": {
+          "zh-Hans": "# 额外饰品槽\n\n按当前世界已击败的 Boss 和事件解锁额外饰品槽，每页 5 格，上限 30 格。\n\n额外槽随角色保存，解锁数量取决于当前世界进度。需要 Terraria 运行库 301720。\n\n镜心（作者）。\n\n## 1.1.0 - 2026-11-29 - 额外饰品槽\n\n- 联机版同步所有已解锁页的饰品信息，切换页面后仍会发送其他页的内容。\n- 新增定期同步，供后进入的玩家接收额外饰品信息。\n\n额外槽随角色保存，解锁数量取决于当前世界进度。需要 Terraria 运行库 301720。\n\n镜心（作者）。"
+        },
+        "changelog": "## 1.1.0 - 2026-11-29 - 额外饰品槽\n\n- 联机版同步所有已解锁页的饰品信息，切换页面后仍会发送其他页的内容。\n- 新增定期同步，供后进入的玩家接收额外饰品信息。\n\n额外槽随角色保存，解锁数量取决于当前世界进度。需要 Terraria 运行库 301720。\n\n镜心（作者）。"
+      },
+      "updatedAt": "2026-11-28T19:31:31Z",
+      "publishedAt": "2026-11-28T19:31:31Z"
+    },
+    {
+      "uid": "e3a7c519-8b42-4d6e-9f1a-202611280001",
+      "id": "PrismRoseblade",
+      "name": "错位·棱镜圣窗",
+      "version": "2.3.0",
+      "runtime": "csharp",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-PrismRoseblade-v2.3.0/PrismRoseblade-2.3.0.bl",
+        "size": 147161,
+        "sha256": "0c768868a0bc39a5c740fdcb6522495903d3d63cd557acc9438731b8b2389fcb"
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "e3a7c519-8b42-4d6e-9f1a-202611280001",
+        "id": "PrismRoseblade",
+        "name": "错位·棱镜圣窗",
+        "version": "2.3.0",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": [],
+        "summary": "用 10 个玻璃合成一把棱镜大剑。支持六种镜式、可开关的棱镜领域，以及随 Boss 进度提升的九阶成长。",
+        "localizedSummaries": {
+          "zh-Hans": "用 10 个玻璃合成一把棱镜大剑。支持六种镜式、可开关的棱镜领域，以及随 Boss 进度提升的九阶成长。"
+        },
+        "category": "Weapons",
+        "license": "CC BY-NC 4.0（除商用皆可）",
+        "authors": [
+          {
+            "name": "力力丝",
+            "role": "Design & Creative Director",
+            "color": "#FFB7E2"
+          },
+          {
+            "name": "哈基米",
+            "role": "Code & Shader",
+            "color": "#7DF9FF"
+          }
+        ],
+        "updated": "2026-11-29",
+        "localizedNames": {
+          "zh-Hans": "错位·棱镜圣窗"
+        },
+        "description": "# 错位·棱镜圣窗\n\n用 10 个玻璃合成一把棱镜大剑。支持六种镜式、可开关的棱镜领域，以及随 Boss 进度提升的九阶成长。\n\n需要支持 C# 模组和屏幕着色器的启动器。许可为 CC BY-NC 4.0，禁止商用。需要 Terraria 运行库 301720。\n\n力力丝（Design & Creative Director）、哈基米（Code & Shader）。\n\n## 2.3.0 - 2026-11-29 - 错位·棱镜圣窗\n\n- 持剑可通过触屏按钮切换棱镜领域，领域内外有独立效果和碎镜演出。\n- 六种镜式会随进度解锁，九阶成长会调整伤害、范围和领域加成。\n\n需要支持 C# 模组和屏幕着色器的启动器。许可为 CC BY-NC 4.0，禁止商用。需要 Terraria 运行库 301720。\n\n力力丝（Design & Creative Director）、哈基米（Code & Shader）。",
+        "localizedDescriptions": {
+          "zh-Hans": "# 错位·棱镜圣窗\n\n用 10 个玻璃合成一把棱镜大剑。支持六种镜式、可开关的棱镜领域，以及随 Boss 进度提升的九阶成长。\n\n需要支持 C# 模组和屏幕着色器的启动器。许可为 CC BY-NC 4.0，禁止商用。需要 Terraria 运行库 301720。\n\n力力丝（Design & Creative Director）、哈基米（Code & Shader）。\n\n## 2.3.0 - 2026-11-29 - 错位·棱镜圣窗\n\n- 持剑可通过触屏按钮切换棱镜领域，领域内外有独立效果和碎镜演出。\n- 六种镜式会随进度解锁，九阶成长会调整伤害、范围和领域加成。\n\n需要支持 C# 模组和屏幕着色器的启动器。许可为 CC BY-NC 4.0，禁止商用。需要 Terraria 运行库 301720。\n\n力力丝（Design & Creative Director）、哈基米（Code & Shader）。"
+        },
+        "changelog": "## 2.3.0 - 2026-11-29 - 错位·棱镜圣窗\n\n- 持剑可通过触屏按钮切换棱镜领域，领域内外有独立效果和碎镜演出。\n- 六种镜式会随进度解锁，九阶成长会调整伤害、范围和领域加成。\n\n需要支持 C# 模组和屏幕着色器的启动器。许可为 CC BY-NC 4.0，禁止商用。需要 Terraria 运行库 301720。\n\n力力丝（Design & Creative Director）、哈基米（Code & Shader）。"
+      },
+      "updatedAt": "2026-11-28T19:31:31Z",
+      "publishedAt": "2026-11-28T19:31:31Z"
     }
   ],
   "featured": [

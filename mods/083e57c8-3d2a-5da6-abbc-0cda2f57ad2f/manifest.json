@@ -2,7 +2,7 @@
   "uid": "083e57c8-3d2a-5da6-abbc-0cda2f57ad2f",
   "id": "AlchemistNPCLite",
   "name": "炼金术师 NPC 精简版（C#）",
-  "version": "1.9.9-ningcs.1.fix.20261117",
+  "version": "1.9.9-r.2",
   "blVersion": 3,
   "entry": "AlchemistNPCLite.cs",
   "gameVersion": [

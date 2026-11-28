@@ -9,7 +9,7 @@
     "en-US": "This mod adds 7 NPCs (Alchemist, Brewer, Jeweler, Young Brewer, Operator, Architect and Musician), who sell potions, materials and some other stuff. New combinations of potions are sold by the Young Brewer.",
     "zh-Hans": "补充炼金师、药剂师、珠宝师、年轻药剂师、操作员、建筑师、音乐家和工匠的中文名称、对话、商店与配置说明。"
   },
-  "version": "1.03-ningzh.2",
+  "version": "1.03-r.4",
   "authors": [
     {
       "name": "VVV101",
@@ -27,7 +27,7 @@
   "category": "玩法扩展",
   "summary": "补充炼金师、药剂师、珠宝师、年轻药剂师、操作员、建筑师、音乐家和工匠的中文名称、对话、商店与配置说明。",
   "license": "All rights reserved",
-  "updated": "2026-11-05",
+  "updated": "2026-11-27",
   "blVersion": 2,
   "gameVersion": [
     301720,

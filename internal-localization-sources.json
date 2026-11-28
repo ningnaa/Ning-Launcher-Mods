@@ -3226,6 +3226,48 @@
       "originalSha256": "cb473286e71b0f3f44e62aa8002cafdaa52a2ef928bb4a66277dafe39df6f97d",
       "size": 2867880,
       "change": "移动版模组收录或维护更新，版本变化见对应模组更新日志。"
+    },
+    {
+      "uid": "2e119783-b8aa-4ab4-9b89-8cd946c3d969",
+      "id": "AlchemistNPCLite",
+      "name": "炼金术师 NPC 轻量版",
+      "tag": "mod-AlchemistNPCLite-v1.03-r.4",
+      "file": "AlchemistNPCLite-1.03-r.4.bl",
+      "version": "1.03-r.4",
+      "baseVersion": "1.03-ningzh.2",
+      "sha256": "033c10069cce539fd157826036477fb4db25a91037ddf310bbadc6fd741aea88",
+      "originalSha256": "033c10069cce539fd157826036477fb4db25a91037ddf310bbadc6fd741aea88",
+      "size": 386455,
+      "change": "移动版模组收录或维护更新，版本变化见对应模组更新日志。",
+      "license": "All rights reserved"
+    },
+    {
+      "uid": "4b9e63eb-842f-44ed-8469-9df609c69645",
+      "id": "cursedledger",
+      "name": "咒术账 · 测试版",
+      "tag": "mod-cursedledger-v2.8.27-r.2",
+      "file": "cursedledger-2.8.27-r.2.bl",
+      "version": "2.8.27-r.2",
+      "baseVersion": "2.8.27-r.1",
+      "sha256": "ed3b0f7996df72f264fb3b4007b3073af53d1b5c5031a6a466396e78bf9fadc5",
+      "originalSha256": "ed3b0f7996df72f264fb3b4007b3073af53d1b5c5031a6a466396e78bf9fadc5",
+      "size": 2101801,
+      "change": "移动版模组收录或维护更新，版本变化见对应模组更新日志。",
+      "license": "保留所有权利（All Rights Reserved）"
+    },
+    {
+      "uid": "0437fc60-ae93-43c6-af9f-56d107fce4a4",
+      "id": "starfallrelic",
+      "name": "星陨遗证",
+      "tag": "mod-starfallrelic-v1.2.7-r.2",
+      "file": "starfallrelic-1.2.7-r.2.bl",
+      "version": "1.2.7-r.2",
+      "baseVersion": "1.2.7-ning.1",
+      "sha256": "ea011b91b8f4e65bce9d432f2fb4aaa81835d7a6a70aeac743bbdeec65e127ac",
+      "originalSha256": "ea011b91b8f4e65bce9d432f2fb4aaa81835d7a6a70aeac743bbdeec65e127ac",
+      "size": 7788950,
+      "change": "移动版模组收录或维护更新，版本变化见对应模组更新日志。",
+      "license": "Personal use"
     }
   ],
   "authorChineseSources": {

@@ -5840,20 +5840,20 @@
       "uid": "2e119783-b8aa-4ab4-9b89-8cd946c3d969",
       "id": "AlchemistNPCLite",
       "name": "炼金术师 NPC 轻量版",
-      "version": "1.03-ningzh.2",
+      "version": "1.03-r.4",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AlchemistNPCLite-v1.03-ningzh.2/AlchemistNPCLite-1.03-ningzh.2.bl",
-        "sha256": "1f321935b0d929cdef097600cbd6ac47fb1418be8b6160fb9602913ab9683d50",
-        "size": 385434
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AlchemistNPCLite-v1.03-r.4/AlchemistNPCLite-1.03-r.4.bl",
+        "sha256": "033c10069cce539fd157826036477fb4db25a91037ddf310bbadc6fd741aea88",
+        "size": 386455
       },
       "files": [
-        "authors/durian.png",
+        "manifest.json",
+        "icon.png",
+        "description.md",
         "changelog.md",
         "changelog_zh-Hans.md",
-        "description.md",
         "description_zh-Hans.md",
-        "icon.png",
-        "manifest.json"
+        "authors/durian.png"
       ],
       "manifest": {
         "uid": "2e119783-b8aa-4ab4-9b89-8cd946c3d969",
@@ -5866,7 +5866,7 @@
           "en-US": "This mod adds 7 NPCs (Alchemist, Brewer, Jeweler, Young Brewer, Operator, Architect and Musician), who sell potions, materials and some other stuff. New combinations of potions are sold by the Young Brewer.",
           "zh-Hans": "补充炼金师、药剂师、珠宝师、年轻药剂师、操作员、建筑师、音乐家和工匠的中文名称、对话、商店与配置说明。"
         },
-        "version": "1.03-ningzh.2",
+        "version": "1.03-r.4",
         "authors": [
           {
             "name": "VVV101",
@@ -5884,7 +5884,7 @@
         "category": "玩法扩展",
         "summary": "补充炼金师、药剂师、珠宝师、年轻药剂师、操作员、建筑师、音乐家和工匠的中文名称、对话、商店与配置说明。",
         "license": "All rights reserved",
-        "updated": "2026-11-05",
+        "updated": "2026-11-27",
         "blVersion": 2,
         "gameVersion": [
           301720,
@@ -5908,7 +5908,7 @@
           "baseVersion": "1.03"
         }
       },
-      "updatedAt": "2026-11-05T00:00:00Z",
+      "updatedAt": "2026-11-28T20:07:38Z",
       "runtime": "js"
     },
     {
@@ -9318,7 +9318,7 @@
       "uid": "0437fc60-ae93-43c6-af9f-56d107fce4a4",
       "id": "starfallrelic",
       "name": "星陨遗证",
-      "version": "1.2.7-ning.1",
+      "version": "1.2.7-r.2",
       "manifest": {
         "uid": "0437fc60-ae93-43c6-af9f-56d107fce4a4",
         "id": "starfallrelic",
@@ -9326,7 +9326,7 @@
         "localizedNames": {
           "zh-Hans": "星陨遗证"
         },
-        "version": "1.2.7-ning.1",
+        "version": "1.2.7-r.2",
         "author": "江南梦",
         "authors": [
           {
@@ -9335,8 +9335,8 @@
             "color": "#B36BFF"
           }
         ],
-        "summary": "神圣天使之剑的基础伤害和成长基线调整为 8，星泪钻配置的关闭操作立即生效。模组包含五把武器、幽影徘徊者和星泪钻。",
-        "category": "内容扩展",
+        "summary": "五把武器 + 幽影徘徊者 + 星泪钻，一包装齐。",
+        "category": "Mod",
         "license": "Personal use",
         "entry": "main.js",
         "blVersion": 2,
@@ -9347,9 +9347,9 @@
         "type": "mod",
         "dependencies": [],
         "localizedSummaries": {
-          "zh-Hans": "神圣天使之剑的基础伤害和成长基线调整为 8，星泪钻配置的关闭操作立即生效。模组包含五把武器、幽影徘徊者和星泪钻。"
+          "zh-Hans": "五把武器 + 幽影徘徊者 + 星泪钻，一包装齐。"
         },
-        "updated": "2026-11-26",
+        "updated": "2026-11-20",
         "description": "# 星陨遗证\n\n一个把「我们做过的所有东西」打成一包的大合集：**五把武器 + 一个 Boss + 一件成长饰品**。\n单独玩的模组都还在，这个包是为了让你不用来回装一大堆，一次开全。\n\n## 里面有什么\n\n### 武器（五把，各自玩法不同）\n\n| 武器 | 类型 | 怎么玩 | 什么时候拿得到 |\n|---|---|---|---|\n| **神圣天使之剑** | 近战 · 可升级 | 挥砍四段剑技；每 30 次击杀 +1 级（Boss 首杀 +3~8），等级无上限；等级越高伤害、飞剑数量、特效越强 | **肉前就能做**：12 白银锭或钨锭 + 10 坠落之星 + 5 丝绸 @ 铁砧 |\n| **黑洞法杖** | 魔法 | 使用键甩出六道弧光、最后汇聚；每轮末尾抛一颗微型黑洞把敌人往里拖。技能键「黑洞·湮灭」：脚下铺法阵、头顶降黑洞，持续吸附撕裂 | 击败**机械骷髅王**后：恐惧之魂 ×8 + 神圣锭 ×12 + 木材 ×20 @ 铁砧 |\n| **相位弦弓** | 远程 | 蓄力拉弓、放箭穿透；每射满 24 发触发多重射击（四架相位飞行器射追踪激光）。技能键「轨道激流」：预警圈 → 天降光柱 → 扇形扫射 | 击败**双子魔眼**后：视域之魂 ×8 + 神圣锭 ×12 + 木材 ×20 @ 铁砧 |\n| **星轨龙崽** | 召唤 | 召唤小星龙贴身战斗；名额越多、龙越多。技能键「星界降临」召唤成年星龙俯冲、吐息、飞掠、冲撞 | 击败**毁灭者**后：力量之魂 ×8 + 神圣锭 ×12 + 木材 ×20 @ 铁砧 |\n| **虚空暗铁鱼炮** | 远程 | 按住连射，六根炮管轮流吐直线虚空弹；每轮吃 6 发子弹。技能键「深渊裂隙弹幕」：撕开裂缝、边吸边倾泻、最后坍缩爆裂 | **机械三王全打**：三种魂各 ×6 + 神圣锭 ×18 @ 铁砧 |\n\n### Boss\n\n**幽影徘徊者** —— 会瞬移、放激光、召唤仆从的影系 Boss。掉落的材料可以合成它的召唤物「暗影幽晶」，让你自己反复叫它出来。\n（召唤物配方：神圣锭 ×12 + 暗影之魂 ×10 @ 铁砧，需先击败骷髅王，只能在夜晚使用。）\n\n### 饰品\n\n**星泪钻** —— 会跟着你一起变强的吊坠，四种形态（星泪钻 → 百星凝泪 → 千星泪冕 → 万星终冕）。\n每击杀一只敌人，它会随机记住 3 项成长，25 项属性全部**没有上限**，只受游戏本身限制（减伤到 100%、耗蓝到 0 就到顶了）。\n戴着就生效，左上角有常驻面板；配置里可以**逐项开关**，关掉只停效果、累计不丢。死亡不掉落、不消失，只把进度清零退回零阶。\n\n## 快捷键\n\n四把武器各有自己的技能键，进游戏后在「设置 → 控制」里能看到并重新摆放；本包已经按原版风格给每把武器配了图标。\n\n## 注意\n\n- 需要 **Bunny Loader / 柠版启动器 0.4.x**（游戏 1.4.5.8.6）。\n- 装了这个包之后**不要再同时开**单独版的同名模组（黑洞法杖 / 相位弦弓 / 星轨龙崽 / 虚空暗铁鱼炮 / 星泪钻 / 神圣天使之剑 / 幽影徘徊者），会重复注册。\n- 旧存档里如果有单独版模组的物品，换到本包后可能变成 `?`，属于正常现象。\n",
         "modRuntime": "js",
         "theme": {
@@ -9367,22 +9367,22 @@
       },
       "files": [
         "manifest.json",
-        "license.md",
-        "description.md",
-        "description_zh-Hans.md",
-        "changelog.md",
-        "changelog_zh-Hans.md",
-        "background.png",
+        "icon.png",
         "banner.png",
-        "icon.png"
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md",
+        "background.png"
       ],
       "runtime": "js",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-starfallrelic-v1.2.7-ning.1/starfallrelic-1.2.7-ning.1.bl",
-        "size": 7792939,
-        "sha256": "7d18af2e642dc2b5e652e40eabfa23621af79e7e8cf48914dabec61f4541972c"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-starfallrelic-v1.2.7-r.2/starfallrelic-1.2.7-r.2.bl",
+        "size": 7788950,
+        "sha256": "ea011b91b8f4e65bce9d432f2fb4aaa81835d7a6a70aeac743bbdeec65e127ac"
       },
-      "updatedAt": "2026-11-25T17:24:12Z",
+      "updatedAt": "2026-11-28T20:07:38Z",
       "publishedAt": "2026-11-20T00:00:00Z"
     },
     {
@@ -9782,12 +9782,12 @@
       "uid": "4b9e63eb-842f-44ed-8469-9df609c69645",
       "id": "cursedledger",
       "name": "咒术账 · 测试版",
-      "version": "2.8.27-r.1",
+      "version": "2.8.27-r.2",
       "runtime": "js",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-cursedledger-v2.8.27-r.1/cursedledger-2.8.27-r.1.bl",
-        "size": 2101721,
-        "sha256": "7d26e07723c04fd8bb5002f4d45a2026e058773bcc920b2c25e8ee714aac47d8"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-cursedledger-v2.8.27-r.2/cursedledger-2.8.27-r.2.bl",
+        "size": 2101801,
+        "sha256": "ed3b0f7996df72f264fb3b4007b3073af53d1b5c5031a6a466396e78bf9fadc5"
       },
       "files": [
         "manifest.json",
@@ -9803,7 +9803,7 @@
         "uid": "4b9e63eb-842f-44ed-8469-9df609c69645",
         "id": "cursedledger",
         "name": "咒术账 · 测试版",
-        "version": "2.8.27-r.1",
+        "version": "2.8.27-r.2",
         "authors": [
           {
             "name": "OMO",
@@ -9829,7 +9829,7 @@
         },
         "license": "保留所有权利（All Rights Reserved）",
         "category": "玩法",
-        "updated": "2026-11-26",
+        "updated": "2026-11-27",
         "localizedDescriptions": {
           "zh-Hans": "# 咒术账 · 测试版\n\n随首领进度成长的咒术模组，提供六眼和宿傩之指两条路线。\n\n在铁砧合成并佩戴六眼或宿傩之指，通过触屏术式按钮施放对应技能。六眼可随击败首领逐步解锁苍、赫、茈等术式，宿傩路线提供斩、灶·开以及伏魔御厨子。数值平衡模式默认开启，具体配方与操作见包内指南。\n\n适用于柠版泰拉启动器的 JS 模组环境与 Terraria Build 1720，无需额外前置。此版本为测试版。\n\n作者：OMO。原作者保留所有权利。\n"
         },
@@ -9840,7 +9840,8 @@
           }
         ]
       },
-      "updatedAt": "2026-11-26T15:21:38Z"
+      "updatedAt": "2026-11-28T20:07:38Z",
+      "publishedAt": "2026-11-28T20:07:38Z"
     },
     {
       "uid": "d27d11c1-b4b5-4bda-870c-34fc1906b3d8",

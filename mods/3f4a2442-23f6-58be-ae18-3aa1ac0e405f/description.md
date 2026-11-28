@@ -8,6 +8,6 @@
 
 原作：Heart Crystal & Life Fruit Glow 1.3.0。原作者：Chev。Bunny Loader 移植者：柠娜。
 
-适配 Terraria Android 301720。已验证模拟器；实体手机和双设备联机尚未充分验证。
+适用于 Android 版 Terraria 301720。
 
 依照 GPL-3.0 发布，许可证见包内 LICENSE；可编辑源码随包提供。

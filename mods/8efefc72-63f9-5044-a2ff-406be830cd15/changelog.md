@@ -49,7 +49,7 @@ absoluteAquarian & Contributors（原模组作者）；柠版泰拉启动器（�
 ## 魔法存储 0.7.0.11-r.4 本地检查候选（2026-11-22）
 
 - 修复部分提取带拆堆附加数据的物品时未执行拆堆回调的问题；拆堆回调失败时中止临时操作，保留原物品和提取请求。
-- 本地检查候选，请与本轮兼容检查的 0.5.4.2 APK 配套使用。版本号和 UID 保持原值，尚未发布在线更新。
+- 需要柠版泰拉启动器 0.5.4.2 或更新版本。
 
 原作者：absoluteAquarian & Contributors。移动版汉化与维护：柠版泰拉启动器。Bloa 与 Titan camera 提供移动界面及移植参考。原许可：MIT。
 
@@ -69,7 +69,7 @@ absoluteAquarian & Contributors（原模组作者）；柠版泰拉启动器（�
 
 ## 魔法存储 0.7.0.11-ningcs.1.fix.20261117.2.mobile4.draw3（2026-11-19）
 
-- 修复部分 Android 真机上的存储平台帧处理兼容问题，并改进存储界面的移动端绘制。
+- 修复 Android 上存储平台的图块动画帧处理和存储界面绘制。
 - 适用于柠版泰拉启动器 0.5.1（410）与 Terraria Build 1720。需要 absoluteAquarian Utilities。
 
 absoluteAquarian & Contributors（原模组作者）、柠版泰拉启动器（移动版汉化与维护）、Bloa（JS 版移动界面参考）、Titan camera（JS 版移植与界面参考）。

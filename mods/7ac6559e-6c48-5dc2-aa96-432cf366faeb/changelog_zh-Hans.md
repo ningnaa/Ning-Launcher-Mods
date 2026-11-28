@@ -22,11 +22,11 @@
 
 原作者：局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin。移动版汉化与维护：柠版泰拉启动器。许可：MIT。
 
-### 1.8.2-r.9 站立性能修复（本地测试版）
+### 1.8.2-r.9 随身旗帜性能修复
 
 优化随身旗帜在模组较多时的场景检查。一次检查共用 NPC 与旗帜的对应关系，并在关闭随身旗帜时清理可用状态。
 
-在小米 14 上使用灾厄、灾厄音乐和 SilkyUI 验证。适配启动器 0.5.4.5（417）。
+适配启动器 0.5.4.5（417）。
 
 原作者：局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin。移动版汉化与维护：柠版泰拉启动器。许可：MIT。
 

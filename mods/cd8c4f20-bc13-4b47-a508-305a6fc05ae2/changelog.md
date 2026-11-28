@@ -14,4 +14,3 @@ A porta Lihzahrd é montada diretamente como um multitile 1x3, com o enquadramen
 
 Corrige o acesso aos tiles durante a geração: `get_Item` recebe apenas as coordenadas, com a instância no receptor da chamada. Elimina o erro `System.Int32 espera um numero, recebeu um objeto do jogo`.
 
-O teste de integração agora rejeita a passagem duplicada da instância e verifica também a chamada com receptor explícito.

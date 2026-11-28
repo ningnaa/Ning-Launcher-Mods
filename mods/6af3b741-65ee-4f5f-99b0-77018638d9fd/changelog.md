@@ -10,7 +10,7 @@
 **Release estável atual.**
 
 - Bloqueio de propagação aplicado diretamente nos caminhos de atualização de tiles usados pelo Bunny Loader.
-- Teste real de propagação validado: com a proteção ativa, nenhum bloco foi convertido; com o spread liberado, a propagação voltou a acontecer normalmente.
+- Com a proteção ativa, a propagação é bloqueada. Ao desativá-la, a propagação normal retorna.
 - `/spread` preservado para alternar o estado por mundo.
 - Persistência por mundo e sincronização multiplayer preservadas.
 - Aviso ao entrar em um mundo com propagação liberada preservado.

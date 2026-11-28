@@ -14,4 +14,3 @@
 
 修复生成时的方块访问：`get_Item` 只接收坐标，实例放在调用接收者位置。消除 `System.Int32 espera um numero, recebeu um objeto do jogo` 错误，即 System.Int32 需要数字却收到游戏对象。
 
-集成测试现在会拒绝重复传入实例，并检查显式接收者调用。

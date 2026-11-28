@@ -82,7 +82,7 @@
 ## 1.1.2
 ## 1.1.2
 
-- 根据实机日志（`screen=1074x496, uiScale=1`）补充：用 `GraphicsDevice.Viewport` 的物理尺寸精确换算触摸坐标，不再只靠固定比例猜测。
+- 修正不同比例下的触摸位置，让面板按钮的触点与画面一致。
 - 暂停期间复用上一帧真实 `GameTime` 驱动 UIState；即使背包暂停停止调用 `UpdateUI`，也从 `UpdateAutopause` 继续处理点击。
 - 暂停时记录一次 `paused input active`，便于确认暂停输入钩子是否执行。
 

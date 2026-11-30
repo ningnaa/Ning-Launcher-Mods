@@ -3403,6 +3403,48 @@
       "originalSha256": "ef1f99de13efd5eb2ea61c7c6f0008ae7726951d63265fdff7504a0785fbf43d",
       "size": 1153628,
       "change": "移动版模组收录或维护更新，版本变化见对应模组更新日志。"
+    },
+    {
+      "uid": "bc7737f5-d941-4d5c-b00b-eaec2c25eee8",
+      "id": "unifiedstorage",
+      "name": "魔法存储",
+      "version": "1.0.0-r.3",
+      "tag": "mod-unifiedstorage-v1.0.0-r.3",
+      "file": "unifiedstorage-1.0.0-r.3.bl",
+      "baseVersion": "1.0.0-ningzh.1.fix.2",
+      "sha256": "e79e43d50f6b639875f35a853afdd02a36a62418c7beba75c4e29a68d9f3fc17",
+      "originalSha256": "e79e43d50f6b639875f35a853afdd02a36a62418c7beba75c4e29a68d9f3fc17",
+      "size": 440208,
+      "change": "修复灾厄及其他模组物品存入储存单元后，退出重进便从列表消失的问题。数量、武器前缀和物品自身状态都会保留，包括白色水球的开关。暂时停用物品所属模组、保存世界，再重新启用后，仍可取回物品。早期旧档若只留下临时数字编号，修复版会保留原记录，找回原物品仍需当时的编号对应关系。 JS 版储存界面用于单人模式。",
+      "license": "MIT"
+    },
+    {
+      "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
+      "id": "MagicStorage",
+      "name": "魔法存储",
+      "version": "0.7.0.11-r.12",
+      "tag": "mod-MagicStorage-v0.7.0.11-r.12",
+      "file": "MagicStorage-0.7.0.11-r.12.bl",
+      "baseVersion": "0.7.0.11-r.11",
+      "sha256": "4247e971951acb0b21bbb013e90d332698c0d2eebb66a99554a35eff1a01662a",
+      "originalSha256": "4247e971951acb0b21bbb013e90d332698c0d2eebb66a99554a35eff1a01662a",
+      "size": 1338671,
+      "change": "修复与瑟银等模组一起启用时，某些不发射弹幕的物品导致排序、筛选报错，进而卡在加载阶段、无法进入游戏的问题。继续使用原前置 absoluteAquarian Utilities。",
+      "license": "MIT"
+    },
+    {
+      "uid": "2465f295-e293-4742-93fe-73d86b92c6e5",
+      "id": "touhoupets",
+      "name": "东方宠物伙伴",
+      "version": "1.0.4-r.2",
+      "tag": "mod-touhoupets-v1.0.4-r.2",
+      "file": "touhoupets-1.0.4-r.2.bl",
+      "baseVersion": "1.0.4-ningzh.1.fix.1",
+      "sha256": "a38c4545d57b76a7105a23a1b56618e68e3b4e8b041de96df05b5aa18431ab78",
+      "originalSha256": "a38c4545d57b76a7105a23a1b56618e68e3b4e8b041de96df05b5aa18431ab78",
+      "size": 256104,
+      "change": "修复蕾米莉亚刚出现时可能弹出错误提示的问题。她的遮阳动作会根据所属玩家的位置、遮挡和天气正确判断。",
+      "license": "GPL-3.0"
     }
   ],
   "authorChineseSources": {

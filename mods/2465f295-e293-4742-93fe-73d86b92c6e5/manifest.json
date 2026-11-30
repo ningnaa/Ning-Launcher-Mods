@@ -2,7 +2,7 @@
   "uid": "2465f295-e293-4742-93fe-73d86b92c6e5",
   "id": "touhoupets",
   "name": "东方宠物伙伴",
-  "version": "1.0.4-ningzh.1.fix.1",
+  "version": "1.0.4-r.2",
   "authors": [
     {
       "name": "中学生",
@@ -54,5 +54,9 @@
     "language": "zh-Hans",
     "revision": 1,
     "baseVersion": "1.0.4"
+  },
+  "changelog": "## 东方宠物伙伴 1.0.4-r.2（2026-11-30）\n\n修复蕾米莉亚刚出现时可能弹出错误提示的问题。她的遮阳动作会根据所属玩家的位置、遮挡和天气正确判断。\n\n制作人员 · 中学生（原 tModLoader 模组）、Potato（Bunny Loader 移植）、柠版泰拉启动器（移动版汉化与维护）\n\n许可 · GPL-3.0",
+  "localizedChangelogs": {
+    "zh-Hans": "## 东方宠物伙伴 1.0.4-r.2（2026-11-30）\n\n修复蕾米莉亚刚出现时可能弹出错误提示的问题。她的遮阳动作会根据所属玩家的位置、遮挡和天气正确判断。\n\n制作人员 · 中学生（原 tModLoader 模组）、Potato（Bunny Loader 移植）、柠版泰拉启动器（移动版汉化与维护）\n\n许可 · GPL-3.0"
   }
 }

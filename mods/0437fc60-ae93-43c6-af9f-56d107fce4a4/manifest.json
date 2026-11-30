@@ -5,7 +5,7 @@
   "localizedNames": {
     "zh-Hans": "星陨遗证"
   },
-  "version": "1.2.7-r.2",
+  "version": "1.2.10-ning.1",
   "author": "江南梦",
   "authors": [
     {
@@ -42,5 +42,9 @@
     "backgroundMode": "cover",
     "backgroundScale": null,
     "backgroundDim": 0.35
+  },
+  "changelog": "## 星陨遗证 1.2.10-ning.1（2026-12-01）\n\n星泪钻可选择死亡后保留累计击杀数和阶位，修复累计击杀数意外归零的问题。设置页补齐状态面板、完整列表、头顶飘字和死亡保留进度的中文说明。\n\n制作人员 · 江南梦（代码与美术）\n\n许可 · Personal use",
+  "localizedChangelogs": {
+    "zh-Hans": "## 星陨遗证 1.2.10-ning.1（2026-12-01）\n\n星泪钻可选择死亡后保留累计击杀数和阶位，修复累计击杀数意外归零的问题。设置页补齐状态面板、完整列表、头顶飘字和死亡保留进度的中文说明。\n\n制作人员 · 江南梦（代码与美术）\n\n许可 · Personal use"
   }
 }

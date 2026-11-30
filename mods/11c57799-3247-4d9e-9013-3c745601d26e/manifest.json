@@ -1,0 +1,38 @@
+{
+  "uid": "11c57799-3247-4d9e-9013-3c745601d26e",
+  "id": "HattoriKatana",
+  "name": "服部的武士刀",
+  "localizedNames": {
+    "en-US": "Hattori's Katana",
+    "zh-Hans": "服部的武士刀"
+  },
+  "version": "1.6.2",
+  "authors": [
+    {
+      "name": "小绿",
+      "role": "模组作者",
+      "avatar": "xiaolv.png",
+      "color": "#8BE38B"
+    }
+  ],
+  "category": "Armas",
+  "summary": "来自《死亡细胞》的传奇武士刀：细胞等级按 Boss 进度自动提升，伤害按阶段重整；2/5/7/10 级解锁第三刀小斩击、居合无敌、击杀回血与弹幕反弹范围扩大。",
+  "localizedSummaries": {
+    "zh-Hans": "来自《死亡细胞》的传奇武士刀：细胞等级按 Boss 进度自动提升，伤害按阶段重整；2/5/7/10 级解锁第三刀小斩击、居合无敌、击杀回血与弹幕反弹范围扩大。",
+    "en-US": "A legendary Dead Cells katana whose cell level tracks boss progression, with stage-appropriate damage and growth perks at levels 2/5/7/10: extra third slash, post-iai invincibility, kill healing and wider bullet deflection."
+  },
+  "updated": "2026-11-27",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": [],
+  "links": [],
+  "entry": "HattoriKatana.cs",
+  "icon": "icon.png",
+  "changelog": "## 服部的武士刀 1.6.2（2026-12-01）\n\n第三刀前冲改为向前迈一小步，前方路径的伤害判定范围保留。细胞等级随 Boss 进度提升，在 2、5、7、10 级分别解锁第三刀小斩击、居合无敌、击杀回血和更大范围的弹反。居合突进遇到实心墙会提前收招。模组作者 · 小绿。原作素材 · Motion Twin / Evil Empire。\n\n制作人员 · 小绿（模组作者）",
+  "localizedChangelogs": {
+    "zh-Hans": "## 服部的武士刀 1.6.2（2026-12-01）\n\n第三刀前冲改为向前迈一小步，前方路径的伤害判定范围保留。细胞等级随 Boss 进度提升，在 2、5、7、10 级分别解锁第三刀小斩击、居合无敌、击杀回血和更大范围的弹反。居合突进遇到实心墙会提前收招。模组作者 · 小绿。原作素材 · Motion Twin / Evil Empire。\n\n制作人员 · 小绿（模组作者）"
+  }
+}

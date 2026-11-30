@@ -1,0 +1,7 @@
+20 unique no-mana, omni-class flutes from early game to post-Moon Lord with custom playing poses, stop-on-release audio, 20 original melodies, and GLSL shaders.
+
+[Crafting Guide]
+- Early: Woodland (12 Wood @ Workbench), Echo (8 Gold/Platinum Bar + 4 Sapphire @ Anvil), Dew (1 Life Crystal + 8 Fallen Star @ Anvil), Gale (20 Sandstone + 3 Amber @ Anvil).
+- Mid Pre-HM: Bone (10 Demonite/Crimtane Bar + 6 Shadow Scale/Tissue Sample @ Anvil), Hive (12 Bee Wax + 10 Honey Block @ Anvil), Frost (30 Ice Block + 1 Frost Core or 6 Sapphire @ Anvil), Spectre (30 Bone + 1 Water Candle @ Anvil), Molten (14 Hellstone Bar + 12 Obsidian @ Hellforge).
+- Hardmode: Hallowed (12 Hallowed Bar + 8 Soul of Light @ Mythril Anvil), Shadow (10 Soul of Night + 10 Cursed Flame/Ichor @ Mythril Anvil), Chlorophyte (12 Chlorophyte Bar + 8 Jungle Spores @ Mythril Anvil), Phantom (10 Ectoplasm + 12 Crystal Shard @ Mythril Anvil), Solar (25 Lihzahrd Brick + 8 Lunar Tablet Fragment @ Mythril Anvil).
+- Endgame: Siren (6 Shark Fin + 10 Coral + 8 Soul of Might @ Mythril Anvil), Prism (14 Hallowed Bar + 10 Soul of Sight + 20 Rainbow Torch @ Mythril Anvil), Stardust (18 Stardust Fragment @ Ancient Manipulator), Hourglass (10 Luminite Bar + 10 Vortex + 10 Solar Fragment @ Ancient Manipulator), Requiem (12 Luminite Bar + 10 Stardust + 10 Nebula Fragment @ Ancient Manipulator), Finale (12 Luminite Bar + 10 Solar + 10 Vortex Fragment @ Ancient Manipulator).

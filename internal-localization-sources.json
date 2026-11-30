@@ -3350,6 +3350,59 @@
       "size": 223213,
       "change": "移动版模组收录或维护更新，版本变化见对应模组更新日志。",
       "license": "Personal-use"
+    },
+    {
+      "uid": "8f4c2a7e-1b3d-4a55-9c21-7d6b0f3a9e12",
+      "id": "TableForConversionProMax",
+      "name": "转换桌-不等价的交换 联机版",
+      "tag": "mod-TableForConversionProMax-v1.1.4-r.1",
+      "file": "TableForConversionProMax-1.1.4-r.1.bl",
+      "version": "1.1.4-r.1",
+      "baseVersion": "1.1.3-r.2",
+      "sha256": "f414ed5a5db0c49a36d1ba0722fab92f68fd672bbc3beb5e7098a536b4d63889",
+      "originalSha256": "60fedbf193f1678f2731d25ffae60c7591b0dca000dc2bc4f841a077f46f2667",
+      "size": 94204,
+      "change": "移动版模组收录或维护更新，版本变化见对应模组更新日志。"
+    },
+    {
+      "uid": "7a91c4e2-3d5b-4a8c-9e1f-6b2d8c4a0f15",
+      "id": "RequiemFluteMod",
+      "name": "哈基米的泰拉笛音物语",
+      "tag": "mod-RequiemFluteMod-v1.5.2",
+      "file": "RequiemFluteMod-1.5.2.bl",
+      "version": "1.5.2",
+      "baseVersion": "1.5.2",
+      "sha256": "79c0dc8952a2d8a73fd03acfb9752a9d89b40e7f44a03cb8e821edeac21f4de5",
+      "originalSha256": "087eee3a2014df76b73c8a7b38e579c5712320eef876ea424df4da1a9583b6d6",
+      "size": 5658236,
+      "change": "移动版模组收录或维护更新，版本变化见对应模组更新日志。",
+      "license": "CC BY-NC-SA 4.0"
+    },
+    {
+      "uid": "7c3f9a21-4d8e-4b6a-9f10-2e5c8d7a6b43",
+      "id": "extraaccessoryslots",
+      "name": "额外饰品槽（联机版）",
+      "tag": "mod-extraaccessoryslots-v1.2.0",
+      "file": "extraaccessoryslots-1.2.0.bl",
+      "version": "1.2.0",
+      "baseVersion": "1.1.0",
+      "sha256": "0f2754eb07ad6cf3942492c8b2ae21a781d372dd8d05a8c33a546158984df0aa",
+      "originalSha256": "56624e51e7211eba2ed6877d62b02a40eb4d84fc3b9fa130871da72353db954f",
+      "size": 562846,
+      "change": "移动版模组收录或维护更新，版本变化见对应模组更新日志。"
+    },
+    {
+      "uid": "d6afe3f8-3d2a-47d0-b9b8-7d75c549d637",
+      "id": "echoes",
+      "name": "荒原余响",
+      "tag": "mod-echoes-v2.0.14",
+      "file": "echoes-2.0.14.bl",
+      "version": "2.0.14",
+      "baseVersion": "2.0.10",
+      "sha256": "df2d9416d3953817cc26c589ff8adfa403d9bf2a5affe324cd7ec024abb262f1",
+      "originalSha256": "ef1f99de13efd5eb2ea61c7c6f0008ae7726951d63265fdff7504a0785fbf43d",
+      "size": 1153628,
+      "change": "移动版模组收录或维护更新，版本变化见对应模组更新日志。"
     }
   ],
   "authorChineseSources": {

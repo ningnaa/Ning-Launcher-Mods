@@ -3704,6 +3704,34 @@
       "previousSha": "7472bf354594a17002072f010e4fb1f9824f3bb116f91bf491df49fef3f0789a",
       "license": null,
       "change": "修复额外槽中的饰品效果不生效。"
+    },
+    {
+      "uid": "22b95101-7032-49ab-92a8-468f3030aa41",
+      "id": "devtools",
+      "name": "开发者工具",
+      "version": "1.0.1-r.4",
+      "tag": "mod-devtools-v1.0.1-r.4",
+      "file": "devtools-1.0.1-r.4.bl",
+      "baseVersion": "1.0.1-ningzh.1.fix.3",
+      "sha256": "ff7e1adfbade714a36722457040d63daa6cb9f9dc23f5da980fc5f1cd8cf6882",
+      "originalSha256": "c30c0cf4677dc07c9c18a10e94f984f6a5b782b751f5951627b4eab890d7b96e",
+      "size": 228064,
+      "change": "修复保存人物或切换界面时工具栏绘制可能报错的问题，保留工具栏、调试信息和拍照模式。",
+      "license": ""
+    },
+    {
+      "uid": "15c81011-b5fb-46bc-8a1d-728e904a039a",
+      "id": "isekaid",
+      "name": "异世界 RPG 系统",
+      "version": "1.0.1-r.5",
+      "tag": "mod-isekaid-v1.0.1-r.5",
+      "file": "isekaid-1.0.1-r.5.bl",
+      "baseVersion": "1.0.1-ningzh.4",
+      "sha256": "59208d086d13d64608977fa43a5f948e7bff3e85a40d27a5db64ca4f0e4adf4f",
+      "originalSha256": "b5bea6183893b842373b9de6e9dd3e7cdaa27ca273421c88df4fa01850b598da",
+      "size": 60516,
+      "change": "修复进入世界或操作展开式虚拟按键时可能闪退的问题，保留职业菜单的触控拦截。",
+      "license": "Personal-use"
     }
   ],
   "authorChineseSources": {

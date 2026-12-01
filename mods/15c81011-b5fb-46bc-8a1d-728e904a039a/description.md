@@ -1,3 +1,11 @@
+## 异世界 RPG 系统 1.0.1-r.5（2026-12-01）
+
+修复进入世界或操作展开式虚拟按键时可能闪退的问题，保留职业菜单的触控拦截。
+
+本次修复适用于 Terraria 1.4.6 和柠版泰拉启动器 0.5.4.6（419）。
+
+原作 Zayah，移动版维护 柠娜。原许可见包内 license.md。
+
 # Isekaid RPG System
 
 Isekaid RPG System adiciona progressão de personagem ao Terraria com experiência, níveis, classes, pontos de atributo e uma interface de status dedicada. Ao derrotar inimigos você ganha EXP; ao subir de nível, o personagem recebe pontos para distribuir entre oito atributos: Vitalidade, Resistência, Força, Inteligência, Destreza, Carisma, Agilidade e Fé.

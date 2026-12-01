@@ -2,28 +2,24 @@
   "uid": "22b95101-7032-49ab-92a8-468f3030aa41",
   "id": "devtools",
   "name": "开发者工具",
-  "version": "1.0.1-ningzh.1.fix.3",
+  "version": "1.0.1-r.4",
   "authors": [
     {
       "name": "GST378",
-      "role": "作者",
+      "role": "author",
       "avatar": "0.png",
       "color": "#ffffff",
       "link": "https://youtube.com/@gst_378"
-    },
-    {
-      "name": "柠版泰拉启动器",
-      "role": "移动版汉化与维护"
     }
   ],
-  "category": "实用工具",
+  "category": "Utilidade",
   "summary": "一个直观的工具界面：难度切换、实体清除、碰撞箱、天气与时间、相机与拍照模式、调试信息。",
   "license": "",
-  "updated": "2026-11-01",
+  "updated": "2026-12-01",
   "blVersion": 2,
   "gameVersion": [
     301720,
-    301720
+    301763
   ],
   "entry": "main.js",
   "dependencies": [],
@@ -39,8 +35,12 @@
     "baseVersion": "1.0.1"
   },
   "repairEdition": {
-    "revision": 3,
-    "parentVersion": "1.0.1-ningzh.1.fix.2",
-    "parentSha256": "273926a05c6da4a1d98585eaa11fff34caccefbf5be47f2cf082db552a801133"
+    "revision": 4,
+    "parentVersion": "1.0.1-ningzh.1.fix.3",
+    "parentSha256": "c30c0cf4677dc07c9c18a10e94f984f6a5b782b751f5951627b4eab890d7b96e"
+  },
+  "changelog": "## 开发者工具 1.0.1-r.4（2026-12-01）\n\n修复保存人物或切换界面时工具栏绘制可能报错的问题，保留工具栏、调试信息和拍照模式。\n\n本次修复适用于 Terraria 1.4.6 和柠版泰拉启动器 0.5.4.6（419）。\n\n原作 GST378，Bunny Loader 移植 infinity_slime，本次移动版修复由柠版泰拉启动器维护。\n",
+  "localizedChangelogs": {
+    "zh-Hans": "## 开发者工具 1.0.1-r.4（2026-12-01）\n\n修复保存人物或切换界面时工具栏绘制可能报错的问题，保留工具栏、调试信息和拍照模式。\n\n本次修复适用于 Terraria 1.4.6 和柠版泰拉启动器 0.5.4.6（419）。\n\n原作 GST378，Bunny Loader 移植 infinity_slime，本次移动版修复由柠版泰拉启动器维护。\n"
   }
 }

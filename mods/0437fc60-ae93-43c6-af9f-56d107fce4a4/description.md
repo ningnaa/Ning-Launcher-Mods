@@ -1,10 +1,8 @@
-## 星陨遗证 1.2.10-ning.1（2026-12-01）
+## 星陨遗证 1.2.11-ning.1（2026-12-01）
 
-星泪钻可选择死亡后保留累计击杀数和阶位，修复累计击杀数意外归零的问题。设置页补齐状态面板、完整列表、头顶飘字和死亡保留进度的中文说明。
+修复星泪钻漏记击杀的问题，补记未被原有击杀回调捕获的死亡，并防止同一敌人重复计数。
 
-制作人员 · 江南梦（代码与美术）
-
-许可 · Personal use
+适用于 Terraria 1.4.5.8.6（Build 301720）。作者江南梦负责代码与美术。原许可允许署名转载完整整合包，禁止拆出素材二次发布或商用。
 
 # Starfall Relic
 
@@ -27,4 +25,3 @@ One pack that holds everything we've built: **five weapons, one boss, one growin
 
 - Requires **Bunny Loader** 0.4.x (Terraria 1.4.5.8.6).
 - Do **not** enable the standalone versions of these mods at the same time — they would register twice.
-

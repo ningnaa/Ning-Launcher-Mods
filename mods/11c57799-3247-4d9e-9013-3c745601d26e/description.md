@@ -1,80 +1,79 @@
-## 服部的武士刀 1.6.2-r.1（2026-12-01）
+## 服部的武士刀 1.6.5（2026-12-01）
 
-作者授权上传。适用于 Terraria 1.4.5.8.6（Build 301720）。
+修复居合突进命中敌人却没有伤害的问题。挥砍和居合残影更清晰，收势时在 12 帧内淡出。
 
-模组作者：小绿。原作美术和音效：Motion Twin / Evil Empire。
+包内清单指定运行库 301720。模组作者为小绿，C# 源码采用 MIT 许可。《死亡细胞》的刀光帧、音效和武器图标归 Motion Twin / Evil Empire，仅随模组用于本地学习与自用，不可单独分发。
 
-# 服部的武士刀
+# Hattori's Katana
 
-来自《死亡细胞》的传奇武士刀，现在能在泰拉瑞亚里拔刀了。
+A legendary katana from *Dead Cells*, now ready to be drawn in Terraria.
 
-## 这把刀能做什么
+## What it does
 
-- **三段连斩**：点按一次出一刀，松开再点接下一刀。斜斩、反手回斩、上挑，三段动作和刀光各不相同。
-- **蓄力居合**：按住不放约半秒，刀身蓄光后朝指针方向突进斩击。上下左右、斜向都能冲。
-- **原版刀光与音效**：六组武士刀特效和拔刀、蓄力、命中、踏地、暴击音效，全部来自《死亡细胞》原始素材。
-- **弹反弹幕**：居合路径上的敌方弹幕会被刀锋弹回去。
+- **Three-hit chain**: tap once for a diagonal cut, release and tap again for a reverse cut, then an upward finisher. Each hit has its own motion and slash effect.
+- **Charged iai**: hold for about half a second until the blade glows, then release to dash toward your cursor. Up, down and diagonal all work.
+- **Official effects and sounds**: six sets of katana slash frames plus draw, charge, hit, stomp and counter sounds, all taken from the original *Dead Cells* assets.
+- **Bullet deflection**: enemy projectiles crossing the iai path are knocked back by the blade.
 
-## 细胞等级
+## Cell level
 
-细胞等级不是刷怪升级，而是跟着 Boss 进度自动提升。武器名字后面的 `[I]`～`[XII]` 就是当前阶段。
+The cell level is not a kill-XP grind — it follows boss progression automatically. The `[I]`–`[XII]` after the weapon name is your current stage.
 
-| 等级 | 进度 | 基础伤害 |
+| Level | Progress | Base damage |
 | --- | --- | --- |
-| I | 开局 | 28 |
-| II | 史莱姆王 | 38 |
-| III | 克苏鲁之眼 | 50 |
-| IV | 世界吞噬者 / 克苏鲁之脑 | 62 |
-| V | 骷髅王 | 75 |
-| VI | 蜂后 | 88 |
-| VII | 血肉墙 / 进入困难模式 | 102 |
-| VIII | 任意机械 Boss | 118 |
-| IX | 世纪之花 | 136 |
-| X | 石巨人 | 156 |
-| XI | 猪龙鱼公爵 / 光之女皇 / 狂热信徒 | 180 |
-| XII | 月亮领主 | 210 |
+| I | Start | 28 |
+| II | King Slime | 38 |
+| III | Eye of Cthulhu | 50 |
+| IV | Eater of Worlds / Brain of Cthulhu | 62 |
+| V | Skeletron | 75 |
+| VI | Queen Bee | 88 |
+| VII | Wall of Flesh / Hardmode | 102 |
+| VIII | Any mechanical boss | 118 |
+| IX | Plantera | 136 |
+| X | Golem | 156 |
+| XI | Duke Fishron / Empress of Light / Lunatic Cultist | 180 |
+| XII | Moon Lord | 210 |
 
-- 跳过可选 Boss 不会掉级；比如没打史莱姆王，打完克苏鲁之眼会直接到 III，但 2 级的成长效果仍然解锁。
-- 名字颜色随等级变化：蓝 → 紫 → 粉 → 金。
+- Skipping optional bosses never lowers your level; perks of the levels you passed still unlock.
+- Name colour follows the tier: blue → purple → pink → gold.
 
-## 成长效果
+## Perks
 
-按细胞等级自动解锁：
-
-| 等级 | 效果 |
+| Level | Effect |
 | --- | --- |
-| 2 级 | 第三刀追加一道小斩击 |
-| 5 级 | 居合结束后获得约 0.5 秒无敌 |
-| 7 级 | 击杀回血：每次击杀回复 3 点生命 |
-| 10 级 | 弹幕反弹范围扩大：半径 ×1.5，反弹角度也更宽 |
+| 2 | Third hit gains an extra small slash |
+| 5 | About 0.5 s of invincibility after the iai dash |
+| 7 | Killing an enemy heals 3 life |
+| 10 | Wider bullet deflection: radius ×1.5, wider angle |
 
-## 视觉成长
+## Visual growth
 
-- 5 级：刀身残光变成淡金色。
-- 8 级：挥刀残影转为赤金色。
-- 12 级：居合带绿色细胞残光。
+- Level 5: afterglow turns pale gold.
+- Level 8: afterimage turns red-gold.
+- Level 12: iai gains a green cell trail.
 
-## 怎么拿到
+## How to get it
 
-- **铁砧合成**：10 个铁锭（或铅锭）+ 5 个丝绸。
-- **模组菜单**：在柠版启动器的 Mod Menu 里直接给自己一把。
+- **Anvil**: 10 iron (or lead) bars + 5 silk.
+- **Mod menu**: give yourself one directly from the mod menu in the Bunny Loader.
 
-## 操作
+## Controls
 
-| 操作 | 效果 |
+| Input | Result |
 | --- | --- |
-| 点按 | 第一段斜斩 |
-| 松开再点 | 第二段反手回斩 |
-| 再点 | 第三段上挑，带踏地 |
-| 长按约 0.5 秒 | 蓄力居合，朝指针方向突进 |
-| 居合穿过敌人 | 沿路径连续命中，并把弹幕弹开 |
+| Tap | First diagonal cut |
+| Release and tap | Second reverse cut |
+| Tap again | Third upward finisher with a stomp |
+| Hold ~0.5 s | Charged iai dash toward the cursor |
+| Dash through enemies | Hits along the path and deflects projectiles |
 
-## 小提示
+## Tips
 
-- 连段要在 2 秒内接上；一直按住不会自动接第二刀，而是进入蓄力。
-- 2 级在史莱姆王后解锁；就算跳过史莱姆王，打完克苏鲁之眼也会直接到 III，2 级效果照样有。
-- 7 级（血肉墙后）开始击杀回血，配合 5 级的居合无敌，容错会高很多。
-- 10 级（石巨人后）弹幕反弹范围会明显变大，适合在弹幕堆里硬顶。
-- 第三刀前冲现在会扫过整条路径，路径上的敌人都会吃到额外伤害。
+- Keep the chain within 2 seconds; holding does not auto-chain, it charges instead.
+- Level 2 unlocks after King Slime — skip him and Eye of Cthulhu still takes you straight to III with the level-2 perk.
+- From level 7 (after Wall of Flesh) kills heal you; combined with the level-5 iai invincibility the weapon becomes much more forgiving.
+- At level 10 (after Golem) the deflection radius grows noticeably, good for standing inside bullet hell.
+- The third hit sweeps the whole forward path, so every enemy on it takes the extra damage.
+- The kill hit stop can be turned off in the mod config (`KillHitStop`); with it off the feel is exactly 1.6.3.
 
-把刀拔出来，剩下的交给手感。
+Draw the blade and let the feel do the rest.

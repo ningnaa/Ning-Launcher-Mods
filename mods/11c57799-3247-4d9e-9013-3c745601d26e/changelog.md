@@ -1,152 +1,139 @@
-## 服部的武士刀 1.6.2-r.1（2026-12-01）
+## 服部的武士刀 1.6.5（2026-12-01）
 
-作者授权上传。适用于 Terraria 1.4.5.8.6（Build 301720）。
+修复居合突进命中敌人却没有伤害的问题。挥砍和居合残影更清晰，收势时在 12 帧内淡出。
 
-模组作者：小绿。原作美术和音效：Motion Twin / Evil Empire。
+包内清单指定运行库 301720。模组作者为小绿，C# 源码采用 MIT 许可。《死亡细胞》的刀光帧、音效和武器图标归 Motion Twin / Evil Empire，仅随模组用于本地学习与自用，不可单独分发。
 
-# 1.0.0
+# 1.6.5
 
-- 首次发布。
-- 三连斩：45 / 55 / 65，连段窗口 1.9 秒。
-- 长按 0.5 秒居合突进：穿透路径敌人，收刀时统一结算 179 暴击。
-- 居合全程无敌，带粉色光照、白/品红长光带、震屏和血尘。
-- 原创像素刀身、斩击弧光、居合光带、80×80 图标与四组音效。
+- Fixed "iai deals no damage": on Bunny Loader 0.5.4.6 the typed `Player.ApplyDamageToNPC` throws `Typed NPC hit stages do not match Android runtime`, which aborts the whole AI tick and skips every dash hit. Damage now goes through `NPC.StrikeNPC(HitInfo)` (the same pipeline projectiles use), with a raw life fallback so a launcher update can't break it again.
+- Stronger trail: onion-skin alpha raised from 16% to 30% (+3% per visual tier), and the recovery stage fades over 12 ticks, so the trail stays in the air after a swing and is visible on the iai too.
+- Damage, timing and hitboxes are unchanged.
 
-# 1.1.0
+# 1.6.4
 
-- 刀光换成《死亡细胞》`res.pak` 里的官方 `fxBeheadedKatanaA/B/B2` 帧，保留官方月牙形状，用白色 alpha + 粉/白双层渲染。
-- 音效换成官方 `weapon_katana_release1/2/3`、`charge2`、`hit1`（Ogg 转 44.1kHz PCM WAV）。
-- 新增「Deflect Bullets」弹反：挥砍/居合路径上的敌方弹幕会被反弹，并造成双倍伤害。
-- 修正居合伤害随连段浮动的问题；现在固定 90 基础伤害，暴击后 180（原作显示 179）。
-- 官方素材仅用于本地学习自用，不盈利、不公开分发；版权归 Motion Twin / Evil Empire。
+- Onion-skin trail: the blade no longer draws a single fake ghost at a fixed offset. It now keeps one copy per previous frame angle (alpha 16% / 8% / 3.5%, +2% scale per layer), so combos and the iai sweep leave a real motion trail.
+- Kill hit stop: killing an enemy freezes up to 12 enemies within 300 px for 5 ticks, and the stored velocity is restored on the last tick so knockback and momentum survive. Can be turned off in the mod config (`KillHitStop`).
+- Sheathe sound: the third hit now plays `KatanaSwing_3` when the recovery ends — that sound had been unused.
+- Hitboxes, damage, timing and slash frames are unchanged.
 
-# 1.2.0
+# 1.6.3
 
-- 刀身换成官方 Hattori's Katana 武器图标裁出的 64×64 精灵：白/青刀身、金色刀镡、暗红刀柄；去掉了图标底板。
-- 保留 1.1.0 的官方 `fxBeheadedKatanaA/B/B2` 刀光、官方 `weapon_katana_*` 音效和「Deflect Bullets」弹反。
-- 现在物品栏图标、手持刀身、刀光、音效都来自《死亡细胞》素材；仅本地学习自用。
-
-# 1.3.0
-
-- 按 `deadcells.exe` 内嵌 HashLink 字节码反编译出的 `tool.weap.Katana` 逻辑和 `data.cdb` 的 `Katana.strikeChain`，重做整套时序，不再使用 1.2.0 的近似帧数。
-- 三连斩前摇改为原作 `hitFrame`：6 / 5 / 3 帧（30fps），即 0.2 / 0.167 / 0.1 秒；每段斩击 0.1 秒；后摇 0.1 / 0.3 / 0.4 秒。
-- 连段窗口按原作 `duration: 1.5` 改为 1.5 秒；三段伤害 45 / 55 / 65。
-- 蓄力阈值保持 0.5 秒；蓄力斩基础 88，满蓄伤害倍率 2（显示 176），突进距离按 `range 6 × 1.5 = 9` 格。
-- 居合命中改为原作队列：首个目标约 10 帧后命中，后续每 3 帧一个，不再等突进结束统一结算。
-- 刀光换成完整的官方 6 组帧：`fxBeheadedKatanaB2`（5 帧，第一刀）、`B3`（6 帧，第二刀）、`B`（7 帧，第三刀）、`A`（11 帧，居合释放）、`LoadB`（10 帧，蓄力）、`Slash`（6 帧，突进命中）。
-- 蓄力刀光改用原作 `fxInnerColor` 橙 (246,177,101) + `fxOuterColor` 紫 (124,0,218)；普通斩击保持白芯 + 粉晕。
-- 第三刀补上原作 `stomp_char3` 踏地音效和地面烟尘/震屏。
-- 弹反音效换成原作 `hit_crit`，并补上 `KatanaStomp`、`KatanaCounter` 两个 PCM WAV。
-- 移除 1.2.0 遗留的 `KatanaIaiEffect` 和旧自绘刀光贴图，包里只保留官方帧。
-- 仍未移植：原作击杀慢动作、OnionSkin 拖影、`count:2` 的双段伤害判定、原作精确碰撞体积；这些需要更多实测。素材版权归 Motion Twin / Evil Empire，本包仅本地学习自用。
-
-# 1.3.1
-
-- 修正 1.3.0 最大的观感问题：之前把官方刀光帧转成了纯白 alpha，再统一染成白/粉/橙，导致游戏里出现白色圆环、橙色实心香蕉和彩虹弧。
-- 现在直接保留 `res.pak` 原始 RGBA：第一刀 B2 / 第二刀 B3 / 第三刀 B 为橙红，居合 A / 蓄力 LoadB 为米黄，突进命中 Slash 为白红；不再二次染色，也不再叠加粉色外晕。
-- 刀光只绘制一次，保留原版内部渐变和红色余晖；缩放、帧数和命中时序不变。
-- 刀身仍是官方 UI 武器图标裁的 64×64；`res.pak` 没有独立手持刀身 PNG，攻击帧是橙色角色剪影，无法直接拆出完整刀身。
-
-# 1.4.0
-
-- 根据用户给的两段参考视频重做观感。
-- 前三段：刀光不再以玩家身体中心为圆心。普通斩击刀光缩小到 0.82 / 0.86 / 0.90，并整体下移 14px，让金/红月牙贴着刀身和腰部走，不再出现头顶白色圆环。
-- 前三段颜色继续保留 `res.pak` 原始 RGB：第一刀金橙、第二刀橙红、第三刀米白/红。
-- 居合：新增 `KatanaBeamEffect`，在突进起点到终点之间绘制品红长光束 + 白色细芯，对应第二段视频的横向贯穿光带。
-- 居合：新增 `KatanaBurstEffect`，收刀位置出现红色外环 + 青色内环 + 黄色放射线，对应第二段视频的终点爆环。
-- 居合起手 `fxBeheadedKatanaA` 缩放从 1.65 降到 0.92，并增加品红/银色残影粒子和 4 层刀身残影。
-- 居合光束长度按 9 格突进距离生成；命中时序、伤害、无敌帧不变。
-
-# 1.4.1
-
-- 伤害数值整体 ×1.2：三连斩 45/55/65 → 54/66/78；居合 88/176 → 106/211。
-- 命中判定框也整体 ×1.2：三连斩线长 96→115.2、宽 40→48；居合路径宽 96→115.2；弹反半径 120/150→144/180；弹体碰撞宽高 56→67。
-- 修复“武器一直只有第一刀”：
-  - 去掉 `KatanaSwing.AI` 里的 `owner.SetDummyItemTime(2)`，不再让第一刀在整个挥砍/收招期间锁住物品栏。
-  - 物品从 `Item.channel = true` 改成点击触发（`false`），长按改用 `Player.controlUseItem` 单独判定蓄力。这样每次点击都会走 `Shoot`，连段索引能正常从 0→1→2。
-- 连段窗口从 1.5 秒放宽到 2.0 秒，给手机点击留出余量；连段索引仍按 0→1→2 循环。
-- 按你的要求删除品红贯穿光束（`KatanaBeamEffect` 和 `KatanaBeam.png` 已移除）；保留居合起手米白弧、收刀红蓝爆环、刀身残影和粒子。
-
-# 1.4.2
-
-- 修复 1.4.1 把 `Item.channel` 改成 `false` 后蓄力居合失效的问题：恢复 `Item.channel = true`，并恢复 `SetDummyItemTime(2)` 保持持刀/蓄力状态。
-- 修复仍然只能出第一刀：不再依赖 `Item.Shoot` 被第二次调用。`HattoriPlayer.PostUpdate` 直接检测鼠标/触屏的按下边沿（`controlUseItem` false→true），每次新按下就生成下一段 `KatanaSwing`；`Shoot` 只在没有活跃刀光时负责第一刀，活跃时返回 false，避免重复。
-- 这样 `Item.channel` 可以继续锁住物品使用动画，但连段不再被它卡住；长按仍是蓄力，松开再点才是下一段。
-- 保留 1.4.1 的伤害/判定 ×1.2、2 秒连段窗口和已删除的品红光束。
-
-# 1.4.3
-
-- 删除居合冲刺时残留的品红刀身拖影（`KatanaSwing.PreDraw` 里 4 层 `new Color(255,70,220)` 鬼影），并把冲刺/收刀/蓄力/弹反里的 Pink/Purple 粒子改成银/金，粉色光照改成白/暖光。
-- 刀光不再按武器挥砍角度旋转扫动。`KatanaSlashEffect` 现在固定在角色 `MountedCenter` 前方，使用固定朝向绘制；角色面向左时水平翻转，面向右时不翻转。
-- 每次挥刀会把 `Player.direction` 设为挥刀方向（鼠标/触屏在角色左侧就朝左，右侧就朝右），所以角色和刀光始终同向。
-- 保留红/青爆环；品红贯穿光束和品红拖影都不在包里。
-
-# 1.4.4
-
-- 删除 `KatanaBurstEffect`、`KatanaBurst.png` 以及 `UpdateDashEnd` 里的爆环生成；收刀不再出现红色外环 + 青色内环 + 黄色放射线，也不再有那 28 颗收刀爆尘。
-- 其他刀光/蓄力/居合/命中特效统一放大 12%（`FxScale = 1.12`）：普通三刀 0.82/0.86/0.90 → 0.918/0.963/1.008；居合 A 0.92 → 1.030；蓄力 LoadB 1.0 → 1.12；命中 Slash 0.82 → 0.918。
-- 限制三刀攻速：每次生成下一刀至少间隔 24 tick（0.4 秒），不再允许无限快速点击取消前摇；`AttackSpeed` 上限压到 1.35×，防止高攻速词缀把三刀压成机关枪。
-- 1.4.3 的面向固定刀光、角色转身、无品红拖影全部保留。
-
-# 1.4.5
-
-- 蓄力居合突进从 9 格（144px）增加到 10 格（160px）：`DashSpeed` 7.2 → 8.0，`DashTicks` 仍为 20。
-- 居合突进改为真正的 2D 指针方向：不再只看鼠标在左/右，`DashVector = normalize(MouseWorld - MountedCenter)`，上下斜向都能突进；路径命中队列、弹反角度、剑身朝向、震屏方向都跟着这个向量。
-- 居合起手 `fxBeheadedKatanaA` 和蓄力 `fxBeheadedKatanaLoadB` 不再固定朝右/左：`KatanaSlashEffect` 的 Style 3/4 会按 `DashVector` 或当前指针方向旋转并朝该方向偏移；普通三刀仍按角色面向固定绘制。
-- 保留 1.4.4 的无爆环、其他特效 +12%、三刀 24 tick 最小间隔。
-
-# 1.4.6
-
-- 蓄力居合突进从 10 格（160px）增加到 12 格（192px）：`DashSpeed` 8.0 → 9.6，`DashTicks` 仍为 20。
-- 三刀最小生成间隔从 24 tick（0.4 秒）下调到 15 tick（0.25 秒）；`Item.useTime` / `Item.useAnimation` 同步改为 15，点击节奏和实际出刀间隔一致。
-- 指针方向 2D 突进、居合起手/蓄力刀光按方向旋转、无爆环、其他特效 +12% 全部保留。
-
-# 1.4.7
-
-- 刀光/蓄力/居合/命中特效统一放大到 1.4 倍（`FxScale = 1.4`）；普通三刀实际缩放 0.82/0.86/0.90 → 1.148/1.204/1.260，居合 A 1.288，蓄力 LoadB 1.4，命中 Slash 1.148。
-- 三刀实际攻击范围与放大后的刀光对齐：`HitboxScale = 1.4`；普通斩判定改为以刀光中心（角色前方 18px）为基准，沿角色面向左右各 52×1.4=72.8px，宽度 40×1.4=56px，不再跟着武器挥砍角度旋转。
-- 蓄力居合突进从 12 格（192px）增加到 15 格（240px）：`DashSpeed` 9.6 → 12.0，`DashTicks` 仍为 20。
-- 居合命中后的白红横斩闪（Style 5）持续时间从 6×2=12 tick 延长到 6×4=24 tick（0.4 秒），透明度由平方衰减改成线性淡出，闪完后慢慢消散。
-- 指针 2D 突进、居合特效朝指针方向、无爆环、0.25 秒三刀间隔全部保留。
-
-# 1.4.8
-
-- 修复居合多目标时屏幕抖动严重：`HitDashTarget` 原来每命中一个 NPC 就加一个 `PunchCameraModifier`，目标越多抖动越叠越猛。现在每个居合只允许第一次命中触发一次轻微震屏（2.5f、14f、7、700f），后续目标不再叠加相机抖动。
-- 三刀最小生成间隔从 15 tick（0.25 秒）改回 20 tick（约 0.33 秒）；`Item.useTime` / `Item.useAnimation` 同步改为 20。
-- 1.4.7 的 1.4× 刀光、三刀判定与刀光对齐、15 格指针 2D 突进、居合横斩闪 24 tick 线性淡出全部保留。
-
-# 1.4.9
-
-- 居合后的收招硬直缩短：`DashEnd` 从 8 tick 降到 6 tick，`Done` 从 6 tick降到 4 tick，整体后摇从约 0.23 秒降到约 0.17 秒。
-- 制作人员改为“小绿 / 模组作者”，头像使用 `authors/xiaolv.png`。
-- `description.md` 与商店摘要重写为玩家向介绍，不再包含开发备注和版权说明。
-
-# 1.4.10
-
-- 修复制作人员头像颜色发反：1.4.9 把白底当作透明抠掉，启动器深色底板透出来，白色头发/脸和深色发丝看起来像负片。现在保留原图白底与原始绿色线稿，只做 512×512 缩放；头像颜色与上传图一致。
-
-# 1.5.0
-
-- 新增细胞等级系统：击杀敌人获得熟练度，武器名字后显示 `[I]`～`[XII]`，每级基础伤害 +7%，等级颜色随稀有度变化。
-- 新增成长效果：2 级第三刀追加小斩击；5 级居合结束后约 0.5 秒无敌；7 级击杀回血 I（+2）；10 级击杀回血 II（+5）。
-- 新增视觉成长：5 级淡金残光、8 级赤金残影、12 级绿色细胞残光；名字颜色从蓝→紫→粉→金。
-- 熟练度按角色存档保存；普通怪 5、精英 8～12、Boss 60 点经验。
-- 1.4.9/1.4.10 的居合后摇缩短、单次命中震屏、0.33 秒三刀间隔、1.4× 特效、15 格指针突进全部保留。
-
-# 1.6.0
-
-- 等级轴改为 Boss 进度驱动：细胞等级由世界 Boss 击败进度自动计算，不再靠击杀熟练度升级；跳过可选 Boss 不会降级。
-- 伤害按阶段重整：I～XII 基础伤害 28 / 38 / 50 / 62 / 75 / 88 / 102 / 118 / 136 / 156 / 180 / 210。
-- 成长轴：2 级第三刀小斩击；5 级居合后约 0.5 秒无敌；7 级击杀回血 3 点；10 级弹幕反弹范围扩大（半径 ×1.5、角度 ×1.25）。
-- 第三刀前冲时对整条路径上的敌人追加 65% 路径伤害，前冲速度也略微加强。
-- 1.5.0 的击杀熟练度、经验条和 +7% 线性成长已移除。
-
-# 1.6.1
-
-- 第三刀路径伤害改到收招阶段结算，并跳过已经被主判定或 2 级小斩击命中的目标，不再对同一目标重复结算。
-- 居合突进增加撞墙检测：前方遇到实心块会提前结束，剩余位移转为短滑步，墙后的排队目标不再结算。
-- 新增调试版：工作台用 1 个凝胶制作「细胞调试器」，使用后循环 I→XII，XII 后再用关闭调试并恢复 Boss 进度。
+- Slash and iai frame textures are now cached on first use instead of being requested every frame, so the first tick of a combo or iai release no longer repeats a synchronous decode.
+- Cell level is cached per game tick; tooltip, damage and afterglow colour reuse one boss-progression check.
+- Docs: added `license.md`; `description` and `changelog` are split into English and Simplified Chinese files, so English clients no longer show Chinese text.
+- Visuals, damage, timing and hitboxes are unchanged — the feel is identical to 1.6.2.
 
 # 1.6.2
 
-- 第三刀的前冲冲量从 0.45×24 降到 0.10×24，只前进一小步；路径伤害判定范围不变，仍会命中前方路径上的敌人。
+- Third-hit forward bump reduced from 0.45 × 24 to 0.10 × 24 — a small step only; the path hitbox is unchanged and still hits enemies ahead.
+
+# 1.6.1
+
+- Third-hit path damage now resolves during recovery and skips targets already hit by the main strike or the level-2 echo.
+- Iai dash checks walls: a solid block ahead ends the dash early, the leftover distance becomes a short slide, and queued targets behind the wall are dropped.
+- Added a debug cell-level item (1 gel at a work bench; cycles I → XII, then turns debug off).
+
+# 1.6.0
+
+- Cell level is now driven by boss progression instead of kill XP; skipping optional bosses never lowers it.
+- Stage-based damage: I–XII base damage 28 / 38 / 50 / 62 / 75 / 88 / 102 / 118 / 136 / 156 / 180 / 210.
+- Perks: level 2 extra third slash, level 5 post-iai invincibility, level 7 kill healing (3), level 10 wider deflection (radius ×1.5, angle ×1.25).
+- Third hit now deals 65% path damage to every enemy on the forward path, with a slightly stronger step.
+- The 1.5.0 kill-XP system, XP bar and +7% per-level scaling were removed.
+
+# 1.5.0
+
+- Added the cell level system: kills granted mastery, the weapon name showed `[I]`–`[XII]`, and each level added 7% base damage.
+- Added level perks (extra third slash, post-iai invincibility, kill healing I/II) and visual growth (pale gold, red-gold, green cell trail).
+- Mastery was saved per character; normal enemies gave 5, elites 8–12, bosses 60.
+
+# 1.4.10
+
+- Fixed the author avatar being colour-inverted: the white background was keyed out, so the launcher's dark panel showed through. The original white background and green line art are kept, scaled to 512×512.
+
+# 1.4.9
+
+- Shorter iai recovery: `DashEnd` 8 → 6 ticks, `Done` 6 → 4 ticks (about 0.23 s → 0.17 s total).
+- Authors changed to "小绿 / 模组作者"; avatar uses `authors/xiaolv.png`.
+- Description and store summary rewritten for players, with no dev notes or copyright text.
+
+# 1.4.8
+
+- Fixed heavy screen shake on multi-target iai: only the first hit of each dash triggers a camera punch (2.5 / 14 / 7 / 700).
+- Minimum interval between the three hits raised back from 15 to 20 ticks; `useTime` / `useAnimation` follow it.
+
+# 1.4.7
+
+- All slash/charge/iai/hit effects scaled to 1.4×; the third-hit hitbox was realigned to the enlarged slash.
+- Iai dash range grew from 12 to 15 tiles (`DashSpeed` 9.6 → 12.0, 20 ticks).
+- The dash-hit white-red flash (style 5) lasts 6 × 4 = 24 ticks with linear fade.
+
+# 1.4.6
+
+- Iai dash range grew from 10 to 12 tiles (`DashSpeed` 8.0 → 9.6).
+- Minimum interval between hits lowered from 24 to 15 ticks, with `useTime` / `useAnimation` set to 15.
+
+# 1.4.5
+
+- Iai dash range grew from 9 to 10 tiles (`DashSpeed` 7.2 → 8.0).
+- The dash became a true 2D cursor-direction dash; the release arc, charge frames, path queue, deflection angle and camera shake all follow that vector.
+- Styles 3 and 4 of the slash effect rotate toward the dash / cursor direction.
+
+# 1.4.4
+
+- Removed the burst ring on iai end (`KatanaBurstEffect` and its 28 dust).
+- All effects scaled by 1.12×; minimum interval between hits set to 24 ticks and attack speed capped at 1.35×.
+
+# 1.4.3
+
+- Removed the magenta blade afterimages during the dash and recoloured pink/purple dust to silver/gold.
+- Slash effects no longer rotate with the swing: they stay in front of `MountedCenter`, flipped only by facing; the player turns to the swing direction.
+
+# 1.4.2
+
+- Fixed charged iai breaking after `Item.channel` was set to `false`; channel and `SetDummyItemTime(2)` restored.
+- Fixed "only the first hit works": `HattoriPlayer.PostUpdate` now detects the press edge and spawns the next swing, while `Shoot` only handles the first hit.
+
+# 1.4.1
+
+- All damage and hitbox sizes ×1.2 (three hits 54/66/78; iai 106/211).
+- Fixed the "first hit only" issue and widened the chain window to 2 s.
+- Removed the magenta piercing beam per request.
+
+# 1.4.0
+
+- Rebuilt the look from two reference videos: normal slash effects shrink to 0.82/0.86/0.90 and sit 14 px lower, hugging the blade and waist.
+- Iai release arc scaled down from 1.65 to 0.92, with magenta/silver afterimage dust and four blade afterimages.
+
+# 1.3.1
+
+- Fixed the biggest visual issue of 1.3.0: white alpha masks re-tinted into white rings, orange solid bananas and rainbow arcs.
+- The original `res.pak` RGBA is now kept as-is (B2/B3/B orange-red, A/LoadB cream, Slash white-red), drawn once with no extra tint or pink halo.
+
+# 1.3.0
+
+- Rebuilt the whole timing from the decompiled `tool.weap.Katana` logic and `data.cdb` `strikeChain`: 6/5/3 frame wind-ups, 0.1 s slashes, 0.1/0.3/0.4 s recovery, 1.5 s chain window, 45/55/65 damage.
+- Charge threshold 0.5 s, iai base 88 with 2× at full charge, 9-tile range.
+- Iai hits follow the original queue: first target about 10 frames after the dash starts, then one every 3 frames.
+- Full official six-set slash frames; third hit gained the `stomp_char3` sound with ground dust and shake.
+- Not yet ported: kill slow-motion, OnionSkin trails, `count:2` double hits, exact collision volumes.
+
+# 1.2.0
+
+- Blade changed to a 64×64 sprite cut from the official weapon icon (white/teal blade, gold guard, dark red grip), without the icon backing.
+
+# 1.1.0
+
+- Slash effects switched to the official `fxBeheadedKatanaA/B/B2` frames with white-alpha and pink/white layering.
+- Sounds switched to official `weapon_katana_release1/2/3`, `charge2`, `hit1` (Ogg → 44.1 kHz PCM WAV).
+- Added bullet deflection: enemy projectiles on the swing/iai path bounce back for double damage.
+- Iai damage fixed at 88 (176 on crit, the original shows 179).
+- Official assets are for local, non-commercial study only; rights belong to Motion Twin / Evil Empire.
+
+# 1.0.0
+
+- First release.
+- Three-hit chain 45/55/65 with a 1.9 s chain window.
+- 0.5 s hold for the iai dash: pierces enemies, resolves at 179 crit on sheath.
+- Original pixel blade, slash arcs, iai beam, 80×80 icon and four sound effects.

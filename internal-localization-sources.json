@@ -3865,6 +3865,54 @@
         "description_zh-Hans.md",
         "background.png"
       ]
+    },
+    {
+      "uid": "b22b17d1-185c-481d-9033-eb1ebaf3b397",
+      "id": "orycto",
+      "name": "Orycto（Alpha）",
+      "version": "1.2-r.4",
+      "tag": "mod-orycto-v1.2-r.4",
+      "file": "orycto-1.2-r.4.bl",
+      "baseVersion": "1.2-r.3",
+      "originalSha256": "a9a9ec87a6423d8acac7e327b85e62d6c8ce447c6663c2aada054414490cb601",
+      "sourceSha256": "99fb46cc0dfdd1e1d1f2982afdce09d757589cd01a494184cb06034f01c0acc8",
+      "sha256": "50b9494a25ff5aac23820def86f544f4ceccf84c8322a5e8568b01f4373b4b00",
+      "size": 85204,
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-orycto-v1.2-r.4/orycto-1.2-r.4.bl",
+      "mirror": "https://gitee.com/nigngng/Ning-Launcher-Mods/releases/download/catalog-20261030/orycto-1.2-r.4.bl",
+      "change": "## Orycto（Alpha） 1.2-r.4（2026-12-02）\n\n修复单人世界中开启液体节流后仍按原速更新的问题。开启后液体流动可能变慢。默认关闭，联机和加载世界期间使用游戏原有的更新频率。\n\n制作人员：vowtz（原作者）、柠娜（维护者）。"
+    },
+    {
+      "uid": "84bc6da0-25b1-51e4-ae8c-974401c5da35",
+      "id": "thoriummodbl",
+      "name": "瑟银模组（JS）· 柠版移植",
+      "version": "1.7.2.8-r.267",
+      "tag": "mod-thoriummodbl-v1.7.2.8-r.267",
+      "file": "thoriummodbl-1.7.2.8-r.267.bl",
+      "baseVersion": "1.7.2.8-r.266",
+      "originalSha256": "0982c183433ab1efe04e6642990dbbeaef5aa4434e0523427c82120c467bc6c5",
+      "sourceSha256": "907a2956fc10399aed5e1a86197937cb0b674053fcd5fd4fbb89eba7f463381b",
+      "sha256": "4ef38fc073e5fbc241f49f514f2bd347bebc0e6edfedc54fa0039c766d1c8719",
+      "size": 41207625,
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-thoriummodbl-v1.7.2.8-r.267/thoriummodbl-1.7.2.8-r.267.bl",
+      "mirror": "https://gitee.com/nigngng/Ning-Launcher-Mods/releases/download/catalog-20261030/thoriummodbl-1.7.2.8-r.267.bl",
+      "change": "## 瑟银模组 1.7.2.8-r.267（2026-12-02）\n\n修复穿齐传讯员套装，以及装备其他延长演奏增益持续时间的装备时弹出的脚本错误。修复持续时间每帧累加的问题，脱下装备后会移除它提供的延时。\n\n修复内置帧率与节流组件在移动版调用过时接口的问题。与独立 Orycto 一起启用时，由独立版管理帧率和节流。\n\n适用于 Terraria 1.4.5.8.6 和 1.4.6。\n\n原作 DivermanSam & the Goons，跨平台移植 FatCat，移动版维护 柠版泰拉启动器。\n\n\n帧率与节流组件原作 vowtz。"
+    },
+    {
+      "uid": "cf82a986-79be-5c89-a675-35c056690591",
+      "id": "BossChecklist",
+      "name": "Boss 清单（C#）",
+      "version": "2.2.4-r.2",
+      "tag": "mod-BossChecklist-v2.2.4-r.2",
+      "file": "BossChecklist-2.2.4-r.2.bl",
+      "baseVersion": "2.2.4-ningcs.1.fix.20261117.2.mobilefix.2.ui.1.bagfix.1",
+      "originalSha256": "f19dd3bfffea458fa9b45b2358e3f8c3ff4c54b2068ab97e3bd63c110d858bb8",
+      "sourceSha256": "58d9611309c7773d8b1aedda08c27a6084ced1d88c0534655b72c7df2a4b3a95",
+      "sha256": "ac59483ec943f9daff0f60e35cffc7c5736ebea56f0d4e3d9c81716ddb7e24df",
+      "size": 1208665,
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-BossChecklist-v2.2.4-r.2/BossChecklist-2.2.4-r.2.bl",
+      "mirror": "https://gitee.com/nigngng/Ning-Launcher-Mods/releases/download/catalog-20261030/BossChecklist-2.2.4-r.2.bl",
+      "change": "## Boss 清单（C#） 2.2.4-r.2（2026-12-02）\n\n打开战利品页时重新读取模组宝藏袋的掉落规则，补齐初始化之后登记的专属掉落；兼容已注册物品缺少展示样本的情况。保留获取条件、收集标记和原版宝藏袋列表。\n\n本次修复已适配 Terraria 1.4.6 与柠版泰拉启动器 0.5.4.6（419）。\n\n原作者 SheepishShepherd、jopojelly。柠版泰拉启动器（移动版汉化与维护）。"
     }
   ],
   "authorChineseSources": {

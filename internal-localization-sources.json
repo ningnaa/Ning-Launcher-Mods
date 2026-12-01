@@ -3594,6 +3594,20 @@
       "size": 41348997,
       "license": "非官方非盈利移植许可（详见 license.md）",
       "change": "优化物品加载时的穿戴贴图查找，减少启用瑟银时的启动等待。沿用原有物品标识、注册顺序和装备外观。本版适用于 Terraria 1.4.5.8.6（301720）。"
+    },
+    {
+      "uid": "b0cb720e-32bb-5201-8d10-1383f60c9539",
+      "id": "WingSlotExtra",
+      "name": "额外翅膀栏（C#）",
+      "version": "1.4.9-r.4",
+      "tag": "mod-WingSlotExtra-v1.4.9-r.4",
+      "file": "WingSlotExtra-1.4.9-r.4.bl",
+      "baseVersion": "1.4.9-r.2",
+      "sha256": "532d33d6eda6f1f0ea3d5606e895ac44e1af7e12edc86b76aff9de9f9041d907",
+      "originalSha256": "ed9abaceb2edb0a61edc4561b606a563231244ade11a13ffecfbc5fcb0d38d43",
+      "size": 85581,
+      "change": "修复在 Terraria 1.4.6 中开启「多对翅膀接力飞行（实验）」后模组加载失败、无法进入游戏的问题。可继续装备不同的翅膀接力飞行，落地后恢复飞行时间。多翅膀选项位于模组玩法设置，修改后重新加载生效。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-WingSlotExtra-v1.4.9-r.4/WingSlotExtra-1.4.9-r.4.bl"
     }
   ],
   "authorChineseSources": {

@@ -2,12 +2,12 @@
   "uid": "b0cb720e-32bb-5201-8d10-1383f60c9539",
   "id": "WingSlotExtra",
   "name": "额外翅膀栏（C#）",
-  "version": "1.4.9-r.2",
+  "version": "1.4.9-r.4",
   "blVersion": 3,
   "entry": "WingSlotExtra.cs",
   "gameVersion": [
     301720,
-    301720
+    301763
   ],
   "dependencies": [],
   "authors": [
@@ -20,15 +20,15 @@
       "role": "移动版汉化与维护"
     }
   ],
-  "summary": "增加独立翅膀功能栏、时装栏与染料栏，支持装备方案和可选的多翅膀配置。",
+  "summary": "增加独立的翅膀功能栏、时装栏和染料栏，支持装备方案与多翅膀接力飞行。",
   "links": [
     {
       "title": "Steam原作",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2597324266"
     }
   ],
-  "description": "增加独立翅膀功能栏、时装栏与染料栏，支持装备方案和可选的多翅膀配置。",
-  "updated": "2026-11-25",
+  "description": "增加独立的翅膀功能栏、时装栏和染料栏，支持装备方案与多翅膀接力飞行。",
+  "updated": "2026-12-01",
   "pages": [
     {
       "title": "更新日志",
@@ -47,7 +47,11 @@
     "zh-Hans": "额外翅膀栏（C#）"
   },
   "localizedSummaries": {
-    "zh-Hans": "增加独立翅膀功能栏、时装栏与染料栏，支持装备方案和可选的多翅膀配置。"
+    "zh-Hans": "增加独立的翅膀功能栏、时装栏和染料栏，支持装备方案与多翅膀接力飞行。"
   },
-  "modRuntime": "csharp"
+  "modRuntime": "csharp",
+  "changelog": "## 额外翅膀栏（C#）1.4.9-r.4（2026-12-01）\n\n修复在 Terraria 1.4.6 中开启「多对翅膀接力飞行（实验）」后模组加载失败、无法进入游戏的问题。可继续装备不同的翅膀接力飞行，落地后恢复飞行时间。多翅膀选项位于模组玩法设置，修改后重新加载生效。\n\n原模组作者：Aitherix。移动版汉化与维护：柠版泰拉启动器。\n",
+  "localizedChangelogs": {
+    "zh-Hans": "## 额外翅膀栏（C#）1.4.9-r.4（2026-12-01）\n\n修复在 Terraria 1.4.6 中开启「多对翅膀接力飞行（实验）」后模组加载失败、无法进入游戏的问题。可继续装备不同的翅膀接力飞行，落地后恢复飞行时间。多翅膀选项位于模组玩法设置，修改后重新加载生效。\n\n原模组作者：Aitherix。移动版汉化与维护：柠版泰拉启动器。\n"
+  }
 }

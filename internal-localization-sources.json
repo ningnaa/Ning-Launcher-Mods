@@ -3580,6 +3580,20 @@
       "originalSha256": "193ab2ede4b659c9609bac12648ec73858bde14ada5b7c510856c2e192c21660",
       "size": 51810,
       "change": "修复了 Terraria 1.4.6 中，额外翅膀栏装备翅膀后持续报错的问题。翅膀的飞行效果与显示开关沿用原有设置。"
+    },
+    {
+      "uid": "84bc6da0-25b1-51e4-ae8c-974401c5da35",
+      "id": "thoriummodbl",
+      "name": "瑟银模组（JS）· 柠版移植",
+      "version": "1.7.2.8-r.266",
+      "tag": "mod-thoriummodbl-v1.7.2.8-r.266",
+      "file": "thoriummodbl-1.7.2.8-r.266.bl",
+      "baseVersion": "1.7.2.8-bl.265",
+      "sha256": "0982c183433ab1efe04e6642990dbbeaef5aa4434e0523427c82120c467bc6c5",
+      "originalSha256": "9d9fc95f802db36692e1c83c07aeb0c32bcfd323d612a70b9d21f9653f638d0a",
+      "size": 41348997,
+      "license": "非官方非盈利移植许可（详见 license.md）",
+      "change": "优化物品加载时的穿戴贴图查找，减少启用瑟银时的启动等待。沿用原有物品标识、注册顺序和装备外观。本版适用于 Terraria 1.4.5.8.6（301720）。"
     }
   ],
   "authorChineseSources": {

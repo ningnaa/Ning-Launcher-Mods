@@ -3688,6 +3688,22 @@
       "previousSha": "2a06252bd2b5d953eb3615f5c0af31c47e4b42b5ca37a05b2d666103682aaf8f",
       "license": null,
       "change": "作者授权上传。适用于 Terraria 1.4.5.8.6（Build 301720）。"
+    },
+    {
+      "uid": "7c3f9a21-4d8e-4b6a-9f10-2e5c8d7a6b43",
+      "id": "extraaccessoryslots",
+      "name": "额外饰品槽（联机版）",
+      "version": "1.5.0",
+      "tag": "mod-extraaccessoryslots-v1.5.0",
+      "file": "extraaccessoryslots-1.5.0.bl",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-extraaccessoryslots-v1.5.0/extraaccessoryslots-1.5.0.bl",
+      "baseVersion": "1.3.0-r.1",
+      "sha256": "ae6780adfc53b794d4054d168d3c397b7f3499e2636aa7040b928ae37dc460ba",
+      "size": 566107,
+      "originalSha256": "3ad41ff897a421025a49e2d97b99a8059ff71e76c6aaed9400f1d953ead1ca67",
+      "previousSha": "7472bf354594a17002072f010e4fb1f9824f3bb116f91bf491df49fef3f0789a",
+      "license": null,
+      "change": "修复额外槽中的饰品效果不生效。"
     }
   ],
   "authorChineseSources": {

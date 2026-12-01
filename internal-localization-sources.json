@@ -3553,6 +3553,33 @@
       "size": 905233,
       "baseVersion": "1.6.2",
       "change": "第三刀前冲改为向前迈一小步，前方路径的伤害判定范围保留。细胞等级随 Boss 进度提升，在 2、5、7、10 级分别解锁第三刀小斩击、居合无敌、击杀回血和更大范围的弹反。居合突进遇到实心墙会提前收招。模组作者 · 小绿。原作素材 · Motion Twin / Evil Empire。"
+    },
+    {
+      "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
+      "id": "ImproveGame",
+      "name": "更好的体验",
+      "version": "1.8.2-r.16",
+      "baseVersion": "1.8.2-r.15",
+      "file": "ImproveGame-1.8.2-r.16.bl",
+      "tag": "mod-ImproveGame-v1.8.2-r.16",
+      "sha256": "2897bb30fd5e4eabf7eedcd23f4c2c31df396cb276b4549dc36f3c3464e4e95c",
+      "originalSha256": "44028d5213ebaec48ee28981dfde2cbf63dd4005f5bbaa0a7c5773c0392c347e",
+      "size": 9236848,
+      "change": "修复了在 Terraria 1.4.6 中自定义普通树或棕榈树高度后无法进入世界的问题。修复了查看模组物品的详细数据或复制物品内部名称时报错的问题，支持原版、C# 与 JS 物品。",
+      "license": "MIT"
+    },
+    {
+      "uid": "5c1ae0e6-28da-5db4-b929-5ca075471a5a",
+      "id": "wingslotextra",
+      "name": "额外翅膀栏",
+      "version": "1.4.9-r.3",
+      "baseVersion": "1.4.9-ningzh.2.fix.1",
+      "file": "wingslotextra-1.4.9-r.3.bl",
+      "tag": "mod-wingslotextra-v1.4.9-r.3",
+      "sha256": "c2a1eee2265333c7de6527cc4b5eb5278af9c0c1baede4e6b9eca68841a42d27",
+      "originalSha256": "193ab2ede4b659c9609bac12648ec73858bde14ada5b7c510856c2e192c21660",
+      "size": 51810,
+      "change": "修复了 Terraria 1.4.6 中，额外翅膀栏装备翅膀后持续报错的问题。翅膀的飞行效果与显示开关沿用原有设置。"
     }
   ],
   "authorChineseSources": {

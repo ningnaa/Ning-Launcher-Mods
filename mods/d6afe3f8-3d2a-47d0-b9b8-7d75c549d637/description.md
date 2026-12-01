@@ -1,4 +1,8 @@
-选择 2.0.16 普通版或 2.0.21 时间制中的一个使用。 [下载普通版 2.0.16](https://gitee.com/nigngng/Ning-Launcher-Mods/releases/download/catalog-20261030/echoes-2.0.16.bl) · [备用发行页](https://github.com/ningnaa/Ning-Launcher-Mods/releases/tag/mod-echoes-v2.0.16)
+## 荒原余响（时间制） 2.0.21-r.1（2026-12-01）
+
+作者授权上传。普通版与时间制共用同一个模组，请选择其中一个安装。
+
+整合与调校：朝露品栀。
 
 ## 荒原余响（时间制） 2.0.21（2026-12-01）
 
@@ -33,3 +37,5 @@
 在手机上也能稳住帧数。
 
 建议放在模组列表最后一位。
+
+[下载普通版 2.0.16-r.1（与时间制择一使用）](https://gitee.com/nigngng/Ning-Launcher-Mods/releases/download/catalog-20261030/echoes-2.0.16-r.1.bl)

@@ -3939,6 +3939,22 @@
         "description_zh-Hans.md",
         "changelog_zh-Hans.md"
       ]
+    },
+    {
+      "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
+      "id": "ImproveGame",
+      "name": "更好的体验",
+      "version": "1.8.2-r.17",
+      "tag": "mod-ImproveGame-v1.8.2-r.17-container-save",
+      "file": "ImproveGame-1.8.2-r.17.bl",
+      "baseVersion": "1.8.2-r.16",
+      "originalSha256": "2897bb30fd5e4eabf7eedcd23f4c2c31df396cb276b4549dc36f3c3464e4e95c",
+      "sourceSha256": "82c6fe1ab1da9430a2068416c5eb909e3334e373cf73969e6bd425ed09242a1f",
+      "sha256": "fecc669a5380ca7b71ee55e2b0f44538eaa7c7475d2030517dda7232014ca4a2",
+      "size": 9226448,
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.17-container-save/ImproveGame-1.8.2-r.17.bl",
+      "mirror": "https://gitee.com/nigngng/Ning-Launcher-Mods/releases/download/catalog-20261030/ImproveGame-1.8.2-r.17.bl",
+      "change": "## 更好的体验 1.8.2-r.17（2026-12-03）\n\n- 修复重新启动游戏后背包中的旗帜盒和药水袋消失的问题，包括从魔法存储取出的容器。角色附档中仍有容器记录时，选择角色会重新读取容器及其中的物品。\n- 轻点游戏画面上的增益图标时使用原版操作。增益管理面板仍可从模组快捷键或随身面板的「增益」按钮打开。\n- 与灾厄同时启用时，酸雨期间暂时让出天气控制，修复晴天锁定导致腐蚀之泪触发酸雨后立即放晴的问题。酸雨结束后仍保留天气锁定设置。\n\n适用于 Terraria 1.4.6，依赖 SilkyUI。原模组许可为 MIT。\n\n制作人员 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）、柠版泰拉启动器（移动版汉化与维护）。"
     }
   ],
   "authorChineseSources": {

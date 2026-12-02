@@ -3913,6 +3913,32 @@
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-BossChecklist-v2.2.4-r.2/BossChecklist-2.2.4-r.2.bl",
       "mirror": "https://gitee.com/nigngng/Ning-Launcher-Mods/releases/download/catalog-20261030/BossChecklist-2.2.4-r.2.bl",
       "change": "## Boss 清单（C#） 2.2.4-r.2（2026-12-02）\n\n打开战利品页时重新读取模组宝藏袋的掉落规则，补齐初始化之后登记的专属掉落；兼容已注册物品缺少展示样本的情况。保留获取条件、收集标记和原版宝藏袋列表。\n\n本次修复已适配 Terraria 1.4.6 与柠版泰拉启动器 0.5.4.6（419）。\n\n原作者 SheepishShepherd、jopojelly。柠版泰拉启动器（移动版汉化与维护）。"
+    },
+    {
+      "uid": "5dacec98-de76-53a0-9d39-ce61c761e3aa",
+      "id": "terraria-chinese-ningna",
+      "name": "柠娜汉化",
+      "version": "1.4.6-r.1",
+      "file": "terraria-chinese-ningna-1.4.6-r.1.bl",
+      "tag": "mod-terraria-chinese-ningna-v1.4.6-r.1",
+      "sha256": "3a8146dd80606f59402917c66aec6577100a6eb45535684807ba264f08d631c4",
+      "size": 5256,
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-terraria-chinese-ningna-v1.4.6-r.1/terraria-chinese-ningna-1.4.6-r.1.bl",
+      "sourceSha256": "56e643e1bb71b2f04e1094f70bf5f7de8f1af436d5e47d042997782dbc354ba9",
+      "baseVersion": null,
+      "localVersion": "1.0.0",
+      "source": "柠娜汉化",
+      "baseGameBuild": 301763,
+      "assetType": "js",
+      "gameContentUnchanged": true,
+      "files": [
+        "manifest.json",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "description_zh-Hans.md",
+        "changelog_zh-Hans.md"
+      ]
     }
   ],
   "authorChineseSources": {

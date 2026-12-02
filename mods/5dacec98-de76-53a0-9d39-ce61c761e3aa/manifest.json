@@ -1,0 +1,33 @@
+{
+  "uid": "5dacec98-de76-53a0-9d39-ce61c761e3aa",
+  "id": "terraria-chinese-ningna",
+  "name": "柠娜汉化",
+  "version": "1.4.6-r.1",
+  "authors": [
+    {
+      "name": "柠娜",
+      "role": "汉化与修订"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
+    }
+  ],
+  "category": "汉化",
+  "summary": "启动后自动切换到简体中文，应用柠娜版的菜单、操作提示和其他译文修订。",
+  "updated": "2026-12-02",
+  "blVersion": 2,
+  "gameVersion": [
+    301763,
+    301763
+  ],
+  "entry": "main.js",
+  "dependencies": [],
+  "license": "作者授权上传",
+  "localizedNames": {
+    "zh-Hans": "柠娜汉化"
+  },
+  "localizedSummaries": {
+    "zh-Hans": "启动后自动切换到简体中文，应用柠娜版的菜单、操作提示和其他译文修订。"
+  }
+}

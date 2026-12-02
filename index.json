@@ -11425,6 +11425,61 @@
         "size": 3752716,
         "sha256": "ffcb59fa1e3aedc001cff05b8d24c2aac68ca1d9c6af96bc6af6c6ad1f79ac5e"
       }
+    },
+    {
+      "uid": "5dacec98-de76-53a0-9d39-ce61c761e3aa",
+      "id": "terraria-chinese-ningna",
+      "name": "柠娜汉化",
+      "version": "1.4.6-r.1",
+      "publishedAt": "2026-12-02T14:41:59Z",
+      "updatedAt": "2026-12-02T14:41:59Z",
+      "manifest": {
+        "uid": "5dacec98-de76-53a0-9d39-ce61c761e3aa",
+        "id": "terraria-chinese-ningna",
+        "name": "柠娜汉化",
+        "version": "1.4.6-r.1",
+        "authors": [
+          {
+            "name": "柠娜",
+            "role": "汉化与修订"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "category": "汉化",
+        "summary": "启动后自动切换到简体中文，应用柠娜版的菜单、操作提示和其他译文修订。",
+        "updated": "2026-12-02",
+        "blVersion": 2,
+        "gameVersion": [
+          301763,
+          301763
+        ],
+        "entry": "main.js",
+        "dependencies": [],
+        "license": "作者授权上传",
+        "localizedNames": {
+          "zh-Hans": "柠娜汉化"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "启动后自动切换到简体中文，应用柠娜版的菜单、操作提示和其他译文修订。"
+        }
+      },
+      "runtime": "js",
+      "files": [
+        "manifest.json",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "description_zh-Hans.md",
+        "changelog_zh-Hans.md"
+      ],
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-terraria-chinese-ningna-v1.4.6-r.1/terraria-chinese-ningna-1.4.6-r.1.bl",
+        "size": 5256,
+        "sha256": "3a8146dd80606f59402917c66aec6577100a6eb45535684807ba264f08d631c4"
+      }
     }
   ],
   "featured": [

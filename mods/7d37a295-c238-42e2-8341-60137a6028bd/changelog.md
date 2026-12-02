@@ -1,10 +1,19 @@
-## 巨镰 0.3.9（2026-12-01）
+## 巨镰 0.4.0（2026-12-03）
 
-蓝刃和橙刃交替挥砍，第二击起必定暴击。0.3.9 将挥砍时的横向移速上限设为每刻 1.5 像素，挥砍中仍可走动，切换武器后恢复正常移动。
+联机时同步连段、刃色和暴击结果。震屏、命中镜头和挥砍减速只作用于出招者，队友仍可看到刀光和粒子。
 
-适用于运行库 301720 至 301763。小绿负责视觉与联调，真负责移植与程序。许可文件署名 DSH，保留所有权利。《死亡细胞》衍生素材仅限个人、非商业模组用途。
+适用运行库 301720 至 301763。小绿负责视觉与联调，真负责移植与程序。原许可署名 DSH，保留所有权利。《死亡细胞》衍生素材仅限个人、非商业模组用途。
 
 # Changelog
+
+## 0.4.0
+
+- Multiplayer support, single-player feel unchanged:
+  - Combo is decided once on the user's own client and synced through projectile ai, so everyone sees the same blade colour and crits
+  - Screen punch and hit zoom only follow your own swings; teammates' hits no longer shake your camera
+  - Swing slowdown only applies to the local player, never to other players' movement
+  - Facing flips only change the local player; remote facing follows synced data
+  - Arc, particles and hit-stop remain visible to everyone
 
 ## 0.3.9
 

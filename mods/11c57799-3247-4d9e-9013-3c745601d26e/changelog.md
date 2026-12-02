@@ -1,8 +1,18 @@
-## 服部的武士刀 1.6.5（2026-12-01）
+## 服部的武士刀 1.6.6（2026-12-03）
 
-修复居合突进命中敌人却没有伤害的问题。挥砍和居合残影更清晰，收势时在 12 帧内淡出。
+联机居合伤害由出招方结算，避免房主和客机重复扣血。击杀顿帧由服务端处理，并同步挥砍方向、阶段和进度。
 
-包内清单指定运行库 301720。模组作者为小绿，C# 源码采用 MIT 许可。《死亡细胞》的刀光帧、音效和武器图标归 Motion Twin / Evil Empire，仅随模组用于本地学习与自用，不可单独分发。
+包内清单指定运行库 301720。模组作者小绿，C# 源码采用 MIT。刀光、音效与武器图标归 Motion Twin / Evil Empire，按包内条款随模组用于本地学习与自用。
+
+# 1.6.6
+
+- Multiplayer support:
+  - Iai damage is now applied only on the client that owns the swing (`Main.myPlayer` guard in `HitDashTarget`), so host and client no longer both deal damage.
+  - The kill hit stop now runs on the server only; clients no longer freeze NPCs locally, which removes the jitter.
+  - Blade facing is read from the mouse on the owning client only; clients recompute the start/end angles after receiving the sync, so the swing is no longer mirrored.
+  - `SendExtraAI` now syncs stage / progress / iai direction / facing: a packet on every stage change, every tick during the slash and every 2 ticks during the dash.
+  - Clients skip the state machine and just pose the blade from synced data, avoiding duplicate damage and effects.
+- Single-player behaviour is unchanged from 1.6.5.
 
 # 1.6.5
 

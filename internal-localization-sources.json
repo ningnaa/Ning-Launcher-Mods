@@ -4084,6 +4084,32 @@
         "description_zh-Hans.md",
         "authors/xiaolv.png"
       ]
+    },
+    {
+      "uid": "b48e2a91-7c3d-4e58-9f22-1a6d8c4e9b70",
+      "id": "ModRightClickInteract",
+      "name": "模组右键交互",
+      "version": "1.1.1",
+      "tag": "mod-ModRightClickInteract-v1.1.1",
+      "file": "ModRightClickInteract-1.1.1.bl",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ModRightClickInteract-v1.1.1/ModRightClickInteract-1.1.1.bl",
+      "baseVersion": null,
+      "previousSha": null,
+      "sha256": "abf444ed4634d2545a61c06514776faae0123d96380a61c3c79035cb23ba26b2",
+      "size": 283937,
+      "originalSha256": "b4944b640727ec5c501a6d36b9fb2976462ea888412320db002a27c7f27cf3f4",
+      "license": "MIT",
+      "change": "打开游戏设置或暂停菜单时隐藏并暂停处理模组右键按钮。",
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md",
+        "authors/yangjian.jpg",
+        "LICENSE.txt"
+      ]
     }
   ],
   "authorChineseSources": {

@@ -1,0 +1,49 @@
+{
+  "uid": "b48e2a91-7c3d-4e58-9f22-1a6d8c4e9b70",
+  "id": "ModRightClickInteract",
+  "type": "mod",
+  "name": "模组右键交互",
+  "localizedNames": {
+    "zh-Hans": "模组右键交互",
+    "en-US": "Mod Right-Click Interact"
+  },
+  "version": "1.1.1",
+  "authors": [
+    {
+      "name": "杨间",
+      "role": "独立移动交互模块",
+      "avatar": "yangjian.jpg"
+    }
+  ],
+  "category": "辅助",
+  "summary": "独立的移动端右键交互按钮，支持点按、长按和松手触发。",
+  "localizedSummaries": {
+    "zh-Hans": "独立的移动端右键交互按钮，支持点按、长按和松手触发。",
+    "en-US": "Standalone right-click touch button and keybind with tap, hold and release support. The button pauses while game settings or the pause menu is open."
+  },
+  "license": "MIT",
+  "updated": "2026-12-03",
+  "blVersion": 3,
+  "dependencies": [],
+  "links": [],
+  "entry": "ModRightClickInteract.dll",
+  "description": "# 模组右键交互\n\n在移动端添加独立的「模组右键交互」触屏按钮和键位，可在控制布局中移动和缩放。支持点按副攻击、跨帧长按蓄力或引导，以及松手触发。适用于提供右键动作的 C# 模组，例如 SHPC 的能量球和鬼伞的蓄墨与松手释放。\n\n包内标注支持原版 Bunny Loader 0.5.15 及更新版本与柠版 0.5.4.6。作者杨间，MIT 许可。",
+  "localizedDescriptions": {
+    "zh-Hans": "# 模组右键交互\n\n在移动端添加独立的「模组右键交互」触屏按钮和键位，可在控制布局中移动和缩放。支持点按副攻击、跨帧长按蓄力或引导，以及松手触发。适用于提供右键动作的 C# 模组，例如 SHPC 的能量球和鬼伞的蓄墨与松手释放。\n\n包内标注支持原版 Bunny Loader 0.5.15 及更新版本与柠版 0.5.4.6。作者杨间，MIT 许可。"
+  },
+  "changelog": "## 模组右键交互 1.1.1（2026-12-03）\n\n打开游戏设置或暂停菜单时，隐藏并暂停处理模组右键按钮，恢复游戏后可继续使用。该按钮支持点按副攻击、长按蓄力或引导，以及松手触发，可在控制布局中移动和缩放。\n\n包内标注支持原版 Bunny Loader 0.5.15 及更新版本、柠版 0.5.4.6。作者杨间。MIT 许可。",
+  "localizedChangelogs": {
+    "zh-Hans": "## 模组右键交互 1.1.1（2026-12-03）\n\n打开游戏设置或暂停菜单时，隐藏并暂停处理模组右键按钮，恢复游戏后可继续使用。该按钮支持点按副攻击、长按蓄力或引导，以及松手触发，可在控制布局中移动和缩放。\n\n包内标注支持原版 Bunny Loader 0.5.15 及更新版本、柠版 0.5.4.6。作者杨间。MIT 许可。"
+  },
+  "pages": [
+    {
+      "title": "更新日志",
+      "file": "changelog_zh-Hans.md"
+    },
+    {
+      "title": "MIT 许可声明",
+      "file": "LICENSE.txt"
+    }
+  ],
+  "modRuntime": "csharp"
+}

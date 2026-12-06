@@ -4383,6 +4383,22 @@
       "kind": "gameplay-repair",
       "baseVersion": "1.20.1-ningcs.1.fix.6.defaults1.mobile1.quiet1.logfix.1",
       "originalSha256": "e496d1136f2ada3592c184a11e0ba5e7adad659439669fb377277d69008f8adf"
+    },
+    {
+      "uid": "c57ce405-d5f2-447a-81e7-7180f0d6236e",
+      "version": "1.19.5",
+      "sha256": "f37221f96c73b80e335a46633d77f690edd03f0521852b1b95909ad1818b851d",
+      "sourceSha256": "b99018e50e602e0095f90dd4d0dbfb5ebc618bbae6abe9c500b827648ce5ede0",
+      "source": "作者版附件",
+      "date": "2026-12-06"
+    },
+    {
+      "uid": "9b2f7c41-3a6d-4e58-b0c2-5d8e1f7a6c34",
+      "version": "2.3.5",
+      "sha256": "cdfd1b7eff53a1202a275a359481e01d84062c037e28b8745fb2b55442fa89c5",
+      "sourceSha256": "7f21afd341c84e6f794808a782c51c72713d69ff932087260aa3145f937eff95",
+      "source": "作者版附件",
+      "date": "2026-12-06"
     }
   ]
 }

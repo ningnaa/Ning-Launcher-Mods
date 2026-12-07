@@ -1,16 +1,10 @@
-## 可成长终极武器 0.3.75（2026-12-03）
-
-首次收录。四把武器从 1 点伤害起步，可在工作台用坠落之星和对应材料合成，随 Boss 进度成长。天界柱提供职业专属加成，游戏内可打开进度面板。
-
-适用于 Terraria 1.4.6（Build 301763）。原作者 Dragon_BOI，柠版重编译。作者授权上传，免费提供，仅限非商业使用。
-
 # Growable Ultimate Weapons
 
-All four endgame weapons start at 1 damage and grow back one step for every boss you defeat. Kill every boss and the 15-tier climb lands you back at roughly vanilla strength; the Celestial Pillars each give their class one extra step on top, and the Moon Lord adds a flat +50. You can craft them on day one and carry them through the whole run instead of swapping gear.
+Four endgame weapons start at 6 damage and grow with boss progress; one per class, usable from the start through the whole run.
 
 ## How to get them
 
-All four are crafted at a Work Bench from a single Fallen Star:
+All four are crafted at a Work Bench from a Fallen Star:
 
 | Result | Class | Ingredients | Station |
 |---|---|---|---|
@@ -19,55 +13,97 @@ All four are crafted at a Work Bench from a single Fallen Star:
 | Last Prism | Magic | Fallen Star x1 + Sunflower x1 | Work Bench |
 | S.D.M.G. | Ranged | Wooden Bow x1 + Fallen Star x1 | Work Bench |
 
-All shimmer routes are disabled, including vanilla's own Zenith to True Copper Shortsword conversion. For a True Copper Shortsword use the Ancient Manipulator instead:
+All shimmer routes are disabled, including vanilla's Zenith to True Copper Shortsword. True Copper Shortsword = Zenith + Luminite Bar at the Ancient Manipulator. Vanilla drops are untouched; old-save weapons recalculate automatically on load.
 
-| Result | Ingredients | Station |
-|---|---|---|
-| True Copper Shortsword | Zenith x1 + Luminite Bar x1 | Ancient Manipulator |
+## Damage growth (16 tiers)
 
-Vanilla drops are untouched: the daytime Empress of Light and the Moon Lord still drop their original weapons. Existing weapons in old saves are recalculated automatically on load.
-
-## Tiers
-
-A tier equals one defeated boss; kill order does not matter and each boss counts once. 16 tiers total (0-15).
+A tier equals the number of bosses defeated; order does not matter, each boss counts once:
 
 | Tier | Condition | Zenith | Terraprisma | Last Prism | S.D.M.G. |
 |---|---|---|---|---|---|
-| 0 | Start | 1 | 1 | 1 | 1 |
-| 1 | King Slime | 10 | 9 | 9 | 9 |
-| 2 | Eye of Cthulhu | 13 | 10 | 11 | 10 |
-| 3 | Deerclops | 16 | 14 | 14 | 14 |
-| 4 | Eater / Brain | 21 | 16 | 18 | 16 |
-| 5 | Queen Bee | 27 | 20 | 22 | 19 |
-| 6 | Skeletron | 33 | 24 | 26 | 23 |
-| 7 | Wall of Flesh | 40 | 29 | 32 | 28 |
-| 8 | Queen Slime | 46 | 33 | 37 | 32 |
-| 9 | Destroyer | 53 | 37 | 42 | 35 |
-| 10 | The Twins | 58 | 41 | 46 | 39 |
-| 11 | Skeletron Prime | 65 | 45 | 50 | 43 |
-| 12 | Plantera | 71 | 49 | 55 | 47 |
-| 13 | Golem | 77 | 53 | 59 | 51 |
-| 14 | Duke Fishron | 83 | 57 | 64 | 54 |
-| 15 | Empress of Light | 90 | 61 | 69 | 58 |
+| 0 | Start | 6 | 6 | 6 | 6 |
+| 1 | ★King Slime | 13 | 11 | 11 | 11 |
+| 2 | Eye of Cthulhu | 18 | 15 | 16 | 15 |
+| 3 | Deerclops | 24 | 20 | 22 | 18 |
+| 4 | ★Eater / Brain | 30 | 24 | 26 | 24 |
+| 5 | Queen Bee | 36 | 28 | 31 | 27 |
+| 6 | ★Skeletron | 42 | 33 | 35 | 32 |
+| 7 | ★Wall of Flesh | 47 | 37 | 39 | 36 |
+| 8 | Queen Slime | 54 | 42 | 45 | 40 |
+| 9 | Destroyer | 59 | 46 | 49 | 44 |
+| 10 | The Twins | 65 | 50 | 55 | 49 |
+| 11 | ★Skeletron Prime (all mechs) | 71 | 55 | 59 | 53 |
+| 12 | Plantera | 77 | 59 | 64 | 57 |
+| 13 | Golem | 83 | 64 | 69 | 61 |
+| 14 | Duke Fishron | 88 | 68 | 74 | 66 |
+| 15 | ★Empress of Light (tier 6) | 94 | 72 | 78 | 70 |
+
+★ marks a six-tier ladder milestone (see below).
+
+## Six-tier ladder
+
+Beyond the base damage, all four share 6 milestones that unlock extra bonuses: King Slime → Eater/Brain → Skeletron → Wall of Flesh → all three mechs → Tier 6 (daytime Empress of Light; or all pre-Plantera cleared + Plantera + Duke Fishron).
+
+**Zenith**
+
+| Item | Growth | Tier 6 extra |
+|---|---|---|
+| Blades | +1 at King Slime, Skeletron, mechs (max 4) | — |
+| Melee damage | +3% per tier 1–5 | +10% more (max +25%) |
+| Defense | +2 per tier (max +10) | — |
+| Knockback | 1 → 10 | Blade shadow ×2 |
+
+**Terraprisma**
+
+| Item | Growth | Tier 6 extra |
+|---|---|---|
+| Summon damage | +5% per tier 1–5 | +10% more (max +35%) |
+| Use speed | +5% per tier | +10% more (max +35%) |
+| Minion slots | +1 at tiers 1/3/5 (max +3) | Minion ×1.2, extraUpdates +1, pink dust trail and sparkles |
+
+**Last Prism**
+
+| Item | Growth | Tier 6 extra |
+|---|---|---|
+| Magic damage | +5% per tier 1–5 | +10% more (max +35%) |
+| Beam width | +0.7 at tiers 1/3/5 (×1.0→1.7→2.4→3.1) | Thickens +0.5/second while casting |
+| Mana | Steps down in four stages (10→4) | — |
+
+**S.D.M.G.**
+
+| Item | Growth | Tier 6 extra |
+|---|---|---|
+| Ranged damage | +5% per tier 1–5, +10% extra at tier 5 (max +35%) | No tier 6 bonus |
+| Move speed | +10% per tier, +10% extra at tier 5 (max +60%) | No tier 6 bonus |
+| Crit | +4 per tier, +10 extra at tier 5 (max +30) | No tier 6 bonus |
+| Bullets | Tier 1 infinite pierce; tier 3 20% Ichor/Venom bullets | On crit 1/10 chance all 11 debuffs for 3s |
+| Fire rate | Locked to vanilla | — |
+
+Max crit: Zenith 22 (26% panel), the other three 10 (14% panel).
 
 ## Pillar growth
 
-Solar -> Zenith +15, Nebula -> Last Prism +9, Stardust -> Terraprisma +9, Vortex -> S.D.M.G. +9. Triggers as soon as the pillar dies, once per world; the weapon does not need to be held.
+Pillars do not count as tiers; each grants its class weapon one bonus once per world, no need to hold it, saved with the world:
+
+| Pillar | Class | Weapon | Bonus |
+|---|---|---|---|
+| Solar | Melee | Zenith | +15 |
+| Nebula | Magic | Last Prism | +9 |
+| Stardust | Summon | Terraprisma | +9 |
+| Vortex | Ranged | S.D.M.G. | +9 |
 
 ## Extras
 
-Events +3 each (max +15), major nodes +6 each (max +18), Moon Lord +50. Stacked on top of the tier value, max **+83**.
+- Events: Goblins, Pirates, Martians, Pumpkin Moon, Frost Moon, +3 each (max +15)
+- Nodes: Eater/Brain, Wall of Flesh, all three mechs, +6 each (max +18)
+- Moon Lord: flat +50
 
-## Stats
-
-Crit ignores vanilla values: 0 at tier 0 (4% on the panel), scaling with tiers up to 22 for Zenith (26%) and 10 for the other three (14%). Zenith use time 30 -> 22, knockback 1 -> 10, crit 0 -> 22 on one shared curve. Last Prism mana and S.D.M.G. use time step down in four stages.
-
-Fully maxed: Zenith **188**, Terraprisma **153**, Last Prism **161**, S.D.M.G. **150**.
+Fully maxed: Zenith **192**, Terraprisma **164**, Last Prism **170**, S.D.M.G. **162**.
 
 ## HUD
 
-Toggle with the keybind (default O, mapped to an on-screen button on mobile). Checklists for bosses (16), pillars (4) and events (5), marked with `O` / `X`. Closed on world load, centered near the top of the screen.
+Toggle with the keybind (default O, mapped to an on-screen button on mobile). Checklists: bosses 16, pillars 4, events 5, marked `O` / `X`. Closed on world load, centered near the top.
 
 ## Credits
 
-Port of the desktop mod `GrowableUltimateWeapons` by **Dragon_BOI**, with permission for a non-commercial free port and credit to the original author. Tier system, numbers and HUD reworked for the Bunny Loader build.
+Port of the desktop mod `GrowableUltimateWeapons` by **Dragon_BOI**, with permission for a non-commercial free port and credit to the original author. Tier system, numbers and HUD reworked for the Bunny Loader port by 诺谛ка.

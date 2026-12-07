@@ -5272,26 +5272,25 @@
       "uid": "b1241e97-de9b-479f-a5cc-41fddc33aa83",
       "id": "a1",
       "name": "成长型武器：渊海之息",
-      "version": "2.1.1-r.1",
+      "version": "2.1.2",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-a1-v2.1.1-r.1/a1-2.1.1-r.1.bl",
-        "size": 153050,
-        "sha256": "98f36d515871151dccd07181239be90017b5b897739618da4b8f15898d29c235"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-a1-v2.1.2/a1-2.1.2.bl",
+        "size": 163663,
+        "sha256": "03855e033b1e35ca5ffaba0288d7225494c63f02fbfb716e11cdb09efae6412b"
       },
       "files": [
-        "manifest.json",
-        "icon.png",
         "description.md",
-        "changelog.md",
-        "changelog_zh-Hans.md",
         "description_zh-Hans.md",
-        "license.md"
+        "icon.png",
+        "manifest.json",
+        "changelog.md",
+        "changelog_zh-Hans.md"
       ],
       "manifest": {
         "uid": "b1241e97-de9b-479f-a5cc-41fddc33aa83",
         "id": "a1",
         "name": "成长型武器：渊海之息",
-        "version": "2.1.1-r.1",
+        "version": "2.1.2",
         "author": "阮汐月",
         "authors": [
           {
@@ -5313,29 +5312,10 @@
         "category": "Weapons",
         "type": "mod",
         "summary": "包含星空、暗星、成长棱镜、深海剑和深渊法杖，支持进度成长、武器等级和专属技能。",
-        "description": "包含星空、暗星、成长棱镜、深海剑和深渊法杖，支持进度成长、武器等级和专属技能。",
+        "description": "# 成长型武器：渊海之息\n\n包含星空、暗星、成长棱镜、深海剑和深渊法杖。武器可随世界进度或自身等级成长，并拥有专属技能。使用技能前，请在游戏设置中添加对应的虚拟按键。\n\n2.1.2 更新了等级制武器的贴图，为深海和深渊系列增加了等级成长，并调整了部分武器的基础伤害与星空的技能充能效率。\n\n适用 Terraria 运行库 301720。制作人员：阮汐月、茉灵、冷雨。\n",
         "license": "MIT",
         "links": [],
-        "pages": [
-          {
-            "title": "更新日志",
-            "file": "changelog_zh-Hans.md"
-          }
-        ],
-        "theme": {
-          "accent": "#8FB8FF",
-          "panel": "",
-          "text": "",
-          "heading": "",
-          "button": "",
-          "buttonText": "",
-          "background": "",
-          "backgroundMode": "",
-          "backgroundScale": null,
-          "backgroundDim": null
-        },
-        "updated": "2026-11-25",
-        "featured": false,
+        "pages": [],
         "blVersion": 2,
         "gameVersion": [
           301720,
@@ -5351,18 +5331,17 @@
           "zh-Hans": "包含星空、暗星、成长棱镜、深海剑和深渊法杖，支持进度成长、武器等级和专属技能。",
           "en-US": "Merged pack of Sky, Dark Star, Prisma, Deep Sea and Abyss Wand."
         },
-        "sourceEdition": {
-          "baseVersion": "1.0.2",
-          "sourceManifestSha256": "58c4590f41e14426eefc2965e79ea58cc626f98a86dac8b74c41253e8ebf2b5f"
+        "updated": "2026-12-07",
+        "featured": false,
+        "changelog": "## 成长型武器：渊海之息 2.1.2（2026-12-07）\n\n区分世界进度和等级制武器。真·系列共用经验池，星空命中回复的能量从 1 点提高到 2 点。\n\n适用游戏运行库：301720。\n\n制作人员：阮汐月、茉灵、冷雨。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "## 成长型武器：渊海之息 2.1.2（2026-12-07）\n\n区分世界进度和等级制武器。真·系列共用经验池，星空命中回复的能量从 1 点提高到 2 点。\n\n适用游戏运行库：301720。\n\n制作人员：阮汐月、茉灵、冷雨。\n"
         },
-        "localizationEdition": {
-          "language": "zh-Hans",
-          "revision": 2,
-          "baseVersion": "1.0.2"
-        },
-        "modRuntime": "js"
+        "localizedDescriptions": {
+          "zh-Hans": "# 成长型武器：渊海之息\n\n包含星空、暗星、成长棱镜、深海剑和深渊法杖。武器可随世界进度或自身等级成长，并拥有专属技能。使用技能前，请在游戏设置中添加对应的虚拟按键。\n\n2.1.2 更新了等级制武器的贴图，为深海和深渊系列增加了等级成长，并调整了部分武器的基础伤害与星空的技能充能效率。\n\n适用 Terraria 运行库 301720。制作人员：阮汐月、茉灵、冷雨。\n"
+        }
       },
-      "updatedAt": "2026-11-25T12:41:10Z",
+      "updatedAt": "2026-12-07T13:25:55Z",
       "runtime": "js"
     },
     {

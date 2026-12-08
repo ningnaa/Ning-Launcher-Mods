@@ -1,38 +1,38 @@
-## 可成长终极武器 0.3.198（2026-12-07）
+## 可成长终极武器 0.3.198-r.1（2026-12-08）
 
-合入作者包内记录的机枪子弹档位与暴击减益、终极棱镜光柱和泰拉棱镜召唤位成长。
+更新四把成长武器的模组程序，沿用 0.3.198 的成长体系。
 
-适用游戏运行库：301763。
+适用 Terraria 运行库：301763。
 
 制作人员：Dragon_BOI、诺谛卡。
 
-# 更新日志
+# Changelog
 
 ## 0.3.175
-- 机枪档6：子弹暴击命中 1/10 概率挂全部 11 种减益，持续 3 秒。
-- 子弹档位：档1 无限穿透；档3 20% 灵液/毒液弹各半。
+- S.D.M.G. tier 6: bullet crit, 1/10 chance to apply all 11 debuffs for 3 seconds.
+- Bullet tiers: tier 1 infinite pierce; tier 3 20% Ichor/Venom bullets, half each.
 
 ## 0.3.163
-- 机枪六档加成：远程伤害与移速随档位成长；射速锁死原版，不改攻速。
+- S.D.M.G. six-tier bonuses: ranged damage and move speed scale per tier; fire rate locked to vanilla.
 
 ## 0.3.130
-- 终极棱镜六档：一至五档每档魔法伤害 +5%，档6 再 +10%；1/3/5 档加宽光柱；档6 持续施法继续增粗。
+- Last Prism six-tier effects: +5% magic damage per tier 1–5, +10% at tier 6; beam widened at tiers 1/3/5; tier 6 thickens over continuous casting.
 
 ## 0.3.105
-- 泰拉棱镜接入六档阶梯：一至五档每档召唤伤害 +5%，档6 再 +10%；1/3/5 档各 +1 召唤位（满 +3）；新增祝福 Buff 图标。
+- Terraprisma joined the six-tier ladder: +5% summon damage per tier 1–5, +10% at tier 6; +1 minion slot at tiers 1/3/5 (max +3); blessing buff icon.
 
 ## 0.3.75
-- 伤害曲线、工作台合成、四柱职业成长定稿。
-- 真铜短剑合成（天顶剑 + 夜明锭，远古操纵机）；微光转换全部关闭。
-- 天顶剑击退 1→10，暴击随档位成长。
-- 四柱改为不占档位的一次性职业成长。
+- Damage curve, Work Bench recipes and pillar class growth finalized.
+- True Copper Shortsword recipe (Zenith + Luminite Bar at the Ancient Manipulator); all shimmer routes disabled.
+- Zenith knockback 1→10; crit scales with tiers.
+- Pillars reworked into one-off class-specific growth outside the tier system.
 
 ## 0.3.42
-- 游戏内进度面板：快捷键开关，O/X 清单，进世界默认关闭。
+- In-game progress panel: keybind toggle, O/X checklist; closed by default.
 
 ## 0.3.30
-- 档位体系重构为一条 16 档 Boss 进度，只由击破数量决定。
-- 额外加成定稿：事件各 +3、大节点各 +6、月亮领主 +50。
+- Progression rebuilt into one 16-tier boss list by kill count.
+- Extra bonuses finalized: events +3 each, major nodes +6 each, Moon Lord +50.
 
 ## 0.3.1
-- 完成柠版移植，四把武器随 Boss 进度成长雏形上线。
+- Bunny Loader port complete; four weapons scale with boss progress.

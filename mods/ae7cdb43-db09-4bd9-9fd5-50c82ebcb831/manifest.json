@@ -1,0 +1,43 @@
+{
+  "uid": "ae7cdb43-db09-4bd9-9fd5-50c82ebcb831",
+  "id": "vanillasentryexpansion",
+  "name": "原版哨兵拓展",
+  "localizedNames": {
+    "zh-Hans": "原版哨兵拓展（Vanilla Sentry Expansion）",
+    "en-US": "Vanilla Sentry Expansion"
+  },
+  "version": "0.1.5-r.1",
+  "author": "Sanshiki",
+  "authors": [
+    {
+      "name": "Sanshiki",
+      "role": "原作者"
+    },
+    {
+      "name": "诺谛卡",
+      "role": "柠版移植"
+    }
+  ],
+  "category": "内容扩展",
+  "summary": "新增 17 把哨戒召唤杖、盔甲、饰品和八面令旗。",
+  "localizedSummaries": {
+    "zh-Hans": "新增 17 把哨戒召唤杖、盔甲、饰品和八面令旗。"
+  },
+  "description": "新增 17 把哨戒召唤杖、盔甲、饰品和八面令旗。",
+  "blVersion": 3,
+  "entry": "vanillasentryexpansion.dll",
+  "gameVersion": [
+    301763,
+    301763
+  ],
+  "dependencies": [],
+  "featured": false,
+  "updated": "2026-12-08",
+  "localizedDescriptions": {
+    "zh-Hans": "新增 17 把哨戒召唤杖、盔甲、饰品和八面令旗。"
+  },
+  "changelog": "## 原版哨兵拓展 0.1.5-r.1（2026-12-08）\n\n移植原版哨兵的索敌和攻击调整，统一哨兵槽位，并提供可配置的召唤疲劳系统。\n\n适用 Terraria 运行库：301763。\n\n制作人员：Sanshiki、诺谛卡。\n",
+  "localizedChangelogs": {
+    "zh-Hans": "## 原版哨兵拓展 0.1.5-r.1（2026-12-08）\n\n移植原版哨兵的索敌和攻击调整，统一哨兵槽位，并提供可配置的召唤疲劳系统。\n\n适用 Terraria 运行库：301763。\n\n制作人员：Sanshiki、诺谛卡。\n"
+  }
+}

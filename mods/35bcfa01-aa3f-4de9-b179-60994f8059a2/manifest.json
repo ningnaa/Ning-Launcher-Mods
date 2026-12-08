@@ -1,0 +1,39 @@
+{
+  "uid": "35bcfa01-aa3f-4de9-b179-60994f8059a2",
+  "id": "tonglingmod",
+  "name": "遇到问题就通灵",
+  "localizedNames": {
+    "zh-Hans": "遇到问题就通灵",
+    "en-US": "Summon When in Trouble"
+  },
+  "version": "0.2.16",
+  "author": "诺谛卡",
+  "authors": [
+    {
+      "name": "诺谛卡",
+      "role": "作者"
+    }
+  ],
+  "category": "内容扩展",
+  "summary": "使用通灵契约或自定义按键召唤熊猫。召唤会撞击附近敌人，并短暂给予通灵守护。",
+  "localizedSummaries": {
+    "zh-Hans": "使用通灵契约或自定义按键召唤熊猫。召唤会撞击附近敌人，并短暂给予通灵守护。"
+  },
+  "description": "使用通灵契约或自定义按键召唤熊猫。召唤会撞击附近敌人，并短暂给予通灵守护。",
+  "blVersion": 3,
+  "entry": "TonglingMod.dll",
+  "gameVersion": [
+    301763,
+    301763
+  ],
+  "dependencies": [],
+  "featured": false,
+  "updated": "2026-12-09",
+  "localizedDescriptions": {
+    "zh-Hans": "使用通灵契约或自定义按键召唤熊猫。召唤会撞击附近敌人，并短暂给予通灵守护。"
+  },
+  "changelog": "## 遇到问题就通灵 0.2.16（2026-12-09）\n\n首次收录。契约用 98 银币合成，无需制作站。通灵冷却 20 秒，通灵守护持续 4 秒。\n\n适用 Terraria 运行库：301763。\n\n制作人员：诺谛卡。\n",
+  "localizedChangelogs": {
+    "zh-Hans": "## 遇到问题就通灵 0.2.16（2026-12-09）\n\n首次收录。契约用 98 银币合成，无需制作站。通灵冷却 20 秒，通灵守护持续 4 秒。\n\n适用 Terraria 运行库：301763。\n\n制作人员：诺谛卡。\n"
+  }
+}

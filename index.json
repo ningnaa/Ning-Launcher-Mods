@@ -11956,31 +11956,31 @@
       "uid": "9b2f6a41-3c7d-4e58-a1b0-6d2c8f4e7a15",
       "id": "AltSummoner",
       "name": "另类的召唤师",
-      "version": "1.2",
+      "version": "1.2.1",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AltSummoner-v1.2/AltSummoner-1.2.bl",
-        "sha256": "dc2ee798dd252b18e0cfd109641a88960584b2945cc13b95edf5d5aa00b94dd3",
-        "size": 1035448
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AltSummoner-v1.2.1/AltSummoner-1.2.1.bl",
+        "sha256": "65015c38711876702318719b961f0b86575fb2e4437664df30c5254a3ad2ca78",
+        "size": 1037739
       },
       "files": [
+        "HjmUIExt-LICENSE.md",
+        "authors/avatar_donglin.png",
+        "authors/avatar_hajimi.png",
+        "authors/avatar_mumu.png",
         "banner.png",
         "changelog.md",
         "changelog_zh-Hans.md",
         "description.md",
         "description_zh-Hans.md",
-        "HjmUIExt-LICENSE.md",
         "icon.png",
         "license.md",
-        "manifest.json",
-        "authors/avatar_donglin.png",
-        "authors/avatar_hajimi.png",
-        "authors/avatar_mumu.png"
+        "manifest.json"
       ],
       "manifest": {
         "uid": "9b2f6a41-3c7d-4e58-a1b0-6d2c8f4e7a15",
         "id": "AltSummoner",
         "name": "另类的召唤师",
-        "version": "1.2",
+        "version": "1.2.1",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -11988,8 +11988,8 @@
         ],
         "entry": "AltSummoner.cs",
         "category": "规则",
-        "summary": "扩展召唤玩法。在场召唤物提供伤害和暴击加成。",
-        "description": "扩展召唤玩法。在场召唤物提供伤害和暴击加成。",
+        "summary": "扩展召唤玩法，包含召唤誓约、在场召唤物加成及大师和传奇模式的首领宠物。",
+        "description": "扩展召唤玩法，包含召唤誓约、在场召唤物加成及大师和传奇模式的首领宠物。",
         "authors": [
           {
             "name": "木木Mokuzai",
@@ -12013,20 +12013,20 @@
         ],
         "license": "MIT（附加条款：二改需原作者 + 其余两位开发者之一同意）",
         "dependencies": [],
-        "updated": "2026-12-08",
+        "updated": "2026-12-09",
         "localizedDescriptions": {
-          "zh-Hans": "扩展召唤玩法。在场召唤物提供伤害和暴击加成。"
+          "zh-Hans": "扩展召唤玩法，包含召唤誓约、在场召唤物加成及大师和传奇模式的首领宠物。"
         },
-        "changelog": "## 另类的召唤师 1.2（2026-12-08）\n\n大师和传奇模式新增 23 只可参战的首领宠物，并调整星尘龙的召唤和解锁。\n\n适用 Terraria 运行库：301720 至 301800。\n\n制作人员：木木Mokuzai、冬霖茆˶╸▵╺˶、哈基米 & 力力丝、billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage。\n",
+        "changelog": "## 另类的召唤师 1.2.1（2026-12-09）\n\n修正模组玩法说明中的错误。\n\n适用 Terraria 运行库：301720 至 301800。\n\n制作人员：木木Mokuzai、冬霖茆˶╸▵╺˶、哈基米 & 力力丝、billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage。\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 另类的召唤师 1.2（2026-12-08）\n\n大师和传奇模式新增 23 只可参战的首领宠物，并调整星尘龙的召唤和解锁。\n\n适用 Terraria 运行库：301720 至 301800。\n\n制作人员：木木Mokuzai、冬霖茆˶╸▵╺˶、哈基米 & 力力丝、billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage。\n"
+          "zh-Hans": "## 另类的召唤师 1.2.1（2026-12-09）\n\n修正模组玩法说明中的错误。\n\n适用 Terraria 运行库：301720 至 301800。\n\n制作人员：木木Mokuzai、冬霖茆˶╸▵╺˶、哈基米 & 力力丝、billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage。\n"
         },
         "localizedSummaries": {
-          "zh-Hans": "扩展召唤玩法。在场召唤物提供伤害和暴击加成。"
+          "zh-Hans": "扩展召唤玩法，包含召唤誓约、在场召唤物加成及大师和传奇模式的首领宠物。"
         }
       },
       "runtime": "csharp",
-      "updatedAt": "2026-12-08T10:59:02Z"
+      "updatedAt": "2026-12-08T17:04:23Z"
     },
     {
       "uid": "ae7cdb43-db09-4bd9-9fd5-50c82ebcb831",
@@ -12159,6 +12159,66 @@
       },
       "runtime": "csharp",
       "updatedAt": "2026-12-08T10:59:02Z"
+    },
+    {
+      "uid": "35bcfa01-aa3f-4de9-b179-60994f8059a2",
+      "id": "tonglingmod",
+      "version": "0.2.16",
+      "name": "遇到问题就通灵",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-tonglingmod-v0.2.16/tonglingmod-0.2.16.bl",
+        "sha256": "2761d70d2ac87d610c8dc416531e9c62b148abf42c9a375d7a166b71d1b1394d",
+        "size": 391070
+      },
+      "files": [
+        "icon.png",
+        "manifest.json",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "35bcfa01-aa3f-4de9-b179-60994f8059a2",
+        "id": "tonglingmod",
+        "name": "遇到问题就通灵",
+        "localizedNames": {
+          "zh-Hans": "遇到问题就通灵",
+          "en-US": "Summon When in Trouble"
+        },
+        "version": "0.2.16",
+        "author": "诺谛卡",
+        "authors": [
+          {
+            "name": "诺谛卡",
+            "role": "作者"
+          }
+        ],
+        "category": "内容扩展",
+        "summary": "使用通灵契约或自定义按键召唤熊猫。召唤会撞击附近敌人，并短暂给予通灵守护。",
+        "localizedSummaries": {
+          "zh-Hans": "使用通灵契约或自定义按键召唤熊猫。召唤会撞击附近敌人，并短暂给予通灵守护。"
+        },
+        "description": "使用通灵契约或自定义按键召唤熊猫。召唤会撞击附近敌人，并短暂给予通灵守护。",
+        "blVersion": 3,
+        "entry": "TonglingMod.dll",
+        "gameVersion": [
+          301763,
+          301763
+        ],
+        "dependencies": [],
+        "featured": false,
+        "updated": "2026-12-09",
+        "localizedDescriptions": {
+          "zh-Hans": "使用通灵契约或自定义按键召唤熊猫。召唤会撞击附近敌人，并短暂给予通灵守护。"
+        },
+        "changelog": "## 遇到问题就通灵 0.2.16（2026-12-09）\n\n首次收录。契约用 98 银币合成，无需制作站。通灵冷却 20 秒，通灵守护持续 4 秒。\n\n适用 Terraria 运行库：301763。\n\n制作人员：诺谛卡。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "## 遇到问题就通灵 0.2.16（2026-12-09）\n\n首次收录。契约用 98 银币合成，无需制作站。通灵冷却 20 秒，通灵守护持续 4 秒。\n\n适用 Terraria 运行库：301763。\n\n制作人员：诺谛卡。\n"
+        }
+      },
+      "runtime": "csharp",
+      "updatedAt": "2026-12-08T17:04:26Z"
     }
   ],
   "featured": [

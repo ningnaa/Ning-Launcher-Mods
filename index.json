@@ -9,7 +9,7 @@
       "manifest": {
         "uid": "ae638aa6-fef0-5958-9587-5ac35faa698c",
         "id": "CalamityMod",
-        "name": "Calamity Mod",
+        "name": "10帧灾厄尝鲜版(非官方)",
         "version": "2.2.4-r.20",
         "author": "The Calamity Dev Team",
         "authors": [
@@ -34,7 +34,7 @@
         "entry": "CalamityMod.dll",
         "dependencies": [],
         "localizedNames": {
-          "zh-Hans": "灾厄模组"
+          "zh-Hans": "10帧灾厄尝鲜版(非官方)"
         },
         "localizedSummaries": {
           "zh-Hans": "修复至尊灾厄护盾方框和硫磺海树贴图，优化太阳之灵的光芒绘制。"

@@ -1,4 +1,10 @@
-## 另类的召唤师 1.2.1（2026-12-09）
+## 另类的召唤师 1.3
+
+立誓后每种哨兵可保留一只。调整原版哨兵的攻击方式，并加入塔防联动扩展支持。
+
+适用 Terraria 运行库 301720 至 301800。制作人员 木木Mokuzai、冬霖茆˶╸▵╺˶、哈基米 & 力力丝、billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage。
+
+## 另类的召唤师 1.3（2026-12-09）
 
 修正模组玩法说明中的错误。
 
@@ -6,9 +12,20 @@
 
 制作人员：木木Mokuzai、冬霖茆˶╸▵╺˶、哈基米 & 力力丝、billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage。
 
+## 1.3 · 塔防更新
+
+- 每种哨兵只保留一只，同种重复召唤会被收掉
+- 未立誓时保持原版哨兵规则
+- 重置原版塔防攻击形式
+- 新增塔防附属的适配
+
+适配额外扩展:另类的召唤师DLC，另类召唤师-塔防扩展联动
+
 ## 1.2.1
 
 - 修复描述错误的问题
+
+## 1.2
 
 ## 另类的召唤师 1.2（2026-12-08）
 
@@ -17,10 +34,6 @@
 适用 Terraria 运行库：301720 至 301800。
 
 制作人员：木木Mokuzai、冬霖茆˶╸▵╺˶、哈基米 & 力力丝、billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage。
-
-# 更新日志
-
-## 1.2
 
 - 新增大师 / 传奇 Boss 宠物参战：23 只原版 Boss 宠物，对应 Boss 100% 掉落
 - 立誓后可召唤参战，每只计入 +4% 召唤伤害、+1% 召唤暴击

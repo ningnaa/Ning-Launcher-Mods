@@ -2,7 +2,7 @@
   "uid": "9b2f6a41-3c7d-4e58-a1b0-6d2c8f4e7a15",
   "id": "AltSummoner",
   "name": "另类的召唤师",
-  "version": "1.2.1",
+  "version": "1.3",
   "blVersion": 3,
   "gameVersion": [
     301720,
@@ -10,8 +10,8 @@
   ],
   "entry": "AltSummoner.cs",
   "category": "规则",
-  "summary": "扩展召唤玩法，包含召唤誓约、在场召唤物加成及大师和传奇模式的首领宠物。",
-  "description": "扩展召唤玩法，包含召唤誓约、在场召唤物加成及大师和传奇模式的首领宠物。",
+  "summary": "扩展召唤誓约、在场召唤物和首领宠物玩法。联机时建议仅房主使用召唤师玩法。",
+  "description": "扩展召唤誓约、在场召唤物和首领宠物玩法。联机时建议仅房主使用召唤师玩法。",
   "authors": [
     {
       "name": "木木Mokuzai",
@@ -35,15 +35,14 @@
   ],
   "license": "MIT（附加条款：二改需原作者 + 其余两位开发者之一同意）",
   "dependencies": [],
-  "updated": "2026-12-09",
   "localizedDescriptions": {
-    "zh-Hans": "扩展召唤玩法，包含召唤誓约、在场召唤物加成及大师和传奇模式的首领宠物。"
+    "zh-Hans": "扩展召唤誓约、在场召唤物和首领宠物玩法。联机时建议仅房主使用召唤师玩法。"
   },
-  "changelog": "## 另类的召唤师 1.2.1（2026-12-09）\n\n修正模组玩法说明中的错误。\n\n适用 Terraria 运行库：301720 至 301800。\n\n制作人员：木木Mokuzai、冬霖茆˶╸▵╺˶、哈基米 & 力力丝、billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage。\n",
+  "changelog": "## 另类的召唤师 1.3\n\n立誓后每种哨兵可保留一只。调整原版哨兵的攻击方式，并加入塔防联动扩展支持。\n\n适用 Terraria 运行库 301720 至 301800。制作人员 木木Mokuzai、冬霖茆˶╸▵╺˶、哈基米 & 力力丝、billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage。\n",
   "localizedChangelogs": {
-    "zh-Hans": "## 另类的召唤师 1.2.1（2026-12-09）\n\n修正模组玩法说明中的错误。\n\n适用 Terraria 运行库：301720 至 301800。\n\n制作人员：木木Mokuzai、冬霖茆˶╸▵╺˶、哈基米 & 力力丝、billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage。\n"
+    "zh-Hans": "## 另类的召唤师 1.3\n\n立誓后每种哨兵可保留一只。调整原版哨兵的攻击方式，并加入塔防联动扩展支持。\n\n适用 Terraria 运行库 301720 至 301800。制作人员 木木Mokuzai、冬霖茆˶╸▵╺˶、哈基米 & 力力丝、billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage。\n"
   },
   "localizedSummaries": {
-    "zh-Hans": "扩展召唤玩法，包含召唤誓约、在场召唤物加成及大师和传奇模式的首领宠物。"
+    "zh-Hans": "扩展召唤誓约、在场召唤物和首领宠物玩法。联机时建议仅房主使用召唤师玩法。"
   }
 }

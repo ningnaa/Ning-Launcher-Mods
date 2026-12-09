@@ -9760,38 +9760,40 @@
     {
       "uid": "d224fff2-6731-4fe5-a726-ad3b8eb3c89a",
       "id": "MeleeWeaponEffects",
-      "name": "近战特效修改",
-      "version": "1.8.73",
+      "name": "MeleeWeaponEffects",
+      "version": "1.8.78",
       "runtime": "csharp",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MeleeWeaponEffects-v1.8.73/MeleeWeaponEffects-1.8.73.bl",
-        "size": 873945,
-        "sha256": "c213e552e72f43fa809f8982d5e4c957aa696a70fbf13d9f72063a57e05243ac"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MeleeWeaponEffects-v1.8.78/MeleeWeaponEffects-1.8.78.bl",
+        "sha256": "43a9f2e6521dc0572d3be24c6af45fab58ac29167796de85775ad83514f4db3d",
+        "size": 859178
       },
       "files": [
-        "manifest.json",
-        "icon.png",
-        "description.md",
-        "changelog.md",
-        "license.md",
-        "changelog_zh-Hans.md",
-        "description_en-US.md",
         "description_zh-Hans.md",
+        "README.md",
+        "description.md",
+        "changelog_zh-Hans.md",
+        "icon.png",
+        "manifest.json",
+        "changelog.md",
+        "description_en-US.md",
+        "license.md",
         "authors/avatar_xiaolv.png"
       ],
       "manifest": {
         "uid": "d224fff2-6731-4fe5-a726-ad3b8eb3c89a",
         "id": "MeleeWeaponEffects",
-        "name": "近战特效修改",
+        "name": "MeleeWeaponEffects",
         "localizedNames": {
           "zh-Hans": "近战特效修改"
         },
-        "summary": "为近战武器加入刀光、触屏蓄力与命中反馈，支持联机同步刀光。",
+        "summary": "为原版近战武器添加挥砍特效和命中反馈。",
         "localizedSummaries": {
-          "zh-Hans": "为近战武器加入刀光、触屏蓄力与命中反馈，支持联机同步刀光。"
+          "zh-Hans": "为原版近战武器添加挥砍特效和命中反馈。"
         },
-        "description": "## 近战特效修改 1.8.73（2026-12-03）\n\n联机时由出招方生成刀光与剑气，并同步方向、宽度、颜色和持续时间。顿帧与击退由单机或服务端处理，避免客户端反复覆盖 NPC 速度。\n\n适用运行库 301720 至 301763。原版作者 WindMind，手机端移植小绿。MIT 许可。\n\n为近战武器加上刀光、命中顿帧与震动，另有触屏蓄力斩和轻量模式。\n\n- 刀光：能挥的剑挥一下甩出一道刀光，两刀方向交替；颜色跟手里武器的主色走（内置 412 把武器配色），想统一纯白就在设置里选「纯白」。\n- 只改剑：长矛、回旋镖、悠悠球、链球保持原版动作；永夜刃、真断钢剑、真永夜刃、泰拉刃这类真近战剑照常有刀光，原有剑气也一道不少。\n- 命中：砍中时目标顿一下、屏幕轻震，重剑顿得更久、震得更明显。\n- 蓄力斩：按住屏幕上的「蓄力斩」蓄满再松手，放出更大的一刀，伤害更高。\n- 轻量模式：手机卡就打开，只留刀光，关掉火花、尘土和抖屏；气浪特效默认关闭，需要时在设置里开启。\n- 可调：刀光宽度、颜色、边缘光、蓄力伤害、震动、推动都能改；宽度拉到 0 只关刀光，伤害照常结算。\n\n有 bug 或建议：在频道搜索移植者「小绿」，到对应的帖子下面留言（附复现步骤、机型和启动器日志）。\n交流群：1135869860",
-        "version": "1.8.73",
+        "description": "为原版近战武器添加挥砍特效和命中反馈。",
+        "type": "mod",
+        "version": "1.8.78",
         "authors": [
           {
             "name": "WindMind",
@@ -9807,8 +9809,13 @@
         ],
         "category": "玩法",
         "license": "MIT",
-        "updated": "2026-12-03",
+        "updated": "2026-12-09",
         "blVersion": 2,
+        "gameVersion": [
+          301720,
+          301763
+        ],
+        "entry": "MeleeWeaponEffects.cs",
         "dependencies": [],
         "links": [
           {
@@ -9817,27 +9824,14 @@
           }
         ],
         "localizedDescriptions": {
-          "zh-Hans": "## 近战特效修改 1.8.73（2026-12-03）\n\n联机时由出招方生成刀光与剑气，并同步方向、宽度、颜色和持续时间。顿帧与击退由单机或服务端处理，避免客户端反复覆盖 NPC 速度。\n\n适用运行库 301720 至 301763。原版作者 WindMind，手机端移植小绿。MIT 许可。\n\n为近战武器加上刀光、命中顿帧与震动，另有触屏蓄力斩和轻量模式。\n\n- 刀光：能挥的剑挥一下甩出一道刀光，两刀方向交替；颜色跟手里武器的主色走（内置 412 把武器配色），想统一纯白就在设置里选「纯白」。\n- 只改剑：长矛、回旋镖、悠悠球、链球保持原版动作；永夜刃、真断钢剑、真永夜刃、泰拉刃这类真近战剑照常有刀光，原有剑气也一道不少。\n- 命中：砍中时目标顿一下、屏幕轻震，重剑顿得更久、震得更明显。\n- 蓄力斩：按住屏幕上的「蓄力斩」蓄满再松手，放出更大的一刀，伤害更高。\n- 轻量模式：手机卡就打开，只留刀光，关掉火花、尘土和抖屏；气浪特效默认关闭，需要时在设置里开启。\n- 可调：刀光宽度、颜色、边缘光、蓄力伤害、震动、推动都能改；宽度拉到 0 只关刀光，伤害照常结算。\n\n有 bug 或建议：在频道搜索移植者「小绿」，到对应的帖子下面留言（附复现步骤、机型和启动器日志）。\n交流群：1135869860"
+          "zh-Hans": "为原版近战武器添加挥砍特效和命中反馈。"
         },
-        "pages": [
-          {
-            "title": "更新日志",
-            "file": "changelog_zh-Hans.md"
-          }
-        ],
-        "entry": "MeleeWeaponEffects.cs",
-        "changelog": "## 近战特效修改 1.8.73（2026-12-03）\n\n联机时由出招方生成刀光与剑气，并同步方向、宽度、颜色和持续时间。顿帧与击退由单机或服务端处理，避免客户端反复覆盖 NPC 速度。\n\n适用运行库 301720 至 301763。原版作者 WindMind，手机端移植小绿。MIT 许可。",
+        "changelog": "## MeleeWeaponEffects 1.8.78（2026-12-09）\n\n整理更新日志。自 1.8.73 以来增加收刀音、蓄力输入缓冲，并保留模组武器自身的攻击逻辑。\n\n适用 Terraria 运行库 301720 至 301763。制作人员 WindMind、小绿。\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 近战特效修改 1.8.73（2026-12-03）\n\n联机时由出招方生成刀光与剑气，并同步方向、宽度、颜色和持续时间。顿帧与击退由单机或服务端处理，避免客户端反复覆盖 NPC 速度。\n\n适用运行库 301720 至 301763。原版作者 WindMind，手机端移植小绿。MIT 许可。"
-        },
-        "modRuntime": "csharp",
-        "type": "mod",
-        "gameVersion": [
-          301720,
-          301763
-        ]
+          "zh-Hans": "## MeleeWeaponEffects 1.8.78（2026-12-09）\n\n整理更新日志。自 1.8.73 以来增加收刀音、蓄力输入缓冲，并保留模组武器自身的攻击逻辑。\n\n适用 Terraria 运行库 301720 至 301763。制作人员 WindMind、小绿。\n"
+        }
       },
-      "updatedAt": "2026-12-02T23:49:46Z",
+      "updatedAt": "2026-12-09T09:13:34Z",
       "publishedAt": "2026-11-28T19:31:31Z"
     },
     {
@@ -10914,27 +10908,27 @@
       "uid": "7c3f9a21-4d8e-4b6a-9f10-2e5c8d7a6b43",
       "id": "extraaccessoryslots",
       "name": "额外饰品槽（联机版）",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "runtime": "js",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-extraaccessoryslots-v1.5.0/extraaccessoryslots-1.5.0.bl",
-        "size": 566107,
-        "sha256": "ae6780adfc53b794d4054d168d3c397b7f3499e2636aa7040b928ae37dc460ba"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-extraaccessoryslots-v1.6.0/extraaccessoryslots-1.6.0.bl",
+        "sha256": "37d58f0591c8972639933e38e22aca3981351a7b560c00b6c9d2ca107b42aa47",
+        "size": 566689
       },
       "files": [
-        "manifest.json",
-        "icon.png",
         "banner.png",
-        "description.md",
         "changelog.md",
         "changelog_zh-Hans.md",
-        "description_zh-Hans.md"
+        "description.md",
+        "description_zh-Hans.md",
+        "icon.png",
+        "manifest.json"
       ],
       "manifest": {
         "uid": "7c3f9a21-4d8e-4b6a-9f10-2e5c8d7a6b43",
         "id": "extraaccessoryslots",
         "name": "额外饰品槽（联机版）",
-        "version": "1.5.0",
+        "version": "1.6.0",
         "type": "mod",
         "blVersion": 2,
         "entry": "main.js",
@@ -10949,25 +10943,25 @@
           }
         ],
         "category": "玩法",
-        "summary": "按当前世界的 Boss 和事件进度解锁额外饰品槽，每页 5 格，最多 30 格。作者授权上传。",
+        "summary": "按当前世界的首领和事件进度解锁额外饰品槽。",
         "localizedNames": {
           "zh-Hans": "额外饰品槽（联机版）"
         },
         "localizedSummaries": {
-          "zh-Hans": "按当前世界的 Boss 和事件进度解锁额外饰品槽，每页 5 格，最多 30 格。作者授权上传。"
+          "zh-Hans": "按当前世界的首领和事件进度解锁额外饰品槽。"
         },
         "dependencies": [],
-        "updated": "2026-12-01",
-        "description": "## 额外饰品槽（联机版）1.5.0（2026-12-01）\n\n修复装备在已解锁额外槽中的饰品效果不生效的问题。额外槽内的饰品随角色保存，解锁数量取决于当前世界已击败的 Boss 和已完成的事件，每页 5 格，最多 30 格。\n\n适用于 Terraria 1.4.5.8.6（Build 301720）。作者：镜心。作者授权上传。",
+        "updated": "2026-12-09",
+        "description": "按当前世界的首领和事件进度解锁额外饰品槽。",
         "localizedDescriptions": {
-          "zh-Hans": "## 额外饰品槽（联机版）1.5.0（2026-12-01）\n\n修复装备在已解锁额外槽中的饰品效果不生效的问题。额外槽内的饰品随角色保存，解锁数量取决于当前世界已击败的 Boss 和已完成的事件，每页 5 格，最多 30 格。\n\n适用于 Terraria 1.4.5.8.6（Build 301720）。作者：镜心。作者授权上传。"
+          "zh-Hans": "按当前世界的首领和事件进度解锁额外饰品槽。"
         },
-        "changelog": "## 额外饰品槽（联机版）1.5.0（2026-12-01）\n\n修复装备在已解锁额外槽中的饰品效果不生效的问题。额外槽内的饰品随角色保存，解锁数量取决于当前世界已击败的 Boss 和已完成的事件，每页 5 格，最多 30 格。\n\n适用于 Terraria 1.4.5.8.6（Build 301720）。作者：镜心。作者授权上传。",
+        "changelog": "## 额外饰品槽（联机版） 1.6.0（2026-12-09）\n\n更新联机版至 1.6.0。饰品随角色保存，槽位按世界进度解锁。\n\n适用 Terraria 运行库 301720。制作人员 镜心。\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 额外饰品槽（联机版）1.5.0（2026-12-01）\n\n修复装备在已解锁额外槽中的饰品效果不生效的问题。额外槽内的饰品随角色保存，解锁数量取决于当前世界已击败的 Boss 和已完成的事件，每页 5 格，最多 30 格。\n\n适用于 Terraria 1.4.5.8.6（Build 301720）。作者：镜心。作者授权上传。"
+          "zh-Hans": "## 额外饰品槽（联机版） 1.6.0（2026-12-09）\n\n更新联机版至 1.6.0。饰品随角色保存，槽位按世界进度解锁。\n\n适用 Terraria 运行库 301720。制作人员 镜心。\n"
         }
       },
-      "updatedAt": "2026-12-01T06:00:45Z",
+      "updatedAt": "2026-12-09T09:13:35Z",
       "publishedAt": "2026-11-28T19:31:31Z"
     },
     {
@@ -11890,21 +11884,21 @@
       "uid": "8f4c2d61-7a3e-4b95-a1c8-3d6e0f2b9a47",
       "id": "AutoWork",
       "name": "自动打工",
-      "version": "0.13.2",
+      "version": "0.15.0",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AutoWork-v0.13.2/AutoWork-0.13.2.bl",
-        "sha256": "8da198ada0825cd2b6ae560afaa0b2f05537b248a7683ea811e0f09093c215c2",
-        "size": 106651
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AutoWork-v0.15.0/AutoWork-0.15.0.bl",
+        "sha256": "02d4c6987cec16f2e17ea8c230cbefa0c27ac444aa3ae4c0858e6c8f8d53c655",
+        "size": 111156
       },
       "files": [
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "description_zh-Hans.md",
         "authors/xiaolv.png",
         "manifest.json",
-        "changelog_zh-Hans.md",
-        "changelog.md",
-        "description.md",
         "license.md",
-        "description_zh-Hans.md",
-        "icon.png"
+        "changelog_zh-Hans.md"
       ],
       "manifest": {
         "uid": "8f4c2d61-7a3e-4b95-a1c8-3d6e0f2b9a47",
@@ -11914,7 +11908,7 @@
           "zh-Hans": "自动打工",
           "en-US": "Auto Work"
         },
-        "version": "0.13.2",
+        "version": "0.15.0",
         "authors": [
           {
             "name": "小绿",
@@ -11930,7 +11924,7 @@
           "en-US": "Opened from a game-native touch button. Five toggles: auto fishing, auto tree chopping with item magnet, a platform-tower house builder, an arena platform builder, and auto potion drinking. All vanilla logic, real materials."
         },
         "license": "MIT",
-        "updated": "2026-12-08",
+        "updated": "2026-12-09",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -11944,13 +11938,13 @@
         "localizedDescriptions": {
           "zh-Hans": "提供自动钓鱼、砍树、建造、喝药和分类入箱。"
         },
-        "changelog": "## 自动打工 0.13.2（2026-12-08）\n\n统一触屏坐标换算，家具和工作台成功放置后才扣料，并优化分类入箱、钓鱼和砍树。\n\n适用 Terraria 运行库：301720 至 301763。\n\n制作人员：小绿。\n",
+        "changelog": "## 自动打工 0.15.0（2026-12-09）\n\n掉落物吸附改为独立开关，范围可在 4 至 24 格调整。\n\n适用 Terraria 运行库 301720 至 301763。制作人员 小绿。\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 自动打工 0.13.2（2026-12-08）\n\n统一触屏坐标换算，家具和工作台成功放置后才扣料，并优化分类入箱、钓鱼和砍树。\n\n适用 Terraria 运行库：301720 至 301763。\n\n制作人员：小绿。\n"
+          "zh-Hans": "## 自动打工 0.15.0（2026-12-09）\n\n掉落物吸附改为独立开关，范围可在 4 至 24 格调整。\n\n适用 Terraria 运行库 301720 至 301763。制作人员 小绿。\n"
         }
       },
       "runtime": "csharp",
-      "updatedAt": "2026-12-08T10:59:02Z"
+      "updatedAt": "2026-12-09T09:13:34Z"
     },
     {
       "uid": "9b2f6a41-3c7d-4e58-a1b0-6d2c8f4e7a15",
@@ -12219,6 +12213,72 @@
       },
       "runtime": "csharp",
       "updatedAt": "2026-12-08T17:04:26Z"
+    },
+    {
+      "uid": "570c3379-2d07-4a48-a72c-f17763aa3f66",
+      "id": "wanhunfan-full",
+      "version": "1.4.2",
+      "name": "万魂幡",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-wanhunfan-full-v1.4.2/wanhunfan-full-1.4.2.bl",
+        "sha256": "29a296a2faae3a45011351d1ec6d7c650ecb9c138f359b13f1b5f3657bec6edb",
+        "size": 33015716
+      },
+      "files": [
+        "icon.png",
+        "manifest.json",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "570c3379-2d07-4a48-a72c-f17763aa3f66",
+        "id": "wanhunfan-full",
+        "name": "万魂幡",
+        "version": "1.4.2",
+        "authors": [
+          {
+            "name": "3分制作🤔",
+            "role": "开发"
+          }
+        ],
+        "type": "mod",
+        "category": "Armas",
+        "summary": "独立的万魂幡成长玩法，新增专用技能控件。",
+        "license": "MIT",
+        "updated": "2026-12-09",
+        "blVersion": 2,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "entry": "main.js",
+        "dependencies": [],
+        "localizedNames": {
+          "zh-Hans": "万魂幡",
+          "en-US": "万魂幡"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "独立的万魂幡成长玩法，新增专用技能控件。",
+          "en-US": "【万魂幡·完整玩法 1.0.0 独立模组】从问仙完整抽取万魂幡体系：1~10阶万魂幡+魂火弹+环绕幡+定魂锁/拘魂/幡来时停领域/召唤生魂全部进阶技能+13种魂系材料+墓地合成配方+魂矿世界生成+Boss/小怪掉落+全部贴图音效。已切断与修炼系统的耦合（不加经验/不掉灵气/不标记境界Boss），已移除全部坐骑与其他门派技能。数值算法(Tunables)完整保留。"
+        },
+        "localizationEdition": {
+          "language": "zh-Hans",
+          "revision": 208,
+          "baseVersion": "2.9.99"
+        },
+        "description": "独立的万魂幡成长玩法，新增专用技能控件。",
+        "localizedDescriptions": {
+          "zh-Hans": "独立的万魂幡成长玩法，新增专用技能控件。"
+        },
+        "changelog": "## 万魂幡 1.4.2（2026-12-09）\n\n首领升级材料直接放入背包，拘魂可分配多个目标。\n\n适用 Terraria 运行库 301720。制作人员 3分制作🤔。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "## 万魂幡 1.4.2（2026-12-09）\n\n首领升级材料直接放入背包，拘魂可分配多个目标。\n\n适用 Terraria 运行库 301720。制作人员 3分制作🤔。\n"
+        }
+      },
+      "runtime": "js",
+      "updatedAt": "2026-12-09T09:13:36Z"
     }
   ],
   "featured": [

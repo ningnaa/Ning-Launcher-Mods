@@ -6,7 +6,7 @@
     "zh-Hans": "自动打工",
     "en-US": "Auto Work"
   },
-  "version": "0.13.2",
+  "version": "0.15.0",
   "authors": [
     {
       "name": "小绿",
@@ -22,7 +22,7 @@
     "en-US": "Opened from a game-native touch button. Five toggles: auto fishing, auto tree chopping with item magnet, a platform-tower house builder, an arena platform builder, and auto potion drinking. All vanilla logic, real materials."
   },
   "license": "MIT",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "blVersion": 3,
   "gameVersion": [
     301720,
@@ -36,8 +36,8 @@
   "localizedDescriptions": {
     "zh-Hans": "提供自动钓鱼、砍树、建造、喝药和分类入箱。"
   },
-  "changelog": "## 自动打工 0.13.2（2026-12-08）\n\n统一触屏坐标换算，家具和工作台成功放置后才扣料，并优化分类入箱、钓鱼和砍树。\n\n适用 Terraria 运行库：301720 至 301763。\n\n制作人员：小绿。\n",
+  "changelog": "## 自动打工 0.15.0（2026-12-09）\n\n掉落物吸附改为独立开关，范围可在 4 至 24 格调整。\n\n适用 Terraria 运行库 301720 至 301763。制作人员 小绿。\n",
   "localizedChangelogs": {
-    "zh-Hans": "## 自动打工 0.13.2（2026-12-08）\n\n统一触屏坐标换算，家具和工作台成功放置后才扣料，并优化分类入箱、钓鱼和砍树。\n\n适用 Terraria 运行库：301720 至 301763。\n\n制作人员：小绿。\n"
+    "zh-Hans": "## 自动打工 0.15.0（2026-12-09）\n\n掉落物吸附改为独立开关，范围可在 4 至 24 格调整。\n\n适用 Terraria 运行库 301720 至 301763。制作人员 小绿。\n"
   }
 }

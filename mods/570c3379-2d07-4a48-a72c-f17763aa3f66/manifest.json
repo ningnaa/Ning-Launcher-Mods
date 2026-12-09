@@ -1,0 +1,45 @@
+{
+  "uid": "570c3379-2d07-4a48-a72c-f17763aa3f66",
+  "id": "wanhunfan-full",
+  "name": "万魂幡",
+  "version": "1.4.2",
+  "authors": [
+    {
+      "name": "3分制作🤔",
+      "role": "开发"
+    }
+  ],
+  "type": "mod",
+  "category": "Armas",
+  "summary": "独立的万魂幡成长玩法，新增专用技能控件。",
+  "license": "MIT",
+  "updated": "2026-12-09",
+  "blVersion": 2,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "entry": "main.js",
+  "dependencies": [],
+  "localizedNames": {
+    "zh-Hans": "万魂幡",
+    "en-US": "万魂幡"
+  },
+  "localizedSummaries": {
+    "zh-Hans": "独立的万魂幡成长玩法，新增专用技能控件。",
+    "en-US": "【万魂幡·完整玩法 1.0.0 独立模组】从问仙完整抽取万魂幡体系：1~10阶万魂幡+魂火弹+环绕幡+定魂锁/拘魂/幡来时停领域/召唤生魂全部进阶技能+13种魂系材料+墓地合成配方+魂矿世界生成+Boss/小怪掉落+全部贴图音效。已切断与修炼系统的耦合（不加经验/不掉灵气/不标记境界Boss），已移除全部坐骑与其他门派技能。数值算法(Tunables)完整保留。"
+  },
+  "localizationEdition": {
+    "language": "zh-Hans",
+    "revision": 208,
+    "baseVersion": "2.9.99"
+  },
+  "description": "独立的万魂幡成长玩法，新增专用技能控件。",
+  "localizedDescriptions": {
+    "zh-Hans": "独立的万魂幡成长玩法，新增专用技能控件。"
+  },
+  "changelog": "## 万魂幡 1.4.2（2026-12-09）\n\n首领升级材料直接放入背包，拘魂可分配多个目标。\n\n适用 Terraria 运行库 301720。制作人员 3分制作🤔。\n",
+  "localizedChangelogs": {
+    "zh-Hans": "## 万魂幡 1.4.2（2026-12-09）\n\n首领升级材料直接放入背包，拘魂可分配多个目标。\n\n适用 Terraria 运行库 301720。制作人员 3分制作🤔。\n"
+  }
+}

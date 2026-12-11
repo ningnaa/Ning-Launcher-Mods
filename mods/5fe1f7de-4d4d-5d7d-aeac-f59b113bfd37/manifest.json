@@ -2,12 +2,12 @@
   "uid": "5fe1f7de-4d4d-5d7d-aeac-f59b113bfd37",
   "id": "Autofish",
   "name": "自动钓鱼",
-  "version": "1.2.3-ningcs.1",
+  "version": "1.2.3-r.2",
   "blVersion": 3,
   "entry": "Autofish.cs",
   "gameVersion": [
-    301720,
-    301720
+    301763,
+    301763
   ],
   "dependencies": [],
   "authors": [
@@ -27,8 +27,8 @@
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2621687273"
     }
   ],
-  "description": "咬钩后自动收竿并再次抛竿。可固定抛点、按声呐分类过滤并续用钓鱼药水。首次仍需手动抛竿。",
-  "updated": "2026-11-19",
+  "description": "咬钩后自动收竿并再次抛竿。可固定抛点、按声呐分类过滤并续用钓鱼药水。首次仍需手动抛竿。\n\n# 自动钓鱼 1.2.3-r.2\n\n日期：2026-12-11\n\n- 改善自动钓鱼、相关增益与玩家状态处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Cyrilly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n",
+  "updated": "2026-12-11",
   "pages": [
     {
       "title": "更新日志",
@@ -46,5 +46,13 @@
   "localizedSummaries": {
     "zh-Hans": "咬钩后自动收竿并再次抛竿。可固定抛点、按声呐分类过滤并续用钓鱼药水。首次仍需手动抛竿。"
   },
-  "modRuntime": "csharp"
+  "modRuntime": "csharp",
+  "localizedDescriptions": {
+    "zh-Hans": "咬钩后自动收竿并再次抛竿。可固定抛点、按声呐分类过滤并续用钓鱼药水。首次仍需手动抛竿。\n\n# 自动钓鱼 1.2.3-r.2\n\n日期：2026-12-11\n\n- 改善自动钓鱼、相关增益与玩家状态处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Cyrilly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n"
+  },
+  "changelog": "# 自动钓鱼 1.2.3-r.2\n\n日期：2026-12-11\n\n- 改善自动钓鱼、相关增益与玩家状态处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Cyrilly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n",
+  "localizedChangelogs": {
+    "zh-Hans": "# 自动钓鱼 1.2.3-r.2\n\n日期：2026-12-11\n\n- 改善自动钓鱼、相关增益与玩家状态处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Cyrilly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n"
+  },
+  "category": ""
 }

@@ -2,12 +2,12 @@
   "uid": "d30bf135-6abd-586d-b1be-25212bffb475",
   "id": "AutoReroll",
   "name": "自动重铸",
-  "version": "2024.8.31-r.2",
+  "version": "2024.8.31-r.3",
   "blVersion": 3,
   "entry": "AutoReroll.cs",
   "gameVersion": [
-    301720,
-    301720
+    301763,
+    301763
   ],
   "dependencies": [],
   "authors": [
@@ -27,8 +27,8 @@
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2707400823"
     }
   ],
-  "description": "与哥布林工匠交谈后可按目标词缀自动重铸，设置保留金额并查看最近一次属性变化。",
-  "updated": "2026-11-26",
+  "description": "与哥布林工匠交谈后可按目标词缀自动重铸，设置保留金额并查看最近一次属性变化。\n\n# 自动重铸 2024.8.31-r.3\n\n日期：2026-12-11\n\n- 改善自动重铸面板、费用显示与重铸流程的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Sad Onion（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n",
+  "updated": "2026-12-11",
   "pages": [
     {
       "title": "更新日志",
@@ -46,5 +46,13 @@
   "localizedSummaries": {
     "zh-Hans": "与哥布林工匠交谈后可按目标词缀自动重铸，设置保留金额并查看最近一次属性变化。"
   },
-  "modRuntime": "csharp"
+  "modRuntime": "csharp",
+  "localizedDescriptions": {
+    "zh-Hans": "与哥布林工匠交谈后可按目标词缀自动重铸，设置保留金额并查看最近一次属性变化。\n\n# 自动重铸 2024.8.31-r.3\n\n日期：2026-12-11\n\n- 改善自动重铸面板、费用显示与重铸流程的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Sad Onion（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n"
+  },
+  "changelog": "# 自动重铸 2024.8.31-r.3\n\n日期：2026-12-11\n\n- 改善自动重铸面板、费用显示与重铸流程的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Sad Onion（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n",
+  "localizedChangelogs": {
+    "zh-Hans": "# 自动重铸 2024.8.31-r.3\n\n日期：2026-12-11\n\n- 改善自动重铸面板、费用显示与重铸流程的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Sad Onion（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n"
+  },
+  "category": ""
 }

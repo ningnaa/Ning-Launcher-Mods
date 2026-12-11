@@ -2,12 +2,12 @@
   "uid": "6e06c101-1ba8-59de-9c81-85e624dff471",
   "id": "Antisocial",
   "name": "时装栏生效",
-  "version": "1.7-r.2",
+  "version": "1.7-r.3",
   "blVersion": 3,
   "entry": "Antisocial.cs",
   "gameVersion": [
-    301720,
-    301720
+    301763,
+    301763
   ],
   "dependencies": [],
   "authors": [
@@ -27,8 +27,8 @@
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2564872136"
     }
   ],
-  "description": "让配置指定的时装饰品栏提供属性，可选时装盔甲与套装加成。时装盔甲效果默认关闭。",
-  "updated": "2026-11-25",
+  "description": "让配置指定的时装饰品栏提供属性，可选时装盔甲与套装加成。时装盔甲效果默认关闭。\n\n# 时装栏生效 1.7-r.3\n\n日期：2026-12-11\n\n- 改善时装栏装备生效功能的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+  "updated": "2026-12-11",
   "pages": [
     {
       "title": "更新日志",
@@ -37,10 +37,6 @@
     {
       "title": "来源与署名",
       "file": "credits.md"
-    },
-    {
-      "title": "更新日志",
-      "file": "changelog_zh-Hans.md"
     }
   ],
   "localizedNames": {
@@ -49,5 +45,13 @@
   "localizedSummaries": {
     "zh-Hans": "让配置指定的时装饰品栏提供属性，可选时装盔甲与套装加成。时装盔甲效果默认关闭。"
   },
-  "modRuntime": "csharp"
+  "modRuntime": "csharp",
+  "localizedDescriptions": {
+    "zh-Hans": "让配置指定的时装饰品栏提供属性，可选时装盔甲与套装加成。时装盔甲效果默认关闭。\n\n# 时装栏生效 1.7-r.3\n\n日期：2026-12-11\n\n- 改善时装栏装备生效功能的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+  },
+  "changelog": "# 时装栏生效 1.7-r.3\n\n日期：2026-12-11\n\n- 改善时装栏装备生效功能的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+  "localizedChangelogs": {
+    "zh-Hans": "# 时装栏生效 1.7-r.3\n\n日期：2026-12-11\n\n- 改善时装栏装备生效功能的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+  },
+  "category": ""
 }

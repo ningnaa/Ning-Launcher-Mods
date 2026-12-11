@@ -2,12 +2,12 @@
   "uid": "48ca24c7-5faf-599d-b624-5c08939c28f7",
   "id": "SerousCommonLib",
   "name": "absoluteAquarian Utilities",
-  "version": "1.0.6.2-r.2",
+  "version": "1.0.6.2-r.3",
   "blVersion": 3,
   "entry": "SerousCommonLib.cs",
   "gameVersion": [
-    301720,
-    301720
+    301763,
+    301763
   ],
   "dependencies": [],
   "authors": [
@@ -27,8 +27,8 @@
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2908170107"
     }
   ],
-  "description": "供魔法存储等模组使用的通用工具前置库，提供界面、文本输入与其他辅助接口。",
-  "updated": "2026-11-26",
+  "description": "供魔法存储等模组使用的通用工具前置库，提供界面、文本输入与其他辅助接口。\n\n# absoluteAquarian Utilities 1.0.6.2-r.3\n\n日期：2026-12-11\n\n- 改善输入框、物品格与可拖动面板在资源或界面状态变化时的稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- absoluteAquarian（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.txt。\n",
+  "updated": "2026-12-11",
   "localizedNames": {
     "zh-Hans": "absoluteAquarian Utilities"
   },
@@ -36,5 +36,13 @@
     "zh-Hans": "供魔法存储等模组使用的通用工具前置库，提供界面、文本输入与其他辅助接口。"
   },
   "modRuntime": "csharp",
-  "license": "MIT"
+  "license": "MIT",
+  "localizedDescriptions": {
+    "zh-Hans": "供魔法存储等模组使用的通用工具前置库，提供界面、文本输入与其他辅助接口。\n\n# absoluteAquarian Utilities 1.0.6.2-r.3\n\n日期：2026-12-11\n\n- 改善输入框、物品格与可拖动面板在资源或界面状态变化时的稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- absoluteAquarian（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.txt。\n"
+  },
+  "changelog": "# absoluteAquarian Utilities 1.0.6.2-r.3\n\n日期：2026-12-11\n\n- 改善输入框、物品格与可拖动面板在资源或界面状态变化时的稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- absoluteAquarian（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.txt。\n",
+  "localizedChangelogs": {
+    "zh-Hans": "# absoluteAquarian Utilities 1.0.6.2-r.3\n\n日期：2026-12-11\n\n- 改善输入框、物品格与可拖动面板在资源或界面状态变化时的稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- absoluteAquarian（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.txt。\n"
+  },
+  "category": ""
 }

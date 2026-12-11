@@ -2,7 +2,7 @@
   "uid": "cf82a986-79be-5c89-a675-35c056690591",
   "id": "BossChecklist",
   "name": "Boss 清单（C#）",
-  "version": "2.2.4-r.2",
+  "version": "2.2.4-r.3",
   "blVersion": 3,
   "entry": "BossChecklist.cs",
   "gameVersion": [
@@ -27,8 +27,8 @@
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2669644269"
     }
   ],
-  "description": "在书本里查看 Boss、事件、击败记录、召唤条件和战利品。轻点背包中的书本打开清单，按住滑动可更改位置。\n\n战利品页会重新读取模组宝藏袋的掉落规则，显示初始化后登记的专属掉落。保留获取条件、收集标记和原版宝藏袋列表。\n\n适用于 Terraria 1.4.6（301763）和柠版泰拉启动器 0.5.4.6（419）。与同功能 JS 版二选一启用。",
-  "updated": "2026-12-02",
+  "description": "在书本里查看 Boss、事件、击败记录、召唤条件和战利品。轻点背包中的书本打开清单，按住滑动可更改位置。\n\n# Boss 清单（C#） 2.2.4-r.3\n\n日期：2026-12-11\n\n- 改善首领清单、雷达与列表界面的移动版兼容性和稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- SheepishShepherd, jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+  "updated": "2026-12-11",
   "localizedNames": {
     "zh-Hans": "Boss 清单（C#）"
   },
@@ -36,8 +36,12 @@
     "zh-Hans": "在书本里查看 Boss、事件、击败记录、召唤条件和战利品。轻点背包中的书本打开清单，按住滑动可更改位置。"
   },
   "modRuntime": "csharp",
-  "changelog": "## Boss 清单（C#） 2.2.4-r.2（2026-12-02）\n\n打开战利品页时重新读取模组宝藏袋的掉落规则，补齐初始化之后登记的专属掉落；兼容已注册物品缺少展示样本的情况。保留获取条件、收集标记和原版宝藏袋列表。\n\n本次修复已适配 Terraria 1.4.6 与柠版泰拉启动器 0.5.4.6（419）。\n\n原作者 SheepishShepherd、jopojelly。柠版泰拉启动器（移动版汉化与维护）。",
+  "changelog": "# Boss 清单（C#） 2.2.4-r.3\n\n日期：2026-12-11\n\n- 改善首领清单、雷达与列表界面的移动版兼容性和稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- SheepishShepherd, jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
   "localizedChangelogs": {
-    "zh-Hans": "## Boss 清单（C#） 2.2.4-r.2（2026-12-02）\n\n打开战利品页时重新读取模组宝藏袋的掉落规则，补齐初始化之后登记的专属掉落；兼容已注册物品缺少展示样本的情况。保留获取条件、收集标记和原版宝藏袋列表。\n\n本次修复已适配 Terraria 1.4.6 与柠版泰拉启动器 0.5.4.6（419）。\n\n原作者 SheepishShepherd、jopojelly。柠版泰拉启动器（移动版汉化与维护）。"
-  }
+    "zh-Hans": "# Boss 清单（C#） 2.2.4-r.3\n\n日期：2026-12-11\n\n- 改善首领清单、雷达与列表界面的移动版兼容性和稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- SheepishShepherd, jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "在书本里查看 Boss、事件、击败记录、召唤条件和战利品。轻点背包中的书本打开清单，按住滑动可更改位置。\n\n# Boss 清单（C#） 2.2.4-r.3\n\n日期：2026-12-11\n\n- 改善首领清单、雷达与列表界面的移动版兼容性和稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- SheepishShepherd, jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+  },
+  "category": ""
 }

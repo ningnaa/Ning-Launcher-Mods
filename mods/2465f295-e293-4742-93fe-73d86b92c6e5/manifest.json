@@ -2,7 +2,7 @@
   "uid": "2465f295-e293-4742-93fe-73d86b92c6e5",
   "id": "touhoupets",
   "name": "东方宠物伙伴",
-  "version": "1.0.4-r.2",
+  "version": "1.0.4-r.3",
   "authors": [
     {
       "name": "中学生",
@@ -18,19 +18,19 @@
       "link": "https://github.com/JonataOliveiraa"
     },
     {
-      "name": "柠版泰拉启动器",
-      "role": "移动版汉化与维护"
+      "name": "柠娜",
+      "role": "维护者"
     }
   ],
   "category": "宠物",
   "type": "mod",
   "summary": "19 位东方角色化身宠物，由 Boss 掉落；她们拥有动画，会回应周围环境，并与玩家或其他伙伴交谈。",
   "license": "GPL-3.0",
-  "updated": "2026-11-06",
+  "updated": "2026-12-11",
   "blVersion": 2,
   "gameVersion": [
-    301720,
-    301720
+    301763,
+    301763
   ],
   "entry": "main.js",
   "dependencies": [],
@@ -55,8 +55,12 @@
     "revision": 1,
     "baseVersion": "1.0.4"
   },
-  "changelog": "## 东方宠物伙伴 1.0.4-r.2（2026-11-30）\n\n修复蕾米莉亚刚出现时可能弹出错误提示的问题。她的遮阳动作会根据所属玩家的位置、遮挡和天气正确判断。\n\n制作人员 · 中学生（原 tModLoader 模组）、Potato（Bunny Loader 移植）、柠版泰拉启动器（移动版汉化与维护）\n\n许可 · GPL-3.0",
+  "changelog": "# 东方宠物伙伴 1.0.4-r.3\n\n日期：2026-12-11\n\n- 修复普通宠物与照明宠物互相串染料的问题，芙兰朵露和早苗使用对应栏位的染料颜色。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 中学生（原 tModLoader 模组）\n- Potato（Bunny Loader 移植）\n- 柠娜（维护者）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
   "localizedChangelogs": {
-    "zh-Hans": "## 东方宠物伙伴 1.0.4-r.2（2026-11-30）\n\n修复蕾米莉亚刚出现时可能弹出错误提示的问题。她的遮阳动作会根据所属玩家的位置、遮挡和天气正确判断。\n\n制作人员 · 中学生（原 tModLoader 模组）、Potato（Bunny Loader 移植）、柠版泰拉启动器（移动版汉化与维护）\n\n许可 · GPL-3.0"
+    "zh-Hans": "# 东方宠物伙伴 1.0.4-r.3\n\n日期：2026-12-11\n\n- 修复普通宠物与照明宠物互相串染料的问题，芙兰朵露和早苗使用对应栏位的染料颜色。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 中学生（原 tModLoader 模组）\n- Potato（Bunny Loader 移植）\n- 柠娜（维护者）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
+  },
+  "description": "19 位东方角色化身宠物，由 Boss 掉落；她们拥有动画，会回应周围环境，并与玩家或其他伙伴交谈。\n\n# 东方宠物伙伴 1.0.4-r.3\n\n日期：2026-12-11\n\n- 修复普通宠物与照明宠物互相串染料的问题，芙兰朵露和早苗使用对应栏位的染料颜色。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 中学生（原 tModLoader 模组）\n- Potato（Bunny Loader 移植）\n- 柠娜（维护者）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
+  "localizedDescriptions": {
+    "zh-Hans": "19 位东方角色化身宠物，由 Boss 掉落；她们拥有动画，会回应周围环境，并与玩家或其他伙伴交谈。\n\n# 东方宠物伙伴 1.0.4-r.3\n\n日期：2026-12-11\n\n- 修复普通宠物与照明宠物互相串染料的问题，芙兰朵露和早苗使用对应栏位的染料颜色。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 中学生（原 tModLoader 模组）\n- Potato（Bunny Loader 移植）\n- 柠娜（维护者）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
   }
 }

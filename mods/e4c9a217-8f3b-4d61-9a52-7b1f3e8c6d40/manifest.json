@@ -2,11 +2,11 @@
   "uid": "e4c9a217-8f3b-4d61-9a52-7b1f3e8c6d40",
   "id": "AltSummonerPrismDLC",
   "name": "另类的召唤师 DLC",
-  "version": "1.0.0",
+  "version": "1.0.0-r.1",
   "blVersion": 3,
   "gameVersion": [
-    301720,
-    301800
+    301763,
+    301763
   ],
   "entry": "AltSummonerPrismDLC.cs",
   "category": "Content",
@@ -32,15 +32,19 @@
       "name": "Matthew Pablo",
       "role": "Boss Music (Orbital Colossus · CC BY 3.0)",
       "color": "#E8C170"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
     }
   ],
-  "updated": "2026-12-08",
-  "description": "将白天的光之女皇替换为万色棱镜女皇。支持独立挑战和主模组联动。",
+  "updated": "2026-12-11",
+  "description": "将白天的光之女皇替换为万色棱镜女皇。支持独立挑战和主模组联动。\n\n# 另类的召唤师 DLC 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善召唤流程、棱镜天空与冲击特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Author & Design）\n- 哈基米（AI Co-Author & Code）\n- Matthew Pablo（Boss Music (Orbital Colossus · CC BY 3.0)）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n",
   "localizedDescriptions": {
-    "zh-Hans": "将白天的光之女皇替换为万色棱镜女皇。支持独立挑战和主模组联动。"
+    "zh-Hans": "将白天的光之女皇替换为万色棱镜女皇。支持独立挑战和主模组联动。\n\n# 另类的召唤师 DLC 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善召唤流程、棱镜天空与冲击特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Author & Design）\n- 哈基米（AI Co-Author & Code）\n- Matthew Pablo（Boss Music (Orbital Colossus · CC BY 3.0)）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n"
   },
-  "changelog": "## 另类的召唤师 DLC 1.0.0（2026-12-08）\n\n首次发布三阶段首领挑战、专属视觉效果和万色棱镜召唤杖联动奖励。\n\n适用 Terraria 运行库：301720 至 301800。\n\n制作人员：力力丝、哈基米、Matthew Pablo。\n",
+  "changelog": "# 另类的召唤师 DLC 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善召唤流程、棱镜天空与冲击特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Author & Design）\n- 哈基米（AI Co-Author & Code）\n- Matthew Pablo（Boss Music (Orbital Colossus · CC BY 3.0)）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n",
   "localizedChangelogs": {
-    "zh-Hans": "## 另类的召唤师 DLC 1.0.0（2026-12-08）\n\n首次发布三阶段首领挑战、专属视觉效果和万色棱镜召唤杖联动奖励。\n\n适用 Terraria 运行库：301720 至 301800。\n\n制作人员：力力丝、哈基米、Matthew Pablo。\n"
+    "zh-Hans": "# 另类的召唤师 DLC 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善召唤流程、棱镜天空与冲击特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Author & Design）\n- 哈基米（AI Co-Author & Code）\n- Matthew Pablo（Boss Music (Orbital Colossus · CC BY 3.0)）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n"
   }
 }

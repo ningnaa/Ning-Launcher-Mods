@@ -2,12 +2,12 @@
   "uid": "b126964a-bf9f-5958-abff-d4dadca9133e",
   "id": "Census",
   "name": "城镇居民清单（C#）",
-  "version": "0.5.2.8-ningcs.1.fix.20261117.2",
+  "version": "0.5.2.8-r.2",
   "blVersion": 3,
   "entry": "Census.cs",
   "gameVersion": [
-    301720,
-    301720
+    301763,
+    301763
   ],
   "dependencies": [],
   "authors": [
@@ -32,10 +32,17 @@
     "zh-Hans": "城镇居民清单（C#）",
     "en-US": "Census - Town NPC Checklist (C# port)"
   },
-  "description": "在住房面板查看城镇居民、入住条件和居民位置，也可用 /TownProgress 查看进度。",
-  "updated": "2026-11-19",
+  "description": "在住房面板查看城镇居民、入住条件和居民位置，也可用 /TownProgress 查看进度。\n\n# 城镇居民清单（C#） 0.5.2.8-r.2\n\n日期：2026-12-11\n\n- 改善城镇居民清单及住房信息界面的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+  "updated": "2026-12-11",
   "localizedSummaries": {
     "zh-Hans": "在住房面板查看城镇居民、入住条件和居民位置，也可用 /TownProgress 查看进度。"
   },
-  "modRuntime": "csharp"
+  "modRuntime": "csharp",
+  "localizedDescriptions": {
+    "zh-Hans": "在住房面板查看城镇居民、入住条件和居民位置，也可用 /TownProgress 查看进度。\n\n# 城镇居民清单（C#） 0.5.2.8-r.2\n\n日期：2026-12-11\n\n- 改善城镇居民清单及住房信息界面的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+  },
+  "changelog": "# 城镇居民清单（C#） 0.5.2.8-r.2\n\n日期：2026-12-11\n\n- 改善城镇居民清单及住房信息界面的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+  "localizedChangelogs": {
+    "zh-Hans": "# 城镇居民清单（C#） 0.5.2.8-r.2\n\n日期：2026-12-11\n\n- 改善城镇居民清单及住房信息界面的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+  }
 }

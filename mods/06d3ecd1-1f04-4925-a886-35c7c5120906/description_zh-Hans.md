@@ -1,11 +1,19 @@
-# C# 开发示例
-
 C# 模组开发示例，包含示例竞技场子世界、智能光标高亮、内容注册及 API 用法。
 
-## 本版修复
+# C# 开发示例 0.43.1-r.3
 
-修复示例物品的提示颜色在保存后丢失的问题，并修复商人缺少部分商品时的商店回调报错。
+日期：2026-12-11
 
-适用于柠版泰拉启动器 0.5.2（411）及 Terraria Build 1720。
+- 更新开发示例的移动版兼容实现，改善示例内容加载与资源处理的稳定性。
 
-制作人员：Potato（Bunny Loader 移植）、tModLoader Team（原版 ExampleMod）、Animatak_（ModInvasion 设计、图标与文本）、柠版泰拉启动器（移动版汉化与维护）。
+兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。
+
+## 制作人员
+
+- Potato（Port para o Bunny Loader）
+- tModLoader Team（O ExampleMod original）
+- Animatak_（ModInvasion: design, Paladin Crusade and Grave Legion, icons and texts）
+- 柠版泰拉启动器（移动版汉化与维护）
+
+许可：保留原作者许可，正文见包内 license.md。
+

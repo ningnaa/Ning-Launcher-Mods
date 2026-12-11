@@ -2,12 +2,12 @@
   "uid": "b712d722-c62c-5dbb-a770-c9bc5d0b7024",
   "id": "Lights",
   "name": "光影",
-  "version": "1.5-r.3",
+  "version": "1.5-r.4",
   "blVersion": 3,
   "entry": "Lights.cs",
   "gameVersion": [
-    301720,
-    301720
+    301763,
+    301763
   ],
   "dependencies": [],
   "authors": [
@@ -27,13 +27,21 @@
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2670628346"
     }
   ],
-  "description": "提供可配置的光照和阴影效果。",
+  "description": "提供可配置的光照和阴影效果。\n\n# 光影 1.5-r.4\n\n日期：2026-12-11\n\n- 改善光影配置的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- yiyang233（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
   "localizedNames": {
     "zh-Hans": "光影"
   },
   "localizedSummaries": {
     "zh-Hans": "提供可配置的光照和阴影效果。"
   },
-  "updated": "2026-11-27",
-  "modRuntime": "csharp"
+  "updated": "2026-12-11",
+  "modRuntime": "csharp",
+  "localizedDescriptions": {
+    "zh-Hans": "提供可配置的光照和阴影效果。\n\n# 光影 1.5-r.4\n\n日期：2026-12-11\n\n- 改善光影配置的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- yiyang233（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+  },
+  "changelog": "# 光影 1.5-r.4\n\n日期：2026-12-11\n\n- 改善光影配置的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- yiyang233（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+  "localizedChangelogs": {
+    "zh-Hans": "# 光影 1.5-r.4\n\n日期：2026-12-11\n\n- 改善光影配置的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- yiyang233（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+  },
+  "category": ""
 }

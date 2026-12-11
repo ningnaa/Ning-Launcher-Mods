@@ -3810,11 +3810,11 @@
       "uid": "7b1e9c52-3f4a-4d6e-9a18-5c2d8e0f41a7",
       "id": "topdownmode",
       "name": "Top-Down Mode (teste)",
-      "version": "0.31.0-r.2",
+      "version": "0.31.0-r.3",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-topdownmode-v0.31.0-r.2/topdownmode-0.31.0-r.2.bl",
-        "sha256": "cb473286e71b0f3f44e62aa8002cafdaa52a2ef928bb4a66277dafe39df6f97d",
-        "size": 2867880
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-topdownmode-v0.31.0-r.3/topdownmode-0.31.0-r.3.bl",
+        "sha256": "a83299b4651092bdb3e3f50d94015d4394a26917b600667161f1873e51d070c8",
+        "size": 2818059
       },
       "files": [
         "manifest.json",
@@ -3823,13 +3823,15 @@
         "changelog.md",
         "description_zh-Hans.md",
         "authors/castorzeira.png",
-        "docs/background.jpg"
+        "docs/background.jpg",
+        "changelog_zh-Hans.md",
+        "description.md"
       ],
       "manifest": {
         "uid": "7b1e9c52-3f4a-4d6e-9a18-5c2d8e0f41a7",
         "id": "topdownmode",
         "name": "Top-Down Mode (teste)",
-        "version": "0.31.0-r.2",
+        "version": "0.31.0-r.3",
         "authors": [
           {
             "name": "Castorzeira",
@@ -3838,8 +3840,8 @@
         ],
         "category": "Gameplay",
         "summary": "Teste top-down: sem gravidade, 8 direções, golpe na direção do mouse e mundo top-down em ilha com os biomas do Terraria.",
-        "description": "VERSÃO BETA: este mod ainda não está completo e pode ter erros, bugs e comportamentos inesperados. Use por sua conta e risco e, de preferência, em mundos de teste (faça backup dos seus saves). O Top-Down Mode transforma o Terraria em um jogo de visão de cima: sem gravidade, com movimento em 8 direções, golpe de espada na direção do mouse, mundos novos gerados como ilha com os biomas do Terraria (rios, lagos, árvores, cactos, pedras e mato), água em movimento com nado, ciclo de dia e noite, profundidade (y-sort) de árvores, móveis e NPCs, e cavernas com minérios acessadas por escada. Novidades ainda estão sendo adicionadas e alguns sistemas podem mudar nas próximas versões.\n\n## 0.31.0-r.2\n\n- 洞穴过渡界面仅在透明度或提示文字变化时更新对应 UI 属性，停止空闲时的重复写入。\n- 保留原转场、存档行为和作者署名。\n",
-        "updated": "2026-10-25",
+        "description": "无重力、八方向移动、朝光标方向挥砍，并生成包含泰拉瑞亚生物群系的俯视角岛屿世界。\n\n# 俯视角模式（测试版） 0.31.0-r.3\n\n日期：2026-12-11\n\n- 修复碎屑高度读取错误导致的运行报错。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\n本模组仍为测试版本，可能出现错误或意外行为；建议使用测试世界，并先备份存档。\n\n## 制作人员\n\n- Castorzeira\n",
+        "updated": "2026-12-11",
         "blVersion": 2,
         "entry": "main.js",
         "theme": {
@@ -3857,21 +3859,32 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "0.31.0"
+        },
+        "gameVersion": [
+          301763,
+          301763
+        ],
+        "localizedDescriptions": {
+          "zh-Hans": "无重力、八方向移动、朝光标方向挥砍，并生成包含泰拉瑞亚生物群系的俯视角岛屿世界。\n\n# 俯视角模式（测试版） 0.31.0-r.3\n\n日期：2026-12-11\n\n- 修复碎屑高度读取错误导致的运行报错。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\n本模组仍为测试版本，可能出现错误或意外行为；建议使用测试世界，并先备份存档。\n\n## 制作人员\n\n- Castorzeira\n"
+        },
+        "changelog": "# 俯视角模式（测试版） 0.31.0-r.3\n\n日期：2026-12-11\n\n- 修复碎屑高度读取错误导致的运行报错。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Castorzeira\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 俯视角模式（测试版） 0.31.0-r.3\n\n日期：2026-12-11\n\n- 修复碎屑高度读取错误导致的运行报错。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Castorzeira\n"
         }
       },
       "publishedAt": "2026-10-26T17:28:54Z",
       "runtime": "js",
-      "updatedAt": "2026-11-28T19:31:31Z"
+      "updatedAt": "2026-12-11T12:43:53Z"
     },
     {
       "uid": "2465f295-e293-4742-93fe-73d86b92c6e5",
       "id": "touhoupets",
       "name": "东方宠物伙伴",
-      "version": "1.0.4-r.2",
+      "version": "1.0.4-r.3",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-touhoupets-v1.0.4-r.2/touhoupets-1.0.4-r.2.bl",
-        "sha256": "a38c4545d57b76a7105a23a1b56618e68e3b4e8b041de96df05b5aa18431ab78",
-        "size": 256104
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-touhoupets-v1.0.4-r.3/touhoupets-1.0.4-r.3.bl",
+        "sha256": "a3e0acf2d6390903cd8bf560760a1ebf68d544b63fff017a26b39579436d7081",
+        "size": 251791
       },
       "files": [
         "manifest.json",
@@ -3889,7 +3902,7 @@
         "uid": "2465f295-e293-4742-93fe-73d86b92c6e5",
         "id": "touhoupets",
         "name": "东方宠物伙伴",
-        "version": "1.0.4-r.2",
+        "version": "1.0.4-r.3",
         "authors": [
           {
             "name": "中学生",
@@ -3905,19 +3918,19 @@
             "link": "https://github.com/JonataOliveiraa"
           },
           {
-            "name": "柠版泰拉启动器",
-            "role": "移动版汉化与维护"
+            "name": "柠娜",
+            "role": "维护者"
           }
         ],
         "category": "宠物",
         "type": "mod",
         "summary": "19 位东方角色化身宠物，由 Boss 掉落；她们拥有动画，会回应周围环境，并与玩家或其他伙伴交谈。",
         "license": "GPL-3.0",
-        "updated": "2026-11-06",
+        "updated": "2026-12-11",
         "blVersion": 2,
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "entry": "main.js",
         "dependencies": [],
@@ -3942,12 +3955,16 @@
           "revision": 1,
           "baseVersion": "1.0.4"
         },
-        "changelog": "## 东方宠物伙伴 1.0.4-r.2（2026-11-30）\n\n修复蕾米莉亚刚出现时可能弹出错误提示的问题。她的遮阳动作会根据所属玩家的位置、遮挡和天气正确判断。\n\n制作人员 · 中学生（原 tModLoader 模组）、Potato（Bunny Loader 移植）、柠版泰拉启动器（移动版汉化与维护）\n\n许可 · GPL-3.0",
+        "changelog": "# 东方宠物伙伴 1.0.4-r.3\n\n日期：2026-12-11\n\n- 修复普通宠物与照明宠物互相串染料的问题，芙兰朵露和早苗使用对应栏位的染料颜色。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 中学生（原 tModLoader 模组）\n- Potato（Bunny Loader 移植）\n- 柠娜（维护者）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 东方宠物伙伴 1.0.4-r.2（2026-11-30）\n\n修复蕾米莉亚刚出现时可能弹出错误提示的问题。她的遮阳动作会根据所属玩家的位置、遮挡和天气正确判断。\n\n制作人员 · 中学生（原 tModLoader 模组）、Potato（Bunny Loader 移植）、柠版泰拉启动器（移动版汉化与维护）\n\n许可 · GPL-3.0"
+          "zh-Hans": "# 东方宠物伙伴 1.0.4-r.3\n\n日期：2026-12-11\n\n- 修复普通宠物与照明宠物互相串染料的问题，芙兰朵露和早苗使用对应栏位的染料颜色。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 中学生（原 tModLoader 模组）\n- Potato（Bunny Loader 移植）\n- 柠娜（维护者）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
+        },
+        "description": "19 位东方角色化身宠物，由 Boss 掉落；她们拥有动画，会回应周围环境，并与玩家或其他伙伴交谈。\n\n# 东方宠物伙伴 1.0.4-r.3\n\n日期：2026-12-11\n\n- 修复普通宠物与照明宠物互相串染料的问题，芙兰朵露和早苗使用对应栏位的染料颜色。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 中学生（原 tModLoader 模组）\n- Potato（Bunny Loader 移植）\n- 柠娜（维护者）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
+        "localizedDescriptions": {
+          "zh-Hans": "19 位东方角色化身宠物，由 Boss 掉落；她们拥有动画，会回应周围环境，并与玩家或其他伙伴交谈。\n\n# 东方宠物伙伴 1.0.4-r.3\n\n日期：2026-12-11\n\n- 修复普通宠物与照明宠物互相串染料的问题，芙兰朵露和早苗使用对应栏位的染料颜色。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 中学生（原 tModLoader 模组）\n- Potato（Bunny Loader 移植）\n- 柠娜（维护者）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
         }
       },
-      "updatedAt": "2026-11-30T16:54:02Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "js"
     },
     {
@@ -7011,11 +7028,11 @@
       "uid": "f7c355cb-8b92-4b31-9a92-5e3fbb23f4db",
       "id": "split",
       "name": "裂痕",
-      "version": "1.0.5-r.4",
+      "version": "1.0.5-r.5",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-split-v1.0.5-r.4/split-1.0.5-r.4.bl",
-        "sha256": "8f720118171349181dbf94a50b5ef5877f9664a0b82c53419dea3e331d9e2539",
-        "size": 42407128
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-split-v1.0.5-r.5/split-1.0.5-r.5.bl",
+        "sha256": "2a67a16ffce316468e8a5fbd11ef9da4c3c0bbe0526e90840bc8e054b2992b3f",
+        "size": 42387441
       },
       "files": [
         "manifest.json",
@@ -7049,14 +7066,14 @@
         "uid": "f7c355cb-8b92-4b31-9a92-5e3fbb23f4db",
         "id": "split",
         "name": "裂痕",
-        "version": "1.0.5-r.4",
+        "version": "1.0.5-r.5",
         "category": "内容扩展",
         "summary": "探索搁浅冰帆和冥域，挑战诡影幽灵、冰封神枪手、灾星雷云与帕蜡芬，体验摄影、魔力过载和重近战。",
-        "updated": "2026-11-28",
+        "updated": "2026-12-11",
         "blVersion": 2,
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "entry": "main.js",
         "dependencies": [],
@@ -7121,11 +7138,15 @@
         },
         "runtime": "js",
         "localizedDescriptions": {
-          "zh-Hans": "# 裂痕（Split）\n\n一款泰拉瑞亚内容扩展。探索地下雪原的**搁浅冰帆**和地狱上方的**冥域**，用相机收集怪物照片，或试试魔力过载和带架势、蓄力挥击的重近战武器。\n\n## 从哪里开始\n\n在腐化之地或猩红之地找到**暮光行者**，买下召唤道具，夜晚就能挑战**诡影幽灵**。在搁浅冰帆摧毁冰封监牢可挑战**冰封神枪手**。**灾星雷云**可通过夜晚挑战危险人物或让她附身占星家来遇见。进入冥域后，可以释放囚笼中的**帕蜡芬**，也可使用相应召唤物直接挑战。\n\n还可以邀请摄影爱好者入住，把稀有怪物的照片收入相册并领取奖励，和收藏家杰诺希交换物品，或寻找困难模式夜间来访的魔术师。\n\n## 安装与配置\n\n在柠版泰拉启动器的探索目录安装并启用，完全退出后重启游戏。目标游戏运行库为 **301720（Terraria 1.4.5.8.6）**。在游戏的「模组配置」中可调整粒子数量、弹幕光照、拖尾、辉光、震动、闪光、画面对比度和 Boss 镜头聚焦。重近战和部分套装的额外动作可在触控设置中绑定。\n\n\n原作由 Doctor Hummer、Instrex、Cloud、Lunatix 和 Jackspy 创作，Mantovani 负责 Bunny Loader 移植。电脑版简中译文来自 Yee苍棱（YeePalearris），移动版文本由柠版泰拉启动器补译、维护。模组内容和素材归原作者所有，保留原包许可。\n\n**1.0.5-ningzh.2** · 彩色落月额外生成，原版落星仍会着陆并掉落坠落之星。\n\n本移植版模组由柠娜维护。\n\n适用于 Terraria 运行库 301720。\n\nMantovani（Bunny Loader 移植）、Split Team（原作团队）、Yee苍棱（YeePalearris）（电脑版简中译文）、柠版泰拉启动器（移动版汉化与维护）。"
+          "zh-Hans": "探索搁浅冰帆和冥域，挑战诡影幽灵、冰封神枪手、灾星雷云与帕蜡芬，体验摄影、魔力过载和重近战。\n\n# 裂痕 1.0.5-r.5\n\n日期：2026-12-11\n\n- 修复灵魂净化时读取物品稀有度及清理地面祭品的错误，净化完成后正确移除已消耗物品。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Mantovani（Bunny Loader 移植）\n- Split Team（原作团队）\n- Yee苍棱（YeePalearris）（电脑版简中译文）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
         },
-        "description": "# 裂痕（Split）\n\n一款泰拉瑞亚内容扩展。探索地下雪原的**搁浅冰帆**和地狱上方的**冥域**，用相机收集怪物照片，或试试魔力过载和带架势、蓄力挥击的重近战武器。\n\n## 从哪里开始\n\n在腐化之地或猩红之地找到**暮光行者**，买下召唤道具，夜晚就能挑战**诡影幽灵**。在搁浅冰帆摧毁冰封监牢可挑战**冰封神枪手**。**灾星雷云**可通过夜晚挑战危险人物或让她附身占星家来遇见。进入冥域后，可以释放囚笼中的**帕蜡芬**，也可使用相应召唤物直接挑战。\n\n还可以邀请摄影爱好者入住，把稀有怪物的照片收入相册并领取奖励，和收藏家杰诺希交换物品，或寻找困难模式夜间来访的魔术师。\n\n## 安装与配置\n\n在柠版泰拉启动器的探索目录安装并启用，完全退出后重启游戏。目标游戏运行库为 **301720（Terraria 1.4.5.8.6）**。在游戏的「模组配置」中可调整粒子数量、弹幕光照、拖尾、辉光、震动、闪光、画面对比度和 Boss 镜头聚焦。重近战和部分套装的额外动作可在触控设置中绑定。\n\n\n原作由 Doctor Hummer、Instrex、Cloud、Lunatix 和 Jackspy 创作，Mantovani 负责 Bunny Loader 移植。电脑版简中译文来自 Yee苍棱（YeePalearris），移动版文本由柠版泰拉启动器补译、维护。模组内容和素材归原作者所有，保留原包许可。\n\n**1.0.5-ningzh.2** · 彩色落月额外生成，原版落星仍会着陆并掉落坠落之星。\n\n本移植版模组由柠娜维护。\n\n适用于 Terraria 运行库 301720。\n\nMantovani（Bunny Loader 移植）、Split Team（原作团队）、Yee苍棱（YeePalearris）（电脑版简中译文）、柠版泰拉启动器（移动版汉化与维护）。"
+        "description": "探索搁浅冰帆和冥域，挑战诡影幽灵、冰封神枪手、灾星雷云与帕蜡芬，体验摄影、魔力过载和重近战。\n\n# 裂痕 1.0.5-r.5\n\n日期：2026-12-11\n\n- 修复灵魂净化时读取物品稀有度及清理地面祭品的错误，净化完成后正确移除已消耗物品。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Mantovani（Bunny Loader 移植）\n- Split Team（原作团队）\n- Yee苍棱（YeePalearris）（电脑版简中译文）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
+        "changelog": "# 裂痕 1.0.5-r.5\n\n日期：2026-12-11\n\n- 修复灵魂净化时读取物品稀有度及清理地面祭品的错误，净化完成后正确移除已消耗物品。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Mantovani（Bunny Loader 移植）\n- Split Team（原作团队）\n- Yee苍棱（YeePalearris）（电脑版简中译文）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 裂痕 1.0.5-r.5\n\n日期：2026-12-11\n\n- 修复灵魂净化时读取物品稀有度及清理地面祭品的错误，净化完成后正确移除已消耗物品。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Mantovani（Bunny Loader 移植）\n- Split Team（原作团队）\n- Yee苍棱（YeePalearris）（电脑版简中译文）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
+        }
       },
-      "updatedAt": "2026-11-28T19:31:31Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "publishedAt": "2026-11-17T03:33:38Z",
       "runtime": "js"
     },
@@ -7198,11 +7219,11 @@
       "uid": "cf82a986-79be-5c89-a675-35c056690591",
       "id": "BossChecklist",
       "name": "Boss 清单（C#）",
-      "version": "2.2.4-r.2",
+      "version": "2.2.4-r.3",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-BossChecklist-v2.2.4-r.2/BossChecklist-2.2.4-r.2.bl",
-        "size": 1208665,
-        "sha256": "ac59483ec943f9daff0f60e35cffc7c5736ebea56f0d4e3d9c81716ddb7e24df"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-BossChecklist-v2.2.4-r.3/BossChecklist-2.2.4-r.3.bl",
+        "sha256": "c3492dcd1fcdeecd6b20153f7967f3869c0b981c118c8d9c17775240e8a6cef6",
+        "size": 1216601
       },
       "files": [
         "manifest.json",
@@ -7217,7 +7238,7 @@
         "uid": "cf82a986-79be-5c89-a675-35c056690591",
         "id": "BossChecklist",
         "name": "Boss 清单（C#）",
-        "version": "2.2.4-r.2",
+        "version": "2.2.4-r.3",
         "blVersion": 3,
         "entry": "BossChecklist.cs",
         "gameVersion": [
@@ -7242,8 +7263,8 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2669644269"
           }
         ],
-        "description": "在书本里查看 Boss、事件、击败记录、召唤条件和战利品。轻点背包中的书本打开清单，按住滑动可更改位置。\n\n战利品页会重新读取模组宝藏袋的掉落规则，显示初始化后登记的专属掉落。保留获取条件、收集标记和原版宝藏袋列表。\n\n适用于 Terraria 1.4.6（301763）和柠版泰拉启动器 0.5.4.6（419）。与同功能 JS 版二选一启用。",
-        "updated": "2026-12-02",
+        "description": "在书本里查看 Boss、事件、击败记录、召唤条件和战利品。轻点背包中的书本打开清单，按住滑动可更改位置。\n\n# Boss 清单（C#） 2.2.4-r.3\n\n日期：2026-12-11\n\n- 改善首领清单、雷达与列表界面的移动版兼容性和稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- SheepishShepherd, jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "updated": "2026-12-11",
         "localizedNames": {
           "zh-Hans": "Boss 清单（C#）"
         },
@@ -7251,12 +7272,16 @@
           "zh-Hans": "在书本里查看 Boss、事件、击败记录、召唤条件和战利品。轻点背包中的书本打开清单，按住滑动可更改位置。"
         },
         "modRuntime": "csharp",
-        "changelog": "## Boss 清单（C#） 2.2.4-r.2（2026-12-02）\n\n打开战利品页时重新读取模组宝藏袋的掉落规则，补齐初始化之后登记的专属掉落；兼容已注册物品缺少展示样本的情况。保留获取条件、收集标记和原版宝藏袋列表。\n\n本次修复已适配 Terraria 1.4.6 与柠版泰拉启动器 0.5.4.6（419）。\n\n原作者 SheepishShepherd、jopojelly。柠版泰拉启动器（移动版汉化与维护）。",
+        "changelog": "# Boss 清单（C#） 2.2.4-r.3\n\n日期：2026-12-11\n\n- 改善首领清单、雷达与列表界面的移动版兼容性和稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- SheepishShepherd, jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
         "localizedChangelogs": {
-          "zh-Hans": "## Boss 清单（C#） 2.2.4-r.2（2026-12-02）\n\n打开战利品页时重新读取模组宝藏袋的掉落规则，补齐初始化之后登记的专属掉落；兼容已注册物品缺少展示样本的情况。保留获取条件、收集标记和原版宝藏袋列表。\n\n本次修复已适配 Terraria 1.4.6 与柠版泰拉启动器 0.5.4.6（419）。\n\n原作者 SheepishShepherd、jopojelly。柠版泰拉启动器（移动版汉化与维护）。"
-        }
+          "zh-Hans": "# Boss 清单（C#） 2.2.4-r.3\n\n日期：2026-12-11\n\n- 改善首领清单、雷达与列表界面的移动版兼容性和稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- SheepishShepherd, jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "localizedDescriptions": {
+          "zh-Hans": "在书本里查看 Boss、事件、击败记录、召唤条件和战利品。轻点背包中的书本打开清单，按住滑动可更改位置。\n\n# Boss 清单（C#） 2.2.4-r.3\n\n日期：2026-12-11\n\n- 改善首领清单、雷达与列表界面的移动版兼容性和稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- SheepishShepherd, jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "category": ""
       },
-      "updatedAt": "2026-12-01T18:58:00Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -7264,11 +7289,11 @@
       "uid": "5fe1f7de-4d4d-5d7d-aeac-f59b113bfd37",
       "id": "Autofish",
       "name": "自动钓鱼",
-      "version": "1.2.3-ningcs.1",
+      "version": "1.2.3-r.2",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Autofish-v1.2.3-ningcs.1/Autofish-1.2.3-ningcs.1.bl",
-        "size": 30050,
-        "sha256": "f88c10c001c149dbeaba14271b047753a2861b218e1be8db66c779a565eb6d16"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Autofish-v1.2.3-r.2/Autofish-1.2.3-r.2.bl",
+        "sha256": "7be7b3da202adf7e1d9081b5be19dcc0e8c12fa1cfe41badcedadea3338a55a6",
+        "size": 30739
       },
       "files": [
         "manifest.json",
@@ -7285,12 +7310,12 @@
         "uid": "5fe1f7de-4d4d-5d7d-aeac-f59b113bfd37",
         "id": "Autofish",
         "name": "自动钓鱼",
-        "version": "1.2.3-ningcs.1",
+        "version": "1.2.3-r.2",
         "blVersion": 3,
         "entry": "Autofish.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "authors": [
@@ -7310,8 +7335,8 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2621687273"
           }
         ],
-        "description": "咬钩后自动收竿并再次抛竿。可固定抛点、按声呐分类过滤并续用钓鱼药水。首次仍需手动抛竿。",
-        "updated": "2026-11-19",
+        "description": "咬钩后自动收竿并再次抛竿。可固定抛点、按声呐分类过滤并续用钓鱼药水。首次仍需手动抛竿。\n\n# 自动钓鱼 1.2.3-r.2\n\n日期：2026-12-11\n\n- 改善自动钓鱼、相关增益与玩家状态处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Cyrilly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n",
+        "updated": "2026-12-11",
         "pages": [
           {
             "title": "更新日志",
@@ -7329,9 +7354,17 @@
         "localizedSummaries": {
           "zh-Hans": "咬钩后自动收竿并再次抛竿。可固定抛点、按声呐分类过滤并续用钓鱼药水。首次仍需手动抛竿。"
         },
-        "modRuntime": "csharp"
+        "modRuntime": "csharp",
+        "localizedDescriptions": {
+          "zh-Hans": "咬钩后自动收竿并再次抛竿。可固定抛点、按声呐分类过滤并续用钓鱼药水。首次仍需手动抛竿。\n\n# 自动钓鱼 1.2.3-r.2\n\n日期：2026-12-11\n\n- 改善自动钓鱼、相关增益与玩家状态处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Cyrilly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n"
+        },
+        "changelog": "# 自动钓鱼 1.2.3-r.2\n\n日期：2026-12-11\n\n- 改善自动钓鱼、相关增益与玩家状态处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Cyrilly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 自动钓鱼 1.2.3-r.2\n\n日期：2026-12-11\n\n- 改善自动钓鱼、相关增益与玩家状态处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Cyrilly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n"
+        },
+        "category": ""
       },
-      "updatedAt": "2026-11-19T00:00:00Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -7339,11 +7372,11 @@
       "uid": "d30bf135-6abd-586d-b1be-25212bffb475",
       "id": "AutoReroll",
       "name": "自动重铸",
-      "version": "2024.8.31-r.2",
+      "version": "2024.8.31-r.3",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AutoReroll-v2024.8.31-r.2/AutoReroll-2024.8.31-r.2.bl",
-        "size": 73909,
-        "sha256": "a593707269c3f2216d8d00be0c495900c642e81f178fc557595f7ed2aeb1c803"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AutoReroll-v2024.8.31-r.3/AutoReroll-2024.8.31-r.3.bl",
+        "sha256": "333d672d73a714fa2c0b9cb26c6f7fc662d9bec6850616f8fd37e970fb1ee6f9",
+        "size": 74799
       },
       "files": [
         "manifest.json",
@@ -7360,12 +7393,12 @@
         "uid": "d30bf135-6abd-586d-b1be-25212bffb475",
         "id": "AutoReroll",
         "name": "自动重铸",
-        "version": "2024.8.31-r.2",
+        "version": "2024.8.31-r.3",
         "blVersion": 3,
         "entry": "AutoReroll.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "authors": [
@@ -7385,8 +7418,8 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2707400823"
           }
         ],
-        "description": "与哥布林工匠交谈后可按目标词缀自动重铸，设置保留金额并查看最近一次属性变化。",
-        "updated": "2026-11-26",
+        "description": "与哥布林工匠交谈后可按目标词缀自动重铸，设置保留金额并查看最近一次属性变化。\n\n# 自动重铸 2024.8.31-r.3\n\n日期：2026-12-11\n\n- 改善自动重铸面板、费用显示与重铸流程的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Sad Onion（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n",
+        "updated": "2026-12-11",
         "pages": [
           {
             "title": "更新日志",
@@ -7404,9 +7437,17 @@
         "localizedSummaries": {
           "zh-Hans": "与哥布林工匠交谈后可按目标词缀自动重铸，设置保留金额并查看最近一次属性变化。"
         },
-        "modRuntime": "csharp"
+        "modRuntime": "csharp",
+        "localizedDescriptions": {
+          "zh-Hans": "与哥布林工匠交谈后可按目标词缀自动重铸，设置保留金额并查看最近一次属性变化。\n\n# 自动重铸 2024.8.31-r.3\n\n日期：2026-12-11\n\n- 改善自动重铸面板、费用显示与重铸流程的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Sad Onion（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n"
+        },
+        "changelog": "# 自动重铸 2024.8.31-r.3\n\n日期：2026-12-11\n\n- 改善自动重铸面板、费用显示与重铸流程的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Sad Onion（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 自动重铸 2024.8.31-r.3\n\n日期：2026-12-11\n\n- 改善自动重铸面板、费用显示与重铸流程的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Sad Onion（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n"
+        },
+        "category": ""
       },
-      "updatedAt": "2026-11-28T19:31:31Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -7414,11 +7455,11 @@
       "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
       "id": "ImproveGame",
       "name": "更好的体验",
-      "version": "1.8.2-r.17",
+      "version": "1.8.2-r.18",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.17-container-save/ImproveGame-1.8.2-r.17.bl",
-        "size": 9226448,
-        "sha256": "fecc669a5380ca7b71ee55e2b0f44538eaa7c7475d2030517dda7232014ca4a2"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.18/ImproveGame-1.8.2-r.18.bl",
+        "sha256": "b113e883ce2b5b66f2369848082e8239d115baa95b03a9e427ffab4b16cbb8ae",
+        "size": 9399083
       },
       "files": [
         "manifest.json",
@@ -7435,11 +7476,11 @@
         "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
         "id": "ImproveGame",
         "name": "更好的体验",
-        "version": "1.8.2-r.17",
+        "version": "1.8.2-r.18",
         "blVersion": 3,
         "entry": "ImproveGame.cs",
         "gameVersion": [
-          301720,
+          301763,
           301763
         ],
         "dependencies": [
@@ -7462,8 +7503,8 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2797518634"
           }
         ],
-        "description": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。\n\n## 更好的体验 1.8.2-r.17（2026-12-03）\n\n- 修复重新启动游戏后背包中的旗帜盒和药水袋消失的问题，包括从魔法存储取出的容器。角色附档中仍有容器记录时，选择角色会重新读取容器及其中的物品。\n- 轻点游戏画面上的增益图标时使用原版操作。增益管理面板仍可从模组快捷键或随身面板的「增益」按钮打开。\n- 与灾厄同时启用时，酸雨期间暂时让出天气控制，修复晴天锁定导致腐蚀之泪触发酸雨后立即放晴的问题。酸雨结束后仍保留天气锁定设置。\n\n适用于 Terraria 1.4.6，依赖 SilkyUI。原模组许可为 MIT。\n\n制作人员 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）、柠版泰拉启动器（移动版汉化与维护）。\n\n大容器联机需要房主和玩家使用相同的启动器和模组版本。测试版仍可能出现闪退。",
-        "updated": "2026-12-03",
+        "description": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。\n\n# 更好的体验 1.8.2-r.18\n\n日期：2026-12-11\n\n- 修复手机上魔杖框选、建造菜单和弹药链绑定的部分触摸定位问题。\n- 修复配置预设目录打开、改名后应用和虚空魔杖搬箱子时收藏标记丢失的问题。\n- 修复缺少原模组时自动钓鱼机丢失旧渔获的问题；恢复对应模组后可取回。\n- 修复快捷微光与快速开袋列表的手机滚动问题，改善储物、背包与增益面板的更新和绘制。\n- 修复生命体分析仪黑名单设置保存、退出重进和取消屏蔽的状态保持。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE、MVVM-dotnet10-runtime-LICENSE.TXT、license.md。\n",
+        "updated": "2026-12-11",
         "localizedNames": {
           "zh-Hans": "更好的体验"
         },
@@ -7472,15 +7513,16 @@
         },
         "modRuntime": "csharp",
         "license": "MIT",
-        "changelog": "## 更好的体验 1.8.2-r.17（2026-12-03）\n\n- 修复重新启动游戏后背包中的旗帜盒和药水袋消失的问题，包括从魔法存储取出的容器。角色附档中仍有容器记录时，选择角色会重新读取容器及其中的物品。\n- 轻点游戏画面上的增益图标时使用原版操作。增益管理面板仍可从模组快捷键或随身面板的「增益」按钮打开。\n- 与灾厄同时启用时，酸雨期间暂时让出天气控制，修复晴天锁定导致腐蚀之泪触发酸雨后立即放晴的问题。酸雨结束后仍保留天气锁定设置。\n\n适用于 Terraria 1.4.6，依赖 SilkyUI。原模组许可为 MIT。\n\n制作人员 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）、柠版泰拉启动器（移动版汉化与维护）。\n\n## 更好的体验 1.8.2-r.16（2026-12-01）\n\n修复了在 Terraria 1.4.6 中自定义普通树或棕榈树高度后无法进入世界的问题。修复了查看模组物品的详细数据或复制物品内部名称时报错的问题，支持原版、C# 与 JS 物品。\n\n制作人员 · 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）、柠版泰拉启动器（移动版汉化与维护）\n",
+        "changelog": "# 更好的体验 1.8.2-r.18\n\n日期：2026-12-11\n\n- 修复手机上魔杖框选、建造菜单和弹药链绑定的部分触摸定位问题。\n- 修复配置预设目录打开、改名后应用和虚空魔杖搬箱子时收藏标记丢失的问题。\n- 修复缺少原模组时自动钓鱼机丢失旧渔获的问题；恢复对应模组后可取回。\n- 修复快捷微光与快速开袋列表的手机滚动问题，改善储物、背包与增益面板的更新和绘制。\n- 修复生命体分析仪黑名单设置保存、退出重进和取消屏蔽的状态保持。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE、MVVM-dotnet10-runtime-LICENSE.TXT、license.md。\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 更好的体验 1.8.2-r.17（2026-12-03）\n\n- 修复重新启动游戏后背包中的旗帜盒和药水袋消失的问题，包括从魔法存储取出的容器。角色附档中仍有容器记录时，选择角色会重新读取容器及其中的物品。\n- 轻点游戏画面上的增益图标时使用原版操作。增益管理面板仍可从模组快捷键或随身面板的「增益」按钮打开。\n- 与灾厄同时启用时，酸雨期间暂时让出天气控制，修复晴天锁定导致腐蚀之泪触发酸雨后立即放晴的问题。酸雨结束后仍保留天气锁定设置。\n\n适用于 Terraria 1.4.6，依赖 SilkyUI。原模组许可为 MIT。\n\n制作人员 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）、柠版泰拉启动器（移动版汉化与维护）。\n\n## 更好的体验 1.8.2-r.16（2026-12-01）\n\n修复了在 Terraria 1.4.6 中自定义普通树或棕榈树高度后无法进入世界的问题。修复了查看模组物品的详细数据或复制物品内部名称时报错的问题，支持原版、C# 与 JS 物品。\n\n制作人员 · 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）、柠版泰拉启动器（移动版汉化与维护）\n"
+          "zh-Hans": "# 更好的体验 1.8.2-r.18\n\n日期：2026-12-11\n\n- 修复手机上魔杖框选、建造菜单和弹药链绑定的部分触摸定位问题。\n- 修复配置预设目录打开、改名后应用和虚空魔杖搬箱子时收藏标记丢失的问题。\n- 修复缺少原模组时自动钓鱼机丢失旧渔获的问题；恢复对应模组后可取回。\n- 修复快捷微光与快速开袋列表的手机滚动问题，改善储物、背包与增益面板的更新和绘制。\n- 修复生命体分析仪黑名单设置保存、退出重进和取消屏蔽的状态保持。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE、MVVM-dotnet10-runtime-LICENSE.TXT、license.md。\n"
         },
         "localizedDescriptions": {
-          "zh-Hans": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。\n\n## 更好的体验 1.8.2-r.17（2026-12-03）\n\n- 修复重新启动游戏后背包中的旗帜盒和药水袋消失的问题，包括从魔法存储取出的容器。角色附档中仍有容器记录时，选择角色会重新读取容器及其中的物品。\n- 轻点游戏画面上的增益图标时使用原版操作。增益管理面板仍可从模组快捷键或随身面板的「增益」按钮打开。\n- 与灾厄同时启用时，酸雨期间暂时让出天气控制，修复晴天锁定导致腐蚀之泪触发酸雨后立即放晴的问题。酸雨结束后仍保留天气锁定设置。\n\n适用于 Terraria 1.4.6，依赖 SilkyUI。原模组许可为 MIT。\n\n制作人员 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）、柠版泰拉启动器（移动版汉化与维护）。\n\n大容器联机需要房主和玩家使用相同的启动器和模组版本。测试版仍可能出现闪退。"
-        }
+          "zh-Hans": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。\n\n# 更好的体验 1.8.2-r.18\n\n日期：2026-12-11\n\n- 修复手机上魔杖框选、建造菜单和弹药链绑定的部分触摸定位问题。\n- 修复配置预设目录打开、改名后应用和虚空魔杖搬箱子时收藏标记丢失的问题。\n- 修复缺少原模组时自动钓鱼机丢失旧渔获的问题；恢复对应模组后可取回。\n- 修复快捷微光与快速开袋列表的手机滚动问题，改善储物、背包与增益面板的更新和绘制。\n- 修复生命体分析仪黑名单设置保存、退出重进和取消屏蔽的状态保持。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE、MVVM-dotnet10-runtime-LICENSE.TXT、license.md。\n"
+        },
+        "category": ""
       },
-      "updatedAt": "2026-12-02T17:29:37Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z",
       "summary": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。"
@@ -7489,11 +7531,11 @@
       "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
       "id": "MagicStorage",
       "name": "魔法存储",
-      "version": "0.7.0.11-r.12",
+      "version": "0.7.0.11-r.13",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MagicStorage-v0.7.0.11-r.12/MagicStorage-0.7.0.11-r.12.bl",
-        "sha256": "4247e971951acb0b21bbb013e90d332698c0d2eebb66a99554a35eff1a01662a",
-        "size": 1338671
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MagicStorage-v0.7.0.11-r.13/MagicStorage-0.7.0.11-r.13.bl",
+        "sha256": "6b7dc9c7aa6bfdd0f0da592c42aea4fa15066094e5852009139c7d51c32dfa9a",
+        "size": 1339677
       },
       "files": [
         "manifest.json",
@@ -7510,12 +7552,12 @@
         "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
         "id": "MagicStorage",
         "name": "魔法存储",
-        "version": "0.7.0.11-r.12",
+        "version": "0.7.0.11-r.13",
         "blVersion": 3,
         "entry": "MagicStorage.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [
           "48ca24c7-5faf-599d-b624-5c08939c28f7"
@@ -7545,8 +7587,8 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2563309347"
           }
         ],
-        "description": "用存储核心和存储单元集中管理物品，通过制作界面使用库存合成，并可通过微光界面转化物品。\n\n- 修复联机物品提取、带自定义数据的大库存快照及存储核心升级和还原。修复私有存储的操作权限与创造单元状态同步。\n- 修复移动房主合成和微光操作后库存不变的问题，以及制作站装入或取回不同步、取回重复入包的问题。\n- 修复制作页容量显示、数量与稀有度升降序、微光结果区高度及普通物品预览报错。\n\n适用于柠版泰拉启动器 0.5.4.3（415）及 Terraria Build 1720，需要 absoluteAquarian Utilities。联机请使用相同版本。递归合成烈焰箭可能卡住游戏，此问题仍在排查。\n\nabsoluteAquarian & Contributors（原模组作者）；柠版泰拉启动器（移动版汉化与维护）；Bloa（JS 版移动界面参考）；Titan camera（JS 版移植与界面参考）。许可为 MIT。\n\n### 0.7.0.11-r.6 更新\n\n关闭存储界面时停止插入常驻界面图层，仍会完成界面关闭和鼠标状态恢复。\n\n此版本适用于柠版泰拉启动器 0.5.4.3（415）和 Terraria Build 1720。 需要 absoluteAquarian Utilities。\n\n递归合成烈焰箭仍可能卡住游戏。联机时请让房主和玩家使用相同版本。\n\n0.7.0.11-r.10　修复蓝色叶绿、泰拉等升级存储单元放置后外壳变黑或消失，分别加载方块贴图与背包图标。",
-        "updated": "2026-11-30",
+        "description": "用存储核心和存储单元集中管理物品，并通过制作界面查询和制作配方。需要 absoluteAquarian Utilities。\n\n# 魔法存储 0.7.0.11-r.13\n\n日期：2026-12-11\n\n- 修复特殊物品合堆时可能增加使用次数的问题，使用状态不同的物品分别保留。\n- 背包没有足够空间时，物品留在仓库或工作站；仍能堆叠的普通物品可以正常取出。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\nJS 和 C# 两套魔法存储按需选一套；已有仓库的存档切换前先备份。需要 absoluteAquarian Utilities。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n",
+        "updated": "2026-12-11",
         "localizedNames": {
           "zh-Hans": "魔法存储"
         },
@@ -7555,12 +7597,16 @@
         },
         "modRuntime": "csharp",
         "license": "MIT",
-        "changelog": "## 魔法存储 C# 版 0.7.0.11-r.12（2026-11-30）\n\n修复与瑟银等模组一起启用时，某些不发射弹幕的物品导致排序、筛选报错，进而卡在加载阶段、无法进入游戏的问题。继续使用原前置 absoluteAquarian Utilities。\n\n制作人员 · absoluteAquarian & Contributors（原模组作者）、柠版泰拉启动器（移动版汉化与维护）、Bloa（JS 版移动界面参考）、Titan camera（JS 版移植与界面参考）\n\n许可 · MIT",
+        "changelog": "# 魔法存储 0.7.0.11-r.13\n\n日期：2026-12-11\n\n- 修复特殊物品合堆时可能增加使用次数的问题，使用状态不同的物品分别保留。\n- 背包没有足够空间时，物品留在仓库或工作站；仍能堆叠的普通物品可以正常取出。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 魔法存储 C# 版 0.7.0.11-r.12（2026-11-30）\n\n修复与瑟银等模组一起启用时，某些不发射弹幕的物品导致排序、筛选报错，进而卡在加载阶段、无法进入游戏的问题。继续使用原前置 absoluteAquarian Utilities。\n\n制作人员 · absoluteAquarian & Contributors（原模组作者）、柠版泰拉启动器（移动版汉化与维护）、Bloa（JS 版移动界面参考）、Titan camera（JS 版移植与界面参考）\n\n许可 · MIT"
-        }
+          "zh-Hans": "# 魔法存储 0.7.0.11-r.13\n\n日期：2026-12-11\n\n- 修复特殊物品合堆时可能增加使用次数的问题，使用状态不同的物品分别保留。\n- 背包没有足够空间时，物品留在仓库或工作站；仍能堆叠的普通物品可以正常取出。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n"
+        },
+        "localizedDescriptions": {
+          "zh-Hans": "用存储核心和存储单元集中管理物品，并通过制作界面查询和制作配方。需要 absoluteAquarian Utilities。\n\n# 魔法存储 0.7.0.11-r.13\n\n日期：2026-12-11\n\n- 修复特殊物品合堆时可能增加使用次数的问题，使用状态不同的物品分别保留。\n- 背包没有足够空间时，物品留在仓库或工作站；仍能堆叠的普通物品可以正常取出。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\nJS 和 C# 两套魔法存储按需选一套；已有仓库的存档切换前先备份。需要 absoluteAquarian Utilities。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n"
+        },
+        "category": ""
       },
-      "updatedAt": "2026-11-30T16:54:02Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -7568,11 +7614,11 @@
       "uid": "1ce07241-de75-5cb4-a0c5-11cc3007fdaa",
       "id": "OreExcavator",
       "name": "连锁挖矿",
-      "version": "0.8.9-r.2",
+      "version": "0.8.9-r.3",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-OreExcavator-v0.8.9-r.2/OreExcavator-0.8.9-r.2.bl",
-        "size": 225578,
-        "sha256": "4287ecb0ec10cea19419e8094b6333c1ee4322c4b6bb0fbd1eeba711ff5a81a2"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-OreExcavator-v0.8.9-r.3/OreExcavator-0.8.9-r.3.bl",
+        "sha256": "78a3cc5b38116ccee89e3d731289dbd405de40b1621da17814eea049311ca10f",
+        "size": 226214
       },
       "files": [
         "manifest.json",
@@ -7587,12 +7633,12 @@
         "uid": "1ce07241-de75-5cb4-a0c5-11cc3007fdaa",
         "id": "OreExcavator",
         "name": "连锁挖矿",
-        "version": "0.8.9-r.2",
+        "version": "0.8.9-r.3",
         "blVersion": 3,
         "entry": "OreExcavator.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "authors": [
@@ -7612,8 +7658,8 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2565639705"
           }
         ],
-        "description": "提供连锁采矿、挖墙、播种和连锁放置。默认可用镐或钻头直接触发白名单方块的连锁采矿。",
-        "updated": "2026-11-26",
+        "description": "提供连锁采矿、挖墙、播种和连锁放置。默认可用镐或钻头直接触发白名单方块的连锁采矿。\n\n# 连锁挖矿 0.8.9-r.3\n\n日期：2026-12-11\n\n- 改善连锁挖矿配置与物品处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- CrazyContraption（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "updated": "2026-12-11",
         "pages": [
           {
             "title": "更新日志",
@@ -7630,9 +7676,17 @@
         "localizedSummaries": {
           "zh-Hans": "提供连锁采矿、挖墙、播种和连锁放置。默认可用镐或钻头直接触发白名单方块的连锁采矿。"
         },
-        "modRuntime": "csharp"
+        "modRuntime": "csharp",
+        "localizedDescriptions": {
+          "zh-Hans": "提供连锁采矿、挖墙、播种和连锁放置。默认可用镐或钻头直接触发白名单方块的连锁采矿。\n\n# 连锁挖矿 0.8.9-r.3\n\n日期：2026-12-11\n\n- 改善连锁挖矿配置与物品处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- CrazyContraption（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "changelog": "# 连锁挖矿 0.8.9-r.3\n\n日期：2026-12-11\n\n- 改善连锁挖矿配置与物品处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- CrazyContraption（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 连锁挖矿 0.8.9-r.3\n\n日期：2026-12-11\n\n- 改善连锁挖矿配置与物品处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- CrazyContraption（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "category": ""
       },
-      "updatedAt": "2026-11-28T19:31:31Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -7640,11 +7694,11 @@
       "uid": "b220e16f-63d6-5e25-bfcc-ddd5758616d6",
       "id": "WeaponDisplay",
       "name": "武器展示",
-      "version": "1.20.1-r.2",
+      "version": "1.20.1-r.3",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-WeaponDisplay-v1.20.1-r.2/WeaponDisplay-1.20.1-r.2.bl",
-        "size": 381657,
-        "sha256": "45eaf4ea8f29346e788c0d22cc5d1111aaf3f1cf2412293b806d2b33929826e0"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-WeaponDisplay-v1.20.1-r.3/WeaponDisplay-1.20.1-r.3.bl",
+        "sha256": "144a6b15618835026e61d4dbefaae59fc36ea376b9bdeb968185dc9cc7d8242f",
+        "size": 381603
       },
       "files": [
         "manifest.json",
@@ -7659,12 +7713,12 @@
         "uid": "b220e16f-63d6-5e25-bfcc-ddd5758616d6",
         "id": "WeaponDisplay",
         "name": "武器展示",
-        "version": "1.20.1-r.2",
+        "version": "1.20.1-r.3",
         "blVersion": 3,
         "entry": "WeaponDisplay.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "authors": [
@@ -7684,8 +7738,8 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2763158325"
           }
         ],
-        "description": "显示手持武器，可配置武器发光、挥砍和掉落特效。部分自定义武器的显示效果取决于其适配。\n\n本版修复：修复手持其他模组物品时招架检查反复报错。原版及配置中指定的招架武器仍可使用。\n\n适用于柠版泰拉启动器 0.5.2（411）及 Terraria Build 1720。本移植版严禁商用及倒卖。",
-        "updated": "2026-11-25",
+        "description": "显示手持武器，可配置武器发光、挥砍和掉落特效。部分自定义武器的显示效果取决于其适配。\n\n# 武器展示 1.20.1-r.3\n\n日期：2026-12-11\n\n- 改善武器展示、掉落物光照与状态同步的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 逆风而行的信鸽, 阿汪, Cyril（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "updated": "2026-12-11",
         "localizedNames": {
           "zh-Hans": "武器展示"
         },
@@ -7698,9 +7752,17 @@
             "title": "更新日志",
             "file": "changelog_zh-Hans.md"
           }
-        ]
+        ],
+        "localizedDescriptions": {
+          "zh-Hans": "显示手持武器，可配置武器发光、挥砍和掉落特效。部分自定义武器的显示效果取决于其适配。\n\n# 武器展示 1.20.1-r.3\n\n日期：2026-12-11\n\n- 改善武器展示、掉落物光照与状态同步的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 逆风而行的信鸽, 阿汪, Cyril（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "changelog": "# 武器展示 1.20.1-r.3\n\n日期：2026-12-11\n\n- 改善武器展示、掉落物光照与状态同步的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 逆风而行的信鸽, 阿汪, Cyril（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 武器展示 1.20.1-r.3\n\n日期：2026-12-11\n\n- 改善武器展示、掉落物光照与状态同步的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 逆风而行的信鸽, 阿汪, Cyril（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "category": ""
       },
-      "updatedAt": "2026-11-25T12:41:10Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z",
       "summary": "显示手持武器，可配置武器发光、挥砍和掉落特效。部分自定义武器的显示效果取决于其适配。"
@@ -7768,11 +7830,11 @@
       "uid": "48ca24c7-5faf-599d-b624-5c08939c28f7",
       "id": "SerousCommonLib",
       "name": "absoluteAquarian Utilities",
-      "version": "1.0.6.2-r.2",
+      "version": "1.0.6.2-r.3",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SerousCommonLib-v1.0.6.2-r.2/SerousCommonLib-1.0.6.2-r.2.bl",
-        "size": 427141,
-        "sha256": "4ae46ef895b74a9ef481804a414ec95a44bf6700965aa7c03fa1e8b390249b43"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SerousCommonLib-v1.0.6.2-r.3/SerousCommonLib-1.0.6.2-r.3.bl",
+        "sha256": "57503e23cf38f74eaa19cd46fee7daa86b1f252b9630d546a45a2bff75d57428",
+        "size": 428724
       },
       "files": [
         "manifest.json",
@@ -7789,12 +7851,12 @@
         "uid": "48ca24c7-5faf-599d-b624-5c08939c28f7",
         "id": "SerousCommonLib",
         "name": "absoluteAquarian Utilities",
-        "version": "1.0.6.2-r.2",
+        "version": "1.0.6.2-r.3",
         "blVersion": 3,
         "entry": "SerousCommonLib.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "authors": [
@@ -7814,8 +7876,8 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2908170107"
           }
         ],
-        "description": "供魔法存储等模组使用的通用工具前置库，提供界面、文本输入与其他辅助接口。",
-        "updated": "2026-11-26",
+        "description": "供魔法存储等模组使用的通用工具前置库，提供界面、文本输入与其他辅助接口。\n\n# absoluteAquarian Utilities 1.0.6.2-r.3\n\n日期：2026-12-11\n\n- 改善输入框、物品格与可拖动面板在资源或界面状态变化时的稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- absoluteAquarian（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.txt。\n",
+        "updated": "2026-12-11",
         "localizedNames": {
           "zh-Hans": "absoluteAquarian Utilities"
         },
@@ -7823,9 +7885,17 @@
           "zh-Hans": "供魔法存储等模组使用的通用工具前置库，提供界面、文本输入与其他辅助接口。"
         },
         "modRuntime": "csharp",
-        "license": "MIT"
+        "license": "MIT",
+        "localizedDescriptions": {
+          "zh-Hans": "供魔法存储等模组使用的通用工具前置库，提供界面、文本输入与其他辅助接口。\n\n# absoluteAquarian Utilities 1.0.6.2-r.3\n\n日期：2026-12-11\n\n- 改善输入框、物品格与可拖动面板在资源或界面状态变化时的稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- absoluteAquarian（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.txt。\n"
+        },
+        "changelog": "# absoluteAquarian Utilities 1.0.6.2-r.3\n\n日期：2026-12-11\n\n- 改善输入框、物品格与可拖动面板在资源或界面状态变化时的稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- absoluteAquarian（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.txt。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# absoluteAquarian Utilities 1.0.6.2-r.3\n\n日期：2026-12-11\n\n- 改善输入框、物品格与可拖动面板在资源或界面状态变化时的稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- absoluteAquarian（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.txt。\n"
+        },
+        "category": ""
       },
-      "updatedAt": "2026-11-28T19:31:31Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -7833,11 +7903,11 @@
       "uid": "ffacb771-9540-5b79-bf9d-f28d8a3e705e",
       "id": "SilkyUIFramework",
       "name": "SilkyUI",
-      "version": "0.3.0-r.4",
+      "version": "0.3.0-r.5",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SilkyUIFramework-v0.3.0-r.4/SilkyUIFramework-0.3.0-r.4.bl",
-        "size": 1208217,
-        "sha256": "1bcab6918d5a45f81ee0e2fef7ad7e2eaf6ebd1649a8a36ec9c9a629d3a5c8c3"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SilkyUIFramework-v0.3.0-r.5/SilkyUIFramework-0.3.0-r.5.bl",
+        "sha256": "124c8bb45b327f1e76efedf7de34ea0a853e5a4cffeca288b8360766838c562d",
+        "size": 1303090
       },
       "files": [
         "manifest.json",
@@ -7852,12 +7922,12 @@
         "uid": "ffacb771-9540-5b79-bf9d-f28d8a3e705e",
         "id": "SilkyUIFramework",
         "name": "SilkyUI",
-        "version": "0.3.0-r.4",
+        "version": "0.3.0-r.5",
         "blVersion": 3,
         "entry": "SilkyUIFramework.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "authors": [
@@ -7877,17 +7947,25 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3403460014"
           }
         ],
-        "description": "# SilkyUI\n\n供更好的体验等模组使用的界面前置库，提供布局、控件和绘制接口。\n\n适用于柠版泰拉启动器 0.5.1（410）与 Terraria Build 1720。\n\n太阳照常升起（原模组作者）、柠版泰拉启动器（移动版汉化与维护）。\n\n### 0.3.0-r.2 更新\n\n关闭的面板暂不插入游戏绘制图层，无需切换绘制批次。打开后按原有顺序绘制。\n\n此版本适用于柠版泰拉启动器 0.5.4.3（415）和 Terraria Build 1720。\n\n### 0.3.0-r.3 更新\n\n修复裁剪面板合成时绘制批次尚未开启，导致面板渲染中断的问题。\n\n适用于 Terraria Build 1720。\n\n修复裁剪界面发生缩放或偏移时，按钮、输入框和拖放目标的触控位置与画面不一致的问题。\n\n适用于柠版泰拉启动器 0.5.4.4（416）与 Terraria Build 1720。\n\n制作人员　太阳照常升起（原模组作者）、柠版泰拉启动器（移动版汉化与维护）。\n",
+        "description": "修复裁剪界面发生缩放或偏移时，按钮、输入框和拖放目标的触控位置与画面不一致的问题。\n\n# SilkyUI 0.3.0-r.5\n\n日期：2026-12-11\n\n- 优化界面模糊效果，仅在需要时启用，关闭后释放相关资源。\n- 改善滑块、开关等界面控件的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 太阳照常升起（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
         "localizedNames": {
           "zh-Hans": "SilkyUI"
         },
         "localizedSummaries": {
           "zh-Hans": "修复裁剪界面发生缩放或偏移时，按钮、输入框和拖放目标的触控位置与画面不一致的问题。"
         },
-        "updated": "2026-11-26",
-        "modRuntime": "csharp"
+        "updated": "2026-12-11",
+        "modRuntime": "csharp",
+        "localizedDescriptions": {
+          "zh-Hans": "修复裁剪界面发生缩放或偏移时，按钮、输入框和拖放目标的触控位置与画面不一致的问题。\n\n# SilkyUI 0.3.0-r.5\n\n日期：2026-12-11\n\n- 优化界面模糊效果，仅在需要时启用，关闭后释放相关资源。\n- 改善滑块、开关等界面控件的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 太阳照常升起（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "changelog": "# SilkyUI 0.3.0-r.5\n\n日期：2026-12-11\n\n- 优化界面模糊效果，仅在需要时启用，关闭后释放相关资源。\n- 改善滑块、开关等界面控件的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 太阳照常升起（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# SilkyUI 0.3.0-r.5\n\n日期：2026-12-11\n\n- 优化界面模糊效果，仅在需要时启用，关闭后释放相关资源。\n- 改善滑块、开关等界面控件的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 太阳照常升起（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "category": ""
       },
-      "updatedAt": "2026-11-26T03:17:17Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -7895,11 +7973,11 @@
       "uid": "06d3ecd1-1f04-4925-a886-35c7c5120906",
       "id": "ExampleMod",
       "name": "C# 开发示例",
-      "version": "0.43.1-ning.2.logfix.1",
+      "version": "0.43.1-r.3",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ExampleMod-v0.43.1-ning.2.logfix.1/ExampleMod-0.43.1-ning.2.logfix.1.bl",
-        "size": 8149259,
-        "sha256": "c7b0e3ceaee4fab5ae47416af59516aca2f172d5392704bcaede1427124e25aa"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ExampleMod-v0.43.1-r.3/ExampleMod-0.43.1-r.3.bl",
+        "sha256": "4799b5c526c949be8000492567abed780467175ab40e94c37714feb0e3f851e5",
+        "size": 8150644
       },
       "files": [
         "manifest.json",
@@ -7920,7 +7998,7 @@
           "en-US": "The tModLoader ExampleMod in C#, ported as the C# loaders arrive. For now: the Example Item, the Sword, the recipes, the Example armor with its set bonus, the Example robe, the Example life fruit and mana crystal, the Example immunity accessory, the Example buffs and buff potion, wings and shield, the Example damage class with its weapon and stat bonus accessory, the Example shotgun, minigun, sword and magic weapon.",
           "zh-Hans": "C# 模组开发示例，包含示例竞技场子世界、智能光标高亮、内容注册及 API 用法。"
         },
-        "version": "0.43.1-ning.2.logfix.1",
+        "version": "0.43.1-r.3",
         "authors": [
           {
             "name": "Potato",
@@ -7950,11 +8028,11 @@
         "category": "Itens",
         "summary": "C# 模组开发示例，包含示例竞技场子世界、智能光标高亮、内容注册及 API 用法。",
         "license": "MIT",
-        "updated": "2026-11-20",
+        "updated": "2026-12-11",
         "blVersion": 3,
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "links": [
@@ -7969,13 +8047,20 @@
         ],
         "entry": "ExampleMod.cs",
         "featured": true,
-        "description": "C# 模组开发示例，包含示例竞技场子世界、智能光标高亮、内容注册及 API 用法。\n\n本版修复：修复示例物品的提示颜色在保存后丢失的问题，并修复商人缺少部分商品时的商店回调报错。\n\n适用于柠版泰拉启动器 0.5.2（411）及 Terraria Build 1720。",
+        "description": "C# 模组开发示例，包含示例竞技场子世界、智能光标高亮、内容注册及 API 用法。\n\n# C# 开发示例 0.43.1-r.3\n\n日期：2026-12-11\n\n- 更新开发示例的移动版兼容实现，改善示例内容加载与资源处理的稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Potato（Port para o Bunny Loader）\n- tModLoader Team（O ExampleMod original）\n- Animatak_（ModInvasion: design, Paladin Crusade and Grave Legion, icons and texts）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
         "localizedNames": {
           "zh-Hans": "C# 开发示例"
         },
-        "modRuntime": "csharp"
+        "modRuntime": "csharp",
+        "localizedDescriptions": {
+          "zh-Hans": "C# 模组开发示例，包含示例竞技场子世界、智能光标高亮、内容注册及 API 用法。\n\n# C# 开发示例 0.43.1-r.3\n\n日期：2026-12-11\n\n- 更新开发示例的移动版兼容实现，改善示例内容加载与资源处理的稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Potato（Port para o Bunny Loader）\n- tModLoader Team（O ExampleMod original）\n- Animatak_（ModInvasion: design, Paladin Crusade and Grave Legion, icons and texts）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
+        },
+        "changelog": "# C# 开发示例 0.43.1-r.3\n\n日期：2026-12-11\n\n- 更新开发示例的移动版兼容实现，改善示例内容加载与资源处理的稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Potato（Port para o Bunny Loader）\n- tModLoader Team（O ExampleMod original）\n- Animatak_（ModInvasion: design, Paladin Crusade and Grave Legion, icons and texts）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# C# 开发示例 0.43.1-r.3\n\n日期：2026-12-11\n\n- 更新开发示例的移动版兼容实现，改善示例内容加载与资源处理的稳定性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Potato（Port para o Bunny Loader）\n- tModLoader Team（O ExampleMod original）\n- Animatak_（ModInvasion: design, Paladin Crusade and Grave Legion, icons and texts）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
+        }
       },
-      "updatedAt": "2026-11-20T06:25:36Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z",
       "summary": "C# 模组开发示例，包含示例竞技场子世界、智能光标高亮、内容注册及 API 用法。"
@@ -7984,11 +8069,11 @@
       "uid": "ee508d07-bbc9-564c-9c43-b842b9bdc1fc",
       "id": "RecipeBrowser",
       "name": "合成表（C#）",
-      "version": "0.12.0.3-r.4",
+      "version": "0.12.0.3-r.5",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-RecipeBrowser-v0.12.0.3-r.4/RecipeBrowser-0.12.0.3-r.4.bl",
-        "size": 555686,
-        "sha256": "c4e5a91c36c00413a67f67280d576481d3e9a3b9cbc0025f71a642533f006481"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-RecipeBrowser-v0.12.0.3-r.5/RecipeBrowser-0.12.0.3-r.5.bl",
+        "sha256": "cd30108be9c42d82d566af5683eda46172fe5946b1bcc1b2ba164da6de441ccf",
+        "size": 561131
       },
       "files": [
         "manifest.json",
@@ -8003,12 +8088,12 @@
         "uid": "ee508d07-bbc9-564c-9c43-b842b9bdc1fc",
         "id": "RecipeBrowser",
         "name": "合成表（C#）",
-        "version": "0.12.0.3-r.4",
+        "version": "0.12.0.3-r.5",
         "blVersion": 3,
         "entry": "RecipeBrowser.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "authors": [
@@ -8028,8 +8113,8 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2619954303"
           }
         ],
-        "description": "# 合成表（C#）\n\n搜索物品与配方，查询制作路径、制作站、掉落和收藏。搜索框支持手机键盘。\n\n适用于柠版泰拉启动器 0.5.1（410）与 Terraria Build 1720。请使用包含相应移动兼容修订的启动器构建。与同功能 JS 版二选一启用。\n\njopojelly（原模组作者）、柠版泰拉启动器（移动版汉化与维护）。\n\n## 本版修复\n\n合成表失去绘制权限时会关闭面板和模组筛选下拉框，之后可从背包重新打开。 弹窗关闭后恢复游戏界面需搭配柠版泰拉启动器 0.5.2（411）或更新版本。适用 Terraria Build 1720。\n\n修复触屏从背包拖入配方、制作和怪物图鉴查询槽。查询不会消耗原物品，划过槽位后在其他位置松手不会提交查询。\n\n适用于柠版泰拉启动器 0.5.4.4（416）与 Terraria Build 1720。\n\n制作人员　jopojelly（原模组作者）、柠版泰拉启动器（移动版汉化与维护）。\n",
-        "updated": "2026-11-26",
+        "description": "修复触屏从背包拖入配方、制作和怪物图鉴查询槽。查询不会消耗原物品，划过槽位后在其他位置松手不会提交查询。\n\n# 合成表（C#） 0.12.0.3-r.5\n\n日期：2026-12-11\n\n- 修复排序与筛选面板打开时报错的问题，配方页和物品页可正常切换，面板关闭后可再次打开。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "updated": "2026-12-11",
         "pages": [
           {
             "title": "更新日志",
@@ -8038,10 +8123,6 @@
           {
             "title": "来源与署名",
             "file": "credits.md"
-          },
-          {
-            "title": "更新日志",
-            "file": "changelog_zh-Hans.md"
           }
         ],
         "localizedNames": {
@@ -8050,9 +8131,17 @@
         "localizedSummaries": {
           "zh-Hans": "修复触屏从背包拖入配方、制作和怪物图鉴查询槽。查询不会消耗原物品，划过槽位后在其他位置松手不会提交查询。"
         },
-        "modRuntime": "csharp"
+        "modRuntime": "csharp",
+        "localizedDescriptions": {
+          "zh-Hans": "修复触屏从背包拖入配方、制作和怪物图鉴查询槽。查询不会消耗原物品，划过槽位后在其他位置松手不会提交查询。\n\n# 合成表（C#） 0.12.0.3-r.5\n\n日期：2026-12-11\n\n- 修复排序与筛选面板打开时报错的问题，配方页和物品页可正常切换，面板关闭后可再次打开。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "changelog": "# 合成表（C#） 0.12.0.3-r.5\n\n日期：2026-12-11\n\n- 修复排序与筛选面板打开时报错的问题，配方页和物品页可正常切换，面板关闭后可再次打开。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 合成表（C#） 0.12.0.3-r.5\n\n日期：2026-12-11\n\n- 修复排序与筛选面板打开时报错的问题，配方页和物品页可正常切换，面板关闭后可再次打开。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "category": ""
       },
-      "updatedAt": "2026-11-26T03:17:17Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -8060,11 +8149,11 @@
       "uid": "34f04ac5-5441-5e40-8219-4eb7eed3d3aa",
       "id": "AutoTrash",
       "name": "智能垃圾桶（C#）",
-      "version": "0.8.1.1-ningcs.1.fix.20261117.2.mobilefix.1",
+      "version": "0.8.1.1-r.2",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AutoTrash-v0.8.1.1-ningcs.1.fix.20261117.2.mobilefix.1/AutoTrash-0.8.1.1-ningcs.1.fix.20261117.2.mobilefix.1.bl",
-        "size": 61282,
-        "sha256": "b4e8ce86e8d70cc7b18f037605769337066fc762b8115e46fa86561e7c5d352c"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AutoTrash-v0.8.1.1-r.2/AutoTrash-0.8.1.1-r.2.bl",
+        "sha256": "81ad7b50ff9ceaf396ffba9e184c493d58b800ce2145b527f6b6d66f14051cf6",
+        "size": 62396
       },
       "files": [
         "manifest.json",
@@ -8079,12 +8168,12 @@
         "uid": "34f04ac5-5441-5e40-8219-4eb7eed3d3aa",
         "id": "AutoTrash",
         "name": "智能垃圾桶（C#）",
-        "version": "0.8.1.1-ningcs.1.fix.20261117.2.mobilefix.1",
+        "version": "0.8.1.1-r.2",
         "blVersion": 3,
         "entry": "AutoTrash.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "authors": [
@@ -8109,14 +8198,21 @@
           "zh-Hans": "智能垃圾桶（C#）",
           "en-US": "Auto Trash (C# port)"
         },
-        "description": "按名单自动丢弃或出售指定物品，提供无价值过滤、搜索和最近一次物品恢复。恢复记录仅在当前游戏内有效。",
-        "updated": "2026-11-19",
+        "description": "按名单自动丢弃或出售指定物品，提供无价值过滤、搜索和最近一次物品恢复。恢复记录仅在当前游戏内有效。\n\n# 智能垃圾桶（C#） 0.8.1.1-r.2\n\n日期：2026-12-11\n\n- 改善智能垃圾桶配置、物品记录和列表界面的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "updated": "2026-12-11",
         "localizedSummaries": {
           "zh-Hans": "按名单自动丢弃或出售指定物品，提供无价值过滤、搜索和最近一次物品恢复。恢复记录仅在当前游戏内有效。"
         },
-        "modRuntime": "csharp"
+        "modRuntime": "csharp",
+        "localizedDescriptions": {
+          "zh-Hans": "按名单自动丢弃或出售指定物品，提供无价值过滤、搜索和最近一次物品恢复。恢复记录仅在当前游戏内有效。\n\n# 智能垃圾桶（C#） 0.8.1.1-r.2\n\n日期：2026-12-11\n\n- 改善智能垃圾桶配置、物品记录和列表界面的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "changelog": "# 智能垃圾桶（C#） 0.8.1.1-r.2\n\n日期：2026-12-11\n\n- 改善智能垃圾桶配置、物品记录和列表界面的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 智能垃圾桶（C#） 0.8.1.1-r.2\n\n日期：2026-12-11\n\n- 改善智能垃圾桶配置、物品记录和列表界面的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        }
       },
-      "updatedAt": "2026-11-19T00:00:00Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -8124,11 +8220,11 @@
       "uid": "b126964a-bf9f-5958-abff-d4dadca9133e",
       "id": "Census",
       "name": "城镇居民清单（C#）",
-      "version": "0.5.2.8-ningcs.1.fix.20261117.2",
+      "version": "0.5.2.8-r.2",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Census-v0.5.2.8-ningcs.1.fix.20261117.2/Census-0.5.2.8-ningcs.1.fix.20261117.2.bl",
-        "size": 51129,
-        "sha256": "8d8c1ced082c3e116a94f094af2c8d9559a7d4ceed9c67186c94c4f7d49ff9a4"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Census-v0.5.2.8-r.2/Census-0.5.2.8-r.2.bl",
+        "sha256": "72db85f40281511c18c6ff600231cbdb5391fe44e27e957ab9543ea630de1a07",
+        "size": 51548
       },
       "files": [
         "manifest.json",
@@ -8143,12 +8239,12 @@
         "uid": "b126964a-bf9f-5958-abff-d4dadca9133e",
         "id": "Census",
         "name": "城镇居民清单（C#）",
-        "version": "0.5.2.8-ningcs.1.fix.20261117.2",
+        "version": "0.5.2.8-r.2",
         "blVersion": 3,
         "entry": "Census.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "authors": [
@@ -8173,14 +8269,21 @@
           "zh-Hans": "城镇居民清单（C#）",
           "en-US": "Census - Town NPC Checklist (C# port)"
         },
-        "description": "在住房面板查看城镇居民、入住条件和居民位置，也可用 /TownProgress 查看进度。",
-        "updated": "2026-11-19",
+        "description": "在住房面板查看城镇居民、入住条件和居民位置，也可用 /TownProgress 查看进度。\n\n# 城镇居民清单（C#） 0.5.2.8-r.2\n\n日期：2026-12-11\n\n- 改善城镇居民清单及住房信息界面的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "updated": "2026-12-11",
         "localizedSummaries": {
           "zh-Hans": "在住房面板查看城镇居民、入住条件和居民位置，也可用 /TownProgress 查看进度。"
         },
-        "modRuntime": "csharp"
+        "modRuntime": "csharp",
+        "localizedDescriptions": {
+          "zh-Hans": "在住房面板查看城镇居民、入住条件和居民位置，也可用 /TownProgress 查看进度。\n\n# 城镇居民清单（C#） 0.5.2.8-r.2\n\n日期：2026-12-11\n\n- 改善城镇居民清单及住房信息界面的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "changelog": "# 城镇居民清单（C#） 0.5.2.8-r.2\n\n日期：2026-12-11\n\n- 改善城镇居民清单及住房信息界面的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 城镇居民清单（C#） 0.5.2.8-r.2\n\n日期：2026-12-11\n\n- 改善城镇居民清单及住房信息界面的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        }
       },
-      "updatedAt": "2026-11-19T00:00:00Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -8188,11 +8291,11 @@
       "uid": "1fc8cd8c-16f5-58b5-88bb-0c5af9e4b27b",
       "id": "BossCursor",
       "name": "Boss 方位指示（C#）",
-      "version": "3.0.1-r.2",
+      "version": "3.0.1-r.3",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-BossCursor-v3.0.1-r.2/BossCursor-3.0.1-r.2.bl",
-        "size": 33215,
-        "sha256": "48258b9f60a8a63ae03b526d78c787d437ee931a1a2e097af7b3bc23aa93983c"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-BossCursor-v3.0.1-r.3/BossCursor-3.0.1-r.3.bl",
+        "sha256": "aaf3bd960b0f54e4a2509b210aa64de9de744c00f5a8909639963cc6500baeb4",
+        "size": 33420
       },
       "files": [
         "manifest.json",
@@ -8209,12 +8312,12 @@
         "uid": "1fc8cd8c-16f5-58b5-88bb-0c5af9e4b27b",
         "id": "BossCursor",
         "name": "Boss 方位指示（C#）",
-        "version": "3.0.1-r.2",
+        "version": "3.0.1-r.3",
         "blVersion": 3,
         "entry": "BossCursor.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "authors": [
@@ -8239,15 +8342,22 @@
           "zh-Hans": "Boss 方位指示（C#）",
           "en-US": "Boss Cursor (C# port)"
         },
-        "description": "在屏幕上指示 Boss 所在方向，方便追踪离开视野的目标。\n\n### 3.0.1-r.2 更新\n\n关闭指示器或找不到可显示的 Boss 时不再添加指示器图层。\n\n此版本适用于柠版泰拉启动器 0.5.4.3（415）和 Terraria Build 1720。",
-        "updated": "2026-11-24",
+        "description": "在屏幕上指示 Boss 所在方向，方便追踪离开视野的目标。\n\n# Boss 方位指示（C#） 3.0.1-r.3\n\n日期：2026-12-11\n\n- 改善首领方位指示界面与快捷键处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- kgoyo（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n",
+        "updated": "2026-12-11",
         "localizedSummaries": {
           "zh-Hans": "在屏幕上指示 Boss 所在方向，方便追踪离开视野的目标。"
         },
         "modRuntime": "csharp",
-        "license": "GPL-3.0"
+        "license": "GPL-3.0",
+        "localizedDescriptions": {
+          "zh-Hans": "在屏幕上指示 Boss 所在方向，方便追踪离开视野的目标。\n\n# Boss 方位指示（C#） 3.0.1-r.3\n\n日期：2026-12-11\n\n- 改善首领方位指示界面与快捷键处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- kgoyo（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n"
+        },
+        "changelog": "# Boss 方位指示（C#） 3.0.1-r.3\n\n日期：2026-12-11\n\n- 改善首领方位指示界面与快捷键处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- kgoyo（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# Boss 方位指示（C#） 3.0.1-r.3\n\n日期：2026-12-11\n\n- 改善首领方位指示界面与快捷键处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- kgoyo（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n"
+        }
       },
-      "updatedAt": "2026-11-24T14:24:43Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -8255,11 +8365,11 @@
       "uid": "083e57c8-3d2a-5da6-abbc-0cda2f57ad2f",
       "id": "AlchemistNPCLite",
       "name": "炼金术师 NPC 精简版（C#）",
-      "version": "1.9.9-r.2",
+      "version": "1.9.9-r.3",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AlchemistNPCLite-v1.9.9-r.2/AlchemistNPCLite-1.9.9-r.2.bl",
-        "size": 433935,
-        "sha256": "9a50e380aa4eb4b6c0be6ecf16fffe0ffd65d78eb3cd7e679c6a68202c045801"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AlchemistNPCLite-v1.9.9-r.3/AlchemistNPCLite-1.9.9-r.3.bl",
+        "sha256": "a9ba73ad35e72a6f09be300faf0a021b5e1eb66154fd7402ed3869099555f5ac",
+        "size": 432331
       },
       "files": [
         "manifest.json",
@@ -8274,12 +8384,12 @@
         "uid": "083e57c8-3d2a-5da6-abbc-0cda2f57ad2f",
         "id": "AlchemistNPCLite",
         "name": "炼金术师 NPC 精简版（C#）",
-        "version": "1.9.9-r.2",
+        "version": "1.9.9-r.3",
         "blVersion": 3,
         "entry": "AlchemistNPCLite.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "authors": [
@@ -8299,8 +8409,8 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2599842771"
           }
         ],
-        "description": "加入炼金术师等城镇居民，按游戏进度提供药剂、材料、制作站和传送服务。",
-        "updated": "2026-11-19",
+        "description": "加入炼金术师等城镇居民，按游戏进度提供药剂、材料、制作站和传送服务。\n\n# 炼金术师 NPC 精简版（C#） 1.9.9-r.3\n\n日期：2026-12-11\n\n- 改善炼金术师 NPC、商店切换及传送物品的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Gregg/VVV101, b2mauler, Rockman Zeta, somebody0214, RebooT, drh（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "updated": "2026-12-11",
         "pages": [
           {
             "title": "更新日志",
@@ -8317,9 +8427,17 @@
         "localizedSummaries": {
           "zh-Hans": "加入炼金术师等城镇居民，按游戏进度提供药剂、材料、制作站和传送服务。"
         },
-        "modRuntime": "csharp"
+        "modRuntime": "csharp",
+        "localizedDescriptions": {
+          "zh-Hans": "加入炼金术师等城镇居民，按游戏进度提供药剂、材料、制作站和传送服务。\n\n# 炼金术师 NPC 精简版（C#） 1.9.9-r.3\n\n日期：2026-12-11\n\n- 改善炼金术师 NPC、商店切换及传送物品的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Gregg/VVV101, b2mauler, Rockman Zeta, somebody0214, RebooT, drh（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "changelog": "# 炼金术师 NPC 精简版（C#） 1.9.9-r.3\n\n日期：2026-12-11\n\n- 改善炼金术师 NPC、商店切换及传送物品的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Gregg/VVV101, b2mauler, Rockman Zeta, somebody0214, RebooT, drh（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 炼金术师 NPC 精简版（C#） 1.9.9-r.3\n\n日期：2026-12-11\n\n- 改善炼金术师 NPC、商店切换及传送物品的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Gregg/VVV101, b2mauler, Rockman Zeta, somebody0214, RebooT, drh（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "category": ""
       },
-      "updatedAt": "2026-11-28T19:31:31Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -8327,11 +8445,11 @@
       "uid": "b0cb720e-32bb-5201-8d10-1383f60c9539",
       "id": "WingSlotExtra",
       "name": "额外翅膀栏（C#）",
-      "version": "1.4.9-r.4",
+      "version": "1.4.9-r.5",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-WingSlotExtra-v1.4.9-r.4/WingSlotExtra-1.4.9-r.4.bl",
-        "size": 85581,
-        "sha256": "532d33d6eda6f1f0ea3d5606e895ac44e1af7e12edc86b76aff9de9f9041d907"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-WingSlotExtra-v1.4.9-r.5/WingSlotExtra-1.4.9-r.5.bl",
+        "sha256": "8c9b86ebe3e8ad1ee9affefdc683ff068e6bfe763224c24d78732de6e84d8570",
+        "size": 84719
       },
       "files": [
         "manifest.json",
@@ -8346,11 +8464,11 @@
         "uid": "b0cb720e-32bb-5201-8d10-1383f60c9539",
         "id": "WingSlotExtra",
         "name": "额外翅膀栏（C#）",
-        "version": "1.4.9-r.4",
+        "version": "1.4.9-r.5",
         "blVersion": 3,
         "entry": "WingSlotExtra.cs",
         "gameVersion": [
-          301720,
+          301763,
           301763
         ],
         "dependencies": [],
@@ -8371,8 +8489,8 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2597324266"
           }
         ],
-        "description": "增加独立的翅膀功能栏、时装栏和染料栏，支持装备方案与多翅膀接力飞行。",
-        "updated": "2026-12-01",
+        "description": "增加独立的翅膀功能栏、时装栏和染料栏，支持装备方案与多翅膀接力飞行。\n\n# 额外翅膀栏（C#） 1.4.9-r.5\n\n日期：2026-12-11\n\n- 修复角色初始化时翅膀列表与飞行储备尚未就绪的问题。\n- 修正额外翅膀栏旧物品恢复的玩家归属判断，避免在不属于本地玩家的场景执行恢复。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Aitherix（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "updated": "2026-12-11",
         "pages": [
           {
             "title": "更新日志",
@@ -8381,10 +8499,6 @@
           {
             "title": "来源与署名",
             "file": "credits.md"
-          },
-          {
-            "title": "更新日志",
-            "file": "changelog_zh-Hans.md"
           }
         ],
         "localizedNames": {
@@ -8394,12 +8508,16 @@
           "zh-Hans": "增加独立的翅膀功能栏、时装栏和染料栏，支持装备方案与多翅膀接力飞行。"
         },
         "modRuntime": "csharp",
-        "changelog": "## 额外翅膀栏（C#）1.4.9-r.4（2026-12-01）\n\n修复在 Terraria 1.4.6 中开启「多对翅膀接力飞行（实验）」后模组加载失败、无法进入游戏的问题。可继续装备不同的翅膀接力飞行，落地后恢复飞行时间。多翅膀选项位于模组玩法设置，修改后重新加载生效。\n\n原模组作者：Aitherix。移动版汉化与维护：柠版泰拉启动器。\n",
+        "changelog": "# 额外翅膀栏（C#） 1.4.9-r.5\n\n日期：2026-12-11\n\n- 修复角色初始化时翅膀列表与飞行储备尚未就绪的问题。\n- 修正额外翅膀栏旧物品恢复的玩家归属判断，避免在不属于本地玩家的场景执行恢复。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Aitherix（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 额外翅膀栏（C#）1.4.9-r.4（2026-12-01）\n\n修复在 Terraria 1.4.6 中开启「多对翅膀接力飞行（实验）」后模组加载失败、无法进入游戏的问题。可继续装备不同的翅膀接力飞行，落地后恢复飞行时间。多翅膀选项位于模组玩法设置，修改后重新加载生效。\n\n原模组作者：Aitherix。移动版汉化与维护：柠版泰拉启动器。\n"
-        }
+          "zh-Hans": "# 额外翅膀栏（C#） 1.4.9-r.5\n\n日期：2026-12-11\n\n- 修复角色初始化时翅膀列表与飞行储备尚未就绪的问题。\n- 修正额外翅膀栏旧物品恢复的玩家归属判断，避免在不属于本地玩家的场景执行恢复。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Aitherix（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "localizedDescriptions": {
+          "zh-Hans": "增加独立的翅膀功能栏、时装栏和染料栏，支持装备方案与多翅膀接力飞行。\n\n# 额外翅膀栏（C#） 1.4.9-r.5\n\n日期：2026-12-11\n\n- 修复角色初始化时翅膀列表与飞行储备尚未就绪的问题。\n- 修正额外翅膀栏旧物品恢复的玩家归属判断，避免在不属于本地玩家的场景执行恢复。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Aitherix（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "category": ""
       },
-      "updatedAt": "2026-12-01T02:29:41Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -8407,11 +8525,11 @@
       "uid": "6e06c101-1ba8-59de-9c81-85e624dff471",
       "id": "Antisocial",
       "name": "时装栏生效",
-      "version": "1.7-r.2",
+      "version": "1.7-r.3",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Antisocial-v1.7-r.2/Antisocial-1.7-r.2.bl",
-        "size": 44585,
-        "sha256": "55d7bc7ae3188958e53b53bfb1723ce1d5741342637500e3f1602b1d221250c8"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Antisocial-v1.7-r.3/Antisocial-1.7-r.3.bl",
+        "sha256": "312891013a87d882ce47d2bd9ee3185e5e34d3b95f363b106b5c056ace37e249",
+        "size": 44541
       },
       "files": [
         "manifest.json",
@@ -8426,12 +8544,12 @@
         "uid": "6e06c101-1ba8-59de-9c81-85e624dff471",
         "id": "Antisocial",
         "name": "时装栏生效",
-        "version": "1.7-r.2",
+        "version": "1.7-r.3",
         "blVersion": 3,
         "entry": "Antisocial.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "authors": [
@@ -8451,8 +8569,8 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2564872136"
           }
         ],
-        "description": "让配置指定的时装饰品栏提供属性，可选时装盔甲与套装加成。时装盔甲效果默认关闭。",
-        "updated": "2026-11-25",
+        "description": "让配置指定的时装饰品栏提供属性，可选时装盔甲与套装加成。时装盔甲效果默认关闭。\n\n# 时装栏生效 1.7-r.3\n\n日期：2026-12-11\n\n- 改善时装栏装备生效功能的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "updated": "2026-12-11",
         "pages": [
           {
             "title": "更新日志",
@@ -8461,10 +8579,6 @@
           {
             "title": "来源与署名",
             "file": "credits.md"
-          },
-          {
-            "title": "更新日志",
-            "file": "changelog_zh-Hans.md"
           }
         ],
         "localizedNames": {
@@ -8473,9 +8587,17 @@
         "localizedSummaries": {
           "zh-Hans": "让配置指定的时装饰品栏提供属性，可选时装盔甲与套装加成。时装盔甲效果默认关闭。"
         },
-        "modRuntime": "csharp"
+        "modRuntime": "csharp",
+        "localizedDescriptions": {
+          "zh-Hans": "让配置指定的时装饰品栏提供属性，可选时装盔甲与套装加成。时装盔甲效果默认关闭。\n\n# 时装栏生效 1.7-r.3\n\n日期：2026-12-11\n\n- 改善时装栏装备生效功能的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "changelog": "# 时装栏生效 1.7-r.3\n\n日期：2026-12-11\n\n- 改善时装栏装备生效功能的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 时装栏生效 1.7-r.3\n\n日期：2026-12-11\n\n- 改善时装栏装备生效功能的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "category": ""
       },
-      "updatedAt": "2026-11-25T12:41:10Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -8483,11 +8605,11 @@
       "uid": "599f7475-8fdb-5a4b-ba1c-78979b800798",
       "id": "ShopExpander",
       "name": "商店翻页（C#）",
-      "version": "1.8.1-ningcs.1",
+      "version": "1.8.1-r.2",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ShopExpander-v1.8.1-ningcs.1/ShopExpander-1.8.1-ningcs.1.bl",
-        "size": 33967,
-        "sha256": "fd34d902010daa1b85108b01659069e65a03bcd9e6ee6e65d87c48e10b3b1435"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ShopExpander-v1.8.1-r.2/ShopExpander-1.8.1-r.2.bl",
+        "sha256": "5a933713f11bab6862adfbe72fb72714a4946a0b9690a8727f9865a0db6b4e69",
+        "size": 34798
       },
       "files": [
         "manifest.json",
@@ -8504,12 +8626,12 @@
         "uid": "599f7475-8fdb-5a4b-ba1c-78979b800798",
         "id": "ShopExpander",
         "name": "商店翻页（C#）",
-        "version": "1.8.1-ningcs.1",
+        "version": "1.8.1-r.2",
         "blVersion": 3,
         "entry": "ShopExpander.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "authors": [
@@ -8534,15 +8656,22 @@
           "zh-Hans": "商店翻页（C#）",
           "en-US": "Shop Expander (C# port)"
         },
-        "description": "商店每页显示 40 件商品，商品超出一页才显示翻页按钮，长按可跳到首尾并保留回购队列。",
+        "description": "商店每页显示 40 件商品，商品超出一页才显示翻页按钮，长按可跳到首尾并保留回购队列。\n\n# 商店翻页（C#） 1.8.1-r.2\n\n日期：2026-12-11\n\n- 改善商店翻页扩展的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- DRKV and Exterminator（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n",
         "localizedSummaries": {
           "zh-Hans": "商店每页显示 40 件商品，商品超出一页才显示翻页按钮，长按可跳到首尾并保留回购队列。"
         },
-        "updated": "2026-11-19",
+        "updated": "2026-12-11",
         "modRuntime": "csharp",
-        "license": "MIT"
+        "license": "MIT",
+        "localizedDescriptions": {
+          "zh-Hans": "商店每页显示 40 件商品，商品超出一页才显示翻页按钮，长按可跳到首尾并保留回购队列。\n\n# 商店翻页（C#） 1.8.1-r.2\n\n日期：2026-12-11\n\n- 改善商店翻页扩展的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- DRKV and Exterminator（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n"
+        },
+        "changelog": "# 商店翻页（C#） 1.8.1-r.2\n\n日期：2026-12-11\n\n- 改善商店翻页扩展的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- DRKV and Exterminator（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 商店翻页（C#） 1.8.1-r.2\n\n日期：2026-12-11\n\n- 改善商店翻页扩展的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- DRKV and Exterminator（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n"
+        }
       },
-      "updatedAt": "2026-11-19T00:00:00Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -8550,11 +8679,11 @@
       "uid": "347f5e68-c209-5177-b999-d0b7953b346f",
       "id": "LookMod",
       "name": "动作视觉增强",
-      "version": "1.3.4.1-ningcs.1.zh.1.fix.20261117",
+      "version": "1.3.4.1-r.2",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-LookMod-v1.3.4.1-ningcs.1.zh.1.fix.20261117/LookMod-1.3.4.1-ningcs.1.zh.1.fix.20261117.bl",
-        "size": 53300,
-        "sha256": "940a496a63e8b0b3246cb3fb4d51aee594f6e8bc9279724f6e25954f6b9cfe1d"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-LookMod-v1.3.4.1-r.2/LookMod-1.3.4.1-r.2.bl",
+        "sha256": "48f38bd7f0373e27ca3f9e08b19f2ba06527cb8943297de06e3634f18c4338e1",
+        "size": 53579
       },
       "files": [
         "manifest.json",
@@ -8569,12 +8698,12 @@
         "uid": "347f5e68-c209-5177-b999-d0b7953b346f",
         "id": "LookMod",
         "name": "动作视觉增强",
-        "version": "1.3.4.1-ningcs.1.zh.1.fix.20261117",
+        "version": "1.3.4.1-r.2",
         "blVersion": 3,
         "entry": "LookMod.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "authors": [
@@ -8594,17 +8723,25 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2816557864"
           }
         ],
-        "description": "增加人物朝向、移动倾斜以及部分 NPC 的动作表现，可在配置中调整。",
-        "updated": "2026-11-19",
+        "description": "增加人物朝向、移动倾斜以及部分 NPC 的动作表现，可在配置中调整。\n\n# 动作视觉增强 1.3.4.1-r.2\n\n日期：2026-12-11\n\n- 改善角色动作、颈部绘制与配置处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Orion（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "updated": "2026-12-11",
         "localizedNames": {
           "zh-Hans": "动作视觉增强"
         },
         "localizedSummaries": {
           "zh-Hans": "增加人物朝向、移动倾斜以及部分 NPC 的动作表现，可在配置中调整。"
         },
-        "modRuntime": "csharp"
+        "modRuntime": "csharp",
+        "localizedDescriptions": {
+          "zh-Hans": "增加人物朝向、移动倾斜以及部分 NPC 的动作表现，可在配置中调整。\n\n# 动作视觉增强 1.3.4.1-r.2\n\n日期：2026-12-11\n\n- 改善角色动作、颈部绘制与配置处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Orion（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "changelog": "# 动作视觉增强 1.3.4.1-r.2\n\n日期：2026-12-11\n\n- 改善角色动作、颈部绘制与配置处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Orion（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 动作视觉增强 1.3.4.1-r.2\n\n日期：2026-12-11\n\n- 改善角色动作、颈部绘制与配置处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Orion（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "category": ""
       },
-      "updatedAt": "2026-11-19T00:00:00Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -8688,11 +8825,11 @@
       "uid": "975fcf89-1436-5ff1-9054-25e0fa9fe382",
       "id": "HPAware",
       "name": "生命感知（C#）",
-      "version": "1.0.6.1-r.2",
+      "version": "1.0.6.1-r.3",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-HPAware-v1.0.6.1-r.2/HPAware-1.0.6.1-r.2.bl",
-        "size": 46259,
-        "sha256": "380747069a07f85b7a68454ab7b4bdc571fe9e82c08a093a850819526b1fc09e"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-HPAware-v1.0.6.1-r.3/HPAware-1.0.6.1-r.3.bl",
+        "sha256": "8b2ac7bbeed75a1738d9dab2fa1834c1a86eb3b1d1b4ec612287af0058d740b5",
+        "size": 46253
       },
       "files": [
         "manifest.json",
@@ -8707,12 +8844,12 @@
         "uid": "975fcf89-1436-5ff1-9054-25e0fa9fe382",
         "id": "HPAware",
         "name": "生命感知（C#）",
-        "version": "1.0.6.1-r.2",
+        "version": "1.0.6.1-r.3",
         "blVersion": 3,
         "entry": "HPAware.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "authors": [
@@ -8732,8 +8869,8 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2564503881"
           }
         ],
-        "description": "显示受伤和低生命值提示、生命条、减益图标及声音效果。可按需开启灰度和音乐衰减。\n\n### 1.0.6.1-r.2 更新\n\n药水提示、减益提示和生命条显示时才各自插入绘制图层。\n\n此版本适用于柠版泰拉启动器 0.5.4.3（415）和 Terraria Build 1720。",
-        "updated": "2026-11-24",
+        "description": "显示受伤和低生命值提示、生命条、减益图标及声音效果。可按需开启灰度和音乐衰减。\n\n# 生命感知（C#） 1.0.6.1-r.3\n\n日期：2026-12-11\n\n- 改善生命感知血条、减益显示与玩家状态的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Core（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "updated": "2026-12-11",
         "pages": [
           {
             "title": "更新日志",
@@ -8750,9 +8887,17 @@
         "localizedSummaries": {
           "zh-Hans": "显示受伤和低生命值提示、生命条、减益图标及声音效果。可按需开启灰度和音乐衰减。"
         },
-        "modRuntime": "csharp"
+        "modRuntime": "csharp",
+        "localizedDescriptions": {
+          "zh-Hans": "显示受伤和低生命值提示、生命条、减益图标及声音效果。可按需开启灰度和音乐衰减。\n\n# 生命感知（C#） 1.0.6.1-r.3\n\n日期：2026-12-11\n\n- 改善生命感知血条、减益显示与玩家状态的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Core（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "changelog": "# 生命感知（C#） 1.0.6.1-r.3\n\n日期：2026-12-11\n\n- 改善生命感知血条、减益显示与玩家状态的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Core（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 生命感知（C#） 1.0.6.1-r.3\n\n日期：2026-12-11\n\n- 改善生命感知血条、减益显示与玩家状态的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Core（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "category": ""
       },
-      "updatedAt": "2026-11-24T14:24:43Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -8827,11 +8972,11 @@
       "uid": "b712d722-c62c-5dbb-a770-c9bc5d0b7024",
       "id": "Lights",
       "name": "光影",
-      "version": "1.5-r.3",
+      "version": "1.5-r.4",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Lights-v1.5-r.3/Lights-1.5-r.3.bl",
-        "size": 51236,
-        "sha256": "a25199725b1831baf19cd754da35c2c94409382de54da9bef9ca01c93aa5a0a5"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Lights-v1.5-r.4/Lights-1.5-r.4.bl",
+        "sha256": "e6501538849dfe22df67e5003c3467e766ec9187dce3024efd2397fcf8e37497",
+        "size": 51289
       },
       "files": [
         "manifest.json",
@@ -8846,12 +8991,12 @@
         "uid": "b712d722-c62c-5dbb-a770-c9bc5d0b7024",
         "id": "Lights",
         "name": "光影",
-        "version": "1.5-r.3",
+        "version": "1.5-r.4",
         "blVersion": 3,
         "entry": "Lights.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "authors": [
@@ -8871,17 +9016,25 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2670628346"
           }
         ],
-        "description": "提供可配置的光照和阴影效果。",
+        "description": "提供可配置的光照和阴影效果。\n\n# 光影 1.5-r.4\n\n日期：2026-12-11\n\n- 改善光影配置的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- yiyang233（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
         "localizedNames": {
           "zh-Hans": "光影"
         },
         "localizedSummaries": {
           "zh-Hans": "提供可配置的光照和阴影效果。"
         },
-        "updated": "2026-11-27",
-        "modRuntime": "csharp"
+        "updated": "2026-12-11",
+        "modRuntime": "csharp",
+        "localizedDescriptions": {
+          "zh-Hans": "提供可配置的光照和阴影效果。\n\n# 光影 1.5-r.4\n\n日期：2026-12-11\n\n- 改善光影配置的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- yiyang233（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "changelog": "# 光影 1.5-r.4\n\n日期：2026-12-11\n\n- 改善光影配置的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- yiyang233（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 光影 1.5-r.4\n\n日期：2026-12-11\n\n- 改善光影配置的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- yiyang233（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "category": ""
       },
-      "updatedAt": "2026-11-28T19:31:31Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -8889,11 +9042,11 @@
       "uid": "fcdb0fd4-ff58-5e43-a81e-bed6b3bf11fc",
       "id": "LootBeams",
       "name": "掉落光柱（C#）",
-      "version": "1.9.4.5-r.3",
+      "version": "1.9.4.5-r.4",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-LootBeams-v1.9.4.5-r.3/LootBeams-1.9.4.5-r.3.bl",
-        "size": 73611,
-        "sha256": "26564a522728816e6b1ff9e1433cecc61c633ee7751a74927f1c025d0324061f"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-LootBeams-v1.9.4.5-r.4/LootBeams-1.9.4.5-r.4.bl",
+        "sha256": "6d8181205e387bc0efd3f7e29b2825de2129bab3c8ae9650683283c90aa8e2a9",
+        "size": 72864
       },
       "files": [
         "manifest.json",
@@ -8908,12 +9061,12 @@
         "uid": "fcdb0fd4-ff58-5e43-a81e-bed6b3bf11fc",
         "id": "LootBeams",
         "name": "掉落光柱（C#）",
-        "version": "1.9.4.5-r.3",
+        "version": "1.9.4.5-r.4",
         "blVersion": 3,
         "entry": "LootBeams.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "authors": [
@@ -8938,14 +9091,21 @@
           "zh-Hans": "掉落光柱（C#）",
           "en-US": "Loot Beams (C# port)"
         },
-        "description": "按掉落物稀有度、价值和配置名单显示光柱、光晕与颜色。可关闭叠加绘制。\n\n修复为 JS 模组掉落物绘制光柱时查找物品编号报错。颜色、允许名单和屏蔽名单按稳定物品名称匹配。\n\n适用于柠版泰拉启动器 0.5.4 和 Terraria Build 1720。与同功能 JS 版可按需选用。\n\n### 1.9.4.5-r.3 更新\n\n有实际掉落物时才初始化并更新光柱状态。拾取后再次掉落会重新播放渐入动画。\n\n此版本适用于柠版泰拉启动器 0.5.4.3（415）和 Terraria Build 1720。",
+        "description": "按掉落物稀有度、价值和配置名单显示光柱、光晕与颜色。可关闭叠加绘制。\n\n# 掉落光柱（C#） 1.9.4.5-r.4\n\n日期：2026-12-11\n\n- 改善掉落光柱的物品、配置与显示处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- ChemAtDark（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
         "localizedSummaries": {
           "zh-Hans": "按掉落物稀有度、价值和配置名单显示光柱、光晕与颜色。可关闭叠加绘制。"
         },
-        "updated": "2026-11-24",
-        "modRuntime": "csharp"
+        "updated": "2026-12-11",
+        "modRuntime": "csharp",
+        "localizedDescriptions": {
+          "zh-Hans": "按掉落物稀有度、价值和配置名单显示光柱、光晕与颜色。可关闭叠加绘制。\n\n# 掉落光柱（C#） 1.9.4.5-r.4\n\n日期：2026-12-11\n\n- 改善掉落光柱的物品、配置与显示处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- ChemAtDark（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "changelog": "# 掉落光柱（C#） 1.9.4.5-r.4\n\n日期：2026-12-11\n\n- 改善掉落光柱的物品、配置与显示处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- ChemAtDark（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 掉落光柱（C#） 1.9.4.5-r.4\n\n日期：2026-12-11\n\n- 改善掉落光柱的物品、配置与显示处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- ChemAtDark（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        }
       },
-      "updatedAt": "2026-11-24T14:24:43Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -9169,11 +9329,11 @@
       "uid": "ff473253-19a9-5430-b822-9cf4ed952608",
       "id": "DPSExtreme",
       "name": "DPS 统计",
-      "version": "0.5.3-ningcs.1.mobilefix.1",
+      "version": "0.5.3-r.2",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-DPSExtreme-v0.5.3-ningcs.1.mobilefix.1/DPSExtreme-0.5.3-ningcs.1.mobilefix.1.bl",
-        "size": 126350,
-        "sha256": "702cf6f673afa513304ebaa7f4a650d6168dbc1e4154a809b3063ff72e3f59a4"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-DPSExtreme-v0.5.3-r.2/DPSExtreme-0.5.3-r.2.bl",
+        "sha256": "f34e62200024c39e14a05e20c1644a2734eef72c7c289cca8b2a8b8fcae36db8",
+        "size": 129021
       },
       "files": [
         "manifest.json",
@@ -9187,12 +9347,12 @@
         "uid": "ff473253-19a9-5430-b822-9cf4ed952608",
         "id": "DPSExtreme",
         "name": "DPS 统计",
-        "version": "0.5.3-ningcs.1.mobilefix.1",
+        "version": "0.5.3-r.2",
         "blVersion": 3,
         "entry": "DPSExtreme.cs",
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "category": "便利",
         "authors": [
@@ -9210,7 +9370,7 @@
             "role": "移动版汉化与维护"
           }
         ],
-        "updated": "2026-11-19",
+        "updated": "2026-12-11",
         "summary": "查看每秒伤害、伤害来源、击杀与历史战斗数据。可用 /teamdps 或触控绑定打开面板。",
         "portEdition": {
           "originalName": "DPSExtreme",
@@ -9218,16 +9378,23 @@
           "sourceSha256": "cd2aa2f97dcf4e14522ad2944ba20fbc7ab4e870cdcd287926cd4e26e224a07c",
           "revision": 1
         },
-        "description": "查看每秒伤害、伤害来源、击杀与历史战斗数据。可用 /teamdps 或触控绑定打开面板。",
+        "description": "查看每秒伤害、伤害来源、击杀与历史战斗数据。可用 /teamdps 或触控绑定打开面板。\n\n# DPS 统计 0.5.3-r.2\n\n日期：2026-12-11\n\n- 改善伤害统计及统计面板的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原作者）\n- Hankan（原作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
         "localizedNames": {
           "zh-Hans": "DPS 统计"
         },
         "localizedSummaries": {
           "zh-Hans": "查看每秒伤害、伤害来源、击杀与历史战斗数据。可用 /teamdps 或触控绑定打开面板。"
         },
-        "modRuntime": "csharp"
+        "modRuntime": "csharp",
+        "localizedDescriptions": {
+          "zh-Hans": "查看每秒伤害、伤害来源、击杀与历史战斗数据。可用 /teamdps 或触控绑定打开面板。\n\n# DPS 统计 0.5.3-r.2\n\n日期：2026-12-11\n\n- 改善伤害统计及统计面板的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原作者）\n- Hankan（原作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "changelog": "# DPS 统计 0.5.3-r.2\n\n日期：2026-12-11\n\n- 改善伤害统计及统计面板的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原作者）\n- Hankan（原作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# DPS 统计 0.5.3-r.2\n\n日期：2026-12-11\n\n- 改善伤害统计及统计面板的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原作者）\n- Hankan（原作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        }
       },
-      "updatedAt": "2026-11-19T00:00:00Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -9291,12 +9458,12 @@
       "uid": "a49e2c81-9d3b-4f7a-b112-6e8a4c5d9023",
       "id": "PrismTomeMod",
       "name": "哈基米的泰拉",
-      "version": "0.5.0-r.2",
+      "version": "0.5.0-r.3",
       "manifest": {
         "uid": "a49e2c81-9d3b-4f7a-b112-6e8a4c5d9023",
         "id": "PrismTomeMod",
         "name": "哈基米的泰拉",
-        "version": "0.5.0-r.2",
+        "version": "0.5.0-r.3",
         "authors": [
           {
             "name": "哈基米 (Gemini)",
@@ -9312,27 +9479,38 @@
             "name": "大肥鱼 (DeepSeek)",
             "role": "联合创作者 · 调优与协作",
             "avatar": "authors/deepseek.png"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
           }
         ],
         "category": "武器",
         "summary": "含13位主线Boss平滑进化的双职业成长武器：法师《星棱翡翠法典》与召唤师《星棱律令权杖》（纳米激光炮/相位猎手/星穹环卫盾/量子奇点黑洞），附带DPS测伤靶偶。",
         "license": "MIT",
-        "updated": "2026-11-24",
+        "updated": "2026-12-11",
         "blVersion": 3,
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "entry": "PrismTomeMod.cs",
-        "description": "包含法师武器「星棱翡翠法典」、召唤师武器「星棱律令权杖」和测伤靶偶。两把武器可随 Boss 进度成长。\n\n### 0.5.0-r.2 更新\n\n只在手持棱镜漏斗法杖并激活选择器时绘制召唤界面。\n\n此版本适用于柠版泰拉启动器 0.5.4.3（415）和 Terraria Build 1720。",
+        "description": "含13位主线Boss平滑进化的双职业成长武器：法师《星棱翡翠法典》与召唤师《星棱律令权杖》（纳米激光炮/相位猎手/星穹环卫盾/量子奇点黑洞），附带DPS测伤靶偶。\n\n# 哈基米的泰拉 0.5.0-r.3\n\n日期：2026-12-11\n\n- 改善召唤选择面板及陨石弹幕的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 哈基米 (Gemini)（主要创作者 · 架构与代码）\n- 力力丝（联合创始人 · 策划与测试）\n- 大肥鱼 (DeepSeek)（联合创作者 · 调优与协作）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
         "localizedNames": {
           "zh-Hans": "哈基米的泰拉"
         },
         "localizedSummaries": {
           "zh-Hans": "包含法师武器「星棱翡翠法典」、召唤师武器「星棱律令权杖」和测伤靶偶。两把武器可随 Boss 进度成长。"
         },
-        "modRuntime": "csharp"
+        "modRuntime": "csharp",
+        "localizedDescriptions": {
+          "zh-Hans": "含13位主线Boss平滑进化的双职业成长武器：法师《星棱翡翠法典》与召唤师《星棱律令权杖》（纳米激光炮/相位猎手/星穹环卫盾/量子奇点黑洞），附带DPS测伤靶偶。\n\n# 哈基米的泰拉 0.5.0-r.3\n\n日期：2026-12-11\n\n- 改善召唤选择面板及陨石弹幕的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 哈基米 (Gemini)（主要创作者 · 架构与代码）\n- 力力丝（联合创始人 · 策划与测试）\n- 大肥鱼 (DeepSeek)（联合创作者 · 调优与协作）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
+        },
+        "changelog": "# 哈基米的泰拉 0.5.0-r.3\n\n日期：2026-12-11\n\n- 改善召唤选择面板及陨石弹幕的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 哈基米 (Gemini)（主要创作者 · 架构与代码）\n- 力力丝（联合创始人 · 策划与测试）\n- 大肥鱼 (DeepSeek)（联合创作者 · 调优与协作）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 哈基米的泰拉 0.5.0-r.3\n\n日期：2026-12-11\n\n- 改善召唤选择面板及陨石弹幕的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 哈基米 (Gemini)（主要创作者 · 架构与代码）\n- 力力丝（联合创始人 · 策划与测试）\n- 大肥鱼 (DeepSeek)（联合创作者 · 调优与协作）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
+        }
       },
       "files": [
         "manifest.json",
@@ -9348,11 +9526,11 @@
       ],
       "runtime": "csharp",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-PrismTomeMod-v0.5.0-r.2/PrismTomeMod-0.5.0-r.2.bl",
-        "size": 883182,
-        "sha256": "20bf7d27fe7a2f1a8c54d6bbae23ccb06212a1c6c3a3e691f02f4a6e62758afb"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-PrismTomeMod-v0.5.0-r.3/PrismTomeMod-0.5.0-r.3.bl",
+        "sha256": "580aa257f742dc7415db4df5769ab5b52d290b28ff3079e72456ba578efc4b28",
+        "size": 881454
       },
-      "updatedAt": "2026-11-24T14:24:43Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "publishedAt": "2026-11-20T00:00:00Z"
     },
     {
@@ -9508,7 +9686,7 @@
       "uid": "25dc986e-4c1b-496c-8679-eb599b3a2ce1",
       "id": "SupremeRobe",
       "name": "至尊长袍（C#）",
-      "version": "1.2-r.1",
+      "version": "1.2-r.2",
       "manifest": {
         "uid": "25dc986e-4c1b-496c-8679-eb599b3a2ce1",
         "id": "SupremeRobe",
@@ -9516,7 +9694,7 @@
         "localizedNames": {
           "zh-Hans": "至尊长袍（C#）"
         },
-        "version": "1.2-r.1",
+        "version": "1.2-r.2",
         "blVersion": 3,
         "gameVersion": [
           301763,
@@ -9525,7 +9703,7 @@
         "entry": "SupremeRobe.cs",
         "category": "装备",
         "summary": "收录七彩长袍与侵染の饮血之袍，可通过「七彩」面板选用宝石效果或血术。",
-        "description": "## 至尊长袍（C#） 1.2-r.1（2026-12-01）\n\n更新套装继承：继承原版套装时补回长袍自身属性，并在角色濒死或死亡时还原长袍，避免胸甲变成借用的原版装备。圣影袍的共享配装提示统一为金色。\n\n本版适用 Terraria 1.4.6（Build 301763），需要支持 C# 模组的启动器。Terraria 1.4.5.8.6（Build 301720）可继续使用 1.2。\n\n原作者：木木Mokuzai。设计与检修：尘俞名。技术支持：p03。源码许可禁止商用及倒卖，再分发须保留署名、源码和原许可。\n\n# 至尊长袍（C#）\n\n七色流动的法师长袍，以及可自选的宝石与血术词条。\n\n这是至尊长袍的 C# 适配版，部分细节与 JS 版存在差异。\n\n【七彩长袍】胸甲，防御 6；魔法伤害 +15%、魔法暴击 +10%、魔力恢复速度 +5%。\n物品图标与穿戴效果均为七彩流动；配同套头盔护腿时，额外吃到那一套的套装加成。\n获取：七种原版宝石长袍 → 恶魔祭坛。\n\n【侵染の饮血之袍】胸甲，防御 8；魔法伤害 +12%、魔法暴击率 +18%。\n获取：七彩长袍 + 血泪 ×15 → 恶魔祭坛，且必须进入困难模式。\n与七彩长袍一样能继承原版套装加成；受到攻击有概率将伤害变成两倍。\n\n【面板】手机界面按「七彩」按钮打开：点两下选两种，再点一次取消，选择按角色保存；装备栏按 ★ 可在不同配装间共享。\n分两页：第一页为七色宝石，第二页为各长袍的特殊加成。两页共用同一组选择，全场最多两条生效。\n\n宝石词条：\n紫晶=弹幕追踪（三秒后消失）\n红玉=额外一发（0.5 秒后出现，伤害 80%）\n蓝玉=两枚弹幕（各 60%，合计 120%）\n黄玉=命中爆炸（25% 伤害，最多 3 个目标）\n翡翠=弹速 +30%、穿透 +1、碰地贴住\n琥珀=碰地反弹、穿透 +1\n钻石=体积 +15%、穿透 +1、破甲 15 点\n\n血术词条（仅饮血之袍）：\n泣血=对方受到的 3% 魔法伤害转化为自身回血（每秒回复上限 60hp），附带 8 点破甲\n血怒=生命低于 40% 时，魔法伤害 +50%、魔法暴击率 +25%；每 1.25 秒扣除 8% 最大生命，剩余 10% 时停止\n战魂=血量越低伤害越高，共五档：90% 以上 -45%/-30、70% -20%/-10、50% +5%/+5、30% +30%/+20、10% +50%/+50；低于 10% 时被攻击有 5% 概率被斩杀\n\n效果只作用在「发射弹幕」这一层：任何时期、任何来源的弹幕类法师武器都能吃到；非弹幕类武器不适配。\n\n\n\n跨模组专属联动：《虹光七曜-魔导棱镜》（仅在同时穿戴长袍并手持法杖时激活显示！）· 共同使用【七彩长袍】：觉醒「虹曜圣咏·至尊共鸣」——角色背后浮现旋转七彩圣环与 7 颗浮游晶球，伤害+15% / 暴击+10% / 魔力消耗-25%，施法协射双翼折光束！· 共同使用【侵染の饮血之袍】：觉醒「猩红蚀日·血曜共鸣」——角色背后浮现暗红血曜魔阵，伤害+22% / 暴击+15%，攻击附带血曜虹吸回血！\n\n原作者：木木Mokuzai。设计与检修：尘俞名。技术支持：p03。\n\n适用于支持 C# 模组的柠版泰拉启动器及 Terraria 1.4.6（Build 301763）。无需额外前置。词条作用于发射弹幕的魔法武器。\n\n许可禁止商用及倒卖。许可正文见包内说明。",
+        "description": "收录七彩长袍与侵染の饮血之袍，可通过「七彩」面板选用宝石效果或血术。\n\n# 至尊长袍（C#） 1.2-r.2\n\n日期：2026-12-11\n\n- 改善至尊长袍面板、玩家效果与特效处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\n合成需要七彩长袍与 15 个血泪，在恶魔祭坛制作，且必须已进入困难模式。\n\n## 制作人员\n\n- 木木Mokuzai（原作者）\n- 尘俞名（设计&检修）\n- p03（技术支持）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
         "authors": [
           {
             "name": "木木Mokuzai",
@@ -9544,21 +9722,25 @@
             "role": "技术支持",
             "avatar": "avatar_p03.png",
             "color": "#B6E3A8"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
           }
         ],
         "license": "自定义（源码开放，禁止商用）",
         "dependencies": [],
-        "updated": "2026-12-01",
+        "updated": "2026-12-11",
         "icon": "icon.png",
         "localizedSummaries": {
           "zh-Hans": "收录七彩长袍与侵染の饮血之袍，可通过「七彩」面板选用宝石效果或血术。"
         },
-        "changelog": "## 至尊长袍（C#） 1.2-r.1（2026-12-01）\n\n更新套装继承：继承原版套装时补回长袍自身属性，并在角色濒死或死亡时还原长袍，避免胸甲变成借用的原版装备。圣影袍的共享配装提示统一为金色。\n\n本版适用 Terraria 1.4.6（Build 301763），需要支持 C# 模组的启动器。Terraria 1.4.5.8.6（Build 301720）可继续使用 1.2。\n\n原作者：木木Mokuzai。设计与检修：尘俞名。技术支持：p03。源码许可禁止商用及倒卖，再分发须保留署名、源码和原许可。",
+        "changelog": "# 至尊长袍（C#） 1.2-r.2\n\n日期：2026-12-11\n\n- 改善至尊长袍面板、玩家效果与特效处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 木木Mokuzai（原作者）\n- 尘俞名（设计&检修）\n- p03（技术支持）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 至尊长袍（C#） 1.2-r.1（2026-12-01）\n\n更新套装继承：继承原版套装时补回长袍自身属性，并在角色濒死或死亡时还原长袍，避免胸甲变成借用的原版装备。圣影袍的共享配装提示统一为金色。\n\n本版适用 Terraria 1.4.6（Build 301763），需要支持 C# 模组的启动器。Terraria 1.4.5.8.6（Build 301720）可继续使用 1.2。\n\n原作者：木木Mokuzai。设计与检修：尘俞名。技术支持：p03。源码许可禁止商用及倒卖，再分发须保留署名、源码和原许可。"
+          "zh-Hans": "# 至尊长袍（C#） 1.2-r.2\n\n日期：2026-12-11\n\n- 改善至尊长袍面板、玩家效果与特效处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 木木Mokuzai（原作者）\n- 尘俞名（设计&检修）\n- p03（技术支持）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
         },
         "localizedDescriptions": {
-          "zh-Hans": "## 至尊长袍（C#） 1.2-r.1（2026-12-01）\n\n更新套装继承：继承原版套装时补回长袍自身属性，并在角色濒死或死亡时还原长袍，避免胸甲变成借用的原版装备。圣影袍的共享配装提示统一为金色。\n\n本版适用 Terraria 1.4.6（Build 301763），需要支持 C# 模组的启动器。Terraria 1.4.5.8.6（Build 301720）可继续使用 1.2。\n\n原作者：木木Mokuzai。设计与检修：尘俞名。技术支持：p03。源码许可禁止商用及倒卖，再分发须保留署名、源码和原许可。\n\n# 至尊长袍（C#）\n\n七色流动的法师长袍，以及可自选的宝石与血术词条。\n\n这是至尊长袍的 C# 适配版，部分细节与 JS 版存在差异。\n\n【七彩长袍】胸甲，防御 6；魔法伤害 +15%、魔法暴击 +10%、魔力恢复速度 +5%。\n物品图标与穿戴效果均为七彩流动；配同套头盔护腿时，额外吃到那一套的套装加成。\n获取：七种原版宝石长袍 → 恶魔祭坛。\n\n【侵染の饮血之袍】胸甲，防御 8；魔法伤害 +12%、魔法暴击率 +18%。\n获取：七彩长袍 + 血泪 ×15 → 恶魔祭坛，且必须进入困难模式。\n与七彩长袍一样能继承原版套装加成；受到攻击有概率将伤害变成两倍。\n\n【面板】手机界面按「七彩」按钮打开：点两下选两种，再点一次取消，选择按角色保存；装备栏按 ★ 可在不同配装间共享。\n分两页：第一页为七色宝石，第二页为各长袍的特殊加成。两页共用同一组选择，全场最多两条生效。\n\n宝石词条：\n紫晶=弹幕追踪（三秒后消失）\n红玉=额外一发（0.5 秒后出现，伤害 80%）\n蓝玉=两枚弹幕（各 60%，合计 120%）\n黄玉=命中爆炸（25% 伤害，最多 3 个目标）\n翡翠=弹速 +30%、穿透 +1、碰地贴住\n琥珀=碰地反弹、穿透 +1\n钻石=体积 +15%、穿透 +1、破甲 15 点\n\n血术词条（仅饮血之袍）：\n泣血=对方受到的 3% 魔法伤害转化为自身回血（每秒回复上限 60hp），附带 8 点破甲\n血怒=生命低于 40% 时，魔法伤害 +50%、魔法暴击率 +25%；每 1.25 秒扣除 8% 最大生命，剩余 10% 时停止\n战魂=血量越低伤害越高，共五档：90% 以上 -45%/-30、70% -20%/-10、50% +5%/+5、30% +30%/+20、10% +50%/+50；低于 10% 时被攻击有 5% 概率被斩杀\n\n效果只作用在「发射弹幕」这一层：任何时期、任何来源的弹幕类法师武器都能吃到；非弹幕类武器不适配。\n\n\n\n跨模组专属联动：《虹光七曜-魔导棱镜》（仅在同时穿戴长袍并手持法杖时激活显示！）· 共同使用【七彩长袍】：觉醒「虹曜圣咏·至尊共鸣」——角色背后浮现旋转七彩圣环与 7 颗浮游晶球，伤害+15% / 暴击+10% / 魔力消耗-25%，施法协射双翼折光束！· 共同使用【侵染の饮血之袍】：觉醒「猩红蚀日·血曜共鸣」——角色背后浮现暗红血曜魔阵，伤害+22% / 暴击+15%，攻击附带血曜虹吸回血！\n\n原作者：木木Mokuzai。设计与检修：尘俞名。技术支持：p03。\n\n适用于支持 C# 模组的柠版泰拉启动器及 Terraria 1.4.6（Build 301763）。无需额外前置。词条作用于发射弹幕的魔法武器。\n\n许可禁止商用及倒卖。许可正文见包内说明。"
+          "zh-Hans": "收录七彩长袍与侵染の饮血之袍，可通过「七彩」面板选用宝石效果或血术。\n\n# 至尊长袍（C#） 1.2-r.2\n\n日期：2026-12-11\n\n- 改善至尊长袍面板、玩家效果与特效处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\n合成需要七彩长袍与 15 个血泪，在恶魔祭坛制作，且必须已进入困难模式。\n\n## 制作人员\n\n- 木木Mokuzai（原作者）\n- 尘俞名（设计&检修）\n- p03（技术支持）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
         }
       },
       "files": [
@@ -9578,12 +9760,12 @@
       ],
       "runtime": "csharp",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SupremeRobe-v1.2-r.1/SupremeRobe-1.2-r.1.bl",
-        "size": 463651,
-        "sha256": "34435b69e20e7eaab34c4368fcb7b1431336cc937e101eb36d5074c3455b7431"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SupremeRobe-v1.2-r.2/SupremeRobe-1.2-r.2.bl",
+        "sha256": "45df26e4e2d5a580e4e4851d4f6bfa93abbf99ced1976318e99ed779c9344b7c",
+        "size": 458238
       },
       "publishedAt": "2026-11-20T11:26:38Z",
-      "updatedAt": "2026-12-01T04:04:18Z"
+      "updatedAt": "2026-12-11T12:43:53Z"
     },
     {
       "uid": "0f5c2a41-8d3e-4b71-9a6c-2e7d41b93c58",
@@ -9644,17 +9826,17 @@
       "uid": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
       "id": "gojo",
       "name": "咒术回战·先行版",
-      "version": "1.0.44-e",
+      "version": "1.0.44-r.1",
       "manifest": {
         "uid": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
         "id": "gojo",
         "name": "咒术回战·先行版",
         "type": "mod",
-        "version": "1.0.44-e",
+        "version": "1.0.44-r.1",
         "blVersion": 2,
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "entry": "GojoMod.cs",
         "dependencies": [],
@@ -9665,10 +9847,10 @@
         "localizedSummaries": {
           "zh-Hans": "加入五条悟 Boss 和咒力系统，可解锁咒力附魔、简易领域和领域展延。"
         },
-        "description": "# 咒术回战·先行版\n\n加入五条悟 Boss 和咒力系统，可解锁咒力附魔、简易领域和领域展延。\n\n在石巨人后使用「狱门疆」召唤五条悟。随着世界进度可解锁玩家咒力能力，移动端提供咒力附魔、简易领域和领域展延的触屏按钮。\n\n## 咒术回战·先行版 1.0.44-e（作者版本 1.0.44e，2026-11-21）\n\n- 五条悟的「无量空处」改为由 80%、60%、50%、30%、10% 五档生命值触发。战斗中每档最多展开一次，仍受术式熔断和当前行动状态限制。\n- 适用于支持 C# 模组的柠版泰拉启动器和 Terraria 1.4.5.8.6（Build 1720），无需额外前置。\n\n模组作者为冬霖茆˶╸▵╺˶。领域背景图来源为抖音「勺鸽ovo」。原包未声明独立许可证。\n",
+        "description": "加入五条悟 Boss 和咒力系统，可解锁咒力附魔、简易领域和领域展延。\n\n# 咒术回战·先行版 1.0.44-r.1\n\n日期：2026-12-11\n\n- 改善手机技能按钮的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 冬霖茆˶╸▵╺˶（模组作者）\n- 勺鸽ovo（领域背景图来源（抖音））\n- 柠版泰拉启动器（移动版汉化与维护）\n",
         "summary": "加入五条悟 Boss 和咒力系统，可解锁咒力附魔、简易领域和领域展延。",
-        "changelog": "## 咒术回战·先行版 1.0.44-e（作者版本 1.0.44e，2026-11-21）\n\n- 五条悟的「无量空处」改为由 80%、60%、50%、30%、10% 五档生命值触发。战斗中每档最多展开一次，仍受术式熔断和当前行动状态限制。\n- 适用于支持 C# 模组的柠版泰拉启动器和 Terraria 1.4.5.8.6（Build 1720），无需额外前置。\n\n模组作者为冬霖茆˶╸▵╺˶。领域背景图来源为抖音「勺鸽ovo」。原包未声明独立许可证。\n",
-        "updated": "2026-11-21",
+        "changelog": "# 咒术回战·先行版 1.0.44-r.1\n\n日期：2026-12-11\n\n- 改善手机技能按钮的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 冬霖茆˶╸▵╺˶（模组作者）\n- 勺鸽ovo（领域背景图来源（抖音））\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "updated": "2026-12-11",
         "modRuntime": "csharp",
         "authors": [
           {
@@ -9678,8 +9860,19 @@
           {
             "name": "勺鸽ovo",
             "role": "领域背景图来源（抖音）"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
           }
-        ]
+        ],
+        "localizedDescriptions": {
+          "zh-Hans": "加入五条悟 Boss 和咒力系统，可解锁咒力附魔、简易领域和领域展延。\n\n# 咒术回战·先行版 1.0.44-r.1\n\n日期：2026-12-11\n\n- 改善手机技能按钮的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 冬霖茆˶╸▵╺˶（模组作者）\n- 勺鸽ovo（领域背景图来源（抖音））\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "localizedChangelogs": {
+          "zh-Hans": "# 咒术回战·先行版 1.0.44-r.1\n\n日期：2026-12-11\n\n- 改善手机技能按钮的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 冬霖茆˶╸▵╺˶（模组作者）\n- 勺鸽ovo（领域背景图来源（抖音））\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        },
+        "category": ""
       },
       "files": [
         "manifest.json",
@@ -9687,27 +9880,28 @@
         "description.md",
         "changelog.md",
         "changelog_zh-Hans.md",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "credits.md"
       ],
       "runtime": "csharp",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-gojo-v1.0.44-e/gojo-1.0.44-e.bl",
-        "size": 1153148,
-        "sha256": "af4d3f755fe540842bbee9cec655fb6c113d6eb8d3929f7a8c0c8cd1dbfe00c3"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-gojo-v1.0.44-r.1/gojo-1.0.44-r.1.bl",
+        "sha256": "3f24e8555dc25a02101a255fce723f1a60960ba3d8bccaea6ddfbe218cd06e72",
+        "size": 1173337
       },
       "publishedAt": "2026-11-21T03:16:39Z",
-      "updatedAt": "2026-11-21T03:16:39Z"
+      "updatedAt": "2026-12-11T12:43:53Z"
     },
     {
       "uid": "a7b8c9d0-3e2f-4a77-b888-202611200009",
       "id": "MusicBox",
       "name": "哈基米的随身音乐盒",
-      "version": "0.1.2",
+      "version": "0.1.2-r.1",
       "runtime": "csharp",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MusicBox-v0.1.2/MusicBox-0.1.2.bl",
-        "sha256": "212fd87f5037154b9f7d1a4e3e889502e2e44e511c1a15ae8adbe95854212a78",
-        "size": 8497683
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MusicBox-v0.1.2-r.1/MusicBox-0.1.2-r.1.bl",
+        "sha256": "2a1e075e78d692a1c839628d4497e10850e27dd713d26b1214b98e04d411a0da",
+        "size": 8495790
       },
       "files": [
         "manifest.json",
@@ -9721,11 +9915,11 @@
         "uid": "a7b8c9d0-3e2f-4a77-b888-202611200009",
         "id": "MusicBox",
         "name": "哈基米的随身音乐盒",
-        "version": "0.1.2",
+        "version": "0.1.2-r.1",
         "blVersion": 3,
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "summary": "提供游戏内音乐播放器，可在原版曲目和自定义歌单之间切换。",
@@ -9744,17 +9938,26 @@
             "name": "力力丝",
             "role": "策划与歌单",
             "color": "#E2A6FF"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
           }
         ],
         "localizedNames": {
           "zh-Hans": "哈基米的随身音乐盒"
         },
-        "updated": "2026-11-23",
-        "description": "# 哈基米的随身音乐盒\n\n提供游戏内音乐播放器，可在原版曲目和自定义歌单之间切换。\n\n在游戏内点击「音乐」打开播放器。可把自己的 OGG 音频放入模组的 `Assets/Music/` 文件夹，重新进入游戏后在本地歌单选择。\n\n适用于支持 C# 模组（Format 3）的柠版泰拉启动器及 Terraria Build 1720。包内声明许可为 MIT-NC (禁止商用)。\n\n制作人员为哈基米（程序实现）、力力丝（策划与歌单）。\n",
+        "updated": "2026-12-11",
+        "description": "提供游戏内音乐播放器，可在原版曲目和自定义歌单之间切换。\n\n# 哈基米的随身音乐盒 0.1.2-r.1\n\n日期：2026-12-11\n\n- 改善随身音乐盒配置与界面处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 哈基米（程序实现）\n- 力力丝（策划与歌单）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：MIT-NC (禁止商用)。\n",
         "localizedDescriptions": {
-          "zh-Hans": "# 哈基米的随身音乐盒\n\n提供游戏内音乐播放器，可在原版曲目和自定义歌单之间切换。\n\n在游戏内点击「音乐」打开播放器。可把自己的 OGG 音频放入模组的 `Assets/Music/` 文件夹，重新进入游戏后在本地歌单选择。\n\n适用于支持 C# 模组（Format 3）的柠版泰拉启动器及 Terraria Build 1720。包内声明许可为 MIT-NC (禁止商用)。\n\n制作人员为哈基米（程序实现）、力力丝（策划与歌单）。\n"
+          "zh-Hans": "提供游戏内音乐播放器，可在原版曲目和自定义歌单之间切换。\n\n# 哈基米的随身音乐盒 0.1.2-r.1\n\n日期：2026-12-11\n\n- 改善随身音乐盒配置与界面处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 哈基米（程序实现）\n- 力力丝（策划与歌单）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：MIT-NC (禁止商用)。\n"
+        },
+        "changelog": "# 哈基米的随身音乐盒 0.1.2-r.1\n\n日期：2026-12-11\n\n- 改善随身音乐盒配置与界面处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 哈基米（程序实现）\n- 力力丝（策划与歌单）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：MIT-NC (禁止商用)。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 哈基米的随身音乐盒 0.1.2-r.1\n\n日期：2026-12-11\n\n- 改善随身音乐盒配置与界面处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 哈基米（程序实现）\n- 力力丝（策划与歌单）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：MIT-NC (禁止商用)。\n"
         }
-      }
+      },
+      "updatedAt": "2026-12-11T12:43:53Z"
     },
     {
       "uid": "d224fff2-6731-4fe5-a726-ad3b8eb3c89a",
@@ -9958,12 +10161,12 @@
       "uid": "8f4c2a7e-1b3d-4a55-9c21-7d6b0f3a9e12",
       "id": "TableForConversionProMax",
       "name": "转换桌-不等价的交换 联机版",
-      "version": "1.1.4-r.1",
+      "version": "1.1.4-r.2",
       "runtime": "js",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-TableForConversionProMax-v1.1.4-r.1/TableForConversionProMax-1.1.4-r.1.bl",
-        "size": 94204,
-        "sha256": "f414ed5a5db0c49a36d1ba0722fab92f68fd672bbc3beb5e7098a536b4d63889"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-TableForConversionProMax-v1.1.4-r.2/TableForConversionProMax-1.1.4-r.2.bl",
+        "sha256": "2a449d5f2a469ecbb0374576927c63f879fc7711b3a17e325c249e21982558c9",
+        "size": 90553
       },
       "files": [
         "manifest.json",
@@ -9978,12 +10181,12 @@
         "uid": "8f4c2a7e-1b3d-4a55-9c21-7d6b0f3a9e12",
         "id": "TableForConversionProMax",
         "name": "转换桌-不等价的交换 联机版",
-        "version": "1.1.4-r.1",
+        "version": "1.1.4-r.2",
         "type": "mod",
         "blVersion": 2,
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "entry": "main.js",
         "authors": [
@@ -9993,7 +10196,7 @@
         ],
         "summary": "学习、回购和储存物品，合成缺料时可用能量补齐。",
         "dependencies": [],
-        "description": "# 转化桌- 实用物资管理工具\n这是一个让你彻底告别翻箱倒柜的模组。它把存东西、找东西、做东西、洗装备全部整合在了一个界面里。\n\n# 怎么拿：\n\n开局就送： 只要是新建的人物，包里自动自带一个。\n\n手工作坊： 老角色可以用 15个任何铁锭 + 10个任意邪恶锭 + 5个黄玉和5个红玉 在工作台直接合成。\n\n# 好用的功能：\n\n左边那个“转化槽”： 核心功能位。把东西放进去就能“学会”它，以后就能随时回购。放材料进去，中间就会显示它能做的所有合成表。\n\n点图标找东西： 界面顶上一排大图标，分好了武器、衣服、材料等分类，点一下直接跳转。\n\n缺材料直接买（核心）： 进去合成界面，右边会清清楚楚列出合成材料清单。要是发现包里缺了几样，根本不用跑回箱子拿，缺啥直接花能量当场补齐，强行合成！\n\n买东西快： 按的时间越久速度越快\n\n多种排序： 找东西嫌乱？点一下排序按钮，可以按价格、物品ID或者名字字母来排队。\n\n无限大仓库： 切换到仓库模式，东西随便往里扔。支持无限堆叠\n\n适用于 Terraria Build 301720。此模组会读写角色的能量、已学物品和仓库数据，更新前建议备份角色存档。移动版为非官方免费移植，禁止商用。\n\nmuyic（原作）、yy114545434（Steam 创意工坊发布）、镜心（PE 移植）。",
+        "description": "学习、回购和储存物品，合成缺料时可用能量补齐。\n\n# 转换桌-不等价的交换 联机版 1.1.4-r.2\n\n日期：2026-12-11\n\n- 修复转换桌动画帧与重复加载动画的问题。\n- 修复角色备份无法写入的问题。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\n会读写角色的能量、已学物品和仓库数据，更新前建议备份角色存档。非官方免费移植，禁止商用。\n\n## 制作人员\n\n- muyic\n- PE port\n- 搬运工：镜心\n\n许可：保留原作者许可，正文见包内 license.md。\n",
         "localizedNames": {
           "zh-Hans": "转换桌-不等价的交换 联机版"
         },
@@ -10001,23 +10204,23 @@
           "zh-Hans": "学习、回购和储存物品，合成缺料时可用能量补齐。"
         },
         "localizedDescriptions": {
-          "zh-Hans": "# 转化桌- 实用物资管理工具\n这是一个让你彻底告别翻箱倒柜的模组。它把存东西、找东西、做东西、洗装备全部整合在了一个界面里。\n\n# 怎么拿：\n\n开局就送： 只要是新建的人物，包里自动自带一个。\n\n手工作坊： 老角色可以用 15个任何铁锭 + 10个任意邪恶锭 + 5个黄玉和5个红玉 在工作台直接合成。\n\n# 好用的功能：\n\n左边那个“转化槽”： 核心功能位。把东西放进去就能“学会”它，以后就能随时回购。放材料进去，中间就会显示它能做的所有合成表。\n\n点图标找东西： 界面顶上一排大图标，分好了武器、衣服、材料等分类，点一下直接跳转。\n\n缺材料直接买（核心）： 进去合成界面，右边会清清楚楚列出合成材料清单。要是发现包里缺了几样，根本不用跑回箱子拿，缺啥直接花能量当场补齐，强行合成！\n\n买东西快： 按的时间越久速度越快\n\n多种排序： 找东西嫌乱？点一下排序按钮，可以按价格、物品ID或者名字字母来排队。\n\n无限大仓库： 切换到仓库模式，东西随便往里扔。支持无限堆叠\n\n适用于 Terraria Build 301720。此模组会读写角色的能量、已学物品和仓库数据，更新前建议备份角色存档。移动版为非官方免费移植，禁止商用。\n\nmuyic（原作）、yy114545434（Steam 创意工坊发布）、镜心（PE 移植）。"
+          "zh-Hans": "学习、回购和储存物品，合成缺料时可用能量补齐。\n\n# 转换桌-不等价的交换 联机版 1.1.4-r.2\n\n日期：2026-12-11\n\n- 修复转换桌动画帧与重复加载动画的问题。\n- 修复角色备份无法写入的问题。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\n会读写角色的能量、已学物品和仓库数据，更新前建议备份角色存档。非官方免费移植，禁止商用。\n\n## 制作人员\n\n- muyic\n- PE port\n- 搬运工：镜心\n\n许可：保留原作者许可，正文见包内 license.md。\n"
         },
         "category": "实用工具",
-        "updated": "2026-11-30",
+        "updated": "2026-12-11",
         "links": [
           {
             "title": "Steam 创意工坊原作",
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3727789061"
           }
         ],
-        "changelog": "## 转换桌-不等价的交换 联机版 1.1.4-r.1（2026-11-30）\n\n基于镜心的 1.1.4.PE，修复更新启动器后出现的全资源共享异常。仓库条目数量减少时保留旧备份。转换桌关闭且没有智能学习任务时暂停配方索引和刷新检查。\n\n适用于 Terraria Build 301720。此模组会读写角色的能量、已学物品和仓库数据，更新前建议备份角色存档。移动版为非官方免费移植，禁止商用。\n\nmuyic（原作）、yy114545434（Steam 创意工坊发布）、镜心（PE 移植）。",
+        "changelog": "# 转换桌-不等价的交换 联机版 1.1.4-r.2\n\n日期：2026-12-11\n\n- 修复转换桌动画帧与重复加载动画的问题。\n- 修复角色备份无法写入的问题。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- muyic\n- PE port\n- 搬运工：镜心\n\n许可：保留原作者许可，正文见包内 license.md。\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 转换桌-不等价的交换 联机版 1.1.4-r.1（2026-11-30）\n\n基于镜心的 1.1.4.PE，修复更新启动器后出现的全资源共享异常。仓库条目数量减少时保留旧备份。转换桌关闭且没有智能学习任务时暂停配方索引和刷新检查。\n\n适用于 Terraria Build 301720。此模组会读写角色的能量、已学物品和仓库数据，更新前建议备份角色存档。移动版为非官方免费移植，禁止商用。\n\nmuyic（原作）、yy114545434（Steam 创意工坊发布）、镜心（PE 移植）。"
+          "zh-Hans": "# 转换桌-不等价的交换 联机版 1.1.4-r.2\n\n日期：2026-12-11\n\n- 修复转换桌动画帧与重复加载动画的问题。\n- 修复角色备份无法写入的问题。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- muyic\n- PE port\n- 搬运工：镜心\n\n许可：保留原作者许可，正文见包内 license.md。\n"
         }
       },
       "publishedAt": "2026-11-25T04:57:22Z",
-      "updatedAt": "2026-11-30T02:45:00Z"
+      "updatedAt": "2026-12-11T12:43:53Z"
     },
     {
       "uid": "d7a3c9e1-5b2f-4c8a-9e14-202611240a01",
@@ -10077,12 +10280,12 @@
       "id": "arcanearsenal",
       "publishedAt": "2026-11-25T17:24:12Z",
       "name": "万象奥术 · 法师军械库",
-      "version": "1.8.0-r.2",
+      "version": "1.8.0-r.3",
       "runtime": "csharp",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-arcanearsenal-v1.8.0-r.2/arcanearsenal-1.8.0-r.2.bl",
-        "size": 1127656,
-        "sha256": "0e31cf7f58adb808e5abfb8cb4e24553f6173090957edd68e6d5d3ce8eabe1ea"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-arcanearsenal-v1.8.0-r.3/arcanearsenal-1.8.0-r.3.bl",
+        "sha256": "4f1f6f40dad01b9e712b28347eb3614d98fb5ffc7c98a15b88c12be4d012d580",
+        "size": 1120727
       },
       "files": [
         "manifest.json",
@@ -10098,13 +10301,13 @@
         "uid": "a8c4e2f0-7b19-4d3a-9e51-202611250002",
         "id": "arcanearsenal",
         "name": "万象奥术 · 法师军械库",
-        "version": "1.8.0-r.2",
+        "version": "1.8.0-r.3",
         "blVersion": 3,
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
-        "updated": "2026-11-26",
+        "updated": "2026-12-11",
         "dependencies": [],
         "summary": "收录从开荒到月亮领主之后的九把法器，包括符文引爆、棱镜折射和奇点权杖。手持相应法器时可用其触控副技。",
         "localizedSummaries": {
@@ -10128,24 +10331,31 @@
             "role": "移动版汉化与维护"
           }
         ],
-        "description": "# 万象奥术 · 法师军械库\n\n收录从开荒到月亮领主之后的九把法器，包括符文引爆、棱镜折射和奇点权杖。手持相应法器时可用其触控副技。\n\n适用于 Terraria Build 1720。需要支持 C# 模组的柠版泰拉启动器。\n\n制作人员：力力丝（策划构想与监制）、哈基米（主制作与代码实现）。许可：CC-BY-NC-4.0。\n\n## 作者说明\n\n# 万象奥术 · 法师军械库 (`arcanearsenal`)\n\n> **全时期 9 把机制迥异的高阶法器，重塑泰拉瑞亚 PE 端法师战斗体验！**\n\n告别单调的线性换皮法杖——从肉前开荒到月球领主之后，每一个游戏阶段都拥有 **独立获取、专属待机/收刀/施法动作组、多帧动态贴图与动态图标触控副技** 的全新法器！\n\n---\n\n## 核心特色\n\n- **专属武器动作组**：法杖待机镜像斜背身后、蚀骨符文笔缩放悬于肩后、棱镜/星仪/真理魔典环绕护主，转身与施法过渡自然丝滑。\n- **动态触控副技按键**：游戏内触控副技按钮图标随当前手持武器自动实时切换，直观显示技能状态、计数与冷却进度。\n- **PE 端深度性能优化**：全弹幕采用单次零内存分配速度流光拖尾与本地纹理指针缓存，兼顾炫酷视觉表现与高帧率流畅战斗。\n\n---\n\n## 全时期武器一览\n\n| 阶段 | 武器名称 | 合成配方 | 机制与动作组特色 |\n| :---: | :--- | :--- | :--- |\n| **开荒期** | **落星共振杖** | 金/铂金锭 × 10 + 坠落之星 × 5（铁砧） | **星弹裂变**：高举星杖发射 4 帧脉冲星弹，撞墙/命中弹跳分裂追踪星尘；副技释放奥术回蓝脉冲 |\n| **邪恶Boss后** | **蚀骨符文笔** | 魔矿/猩红锭 × 12 + 暗影鳞片/组织样本 × 8（铁砧） | **印记连锁引爆**：持笔凌空书写符文，敌人身上叠加最高 8 层 4 帧脉动印记；副技一键全屏连锁爆破并返还魔力 |\n| **地牢/肉前毕业** | **幽蓝折射棱镜** | 骨头 × 15 + 狱石锭 × 10 + 蓝宝石 × 5（铁砧） | **几何激光折射**：手持 6 帧晶体棱镜发射穿透光束，副技丢出最多 3 座悬浮棱镜，激光命中自动折射增伤并分裂 |\n| **肉后初期** | **秘银占星牌组** | 秘银/山铜锭 × 12 + 光明之魂 × 10（秘银砧） | **头顶浮游抽牌**：角色头顶常驻 5 牌阵，每次攻击随机从头顶抽走 1 张对应样式魔牌（战车/高塔/太阳/星星）亮闪飞出，5 张抽完后自动柔和复现新牌阵；满命运值副技发动【皇室齐射】 |\n| **新三王后** | **电磁特斯拉线圈** | 神圣锭 × 12 + 力量之魂 × 15 + 视域之魂 × 15（秘银砧） | **高压连锁闪电**：释放持续跳跃劈电的 4 帧高压电弧球，命中自动最多 5 连跳电；副技全屏高压超载提速 |\n| **世纪之花后** | **深渊奇点星仪** | 叶绿锭 × 14 + 灵气 × 12（秘银砧） | **黑洞吸弹 & 白洞坍缩**：主攻击发射暗物质星弹；副技召唤高速自转深渊黑洞聚怪并捕获星弹绕轨公转，再次按键引爆 2.2 倍+伤害超新星 |\n| **石巨人后** | **炽日轨道炮典** | 甲虫外壳 × 8 + 灵气 × 10 + 神圣锭 × 10（秘银砧） | **三重法阵蓄力炮**：长按蓄力在身前依次展开 3 座 6 帧炽阳法阵，轰出随准星瞄准贯通全屏的熔岩轨道激光；副技瞬间日珥过载满蓄 |\n| **月后毕业** | **创世真理魔典** | 夜明锭 × 16 + 星云碎片 × 18（远古操纵机） | **三态神谕翻页**：悬浮 6 帧翻页魔典，副技在星穹（折射星雨）/ 虚空（空间裂刃）/ 炽阳（天降陨星）三态自由切换并回蓝清场 |\n| **月后终极** | **终焉吞界·奇点权杖** | 夜明锭 × 18 + 星云碎片 × 15 + 灵气 × 10 + 深渊奇点星仪（远古操纵机） | **终焉吞界黑洞**：主攻击发射追踪引力星弹；副技召唤带引力透镜空间扭曲的终焉黑洞，**双向吞噬玩家魔法弹幕与敌人弹幕**（上限 12 颗），吸满或手动触发时急剧坍缩为炽白奇点并炸裂超新星，造成高额基础伤害 + 吸收总伤害 × 2.5 倍毁灭轰击 |\n\n---\n\n## 作者与协议\n\n- **策划构想与监制**：力力丝\n- **主制作与代码实现**：哈基米\n- **开源协议**：**CC BY-NC 4.0（署名-非商业性使用）**\n\n\n移动版汉化与维护：柠版泰拉启动器。",
+        "description": "收录从开荒到月亮领主之后的九把法器，包括符文引爆、棱镜折射和奇点权杖。手持相应法器时可用其触控副技。\n\n# 万象奥术 · 法师军械库 1.8.0-r.3\n\n日期：2026-12-11\n\n- 改善玩家效果与黑洞视觉效果的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（策划构想与监制）\n- 哈基米（主制作与代码实现）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
         "localizedNames": {
           "zh-Hans": "万象奥术 · 法师军械库"
+        },
+        "localizedDescriptions": {
+          "zh-Hans": "收录从开荒到月亮领主之后的九把法器，包括符文引爆、棱镜折射和奇点权杖。手持相应法器时可用其触控副技。\n\n# 万象奥术 · 法师军械库 1.8.0-r.3\n\n日期：2026-12-11\n\n- 改善玩家效果与黑洞视觉效果的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（策划构想与监制）\n- 哈基米（主制作与代码实现）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
+        },
+        "changelog": "# 万象奥术 · 法师军械库 1.8.0-r.3\n\n日期：2026-12-11\n\n- 改善玩家效果与黑洞视觉效果的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（策划构想与监制）\n- 哈基米（主制作与代码实现）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 万象奥术 · 法师军械库 1.8.0-r.3\n\n日期：2026-12-11\n\n- 改善玩家效果与黑洞视觉效果的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（策划构想与监制）\n- 哈基米（主制作与代码实现）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
         }
       },
-      "updatedAt": "2026-11-28T19:31:31Z"
+      "updatedAt": "2026-12-11T12:43:53Z"
     },
     {
       "uid": "f7c2a9e4-3b81-4d62-a519-20261125c001",
       "id": "crimsonscythe",
       "publishedAt": "2026-11-25T17:24:12Z",
       "name": "猩红噬魂魔镰 · 骸狱断生",
-      "version": "2.11.0-r.1",
+      "version": "2.11.0-r.2",
       "runtime": "csharp",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-crimsonscythe-v2.11.0-r.1/crimsonscythe-2.11.0-r.1.bl",
-        "size": 1361305,
-        "sha256": "83310ce0decda4b87f0f338fc9324182514e6bc000eea7cc2c3df9c63f2576fa"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-crimsonscythe-v2.11.0-r.2/crimsonscythe-2.11.0-r.2.bl",
+        "sha256": "bcefb8b6819d1007e13803895cd70b06865ffb9c025dbf09295a35b19c1b9bbd",
+        "size": 1353104
       },
       "files": [
         "manifest.json",
@@ -10164,13 +10374,13 @@
         "uid": "f7c2a9e4-3b81-4d62-a519-20261125c001",
         "id": "crimsonscythe",
         "name": "猩红噬魂魔镰 · 骸狱断生",
-        "version": "2.11.0-r.1",
+        "version": "2.11.0-r.2",
         "blVersion": 3,
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
-        "updated": "2026-11-26",
+        "updated": "2026-12-11",
         "dependencies": [],
         "summary": "收录随首领进度成长的十阶魔镰。一阶即可使用镰舞、血链钩魂与骸狱血域，随阶位提升伤害和攻击范围。",
         "localizedSummaries": {
@@ -10194,12 +10404,19 @@
             "role": "移动版汉化与维护"
           }
         ],
-        "description": "# 猩红噬魂魔镰 · 骸狱断生\n\n收录随首领进度成长的十阶魔镰。一阶即可使用镰舞、血链钩魂与骸狱血域，随阶位提升伤害和攻击范围。\n\n适用于 Terraria Build 1720。需要支持 C# 模组的柠版泰拉启动器。\n\n制作人员：力力丝（策划构想与监制）、哈基米（主制作与代码实现）。许可：CC-BY-NC-4.0。\n\n## 作者说明\n\n# 猩红噬魂魔镰 · 骸狱断生 (`crimsonscythe`)\n\n> **「一镰断魂魄，十阶开血域。」**\n> 专为泰拉瑞亚 PE 端（Android Bunny-Loader Format 3）打造的 **十阶成长型非纯近战战士魔镰模组**。\n\n从肉前初醒一路伴随玩家成长至月总终焉，无需反复合成换代！**一阶合成即解锁全套机制**（完整 5 段混合镰舞、血蚀印记、三眼血晶狂潮、碎魂暴击处决、协同幻影小镰与双触控大招），1~10 阶随世界 Boss 击杀进度专注提升**真实面板伤害、暴击、攻速、武器攻击范围与纯红流光外观**，并完整兼容哥布林工匠近战词条重铸（包含「传奇」）。\n\n---\n\n## 合成方式\n\n- **工作台**：任意铁锭 / 铅锭 × 6 + 坠落之星 × 3\n\n---\n\n## 十阶成长路线一览（全技能 1 阶即解锁，阶位专注数值、范围与流光演化）\n\n| 阶位 | 称号 | 阶位基础伤害 | 暴击加成 | 攻速 / 范围 | 外观流光 | 解锁条件 |\n| :---: | :--- | :---: | :---: | :---: | :--- | :--- |\n| **一阶** | 初醒骸镰 | 9 | +2% | 1.00x / 0.88x | 深沉暗红 | 初始合成 |\n| **二阶** | 血蚀初成 | 15 | +4% | 1.05x / 0.94x | 深沉暗红 | 击败克苏鲁之眼 |\n| **三阶** | 骨链飞镰 | 23 | +6% | 1.10x / 1.00x | 深沉暗红 | 击败世吞 / 克脑 |\n| **四阶** | 骸风轮舞 | 30 | +8% | 1.16x / 1.07x | 饱和猩红 | 击败骷髅王 |\n| **五阶** | 猩红断头 | 46 | +10% | 1.22x / 1.14x | 饱和猩红 | 进入困难模式（肉山） |\n| **六阶** | 骸狱血域 | 69 | +12% | 1.28x / 1.20x | 饱和猩红 | 击败任意机械三王 |\n| **七阶** | 血蝠噬魂 | 98 | +14% | 1.34x / 1.26x | 炽亮绯红流光 | 击败世纪之花 |\n| **八阶** | 碎魂处决 | 135 | +16% | 1.40x / 1.32x | 炽亮绯红流光 | 击败石巨人 |\n| **九阶** | 拜月血祭 | 165 | +18% | 1.44x / 1.35x | 炽亮绯红流光 | 击败拜月教邪教徒 |\n| **十阶** | 终焉血神 | 265 | +22% | 1.48x / 1.40x | 炽亮绯红流光 | 击败月球领主 |\n\n---\n\n## 五段混合镰舞连招（1 阶起全段解锁，长按攻击摇杆自动衔接）\n\n1. **段 1 · 血月横刈**：230° 宽幅重斩横扫，实体血刃与 4 层纯红血焰刀光逐轮外扩，同时甩出 3 道扇形凝固血刃与协同俯冲的幻影小镰。\n2. **段 2 · 逆骨矛刺**：倒持尾端血晶骨矛向目标突刺，并释放 2 道自动索敌追踪血魂丝。\n3. **段 3 · 回旋飞镰**：单臂掷出巨镰高速旋转悬停绞杀，向四周散射 4 道追踪血魂丝并附带幻影小镰协同斩。\n4. **段 4 · 骸风轮舞**：原地 360° 双圈高速旋转聚怪，牵引周围非 Boss 敌人并席卷猩红血浪。\n5. **段 5 · 猩红断头台**：跃空蓄力重劈，召唤 1.55x 幻影巨镰同步劈下，引爆 4 层以上血蚀印记并落下交叉猩红裂隙斩痕、裂隙重波与幻影小镰。\n\n---\n\n## 核心战斗机制与双触控技（1 阶起立即可用）\n\n- **血蚀印记 & 碎魂处决**：全部招式命中均附加流血与易伤（最高 8 层），命中 6 层以上血蚀或低血敌人时触发「碎魂暴击处决」。\n- **三眼血晶魂槽 & 嗜血狂潮**：命中积攒血魂点亮脚下 3 颗血晶，集满 3 晶自动触发「嗜血狂潮」（伤害 +8%、攻速提升、命中吸血）。\n- ![](Assets/Textures/Icon_BloodHook.png) **【血链钩魂】（默认键 `Q` / 触控按钮）**：自动锁定 560px 内敌人延伸半透明猩红血丝，将最多 5 名小怪拽至身前聚怪；若范围内为 Boss，则获得短暂无敌帧高速突进贴脸追击。\n- ![](Assets/Textures/Icon_BloodDomain_Off.png) ![](Assets/Textures/Icon_BloodDomain_On.png) **【骸狱血域】（默认键 `F` / 触控按钮，支持双态图标切换）**：开关式全屏黑夜血月领域！开启时血球伴随星火自胸口升空爆裂，光波横扫全屏将世界化作猩红黑夜，屏幕上方悬起旋转猩红法阵与睁眼血月；激活期间提供伤害 +12%、暴击 +6%、攻速提升、挥砍范围扩大与攻击吸血，**击杀敌人时尸体更会化作红魂丝飞向血月触发三重反哺**（血晶魂槽 +25 或延长狂潮、缩减【血链钩魂】冷却 0.4 秒、回复 2 点生命与 3 秒 +12% 移速，且每吸收 3 名敌人积攒 1 层「血月赐刃」使下一次挥砍血刃提速扩大并 +15% 伤害）；再次点击则魔眼闭合、光波收束退散、血核归位。\n- **客户端设置页（`ScytheClientConfig`）**：可在模组配置菜单中自由调节血域入夜压暗强度、天空血月与法阵开关、击杀红魂丝特效开关与屏幕震动强度倍率（默认全开）。\n\n---\n\n## 作者与协议\n\n- **策划构想与监制**：力力丝\n- **主制作与代码实现**：哈基米\n- **开源协议**：**CC BY-NC 4.0（署名-非商业性使用）** —— 严禁任何商业用途与倒卖，其余游玩、学习、修改、二创与非商业分享全自由，详见模组「协议」页。\n\n\n移动版汉化与维护：柠版泰拉启动器。",
+        "description": "收录随首领进度成长的十阶魔镰。一阶即可使用镰舞、血链钩魂与骸狱血域，随阶位提升伤害和攻击范围。\n\n# 猩红噬魂魔镰 · 骸狱断生 2.11.0-r.2\n\n日期：2026-12-11\n\n- 改善猩红噬魂魔镰玩家效果与血色特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（策划构想与监制）\n- 哈基米（主制作与代码实现）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
         "localizedNames": {
           "zh-Hans": "猩红噬魂魔镰 · 骸狱断生"
+        },
+        "localizedDescriptions": {
+          "zh-Hans": "收录随首领进度成长的十阶魔镰。一阶即可使用镰舞、血链钩魂与骸狱血域，随阶位提升伤害和攻击范围。\n\n# 猩红噬魂魔镰 · 骸狱断生 2.11.0-r.2\n\n日期：2026-12-11\n\n- 改善猩红噬魂魔镰玩家效果与血色特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（策划构想与监制）\n- 哈基米（主制作与代码实现）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
+        },
+        "changelog": "# 猩红噬魂魔镰 · 骸狱断生 2.11.0-r.2\n\n日期：2026-12-11\n\n- 改善猩红噬魂魔镰玩家效果与血色特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（策划构想与监制）\n- 哈基米（主制作与代码实现）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 猩红噬魂魔镰 · 骸狱断生 2.11.0-r.2\n\n日期：2026-12-11\n\n- 改善猩红噬魂魔镰玩家效果与血色特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（策划构想与监制）\n- 哈基米（主制作与代码实现）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
         }
       },
-      "updatedAt": "2026-11-28T19:31:31Z"
+      "updatedAt": "2026-12-11T12:43:53Z"
     },
     {
       "uid": "58c34cfc-01a3-4c97-92d8-c7c8a4e253c4",
@@ -10267,12 +10484,12 @@
       "uid": "b7e3c1a9-4d28-4f6b-9a12-202611260001",
       "id": "hakimiblueprint",
       "name": "哈基米的建筑蓝图",
-      "version": "1.7.2-r.1",
+      "version": "1.7.2-r.2",
       "runtime": "csharp",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-hakimiblueprint-v1.7.2-r.1/hakimiblueprint-1.7.2-r.1.bl",
-        "size": 77744,
-        "sha256": "7a5a67abcd59f7f54e70ebe8505a60f2714464a2a155ce147408b4ea9139b743"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-hakimiblueprint-v1.7.2-r.2/hakimiblueprint-1.7.2-r.2.bl",
+        "sha256": "0c8faf9148cdbca99877412718f6d3bb24e1f7b6ce5b0049f2d49dbf45801605",
+        "size": 78487
       },
       "files": [
         "manifest.json",
@@ -10287,13 +10504,13 @@
         "uid": "b7e3c1a9-4d28-4f6b-9a12-202611260001",
         "id": "hakimiblueprint",
         "name": "哈基米的建筑蓝图",
-        "version": "1.7.2-r.1",
+        "version": "1.7.2-r.2",
         "blVersion": 3,
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
-        "updated": "2026-11-26",
+        "updated": "2026-12-11",
         "dependencies": [],
         "summary": "用蓝图魔杖框选、预览并分批建造。蓝图库可保存、改名和分享 .hbp 文件。",
         "localizedSummaries": {
@@ -10316,23 +10533,31 @@
             "name": "手雷饭团",
             "role": "灵感构想与需求提出",
             "color": "#FFD166"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
           }
         ],
         "localizedNames": {
           "zh-Hans": "哈基米的建筑蓝图"
         },
-        "description": "# 哈基米的建筑蓝图\n\n用蓝图魔杖框选、预览并分批建造。蓝图库可保存、改名和分享 .hbp 文件。\n\n用 1 个木头或 1 块土合成蓝图魔杖。手持魔杖可切换矩形、多边形或建造模式，并打开蓝图库。建造前可先预览和选定位置。蓝图库显示的目录用于保存和分享 `.hbp` 文件。\n\n建造、清场和撤销仅限单人世界。需要支持 C# 模组（Format 3）的启动器及 Terraria Build 1720。\n\n力力丝（策划构想与监制）、哈基米（主制作与代码实现）、手雷饭团（灵感构想与需求提出）。许可为 CC BY-NC 4.0。\n",
+        "description": "用蓝图魔杖框选、预览并分批建造。蓝图库可保存、改名和分享 .hbp 文件。\n\n# 哈基米的建筑蓝图 1.7.2-r.2\n\n日期：2026-12-11\n\n- 改善蓝图配置、建造流程及预览弹幕的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\n建造、清场和撤销仅限单人世界。\n\n## 制作人员\n\n- 力力丝（策划构想与监制）\n- 哈基米（主制作与代码实现）\n- 手雷饭团（灵感构想与需求提出）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
         "localizedDescriptions": {
-          "zh-Hans": "# 哈基米的建筑蓝图\n\n用蓝图魔杖框选、预览并分批建造。蓝图库可保存、改名和分享 .hbp 文件。\n\n用 1 个木头或 1 块土合成蓝图魔杖。手持魔杖可切换矩形、多边形或建造模式，并打开蓝图库。建造前可先预览和选定位置。蓝图库显示的目录用于保存和分享 `.hbp` 文件。\n\n建造、清场和撤销仅限单人世界。需要支持 C# 模组（Format 3）的启动器及 Terraria Build 1720。\n\n力力丝（策划构想与监制）、哈基米（主制作与代码实现）、手雷饭团（灵感构想与需求提出）。许可为 CC BY-NC 4.0。\n"
+          "zh-Hans": "用蓝图魔杖框选、预览并分批建造。蓝图库可保存、改名和分享 .hbp 文件。\n\n# 哈基米的建筑蓝图 1.7.2-r.2\n\n日期：2026-12-11\n\n- 改善蓝图配置、建造流程及预览弹幕的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\n建造、清场和撤销仅限单人世界。\n\n## 制作人员\n\n- 力力丝（策划构想与监制）\n- 哈基米（主制作与代码实现）\n- 手雷饭团（灵感构想与需求提出）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
         },
         "pages": [
           {
             "title": "更新日志",
             "file": "changelog_zh-Hans.md"
           }
-        ]
+        ],
+        "changelog": "# 哈基米的建筑蓝图 1.7.2-r.2\n\n日期：2026-12-11\n\n- 改善蓝图配置、建造流程及预览弹幕的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（策划构想与监制）\n- 哈基米（主制作与代码实现）\n- 手雷饭团（灵感构想与需求提出）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 哈基米的建筑蓝图 1.7.2-r.2\n\n日期：2026-12-11\n\n- 改善蓝图配置、建造流程及预览弹幕的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（策划构想与监制）\n- 哈基米（主制作与代码实现）\n- 手雷饭团（灵感构想与需求提出）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
+        }
       },
-      "updatedAt": "2026-11-26T12:25:09Z"
+      "updatedAt": "2026-12-11T12:43:53Z"
     },
     {
       "uid": "e96ab5e2-8bd6-483e-8be1-33a1f4f57101",
@@ -10521,12 +10746,12 @@
       "uid": "a7f3c920-4d8e-4b1a-9f5c-82e1d604b319",
       "id": "GreenDragonBladeMod",
       "name": "四形态·青龙偃月刀『早起』",
-      "version": "1.0.3",
+      "version": "1.0.3-r.1",
       "runtime": "csharp",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-GreenDragonBladeMod-v1.0.3/GreenDragonBladeMod-1.0.3.bl",
-        "size": 2705149,
-        "sha256": "de660052b7c126e538ae3cf8e11e8dcdb27403fc50881c9ba995f149ea607358"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-GreenDragonBladeMod-v1.0.3-r.1/GreenDragonBladeMod-1.0.3-r.1.bl",
+        "sha256": "7d5f5c62ea44a653258c479738a953d979ad20c69aa0387386383fe850a1980f",
+        "size": 2705137
       },
       "files": [
         "manifest.json",
@@ -10535,7 +10760,8 @@
         "changelog.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
-        "LICENSE-MIT.txt"
+        "LICENSE-MIT.txt",
+        "description.md"
       ],
       "manifest": {
         "uid": "a7f3c920-4d8e-4b1a-9f5c-82e1d604b319",
@@ -10549,28 +10775,38 @@
           "zh-Hans": "「四形态·青龙偃月刀『早起』」—— 国风高燃全流程成长型神兵模组（作者：不想早起了）\n\n◆ 获取方式 · 武圣古冢拔刀\n进入世界后，凡铁青龙偃月刀将倒插于出生点附近的青雾古冢之中。靠近后按「上键」或点击刀身即可震碎石冢将其拔出（亦可在铁砧以 12 铁/铅锭 + 10 木材补铸）。\n\n◆ 四阶段形态进化 · 十阶全流程成长\n· 形态进化（自动原地蜕变保留词缀，附带 3 套专属 8 帧水墨青龙环绕冲天演出）：\n  初始凡铁 → 史莱姆王/克眼（觉醒） → 血肉墙（偃月） → 世纪之花（斩神）\n· 数值升华（对标原版阶段最强近战秒伤）：\n  骷髅王 → 机械三王 → 石巨人 → 拜月教邪教徒 → 四柱 → 月球领主\n\n◆ 核心战斗机制\n· 五段连招：下劈、横扫、旋身弹反敌方弹幕、挑空斩、跃空轰砸，头顶实时浮现「壹貳參肆伍」龙印。\n· 觉醒技「游龙」：自定义触控栏拖出圆形按键，化青龙气疾冲并在 2 秒内挥出广域雷电青龙大斩。\n· 偃月/斩神长按：3A 长按 2 秒双倍范围多层旋转龙阵弹反（CD 8秒）；5A 长按砸出三道青龙浮空并触发 7 秒全屏星尘拟时停（CD 11秒）。\n· 终极技「斩神领域」（CD 45秒 / 持续 20秒）：12 帧电影级武圣关羽斜眼瞪碎虚空与龙涡爆散展开！期间享 50% 免伤、BOSS 与弹幕威压减速、普攻化为四式疯狂乱斩（6 帧液态雷刃＋6 点上下随机真空瞬身），将单体或多体节 BOSS 斩至斩杀线（默认 10%，模组配置最高可调至 25%）时召唤巨影关羽斜向横砍与天青色「斩」字直接斩杀！",
           "en-US": "Complete 4-form Green Dragon Crescent Blade mod: Iron, Awakened, Crescent, and Deicide forms."
         },
-        "version": "1.0.3",
+        "version": "1.0.3-r.1",
         "authors": [
           {
             "name": "不想早起了",
             "role": "设计与开发"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
           }
         ],
         "category": "Items",
         "summary": "「四形态·青龙偃月刀『早起』」—— 国风高燃全流程成长型神兵模组（作者：不想早起了）\n\n◆ 获取方式 · 武圣古冢拔刀\n进入世界后，凡铁青龙偃月刀将倒插于出生点附近的青雾古冢之中。靠近后按「上键」或点击刀身即可震碎石冢将其拔出（亦可在铁砧以 12 铁/铅锭 + 10 木材补铸）。\n\n◆ 四阶段形态进化 · 十阶全流程成长\n· 形态进化（自动原地蜕变保留词缀，附带 3 套专属 8 帧水墨青龙环绕冲天演出）：\n  初始凡铁 → 史莱姆王/克眼（觉醒） → 血肉墙（偃月） → 世纪之花（斩神）\n· 数值升华（对标原版阶段最强近战秒伤）：\n  骷髅王 → 机械三王 → 石巨人 → 拜月教邪教徒 → 四柱 → 月球领主\n\n◆ 核心战斗机制\n· 五段连招：下劈、横扫、旋身弹反敌方弹幕、挑空斩、跃空轰砸，头顶实时浮现「壹貳參肆伍」龙印。\n· 觉醒技「游龙」：自定义触控栏拖出圆形按键，化青龙气疾冲并在 2 秒内挥出广域雷电青龙大斩。\n· 偃月/斩神长按：3A 长按 2 秒双倍范围多层旋转龙阵弹反（CD 8秒）；5A 长按砸出三道青龙浮空并触发 7 秒全屏星尘拟时停（CD 11秒）。\n· 终极技「斩神领域」（CD 45秒 / 持续 20秒）：12 帧电影级武圣关羽斜眼瞪碎虚空与龙涡爆散展开！期间享 50% 免伤、BOSS 与弹幕威压减速、普攻化为四式疯狂乱斩（6 帧液态雷刃＋6 点上下随机真空瞬身），将单体或多体节 BOSS 斩至斩杀线（默认 10%，模组配置最高可调至 25%）时召唤巨影关羽斜向横砍与天青色「斩」字直接斩杀！",
-        "description": "「四形态·青龙偃月刀『早起』」—— 国风高燃全流程成长型神兵模组（作者：不想早起了）\n\n◆ 获取方式 · 武圣古冢拔刀\n进入世界后，凡铁青龙偃月刀将倒插于出生点附近的青雾古冢之中。靠近后按「上键」或点击刀身即可震碎石冢将其拔出（亦可在铁砧以 12 铁/铅锭 + 10 木材补铸）。\n\n◆ 四阶段形态进化 · 十阶全流程成长\n· 形态进化（自动原地蜕变保留词缀，附带 3 套专属 8 帧水墨青龙环绕冲天演出）：\n  初始凡铁 → 史莱姆王/克眼（觉醒） → 血肉墙（偃月） → 世纪之花（斩神）\n· 数值升华（对标原版阶段最强近战秒伤）：\n  骷髅王 → 机械三王 → 石巨人 → 拜月教邪教徒 → 四柱 → 月球领主\n\n◆ 核心战斗机制\n· 五段连招：下劈、横扫、旋身弹反敌方弹幕、挑空斩、跃空轰砸，头顶实时浮现「壹貳參肆伍」龙印。\n· 觉醒技「游龙」：自定义触控栏拖出圆形按键，化青龙气疾冲并在 2 秒内挥出广域雷电青龙大斩。\n· 偃月/斩神长按：3A 长按 2 秒双倍范围多层旋转龙阵弹反（CD 8秒）；5A 长按砸出三道青龙浮空并触发 7 秒全屏星尘拟时停（CD 11秒）。\n· 终极技「斩神领域」（CD 45秒 / 持续 20秒）：12 帧电影级武圣关羽斜眼瞪碎虚空与龙涡爆散展开！期间享 50% 免伤、BOSS 与弹幕威压减速、普攻化为四式疯狂乱斩（6 帧液态雷刃＋6 点上下随机真空瞬身），将单体或多体节 BOSS 斩至斩杀线（默认 10%，模组配置最高可调至 25%）时召唤巨影关羽斜向横砍与天青色「斩」字直接斩杀！",
+        "description": "「四形态·青龙偃月刀『早起』」—— 国风高燃全流程成长型神兵模组（作者：不想早起了）\n\n◆ 获取方式 · 武圣古冢拔刀\n进入世界后，凡铁青龙偃月刀将倒插于出生点附近的青雾古冢之中。靠近后按「上键」或点击刀身即可震碎石冢将其拔出（亦可在铁砧以 12 铁/铅锭 + 10 木材补铸）。\n\n◆ 四阶段形态进化 · 十阶全流程成长\n· 形态进化（自动原地蜕变保留词缀，附带 3 套专属 8 帧水墨青龙环绕冲天演出）：\n  初始凡铁 → 史莱姆王/克眼（觉醒） → 血肉墙（偃月） → 世纪之花（斩神）\n· 数值升华（对标原版阶段最强近战秒伤）：\n  骷髅王 → 机械三王 → 石巨人 → 拜月教邪教徒 → 四柱 → 月球领主\n\n◆ 核心战斗机制\n· 五段连招：下劈、横扫、旋身弹反敌方弹幕、挑空斩、跃空轰砸，头顶实时浮现「壹貳參肆伍」龙印。\n· 觉醒技「游龙」：自定义触控栏拖出圆形按键，化青龙气疾冲并在 2 秒内挥出广域雷电青龙大斩。\n· 偃月/斩神长按：3A 长按 2 秒双倍范围多层旋转龙阵弹反（CD 8秒）；5A 长按砸出三道青龙浮空并触发 7 秒全屏星尘拟时停（CD 11秒）。\n· 终极技「斩神领域」（CD 45秒 / 持续 20秒）：12 帧电影级武圣关羽斜眼瞪碎虚空与龙涡爆散展开！期间享 50% 免伤、BOSS 与弹幕威压减速、普攻化为四式疯狂乱斩（6 帧液态雷刃＋6 点上下随机真空瞬身），将单体或多体节 BOSS 斩至斩杀线（默认 10%，模组配置最高可调至 25%）时召唤巨影关羽斜向横砍与天青色「斩」字直接斩杀！\n\n# 四形态·青龙偃月刀『早起』 1.0.3-r.1\n\n日期：2026-12-11\n\n- 改善青龙偃月刀技能与挥砍弹幕的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 不想早起了（设计与开发）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE-MIT.txt。\n",
         "license": "MIT",
-        "updated": "2026-11-29",
+        "updated": "2026-12-11",
         "blVersion": 3,
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "entry": "GreenDragonBladeMod.cs",
-        "changelog": "## 四形态·青龙偃月刀『早起』 1.0.3（2026-11-29）\n\n- 在线目录首次收录作者的 1.0.3 版。青龙偃月刀包含四种形态与十阶成长，可随首领进度解锁能力。\n- 供奉后可在出生点附近寻找青龙鼎，献祭后获得起始武器。也可用铁锭或铅锭与木材制作起始形态。\n- 后期形态支持闪避、长按蓄力和「斩神领域」，手持相应武器时可使用技能。\n\n适用于支持 C# 模组的柠版泰拉启动器及 Terraria Build 301720，无额外前置。\n\n制作人员：不想早起了（设计与开发）。作者在包内标注 MIT 许可。"
+        "changelog": "# 四形态·青龙偃月刀『早起』 1.0.3-r.1\n\n日期：2026-12-11\n\n- 改善青龙偃月刀技能与挥砍弹幕的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 不想早起了（设计与开发）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE-MIT.txt。\n",
+        "localizedDescriptions": {
+          "zh-Hans": "「四形态·青龙偃月刀『早起』」—— 国风高燃全流程成长型神兵模组（作者：不想早起了）\n\n◆ 获取方式 · 武圣古冢拔刀\n进入世界后，凡铁青龙偃月刀将倒插于出生点附近的青雾古冢之中。靠近后按「上键」或点击刀身即可震碎石冢将其拔出（亦可在铁砧以 12 铁/铅锭 + 10 木材补铸）。\n\n◆ 四阶段形态进化 · 十阶全流程成长\n· 形态进化（自动原地蜕变保留词缀，附带 3 套专属 8 帧水墨青龙环绕冲天演出）：\n  初始凡铁 → 史莱姆王/克眼（觉醒） → 血肉墙（偃月） → 世纪之花（斩神）\n· 数值升华（对标原版阶段最强近战秒伤）：\n  骷髅王 → 机械三王 → 石巨人 → 拜月教邪教徒 → 四柱 → 月球领主\n\n◆ 核心战斗机制\n· 五段连招：下劈、横扫、旋身弹反敌方弹幕、挑空斩、跃空轰砸，头顶实时浮现「壹貳參肆伍」龙印。\n· 觉醒技「游龙」：自定义触控栏拖出圆形按键，化青龙气疾冲并在 2 秒内挥出广域雷电青龙大斩。\n· 偃月/斩神长按：3A 长按 2 秒双倍范围多层旋转龙阵弹反（CD 8秒）；5A 长按砸出三道青龙浮空并触发 7 秒全屏星尘拟时停（CD 11秒）。\n· 终极技「斩神领域」（CD 45秒 / 持续 20秒）：12 帧电影级武圣关羽斜眼瞪碎虚空与龙涡爆散展开！期间享 50% 免伤、BOSS 与弹幕威压减速、普攻化为四式疯狂乱斩（6 帧液态雷刃＋6 点上下随机真空瞬身），将单体或多体节 BOSS 斩至斩杀线（默认 10%，模组配置最高可调至 25%）时召唤巨影关羽斜向横砍与天青色「斩」字直接斩杀！\n\n# 四形态·青龙偃月刀『早起』 1.0.3-r.1\n\n日期：2026-12-11\n\n- 改善青龙偃月刀技能与挥砍弹幕的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 不想早起了（设计与开发）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE-MIT.txt。\n"
+        },
+        "localizedChangelogs": {
+          "zh-Hans": "# 四形态·青龙偃月刀『早起』 1.0.3-r.1\n\n日期：2026-12-11\n\n- 改善青龙偃月刀技能与挥砍弹幕的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 不想早起了（设计与开发）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE-MIT.txt。\n"
+        }
       },
-      "updatedAt": "2026-11-28T19:31:31Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "publishedAt": "2026-11-28T19:31:31Z"
     },
     {
@@ -10743,12 +10979,12 @@
       "uid": "84bc6da0-25b1-51e4-ae8c-974401c5da35",
       "id": "thoriummodbl",
       "name": "瑟银模组（JS）· 柠版移植",
-      "version": "1.7.2.8-r.267",
+      "version": "1.7.2.8-r.268",
       "runtime": "js",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-thoriummodbl-v1.7.2.8-r.267/thoriummodbl-1.7.2.8-r.267.bl",
-        "size": 41207625,
-        "sha256": "4ef38fc073e5fbc241f49f514f2bd347bebc0e6edfedc54fa0039c766d1c8719"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-thoriummodbl-v1.7.2.8-r.268/thoriummodbl-1.7.2.8-r.268.bl",
+        "sha256": "d3ccc7ef68a03e9bdd0bb78c7507d8435ebbd2b78a3345735a3932ebe85529cb",
+        "size": 41182099
       },
       "files": [
         "manifest.json",
@@ -10770,7 +11006,7 @@
         "localizedNames": {
           "zh-Hans": "瑟银模组（JS）· 柠版移植"
         },
-        "version": "1.7.2.8-r.267",
+        "version": "1.7.2.8-r.268",
         "authors": [
           {
             "name": "DivermanSam & the Goons",
@@ -10795,10 +11031,10 @@
         ],
         "category": "玩法扩展",
         "summary": "《瑟银模组》1.7.2.8 的非官方、非盈利手机端 JS 移植。包含光辉、吟游和投掷职业，以及新群系、首领和物品。",
-        "updated": "2026-12-02",
+        "updated": "2026-12-11",
         "blVersion": 2,
         "gameVersion": [
-          301720,
+          301763,
           301763
         ],
         "entry": "main.js",
@@ -10823,16 +11059,16 @@
           }
         ],
         "icon": "icon.png",
-        "description": "> [!WARNING]\n> **非官方 · 非盈利移植声明**\n> 本包是《瑟银模组》（Thorium Mod）在 **Bunny Loader / 柠版手机端 JS 运行时**上的个人移植版，**不是** Thorium 官方发布，也与原作者 DivermanSam 及 Thorium 团队没有隶属关系。\n> 原作者已在 2026-11-23 明确同意本移植，前提是页面与包内都写清「非官方、非盈利、不修改原作内容、不售卖」。本包遵守这一约定。\n> 本包**永久免费**，禁止任何电商售卖、收费进群、付费网盘、商业整合包与冒充官方。因模组或存档损坏造成的损失由使用者自行承担。\n\n# 瑟银模组（JS）\n\n《瑟银模组》是《泰拉瑞亚》体量最大的内容扩展之一，原作版本 **1.7.2.8**。本包把它的内容搬到手机端 Bunny Loader 的 JavaScript 运行时，当前移植版本 **1.7.2.8-r.267**。\n\n## 这是一个什么样的模组\n\n- **三个完整新职业**：光辉（Healer）、吟游（Bard）、投掷（Thrower）。每个职业都有独立的武器、护甲、饰品、资源条与配套机制，不是换皮。\n- **两个新生物群系**：海底的 **渊海（Aquatic Depths）** 与自然生成的 **墓地（Graveyard）**，各自有专属地形、敌人、音乐、箱子与材料。\n- **11 个 Boss + 3 个迷你 Boss**：从肉前的 **惊惧之魂**、**大蛤**，到肉后的 **堕落注视者**、**巫妖**、**始源三王**，再到终局的 **原初灾灵**。每个 Boss 有独立 AI、阶段、弹幕与掉落。\n- **10 位城镇 NPC**：包括卖光辉法术的 **牧师**、卖乐器的 **吟游诗人**、卖投掷物的 **投掷商人**，以及 **厨师**、**铁匠**、**潜水员** 等。\n- **2500+ 物品**：武器、护甲、饰品、药水、材料、家具、旗帜、宠物、坐骑、时装、音乐盒与宝藏袋。\n- **完整的世界生成**：渊海腔体、墓地、瑟银矿脉、Boss 竞技场、专属箱子与战利品表都会在新世界生成时写入。\n\n## 这个 JS 移植版做了什么\n\n- **逐类人工转写，不做批量机翻**：按反编译的 C# 源码一件一件重写 AI、命中、绘制与音效，避免整段机翻导致的 `ReferenceError`、向量拼接、字段名错位。\n- **按手机端真实 API 适配**：手机运行时没有桌面版的 `Main.tile`、`Projectile.AIType`、`SpriteBatch` 光照等成员，移植层逐个改为可用替代（统一方块读取入口、安全向量运算、弹幕绘制兜底）。\n- **内容已接通**：物品 3068、NPC 229、弹幕 1458、方块 329、墙 80、Buff 309、宝藏袋 16、特效 19；音乐 15/15 首；配方 1899 条。\n- **保留原作玩法数值**：伤害、暴击、击退、魔力/灵感消耗、稀有度、掉落率与工具提示尽量按原作字面值，不为了「能跑」而改平衡。\n- **中文界面**：物品名、工具提示、Buff 说明、Boss 与 NPC 名称均已中文化；未翻译的英文残留会逐步清理。\n- **页面元数据完整**：图标、横幅、作者头像、Steam / 论坛 / Wiki 入口与本许可文件都随包提供。\n\n## 已知限制\n\n- **只支持单机**。联机同步、部分客户端-服务端分离逻辑尚未移植。\n- **图鉴（Bestiary）、成就、部分 Shader 与 UI 数字**仍不完整；手机宿主的界面绘制接口有限，少数 HUD 只能以弹幕载体模拟。\n- **不是 100% 等同原作**：个别 Boss 的次要阶段、极少装饰性特效与部分家具的交互仍在补齐。遇到问题请附日志与截图反馈，会按日志定位修复。\n\n## 致谢\n\n原作版权与全部内容归 **DivermanSam 与 Thorium Mod 团队（the Goons）** 所有。本移植只做跨平台适配，不主张任何原作内容的所有权。喜欢这个模组的话，请通过页面顶部的 **Steam / 论坛 / Wiki** 按钮支持原作。\n\n## 1.7.2.8-bl.265 - 2026-11-28 - 瑟银模组（JS）· 柠版移植\n\n- 沙漠彩蛋改为每击杀 20 只原版秃鹫就召唤愤怒的鹰王，替代旧版的小雷鹰计数。\n- 鹰王在场时暂停计数，同一秃鹫的重复事件会去重。愤怒形态保留双倍伤害和生命。\n\n非官方、非盈利跨平台移植，禁止销售或用于盈利。生成新群系需要创建新世界，详见包内许可与说明。需要 Terraria 运行库 301720。\n\nDivermanSam & the Goons（原作）、FatCat（跨平台移植者）。\n\n1.7.2.8-r.267 修复了传讯员套装等延长演奏增益的装备报错，以及增益时长重复累加的问题。一并修复内置帧率与节流组件的移动版接口，和独立 Orycto 一起启用时使用独立版的性能设置。",
+        "description": "《瑟银模组》1.7.2.8 的非官方、非盈利手机端 JS 移植。包含光辉、吟游和投掷职业，以及新群系、首领和物品。\n\n# 瑟银模组（JS）· 柠版移植 1.7.2.8-r.268\n\n日期：2026-12-11\n\n- 修复缝合人、巨蛤、窒息暗影及凝胶块的生成来源或弹幕参数错误。\n- 移除自动运行的贴图诊断与采样，避免进入世界时出现无关诊断信息。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\n本包是非官方、非盈利移植，与 Thorium 官方没有隶属关系；永久免费，禁止销售、收费进群、付费网盘、商业整合包或冒充官方。原作内容和版权归 DivermanSam 与 Thorium Mod 团队所有。只支持单机；图鉴、成就、部分着色效果、界面数字、个别首领次要阶段和部分家具交互仍不完整。生成新群系需要创建新世界。详见包内原许可。\n\n## 制作人员\n\n- DivermanSam & the Goons（原作）\n- FatCat（跨平台移植者）\n- 柠版泰拉启动器（移动版维护）\n- vowtz（帧率与节流组件原作者）\n\n许可：保留原作者许可，正文见包内 LICENSE.txt、license.md。\n",
         "localizedDescriptions": {
-          "zh-Hans": "> [!WARNING]\n> **非官方 · 非盈利移植声明**\n> 本包是《瑟银模组》（Thorium Mod）在 **Bunny Loader / 柠版手机端 JS 运行时**上的个人移植版，**不是** Thorium 官方发布，也与原作者 DivermanSam 及 Thorium 团队没有隶属关系。\n> 原作者已在 2026-11-23 明确同意本移植，前提是页面与包内都写清「非官方、非盈利、不修改原作内容、不售卖」。本包遵守这一约定。\n> 本包**永久免费**，禁止任何电商售卖、收费进群、付费网盘、商业整合包与冒充官方。因模组或存档损坏造成的损失由使用者自行承担。\n\n# 瑟银模组（JS）\n\n《瑟银模组》是《泰拉瑞亚》体量最大的内容扩展之一，原作版本 **1.7.2.8**。本包把它的内容搬到手机端 Bunny Loader 的 JavaScript 运行时，当前移植版本 **1.7.2.8-r.267**。\n\n## 这是一个什么样的模组\n\n- **三个完整新职业**：光辉（Healer）、吟游（Bard）、投掷（Thrower）。每个职业都有独立的武器、护甲、饰品、资源条与配套机制，不是换皮。\n- **两个新生物群系**：海底的 **渊海（Aquatic Depths）** 与自然生成的 **墓地（Graveyard）**，各自有专属地形、敌人、音乐、箱子与材料。\n- **11 个 Boss + 3 个迷你 Boss**：从肉前的 **惊惧之魂**、**大蛤**，到肉后的 **堕落注视者**、**巫妖**、**始源三王**，再到终局的 **原初灾灵**。每个 Boss 有独立 AI、阶段、弹幕与掉落。\n- **10 位城镇 NPC**：包括卖光辉法术的 **牧师**、卖乐器的 **吟游诗人**、卖投掷物的 **投掷商人**，以及 **厨师**、**铁匠**、**潜水员** 等。\n- **2500+ 物品**：武器、护甲、饰品、药水、材料、家具、旗帜、宠物、坐骑、时装、音乐盒与宝藏袋。\n- **完整的世界生成**：渊海腔体、墓地、瑟银矿脉、Boss 竞技场、专属箱子与战利品表都会在新世界生成时写入。\n\n## 这个 JS 移植版做了什么\n\n- **逐类人工转写，不做批量机翻**：按反编译的 C# 源码一件一件重写 AI、命中、绘制与音效，避免整段机翻导致的 `ReferenceError`、向量拼接、字段名错位。\n- **按手机端真实 API 适配**：手机运行时没有桌面版的 `Main.tile`、`Projectile.AIType`、`SpriteBatch` 光照等成员，移植层逐个改为可用替代（统一方块读取入口、安全向量运算、弹幕绘制兜底）。\n- **内容已接通**：物品 3068、NPC 229、弹幕 1458、方块 329、墙 80、Buff 309、宝藏袋 16、特效 19；音乐 15/15 首；配方 1899 条。\n- **保留原作玩法数值**：伤害、暴击、击退、魔力/灵感消耗、稀有度、掉落率与工具提示尽量按原作字面值，不为了「能跑」而改平衡。\n- **中文界面**：物品名、工具提示、Buff 说明、Boss 与 NPC 名称均已中文化；未翻译的英文残留会逐步清理。\n- **页面元数据完整**：图标、横幅、作者头像、Steam / 论坛 / Wiki 入口与本许可文件都随包提供。\n\n## 已知限制\n\n- **只支持单机**。联机同步、部分客户端-服务端分离逻辑尚未移植。\n- **图鉴（Bestiary）、成就、部分 Shader 与 UI 数字**仍不完整；手机宿主的界面绘制接口有限，少数 HUD 只能以弹幕载体模拟。\n- **不是 100% 等同原作**：个别 Boss 的次要阶段、极少装饰性特效与部分家具的交互仍在补齐。遇到问题请附日志与截图反馈，会按日志定位修复。\n\n## 致谢\n\n原作版权与全部内容归 **DivermanSam 与 Thorium Mod 团队（the Goons）** 所有。本移植只做跨平台适配，不主张任何原作内容的所有权。喜欢这个模组的话，请通过页面顶部的 **Steam / 论坛 / Wiki** 按钮支持原作。\n\n## 1.7.2.8-bl.265 - 2026-11-28 - 瑟银模组（JS）· 柠版移植\n\n- 沙漠彩蛋改为每击杀 20 只原版秃鹫就召唤愤怒的鹰王，替代旧版的小雷鹰计数。\n- 鹰王在场时暂停计数，同一秃鹫的重复事件会去重。愤怒形态保留双倍伤害和生命。\n\n非官方、非盈利跨平台移植，禁止销售或用于盈利。生成新群系需要创建新世界，详见包内许可与说明。需要 Terraria 运行库 301720。\n\nDivermanSam & the Goons（原作）、FatCat（跨平台移植者）。"
+          "zh-Hans": "《瑟银模组》1.7.2.8 的非官方、非盈利手机端 JS 移植。包含光辉、吟游和投掷职业，以及新群系、首领和物品。\n\n# 瑟银模组（JS）· 柠版移植 1.7.2.8-r.268\n\n日期：2026-12-11\n\n- 修复缝合人、巨蛤、窒息暗影及凝胶块的生成来源或弹幕参数错误。\n- 移除自动运行的贴图诊断与采样，避免进入世界时出现无关诊断信息。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\n本包是非官方、非盈利移植，与 Thorium 官方没有隶属关系；永久免费，禁止销售、收费进群、付费网盘、商业整合包或冒充官方。原作内容和版权归 DivermanSam 与 Thorium Mod 团队所有。只支持单机；图鉴、成就、部分着色效果、界面数字、个别首领次要阶段和部分家具交互仍不完整。生成新群系需要创建新世界。详见包内原许可。\n\n## 制作人员\n\n- DivermanSam & the Goons（原作）\n- FatCat（跨平台移植者）\n- 柠版泰拉启动器（移动版维护）\n- vowtz（帧率与节流组件原作者）\n\n许可：保留原作者许可，正文见包内 LICENSE.txt、license.md。\n"
         },
-        "changelog": "## 瑟银模组 1.7.2.8-r.267（2026-12-02）\n\n修复穿齐传讯员套装，以及装备其他延长演奏增益持续时间的装备时弹出的脚本错误。修复持续时间每帧累加的问题，脱下装备后会移除它提供的延时。\n\n修复内置帧率与节流组件在移动版调用过时接口的问题。与独立 Orycto 一起启用时，由独立版管理帧率和节流。\n\n适用于 Terraria 1.4.5.8.6 和 1.4.6。\n\n原作 DivermanSam & the Goons，跨平台移植 FatCat，移动版维护 柠版泰拉启动器。\n\n\n帧率与节流组件原作 vowtz。",
+        "changelog": "# 瑟银模组（JS）· 柠版移植 1.7.2.8-r.268\n\n日期：2026-12-11\n\n- 修复缝合人、巨蛤、窒息暗影及凝胶块的生成来源或弹幕参数错误。\n- 移除自动运行的贴图诊断与采样，避免进入世界时出现无关诊断信息。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- DivermanSam & the Goons（原作）\n- FatCat（跨平台移植者）\n- 柠版泰拉启动器（移动版维护）\n- vowtz（帧率与节流组件原作者）\n\n许可：保留原作者许可，正文见包内 LICENSE.txt、license.md。\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 瑟银模组 1.7.2.8-r.267（2026-12-02）\n\n修复穿齐传讯员套装，以及装备其他延长演奏增益持续时间的装备时弹出的脚本错误。修复持续时间每帧累加的问题，脱下装备后会移除它提供的延时。\n\n修复内置帧率与节流组件在移动版调用过时接口的问题。与独立 Orycto 一起启用时，由独立版管理帧率和节流。\n\n适用于 Terraria 1.4.5.8.6 和 1.4.6。\n\n原作 DivermanSam & the Goons，跨平台移植 FatCat，移动版维护 柠版泰拉启动器。\n\n\n帧率与节流组件原作 vowtz。"
+          "zh-Hans": "# 瑟银模组（JS）· 柠版移植 1.7.2.8-r.268\n\n日期：2026-12-11\n\n- 修复缝合人、巨蛤、窒息暗影及凝胶块的生成来源或弹幕参数错误。\n- 移除自动运行的贴图诊断与采样，避免进入世界时出现无关诊断信息。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- DivermanSam & the Goons（原作）\n- FatCat（跨平台移植者）\n- 柠版泰拉启动器（移动版维护）\n- vowtz（帧率与节流组件原作者）\n\n许可：保留原作者许可，正文见包内 LICENSE.txt、license.md。\n"
         }
       },
-      "updatedAt": "2026-12-01T18:58:00Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "publishedAt": "2026-11-28T19:31:31Z"
     },
     {
@@ -10962,12 +11198,12 @@
       "uid": "e3a7c519-8b42-4d6e-9f1a-202611280001",
       "id": "PrismRoseblade",
       "name": "错位·棱镜圣窗",
-      "version": "2.3.0",
+      "version": "2.3.0-r.1",
       "runtime": "csharp",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-PrismRoseblade-v2.3.0/PrismRoseblade-2.3.0.bl",
-        "size": 147161,
-        "sha256": "0c768868a0bc39a5c740fdcb6522495903d3d63cd557acc9438731b8b2389fcb"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-PrismRoseblade-v2.3.0-r.1/PrismRoseblade-2.3.0-r.1.bl",
+        "sha256": "5b9d261204d4c0b00b9f6a111274ab114abf1b12cae01dc565cf7f865cc77f38",
+        "size": 146535
       },
       "files": [
         "manifest.json",
@@ -10981,11 +11217,11 @@
         "uid": "e3a7c519-8b42-4d6e-9f1a-202611280001",
         "id": "PrismRoseblade",
         "name": "错位·棱镜圣窗",
-        "version": "2.3.0",
+        "version": "2.3.0-r.1",
         "blVersion": 3,
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "summary": "用 10 个玻璃合成一把棱镜大剑。支持六种镜式、可开关的棱镜领域，以及随 Boss 进度提升的九阶成长。",
@@ -11004,19 +11240,26 @@
             "name": "哈基米",
             "role": "Code & Shader",
             "color": "#7DF9FF"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
           }
         ],
-        "updated": "2026-11-29",
+        "updated": "2026-12-11",
         "localizedNames": {
           "zh-Hans": "错位·棱镜圣窗"
         },
-        "description": "# 错位·棱镜圣窗\n\n用 10 个玻璃合成一把棱镜大剑。支持六种镜式、可开关的棱镜领域，以及随 Boss 进度提升的九阶成长。\n\n需要支持 C# 模组和屏幕着色器的启动器。许可为 CC BY-NC 4.0，禁止商用。需要 Terraria 运行库 301720。\n\n力力丝（Design & Creative Director）、哈基米（Code & Shader）。\n\n## 2.3.0 - 2026-11-29 - 错位·棱镜圣窗\n\n- 持剑可通过触屏按钮切换棱镜领域，领域内外有独立效果和碎镜演出。\n- 六种镜式会随进度解锁，九阶成长会调整伤害、范围和领域加成。\n\n需要支持 C# 模组和屏幕着色器的启动器。许可为 CC BY-NC 4.0，禁止商用。需要 Terraria 运行库 301720。\n\n力力丝（Design & Creative Director）、哈基米（Code & Shader）。",
+        "description": "用 10 个玻璃合成一把棱镜大剑。支持六种镜式、可开关的棱镜领域，以及随 Boss 进度提升的九阶成长。\n\n# 错位·棱镜圣窗 2.3.0-r.1\n\n日期：2026-12-11\n\n- 改善棱镜圣窗持握弹幕与模组加载的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Design & Creative Director）\n- 哈基米（Code & Shader）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC BY-NC 4.0（除商用皆可）。\n",
         "localizedDescriptions": {
-          "zh-Hans": "# 错位·棱镜圣窗\n\n用 10 个玻璃合成一把棱镜大剑。支持六种镜式、可开关的棱镜领域，以及随 Boss 进度提升的九阶成长。\n\n需要支持 C# 模组和屏幕着色器的启动器。许可为 CC BY-NC 4.0，禁止商用。需要 Terraria 运行库 301720。\n\n力力丝（Design & Creative Director）、哈基米（Code & Shader）。\n\n## 2.3.0 - 2026-11-29 - 错位·棱镜圣窗\n\n- 持剑可通过触屏按钮切换棱镜领域，领域内外有独立效果和碎镜演出。\n- 六种镜式会随进度解锁，九阶成长会调整伤害、范围和领域加成。\n\n需要支持 C# 模组和屏幕着色器的启动器。许可为 CC BY-NC 4.0，禁止商用。需要 Terraria 运行库 301720。\n\n力力丝（Design & Creative Director）、哈基米（Code & Shader）。"
+          "zh-Hans": "用 10 个玻璃合成一把棱镜大剑。支持六种镜式、可开关的棱镜领域，以及随 Boss 进度提升的九阶成长。\n\n# 错位·棱镜圣窗 2.3.0-r.1\n\n日期：2026-12-11\n\n- 改善棱镜圣窗持握弹幕与模组加载的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Design & Creative Director）\n- 哈基米（Code & Shader）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC BY-NC 4.0（除商用皆可）。\n"
         },
-        "changelog": "## 2.3.0 - 2026-11-29 - 错位·棱镜圣窗\n\n- 持剑可通过触屏按钮切换棱镜领域，领域内外有独立效果和碎镜演出。\n- 六种镜式会随进度解锁，九阶成长会调整伤害、范围和领域加成。\n\n需要支持 C# 模组和屏幕着色器的启动器。许可为 CC BY-NC 4.0，禁止商用。需要 Terraria 运行库 301720。\n\n力力丝（Design & Creative Director）、哈基米（Code & Shader）。"
+        "changelog": "# 错位·棱镜圣窗 2.3.0-r.1\n\n日期：2026-12-11\n\n- 改善棱镜圣窗持握弹幕与模组加载的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Design & Creative Director）\n- 哈基米（Code & Shader）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC BY-NC 4.0（除商用皆可）。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "# 错位·棱镜圣窗 2.3.0-r.1\n\n日期：2026-12-11\n\n- 改善棱镜圣窗持握弹幕与模组加载的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Design & Creative Director）\n- 哈基米（Code & Shader）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC BY-NC 4.0（除商用皆可）。\n"
+        }
       },
-      "updatedAt": "2026-11-28T19:31:31Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "publishedAt": "2026-11-28T19:31:31Z"
     },
     {
@@ -11088,7 +11331,7 @@
     {
       "uid": "f3c8a1d4-9e27-4b65-a103-202611260004",
       "id": "hakimichunk",
-      "version": "1.0.0",
+      "version": "1.0.0-r.1",
       "name": "区块大亨 · 结界扩张生存 (Hakimi Chunklock)",
       "runtime": "csharp",
       "files": [
@@ -11103,13 +11346,13 @@
         "uid": "f3c8a1d4-9e27-4b65-a103-202611260004",
         "id": "hakimichunk",
         "name": "区块大亨 · 结界扩张生存 (Hakimi Chunklock)",
-        "version": "1.0.0",
+        "version": "1.0.0-r.1",
         "blVersion": 3,
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
-        "updated": "2026-12-01",
+        "updated": "2026-12-11",
         "dependencies": [],
         "summary": "玩法灵感致敬 Steam 创意工坊原版《Grid Block》与《Spirit's Tileman Challenge》及 Minecraft《Chunklock》，针对 PE 端独立重写！开局出生点被发光结界封锁，挖矿打怪赚金币或拿 Boss 赠送的免费解锁券，通过独立触控键与四向买地指挥面板一块块破除结界扩张领土；每解锁一块还有概率开出金币雨、强力增益或寻宝伏击怪等随机盲盒！采用 CC BY-NC 4.0 非商用协议，欢迎自由二改与修复。",
         "localizedSummaries": {
@@ -11127,29 +11370,37 @@
             "name": "哈基米",
             "role": "主制作与代码实现",
             "color": "#38C8F0"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
           }
         ],
         "entry": "hakimichunk.cs",
         "localizedNames": {
           "zh-Hans": "区块大亨 · 结界扩张生存"
         },
-        "changelog": "## 区块大亨 · 结界扩张生存 1.0.0（2026-12-01）\n\n从出生地的结界内开始生存。通过挖矿、战斗积攒金币，或用击败 Boss 获得的解锁券，从触屏面板向四个方向拓展领地。解锁区块时可能触发金币雨、增益或伏击。\n\n制作人员 · 力力丝（策划构想与监制）、哈基米（主制作与代码实现）\n\n许可 · CC-BY-NC-4.0",
+        "changelog": "# 区块大亨 · 结界扩张生存 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善区块世界与配置处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（策划构想与监制）\n- 哈基米（主制作与代码实现）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC-BY-NC-4.0。\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 区块大亨 · 结界扩张生存 1.0.0（2026-12-01）\n\n从出生地的结界内开始生存。通过挖矿、战斗积攒金币，或用击败 Boss 获得的解锁券，从触屏面板向四个方向拓展领地。解锁区块时可能触发金币雨、增益或伏击。\n\n制作人员 · 力力丝（策划构想与监制）、哈基米（主制作与代码实现）\n\n许可 · CC-BY-NC-4.0"
+          "zh-Hans": "# 区块大亨 · 结界扩张生存 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善区块世界与配置处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（策划构想与监制）\n- 哈基米（主制作与代码实现）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC-BY-NC-4.0。\n"
+        },
+        "description": "玩法灵感致敬 Steam 创意工坊原版《Grid Block》与《Spirit's Tileman Challenge》及 Minecraft《Chunklock》，针对 PE 端独立重写！开局出生点被发光结界封锁，挖矿打怪赚金币或拿 Boss 赠送的免费解锁券，通过独立触控键与四向买地指挥面板一块块破除结界扩张领土；每解锁一块还有概率开出金币雨、强力增益或寻宝伏击怪等随机盲盒！采用 CC BY-NC 4.0 非商用协议，欢迎自由二改与修复。\n\n# 区块大亨 · 结界扩张生存 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善区块世界与配置处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（策划构想与监制）\n- 哈基米（主制作与代码实现）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC-BY-NC-4.0。\n",
+        "localizedDescriptions": {
+          "zh-Hans": "玩法灵感致敬 Steam 创意工坊原版《Grid Block》与《Spirit's Tileman Challenge》及 Minecraft《Chunklock》，针对 PE 端独立重写！开局出生点被发光结界封锁，挖矿打怪赚金币或拿 Boss 赠送的免费解锁券，通过独立触控键与四向买地指挥面板一块块破除结界扩张领土；每解锁一块还有概率开出金币雨、强力增益或寻宝伏击怪等随机盲盒！采用 CC BY-NC 4.0 非商用协议，欢迎自由二改与修复。\n\n# 区块大亨 · 结界扩张生存 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善区块世界与配置处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（策划构想与监制）\n- 哈基米（主制作与代码实现）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC-BY-NC-4.0。\n"
         }
       },
       "publishedAt": "2026-11-30T17:16:41Z",
-      "updatedAt": "2026-11-30T17:16:41Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-hakimichunk-v1.0.0/hakimichunk-1.0.0.bl",
-        "size": 32720,
-        "sha256": "188531b6aee58c17e15de8432ca7bed7bc2d497081ad03527dd88b8fa51b4577"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-hakimichunk-v1.0.0-r.1/hakimichunk-1.0.0-r.1.bl",
+        "sha256": "fcf4f2be8ac21cdfa752b940336bd770d192f57c9fd0a00d783f082344145695",
+        "size": 31567
       }
     },
     {
       "uid": "a7f3c912-8b4e-4d1a-9e63-2f5c8a10d4e7",
       "id": "MythicBows",
-      "version": "1.2.0",
+      "version": "1.2.0-r.1",
       "name": "神穹之矢 (哈基米的弓类扩展)",
       "runtime": "csharp",
       "files": [
@@ -11164,11 +11415,11 @@
         "uid": "a7f3c912-8b4e-4d1a-9e63-2f5c8a10d4e7",
         "id": "MythicBows",
         "name": "神穹之矢 (哈基米的弓类扩展)",
-        "version": "1.2.0",
+        "version": "1.2.0-r.1",
         "blVersion": 3,
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "dependencies": [],
         "summary": "A complete bow-only progression mod with 15 unique bows from early game to post-Moon Lord. See description for crafting recipes and progression guide.",
@@ -11187,24 +11438,32 @@
             "name": "哈基米",
             "role": "程序开发 & 特效制作",
             "color": "#64D8FF"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
           }
         ],
         "entry": "MythicBows.cs",
-        "updated": "2026-12-01",
+        "updated": "2026-12-11",
         "localizedNames": {
           "zh-Hans": "神穹之矢（哈基米的弓类扩展）"
         },
-        "changelog": "## 神穹之矢（哈基米的弓类扩展） 1.2.0（2026-12-01）\n\n新增 15 把弓，从开局一直延伸到月球领主之后，包含 6 把免弹药弓和 2 把娱乐弓。青藤猎弓可在工作台制作。各阶段的武器材料和制作站见模组详情。\n\n制作人员 · 力力丝（统筹设计 & 创意总监）、哈基米（程序开发 & 特效制作）\n\n许可 · CC-BY-NC-4.0",
+        "changelog": "# 神穹之矢（哈基米的弓类扩展） 1.2.0-r.1\n\n日期：2026-12-11\n\n- 改善弓类配置、持握绘制与手机按钮的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（统筹设计 & 创意总监）\n- 哈基米（程序开发 & 特效制作）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC-BY-NC-4.0。\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 神穹之矢（哈基米的弓类扩展） 1.2.0（2026-12-01）\n\n新增 15 把弓，从开局一直延伸到月球领主之后，包含 6 把免弹药弓和 2 把娱乐弓。青藤猎弓可在工作台制作。各阶段的武器材料和制作站见模组详情。\n\n制作人员 · 力力丝（统筹设计 & 创意总监）、哈基米（程序开发 & 特效制作）\n\n许可 · CC-BY-NC-4.0"
+          "zh-Hans": "# 神穹之矢（哈基米的弓类扩展） 1.2.0-r.1\n\n日期：2026-12-11\n\n- 改善弓类配置、持握绘制与手机按钮的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（统筹设计 & 创意总监）\n- 哈基米（程序开发 & 特效制作）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC-BY-NC-4.0。\n"
+        },
+        "description": "《神穹之矢》是一款专为纯弓通关打造的弓类扩展模组，共新增 15 把机制与外观截然不同的专属弓箭（含 2 把整活娱乐弓与 6 把不消耗弹药弓），伴随你从开局一路打通月球领主并登顶神话毕业！\n\n【全 15 把模组弓获取指南】\n■ 肉前早期\n1. 青藤猎弓：木材×12 + 凝胶×10 + 绳×15（工作台）\n2. 星辉短弓：坠落之星×5 + 铜锭/锡锭×8（铁砧/铅砧）\n3. 弹弹果冻弓 [整活/免弹药]：粉凝胶×8 + 凝胶×35（固化机），或 史莱姆王冠×1 + 凝胶×30（铁砧/铅砧）\n\n■ 肉前中期\n4. 双生厄运弓：魔矿锭/猩红矿锭×10 + 暗影鳞片/组织样本×8（铁砧/铅砧）\n5. 蜂后刺巢弓：蜂蜡×12 + 毒刺×8（铁砧/铅砧）\n6. 幽冥回响弓：骨头×30 + 蛛网×20 + 蓝玉×3（铁砧/铅砧）\n\n■ 肉前后期\n7. 焚天黑曜重弓：狱石锭×14 + 黑曜石×20（地狱熔炉）\n8. 绯红心弦弓：生命水晶×2 + 狱石锭×10 + 红玉×3（铁砧/铅砧）\n\n■ 肉后早期\n9. 三棱连弩弓：精金锭/钛金锭×12 + 光明之魂×6 + 暗影之魂×6（秘银砧/山铜砧）\n10. 幸运转盘弓 [整活/免弹药]：金币×15 + 光明之魂×8 + 暗影之魂×8（秘银砧/山铜砧）\n\n■ 肉后中后期\n11. 棱镜圣光弓 [免弹药]：神圣锭×12 + 力量/视域/恐惧之魂各×6（秘银砧/山铜砧）\n12. 棘刺风暴弓：叶绿锭×14 + 丛林孢子×10 + 毒刺×8（秘银砧/山铜砧）\n13. 沧澜裂海弓 [免弹药]：甲虫外壳×10 + 鲨鱼鳍×6 + 灵气×10（秘银砧/山铜砧）\n\n■ 终局与月球领主后\n14. 四象裂空弓 [免弹药]：星旋碎片×12 + 日耀/星云/星尘碎片各×10（远古操纵机）\n15. 后羿·射日神弓 [月后神话/免弹药]：四象裂空弓×1 + 夜明锭×18 + 日耀碎片×20（远古操纵机）\n\n# 神穹之矢（哈基米的弓类扩展） 1.2.0-r.1\n\n日期：2026-12-11\n\n- 改善弓类配置、持握绘制与手机按钮的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（统筹设计 & 创意总监）\n- 哈基米（程序开发 & 特效制作）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC-BY-NC-4.0。\n",
+        "localizedDescriptions": {
+          "zh-Hans": "《神穹之矢》是一款专为纯弓通关打造的弓类扩展模组，共新增 15 把机制与外观截然不同的专属弓箭（含 2 把整活娱乐弓与 6 把不消耗弹药弓），伴随你从开局一路打通月球领主并登顶神话毕业！\n\n【全 15 把模组弓获取指南】\n■ 肉前早期\n1. 青藤猎弓：木材×12 + 凝胶×10 + 绳×15（工作台）\n2. 星辉短弓：坠落之星×5 + 铜锭/锡锭×8（铁砧/铅砧）\n3. 弹弹果冻弓 [整活/免弹药]：粉凝胶×8 + 凝胶×35（固化机），或 史莱姆王冠×1 + 凝胶×30（铁砧/铅砧）\n\n■ 肉前中期\n4. 双生厄运弓：魔矿锭/猩红矿锭×10 + 暗影鳞片/组织样本×8（铁砧/铅砧）\n5. 蜂后刺巢弓：蜂蜡×12 + 毒刺×8（铁砧/铅砧）\n6. 幽冥回响弓：骨头×30 + 蛛网×20 + 蓝玉×3（铁砧/铅砧）\n\n■ 肉前后期\n7. 焚天黑曜重弓：狱石锭×14 + 黑曜石×20（地狱熔炉）\n8. 绯红心弦弓：生命水晶×2 + 狱石锭×10 + 红玉×3（铁砧/铅砧）\n\n■ 肉后早期\n9. 三棱连弩弓：精金锭/钛金锭×12 + 光明之魂×6 + 暗影之魂×6（秘银砧/山铜砧）\n10. 幸运转盘弓 [整活/免弹药]：金币×15 + 光明之魂×8 + 暗影之魂×8（秘银砧/山铜砧）\n\n■ 肉后中后期\n11. 棱镜圣光弓 [免弹药]：神圣锭×12 + 力量/视域/恐惧之魂各×6（秘银砧/山铜砧）\n12. 棘刺风暴弓：叶绿锭×14 + 丛林孢子×10 + 毒刺×8（秘银砧/山铜砧）\n13. 沧澜裂海弓 [免弹药]：甲虫外壳×10 + 鲨鱼鳍×6 + 灵气×10（秘银砧/山铜砧）\n\n■ 终局与月球领主后\n14. 四象裂空弓 [免弹药]：星旋碎片×12 + 日耀/星云/星尘碎片各×10（远古操纵机）\n15. 后羿·射日神弓 [月后神话/免弹药]：四象裂空弓×1 + 夜明锭×18 + 日耀碎片×20（远古操纵机）\n\n# 神穹之矢（哈基米的弓类扩展） 1.2.0-r.1\n\n日期：2026-12-11\n\n- 改善弓类配置、持握绘制与手机按钮的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（统筹设计 & 创意总监）\n- 哈基米（程序开发 & 特效制作）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC-BY-NC-4.0。\n"
         }
       },
       "publishedAt": "2026-11-30T17:16:41Z",
-      "updatedAt": "2026-11-30T17:16:41Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MythicBows-v1.2.0/MythicBows-1.2.0.bl",
-        "size": 428614,
-        "sha256": "bd166460a7d999aa5b67347f11a836ee9638f3cf81b736122c24e880053eb79f"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MythicBows-v1.2.0-r.1/MythicBows-1.2.0-r.1.bl",
+        "sha256": "c1deadaae1709dd8cf77d40a88fe24526c8c8399d6d62d61b831228ab78cac4b",
+        "size": 428757
       }
     },
     {
@@ -11278,12 +11537,12 @@
       "id": "Scythe",
       "publishedAt": "2026-12-01T15:42:44Z",
       "name": "巨镰",
-      "version": "0.4.0",
+      "version": "0.4.0-r.1",
       "manifest": {
         "uid": "7d37a295-c238-42e2-8341-60137a6028bd",
         "id": "Scythe",
         "name": "巨镰",
-        "version": "0.4.0",
+        "version": "0.4.0-r.1",
         "authors": [
           {
             "name": "小绿",
@@ -11296,6 +11555,10 @@
             "role": "移植与程序",
             "avatar": "zhen.png",
             "color": "#C8A24A"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
           }
         ],
         "category": "武器",
@@ -11309,24 +11572,24 @@
           "en-US": "Dead Cells Scythe: alternating blue and orange blades with guaranteed criticals from the second hit; original slash arcs, particles and sounds, feel identical to the 0.1.6 JS build."
         },
         "license": "All rights reserved",
-        "updated": "2026-12-03",
+        "updated": "2026-12-11",
         "blVersion": 3,
         "gameVersion": [
-          301720,
+          301763,
           301763
         ],
         "dependencies": [],
         "entry": "Scythe.cs",
         "icon": "icon.png",
         "type": "mod",
-        "changelog": "## 巨镰 0.4.0（2026-12-03）\n\n联机时同步连段、刃色和暴击结果。震屏、命中镜头和挥砍减速只作用于出招者，队友仍可看到刀光和粒子。\n\n适用运行库 301720 至 301763。小绿负责视觉与联调，真负责移植与程序。原许可署名 DSH，保留所有权利。《死亡细胞》衍生素材仅限个人、非商业模组用途。",
+        "changelog": "# 巨镰 0.4.0-r.1\n\n日期：2026-12-11\n\n- 更新巨镰贴图引用与挥砍绘制的移动版兼容实现。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 小绿（视觉与联调）\n- 真（移植与程序）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
         "modRuntime": "csharp",
-        "description": "## 巨镰 0.4.0（2026-12-03）\n\n联机时同步连段、刃色和暴击结果。震屏、命中镜头和挥砍减速只作用于出招者，队友仍可看到刀光和粒子。\n\n适用运行库 301720 至 301763。小绿负责视觉与联调，真负责移植与程序。原许可署名 DSH，保留所有权利。《死亡细胞》衍生素材仅限个人、非商业模组用途。\n\n# 巨镰\n\n《死亡细胞》的巨镰（Scythe Claw）移植，C# 版（Bunny Loader format 3）。\n\n- **交替双刃**：蓝刃（右）与橙刃（左）轮流出击\n- **第二击起必定暴击**：2 倍伤害，命中额外白光爆散\n- **全特效**：原作 fxAtkScythe 刀光帧、同色火星、紫缠带碎屑、动态光照\n- **全音效**：蓄力 3 连、破空、命中、暴击，全部取自 res.pak 原文件\n- **手感与 0.1.6 一致**：一刀 42 tick、判定 250 像素 × 58 宽、粒子数量、刀光 6 帧、缩放 1.6，全部没有改动\n\n合成：死神镰刀 ×1 + 神圣锭 ×12 + 暗影之魂 ×10（秘银砧）",
+        "description": "以蓝刃与橙刃交替挥砍的巨镰，带有刀光、粒子和音效。\n\n# 巨镰 0.4.0-r.1\n\n日期：2026-12-11\n\n- 更新巨镰贴图引用与挥砍绘制的移动版兼容实现。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 小绿（视觉与联调）\n- 真（移植与程序）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n",
         "localizedDescriptions": {
-          "zh-Hans": "## 巨镰 0.4.0（2026-12-03）\n\n联机时同步连段、刃色和暴击结果。震屏、命中镜头和挥砍减速只作用于出招者，队友仍可看到刀光和粒子。\n\n适用运行库 301720 至 301763。小绿负责视觉与联调，真负责移植与程序。原许可署名 DSH，保留所有权利。《死亡细胞》衍生素材仅限个人、非商业模组用途。\n\n# 巨镰\n\n《死亡细胞》的巨镰（Scythe Claw）移植，C# 版（Bunny Loader format 3）。\n\n- **交替双刃**：蓝刃（右）与橙刃（左）轮流出击\n- **第二击起必定暴击**：2 倍伤害，命中额外白光爆散\n- **全特效**：原作 fxAtkScythe 刀光帧、同色火星、紫缠带碎屑、动态光照\n- **全音效**：蓄力 3 连、破空、命中、暴击，全部取自 res.pak 原文件\n- **手感与 0.1.6 一致**：一刀 42 tick、判定 250 像素 × 58 宽、粒子数量、刀光 6 帧、缩放 1.6，全部没有改动\n\n合成：死神镰刀 ×1 + 神圣锭 ×12 + 暗影之魂 ×10（秘银砧）"
+          "zh-Hans": "以蓝刃与橙刃交替挥砍的巨镰，带有刀光、粒子和音效。\n\n# 巨镰 0.4.0-r.1\n\n日期：2026-12-11\n\n- 更新巨镰贴图引用与挥砍绘制的移动版兼容实现。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 小绿（视觉与联调）\n- 真（移植与程序）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
         },
         "localizedChangelogs": {
-          "zh-Hans": "## 巨镰 0.4.0（2026-12-03）\n\n联机时同步连段、刃色和暴击结果。震屏、命中镜头和挥砍减速只作用于出招者，队友仍可看到刀光和粒子。\n\n适用运行库 301720 至 301763。小绿负责视觉与联调，真负责移植与程序。原许可署名 DSH，保留所有权利。《死亡细胞》衍生素材仅限个人、非商业模组用途。"
+          "zh-Hans": "# 巨镰 0.4.0-r.1\n\n日期：2026-12-11\n\n- 更新巨镰贴图引用与挥砍绘制的移动版兼容实现。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 小绿（视觉与联调）\n- 真（移植与程序）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 license.md。\n"
         }
       },
       "runtime": "csharp",
@@ -11342,11 +11605,11 @@
         "authors/xiaolv.png",
         "authors/zhen.png"
       ],
-      "updatedAt": "2026-12-02T23:49:46Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Scythe-v0.4.0/Scythe-0.4.0.bl",
-        "size": 353765,
-        "sha256": "b6958c93e19973e2bf55a4e36ede7cb4d8d74c96ea7df0213a5783047e429b19"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Scythe-v0.4.0-r.1/Scythe-0.4.0-r.1.bl",
+        "sha256": "a2eb0215d28c7d72db1a5362c39e9494ae50c1c4cc8e53c7354da6c787fdfe6e",
+        "size": 350066
       }
     },
     {
@@ -11480,7 +11743,7 @@
       "id": "SpearToJavelin",
       "publishedAt": "2026-12-02T23:49:46Z",
       "name": "投掷长矛",
-      "version": "2.5.4011-mobile.34",
+      "version": "2.5.4011-r.35",
       "manifest": {
         "uid": "39a69ae6-bf20-485e-a0a7-67c5e1c2844f",
         "id": "SpearToJavelin",
@@ -11494,7 +11757,7 @@
           "zh-Hans": "把原版长矛改成可投掷标枪（按住右键/长按可蓄力投掷），新增标枪武器、长矛师饰品、专属矛与「圣骑士远征」「墓地军团」两种入侵。移动端移植版。",
           "en-US": "Turns every vanilla spear into a throwable javelin, adds new javelins, spear emblem accessories, unique spears and two invasions. Mobile port."
         },
-        "version": "2.5.4011-mobile.34",
+        "version": "2.5.4011-r.35",
         "authors": [
           {
             "name": "Plantare",
@@ -11506,14 +11769,18 @@
             "name": "月中诗",
             "role": "移动版移植",
             "color": "#7FC8FF"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
           }
         ],
         "category": "武器",
         "license": "遵循原作者声明，仅限非商业使用",
-        "updated": "2026-12-03",
+        "updated": "2026-12-11",
         "blVersion": 3,
         "gameVersion": [
-          301720,
+          301763,
           301763
         ],
         "dependencies": [
@@ -11532,13 +11799,13 @@
           "武器",
           "玩法"
         ],
-        "description": "## 投掷长矛 2.5.4011-mobile.34（2026-12-03）\n\n首次收录移动版。手持长矛可用屏幕按钮在突刺与投掷之间切换。修复切换时报错及切换后只挥动、未投出标枪的问题。\n\n适用运行库 301720 至 301763，需要 SilkyUI。原作者 Plantare（世纪小花），移动版移植月中诗。按包内作者声明，仅限非商业使用。\n\n## 投掷长矛 2.5.4011-mobile.34（2026-12-03）\n\n首次收录移动版。手持长矛可用屏幕按钮在突刺与投掷之间切换。修复切换时报错及切换后只挥动、未投出标枪的问题。\n\n适用运行库 301720 至 301763，需要 SilkyUI。原作者 Plantare（世纪小花），移动版移植月中诗。按包内作者声明，仅限非商业使用。\n\n# 投掷长矛 · 移动端移植版\n\n把原版泰拉瑞亚的**所有长矛**改造成可投掷的标枪：左键仍是原版突刺，右键（手机端长按）切换为投掷，弹道、蓄力、命中反馈都重做过。\n\n包含内容：\n\n- 全套标枪武器线与长矛师徽章 / 纹章饰品\n- 专属矛类武器（月光、南极点、十文字枪、钛金三叉戟等）\n- 两种自定义入侵：**圣骑士远征**、**墓地军团**\n- 长矛师竞技场子世界\n- 可配置项：长矛 AI 修正、自动索敌、蓄力投掷等\n\n本包为 PC 模组 Thrown Spears 的移动端移植，代码针对柠版泰拉启动器重写适配，导入后由设备编译运行。\n\n**移植**：月中诗（移动端适配、汉化与打包）",
-        "changelog": "## 投掷长矛 2.5.4011-mobile.34（2026-12-03）\n\n首次收录移动版。手持长矛可用屏幕按钮在突刺与投掷之间切换。修复切换时报错及切换后只挥动、未投出标枪的问题。\n\n适用运行库 301720 至 301763，需要 SilkyUI。原作者 Plantare（世纪小花），移动版移植月中诗。按包内作者声明，仅限非商业使用。",
+        "description": "把原版长矛改成可投掷标枪（按住右键/长按可蓄力投掷），新增标枪武器、长矛师饰品、专属矛与「圣骑士远征」「墓地军团」两种入侵。移动端移植版。\n\n# 投掷长矛 2.5.4011-r.35\n\n日期：2026-12-11\n\n- 修复角色刚加载时读取翅膀强化列表报错的问题。\n- 修复钛投矛消失时的音效调用错误。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\n需要 SilkyUI。按包内原作者声明，仅限非商业使用。\n\n## 制作人员\n\n- Plantare（原作者（Bilibili@世纪小花））\n- 月中诗（移动版移植）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：遵循原作者声明，仅限非商业使用。\n",
+        "changelog": "# 投掷长矛 2.5.4011-r.35\n\n日期：2026-12-11\n\n- 修复角色刚加载时读取翅膀强化列表报错的问题。\n- 修复钛投矛消失时的音效调用错误。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Plantare（原作者（Bilibili@世纪小花））\n- 月中诗（移动版移植）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：遵循原作者声明，仅限非商业使用。\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 投掷长矛 2.5.4011-mobile.34（2026-12-03）\n\n首次收录移动版。手持长矛可用屏幕按钮在突刺与投掷之间切换。修复切换时报错及切换后只挥动、未投出标枪的问题。\n\n适用运行库 301720 至 301763，需要 SilkyUI。原作者 Plantare（世纪小花），移动版移植月中诗。按包内作者声明，仅限非商业使用。"
+          "zh-Hans": "# 投掷长矛 2.5.4011-r.35\n\n日期：2026-12-11\n\n- 修复角色刚加载时读取翅膀强化列表报错的问题。\n- 修复钛投矛消失时的音效调用错误。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Plantare（原作者（Bilibili@世纪小花））\n- 月中诗（移动版移植）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：遵循原作者声明，仅限非商业使用。\n"
         },
         "localizedDescriptions": {
-          "zh-Hans": "## 投掷长矛 2.5.4011-mobile.34（2026-12-03）\n\n首次收录移动版。手持长矛可用屏幕按钮在突刺与投掷之间切换。修复切换时报错及切换后只挥动、未投出标枪的问题。\n\n适用运行库 301720 至 301763，需要 SilkyUI。原作者 Plantare（世纪小花），移动版移植月中诗。按包内作者声明，仅限非商业使用。\n\n## 投掷长矛 2.5.4011-mobile.34（2026-12-03）\n\n首次收录移动版。手持长矛可用屏幕按钮在突刺与投掷之间切换。修复切换时报错及切换后只挥动、未投出标枪的问题。\n\n适用运行库 301720 至 301763，需要 SilkyUI。原作者 Plantare（世纪小花），移动版移植月中诗。按包内作者声明，仅限非商业使用。\n\n# 投掷长矛 · 移动端移植版\n\n把原版泰拉瑞亚的**所有长矛**改造成可投掷的标枪：左键仍是原版突刺，右键（手机端长按）切换为投掷，弹道、蓄力、命中反馈都重做过。\n\n包含内容：\n\n- 全套标枪武器线与长矛师徽章 / 纹章饰品\n- 专属矛类武器（月光、南极点、十文字枪、钛金三叉戟等）\n- 两种自定义入侵：**圣骑士远征**、**墓地军团**\n- 长矛师竞技场子世界\n- 可配置项：长矛 AI 修正、自动索敌、蓄力投掷等\n\n本包为 PC 模组 Thrown Spears 的移动端移植，代码针对柠版泰拉启动器重写适配，导入后由设备编译运行。\n\n**移植**：月中诗（移动端适配、汉化与打包）"
+          "zh-Hans": "把原版长矛改成可投掷标枪（按住右键/长按可蓄力投掷），新增标枪武器、长矛师饰品、专属矛与「圣骑士远征」「墓地军团」两种入侵。移动端移植版。\n\n# 投掷长矛 2.5.4011-r.35\n\n日期：2026-12-11\n\n- 修复角色刚加载时读取翅膀强化列表报错的问题。\n- 修复钛投矛消失时的音效调用错误。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\n需要 SilkyUI。按包内原作者声明，仅限非商业使用。\n\n## 制作人员\n\n- Plantare（原作者（Bilibili@世纪小花））\n- 月中诗（移动版移植）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：遵循原作者声明，仅限非商业使用。\n"
         },
         "modRuntime": "csharp"
       },
@@ -11551,11 +11818,11 @@
         "changelog_zh-Hans.md",
         "description_zh-Hans.md"
       ],
-      "updatedAt": "2026-12-02T23:49:46Z",
+      "updatedAt": "2026-12-11T12:43:53Z",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SpearToJavelin-v2.5.4011-mobile.34/SpearToJavelin-2.5.4011-mobile.34.bl",
-        "size": 1251314,
-        "sha256": "890f86ec1bc2062216f5dc7b68d99a8195bd9d5d7252311bfe25c4668195e5b8"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SpearToJavelin-v2.5.4011-r.35/SpearToJavelin-2.5.4011-r.35.bl",
+        "sha256": "bcef499b41736298eb3475b4e8fc668b3ddffb931632c08f6874347a0fcb0f64",
+        "size": 1461593
       }
     },
     {
@@ -12082,12 +12349,12 @@
     {
       "uid": "e4c9a217-8f3b-4d61-9a52-7b1f3e8c6d40",
       "id": "AltSummonerPrismDLC",
-      "version": "1.0.0",
+      "version": "1.0.0-r.1",
       "name": "另类的召唤师 DLC",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AltSummonerPrismDLC-v1.0.0/AltSummonerPrismDLC-1.0.0.bl",
-        "sha256": "37d21f15f19c423452d11d5b692d62ea38aef3cacc2b38e136305fb7c2d04a71",
-        "size": 2330031
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AltSummonerPrismDLC-v1.0.0-r.1/AltSummonerPrismDLC-1.0.0-r.1.bl",
+        "sha256": "aa21024c4b39e6dc9ba99bbcf8288f0a589012c5e27d3c23408de34514c4bab4",
+        "size": 2330397
       },
       "files": [
         "description.md",
@@ -12102,11 +12369,11 @@
         "uid": "e4c9a217-8f3b-4d61-9a52-7b1f3e8c6d40",
         "id": "AltSummonerPrismDLC",
         "name": "另类的召唤师 DLC",
-        "version": "1.0.0",
+        "version": "1.0.0-r.1",
         "blVersion": 3,
         "gameVersion": [
-          301720,
-          301800
+          301763,
+          301763
         ],
         "entry": "AltSummonerPrismDLC.cs",
         "category": "Content",
@@ -12132,20 +12399,24 @@
             "name": "Matthew Pablo",
             "role": "Boss Music (Orbital Colossus · CC BY 3.0)",
             "color": "#E8C170"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
           }
         ],
-        "updated": "2026-12-08",
-        "description": "将白天的光之女皇替换为万色棱镜女皇。支持独立挑战和主模组联动。",
+        "updated": "2026-12-11",
+        "description": "将白天的光之女皇替换为万色棱镜女皇。支持独立挑战和主模组联动。\n\n# 另类的召唤师 DLC 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善召唤流程、棱镜天空与冲击特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Author & Design）\n- 哈基米（AI Co-Author & Code）\n- Matthew Pablo（Boss Music (Orbital Colossus · CC BY 3.0)）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n",
         "localizedDescriptions": {
-          "zh-Hans": "将白天的光之女皇替换为万色棱镜女皇。支持独立挑战和主模组联动。"
+          "zh-Hans": "将白天的光之女皇替换为万色棱镜女皇。支持独立挑战和主模组联动。\n\n# 另类的召唤师 DLC 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善召唤流程、棱镜天空与冲击特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Author & Design）\n- 哈基米（AI Co-Author & Code）\n- Matthew Pablo（Boss Music (Orbital Colossus · CC BY 3.0)）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n"
         },
-        "changelog": "## 另类的召唤师 DLC 1.0.0（2026-12-08）\n\n首次发布三阶段首领挑战、专属视觉效果和万色棱镜召唤杖联动奖励。\n\n适用 Terraria 运行库：301720 至 301800。\n\n制作人员：力力丝、哈基米、Matthew Pablo。\n",
+        "changelog": "# 另类的召唤师 DLC 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善召唤流程、棱镜天空与冲击特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Author & Design）\n- 哈基米（AI Co-Author & Code）\n- Matthew Pablo（Boss Music (Orbital Colossus · CC BY 3.0)）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 另类的召唤师 DLC 1.0.0（2026-12-08）\n\n首次发布三阶段首领挑战、专属视觉效果和万色棱镜召唤杖联动奖励。\n\n适用 Terraria 运行库：301720 至 301800。\n\n制作人员：力力丝、哈基米、Matthew Pablo。\n"
+          "zh-Hans": "# 另类的召唤师 DLC 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善召唤流程、棱镜天空与冲击特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Author & Design）\n- 哈基米（AI Co-Author & Code）\n- Matthew Pablo（Boss Music (Orbital Colossus · CC BY 3.0)）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n"
         }
       },
       "runtime": "csharp",
-      "updatedAt": "2026-12-08T10:59:02Z"
+      "updatedAt": "2026-12-11T12:43:53Z"
     },
     {
       "uid": "35bcfa01-aa3f-4de9-b179-60994f8059a2",
@@ -12276,12 +12547,12 @@
     {
       "uid": "7d2b4e18-3a95-4c61-8f0e-5b9a2c7d4e13",
       "id": "AltSummonerTowerDefense",
-      "version": "1.1",
+      "version": "1.1-r.1",
       "name": "另类召唤师-塔防联动扩展",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AltSummonerTowerDefense-v1.1/AltSummonerTowerDefense-1.1.bl",
-        "sha256": "250d914cb243d17655e6c126f95f5d8ee24fa1a48c98770d918b5cdadd00f7c3",
-        "size": 1689727
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AltSummonerTowerDefense-v1.1-r.1/AltSummonerTowerDefense-1.1-r.1.bl",
+        "sha256": "626eebadd9c3d5b533b711ee9c82cf9a618571ae617df1a97c35230398fcc2df",
+        "size": 1687770
       },
       "files": [
         "changelog.md",
@@ -12300,7 +12571,7 @@
           "zh-Hans": "另类召唤师-塔防联动扩展",
           "en-US": "AltSummoner - Tower Defense Addon"
         },
-        "version": "1.1",
+        "version": "1.1-r.1",
         "author": "木木Mokuzai",
         "authors": [
           {
@@ -12315,6 +12586,10 @@
             "name": "木木Mokuzai",
             "role": "移植规则与适配联动",
             "avatar": "avatar_mumu.png"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
           }
         ],
         "category": "内容扩展",
@@ -12323,12 +12598,12 @@
           "zh-Hans": "为《另类的召唤师》扩展哨戒召唤杖和机械臂平台。",
           "en-US": "Tower defense addon for AltSummoner with 17 sentry staves and a 4-tier hovering Mech Arm platform system."
         },
-        "description": "为《另类的召唤师》扩展哨戒召唤杖和机械臂平台。",
+        "description": "《另类的召唤师》塔防联动扩展，包含 17 把哨戒召唤杖和塔防清除杖。\n\n# 另类召唤师-塔防联动扩展 1.1-r.1\n\n日期：2026-12-11\n\n- 修复与《原版哨兵拓展》共同启用时配置身份冲突、导致模组加载失败的问题。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\n需要《另类的召唤师》作为前置。\n\n## 制作人员\n\n- Sanshiki（原模组原作者）\n- 诺谛卡（原模组柠版移植）\n- 木木Mokuzai（移植规则与适配联动）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
         "blVersion": 3,
         "entry": "AltSummonerTowerDefense.dll",
         "gameVersion": [
-          301720,
-          301800
+          301763,
+          301763
         ],
         "dependencies": [
           "AltSummoner"
@@ -12336,15 +12611,15 @@
         "featured": false,
         "updated": "2026-12-11",
         "localizedDescriptions": {
-          "zh-Hans": "为《另类的召唤师》扩展哨戒召唤杖和机械臂平台。"
+          "zh-Hans": "《另类的召唤师》塔防联动扩展，包含 17 把哨戒召唤杖和塔防清除杖。\n\n# 另类召唤师-塔防联动扩展 1.1-r.1\n\n日期：2026-12-11\n\n- 修复与《原版哨兵拓展》共同启用时配置身份冲突、导致模组加载失败的问题。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\n需要《另类的召唤师》作为前置。\n\n## 制作人员\n\n- Sanshiki（原模组原作者）\n- 诺谛卡（原模组柠版移植）\n- 木木Mokuzai（移植规则与适配联动）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
         },
-        "changelog": "## 另类召唤师-塔防联动扩展 1.1（2026-12-11）\n\n新增四种机械臂与召唤平台，需要启用《另类的召唤师》。\n\n适用 Terraria 运行库 301720 至 301800。制作人员 Sanshiki、诺谛卡、木木Mokuzai。\n",
+        "changelog": "# 另类召唤师-塔防联动扩展 1.1-r.1\n\n日期：2026-12-11\n\n- 修复与《原版哨兵拓展》共同启用时配置身份冲突、导致模组加载失败的问题。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Sanshiki（原模组原作者）\n- 诺谛卡（原模组柠版移植）\n- 木木Mokuzai（移植规则与适配联动）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 另类召唤师-塔防联动扩展 1.1（2026-12-11）\n\n新增四种机械臂与召唤平台，需要启用《另类的召唤师》。\n\n适用 Terraria 运行库 301720 至 301800。制作人员 Sanshiki、诺谛卡、木木Mokuzai。\n"
+          "zh-Hans": "# 另类召唤师-塔防联动扩展 1.1-r.1\n\n日期：2026-12-11\n\n- 修复与《原版哨兵拓展》共同启用时配置身份冲突、导致模组加载失败的问题。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Sanshiki（原模组原作者）\n- 诺谛卡（原模组柠版移植）\n- 木木Mokuzai（移植规则与适配联动）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
         }
       },
       "runtime": "csharp",
-      "updatedAt": "2026-12-11T07:31:49Z"
+      "updatedAt": "2026-12-11T12:43:53Z"
     },
     {
       "uid": "8a7c3d52-6b1e-4f0a-9c2d-3e5b7a1c9d20",

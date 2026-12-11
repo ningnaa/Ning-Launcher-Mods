@@ -2,12 +2,12 @@
   "uid": "083e57c8-3d2a-5da6-abbc-0cda2f57ad2f",
   "id": "AlchemistNPCLite",
   "name": "炼金术师 NPC 精简版（C#）",
-  "version": "1.9.9-r.2",
+  "version": "1.9.9-r.3",
   "blVersion": 3,
   "entry": "AlchemistNPCLite.cs",
   "gameVersion": [
-    301720,
-    301720
+    301763,
+    301763
   ],
   "dependencies": [],
   "authors": [
@@ -27,8 +27,8 @@
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2599842771"
     }
   ],
-  "description": "加入炼金术师等城镇居民，按游戏进度提供药剂、材料、制作站和传送服务。",
-  "updated": "2026-11-19",
+  "description": "加入炼金术师等城镇居民，按游戏进度提供药剂、材料、制作站和传送服务。\n\n# 炼金术师 NPC 精简版（C#） 1.9.9-r.3\n\n日期：2026-12-11\n\n- 改善炼金术师 NPC、商店切换及传送物品的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Gregg/VVV101, b2mauler, Rockman Zeta, somebody0214, RebooT, drh（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+  "updated": "2026-12-11",
   "pages": [
     {
       "title": "更新日志",
@@ -45,5 +45,13 @@
   "localizedSummaries": {
     "zh-Hans": "加入炼金术师等城镇居民，按游戏进度提供药剂、材料、制作站和传送服务。"
   },
-  "modRuntime": "csharp"
+  "modRuntime": "csharp",
+  "localizedDescriptions": {
+    "zh-Hans": "加入炼金术师等城镇居民，按游戏进度提供药剂、材料、制作站和传送服务。\n\n# 炼金术师 NPC 精简版（C#） 1.9.9-r.3\n\n日期：2026-12-11\n\n- 改善炼金术师 NPC、商店切换及传送物品的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Gregg/VVV101, b2mauler, Rockman Zeta, somebody0214, RebooT, drh（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+  },
+  "changelog": "# 炼金术师 NPC 精简版（C#） 1.9.9-r.3\n\n日期：2026-12-11\n\n- 改善炼金术师 NPC、商店切换及传送物品的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Gregg/VVV101, b2mauler, Rockman Zeta, somebody0214, RebooT, drh（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+  "localizedChangelogs": {
+    "zh-Hans": "# 炼金术师 NPC 精简版（C#） 1.9.9-r.3\n\n日期：2026-12-11\n\n- 改善炼金术师 NPC、商店切换及传送物品的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Gregg/VVV101, b2mauler, Rockman Zeta, somebody0214, RebooT, drh（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+  },
+  "category": ""
 }

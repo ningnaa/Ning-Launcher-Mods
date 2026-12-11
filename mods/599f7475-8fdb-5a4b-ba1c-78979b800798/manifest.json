@@ -2,12 +2,12 @@
   "uid": "599f7475-8fdb-5a4b-ba1c-78979b800798",
   "id": "ShopExpander",
   "name": "商店翻页（C#）",
-  "version": "1.8.1-ningcs.1",
+  "version": "1.8.1-r.2",
   "blVersion": 3,
   "entry": "ShopExpander.cs",
   "gameVersion": [
-    301720,
-    301720
+    301763,
+    301763
   ],
   "dependencies": [],
   "authors": [
@@ -32,11 +32,18 @@
     "zh-Hans": "商店翻页（C#）",
     "en-US": "Shop Expander (C# port)"
   },
-  "description": "商店每页显示 40 件商品，商品超出一页才显示翻页按钮，长按可跳到首尾并保留回购队列。",
+  "description": "商店每页显示 40 件商品，商品超出一页才显示翻页按钮，长按可跳到首尾并保留回购队列。\n\n# 商店翻页（C#） 1.8.1-r.2\n\n日期：2026-12-11\n\n- 改善商店翻页扩展的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- DRKV and Exterminator（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n",
   "localizedSummaries": {
     "zh-Hans": "商店每页显示 40 件商品，商品超出一页才显示翻页按钮，长按可跳到首尾并保留回购队列。"
   },
-  "updated": "2026-11-19",
+  "updated": "2026-12-11",
   "modRuntime": "csharp",
-  "license": "MIT"
+  "license": "MIT",
+  "localizedDescriptions": {
+    "zh-Hans": "商店每页显示 40 件商品，商品超出一页才显示翻页按钮，长按可跳到首尾并保留回购队列。\n\n# 商店翻页（C#） 1.8.1-r.2\n\n日期：2026-12-11\n\n- 改善商店翻页扩展的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- DRKV and Exterminator（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n"
+  },
+  "changelog": "# 商店翻页（C#） 1.8.1-r.2\n\n日期：2026-12-11\n\n- 改善商店翻页扩展的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- DRKV and Exterminator（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n",
+  "localizedChangelogs": {
+    "zh-Hans": "# 商店翻页（C#） 1.8.1-r.2\n\n日期：2026-12-11\n\n- 改善商店翻页扩展的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- DRKV and Exterminator（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n"
+  }
 }

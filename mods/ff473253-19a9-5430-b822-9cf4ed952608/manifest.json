@@ -2,12 +2,12 @@
   "uid": "ff473253-19a9-5430-b822-9cf4ed952608",
   "id": "DPSExtreme",
   "name": "DPS 统计",
-  "version": "0.5.3-ningcs.1.mobilefix.1",
+  "version": "0.5.3-r.2",
   "blVersion": 3,
   "entry": "DPSExtreme.cs",
   "gameVersion": [
-    301720,
-    301720
+    301763,
+    301763
   ],
   "category": "便利",
   "authors": [
@@ -25,7 +25,7 @@
       "role": "移动版汉化与维护"
     }
   ],
-  "updated": "2026-11-19",
+  "updated": "2026-12-11",
   "summary": "查看每秒伤害、伤害来源、击杀与历史战斗数据。可用 /teamdps 或触控绑定打开面板。",
   "portEdition": {
     "originalName": "DPSExtreme",
@@ -33,12 +33,19 @@
     "sourceSha256": "cd2aa2f97dcf4e14522ad2944ba20fbc7ab4e870cdcd287926cd4e26e224a07c",
     "revision": 1
   },
-  "description": "查看每秒伤害、伤害来源、击杀与历史战斗数据。可用 /teamdps 或触控绑定打开面板。",
+  "description": "查看每秒伤害、伤害来源、击杀与历史战斗数据。可用 /teamdps 或触控绑定打开面板。\n\n# DPS 统计 0.5.3-r.2\n\n日期：2026-12-11\n\n- 改善伤害统计及统计面板的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原作者）\n- Hankan（原作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
   "localizedNames": {
     "zh-Hans": "DPS 统计"
   },
   "localizedSummaries": {
     "zh-Hans": "查看每秒伤害、伤害来源、击杀与历史战斗数据。可用 /teamdps 或触控绑定打开面板。"
   },
-  "modRuntime": "csharp"
+  "modRuntime": "csharp",
+  "localizedDescriptions": {
+    "zh-Hans": "查看每秒伤害、伤害来源、击杀与历史战斗数据。可用 /teamdps 或触控绑定打开面板。\n\n# DPS 统计 0.5.3-r.2\n\n日期：2026-12-11\n\n- 改善伤害统计及统计面板的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原作者）\n- Hankan（原作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+  },
+  "changelog": "# DPS 统计 0.5.3-r.2\n\n日期：2026-12-11\n\n- 改善伤害统计及统计面板的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原作者）\n- Hankan（原作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+  "localizedChangelogs": {
+    "zh-Hans": "# DPS 统计 0.5.3-r.2\n\n日期：2026-12-11\n\n- 改善伤害统计及统计面板的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原作者）\n- Hankan（原作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+  }
 }

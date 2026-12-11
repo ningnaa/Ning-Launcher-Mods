@@ -2,11 +2,11 @@
   "uid": "e3a7c519-8b42-4d6e-9f1a-202611280001",
   "id": "PrismRoseblade",
   "name": "错位·棱镜圣窗",
-  "version": "2.3.0",
+  "version": "2.3.0-r.1",
   "blVersion": 3,
   "gameVersion": [
-    301720,
-    301720
+    301763,
+    301763
   ],
   "dependencies": [],
   "summary": "用 10 个玻璃合成一把棱镜大剑。支持六种镜式、可开关的棱镜领域，以及随 Boss 进度提升的九阶成长。",
@@ -25,15 +25,22 @@
       "name": "哈基米",
       "role": "Code & Shader",
       "color": "#7DF9FF"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
     }
   ],
-  "updated": "2026-11-29",
+  "updated": "2026-12-11",
   "localizedNames": {
     "zh-Hans": "错位·棱镜圣窗"
   },
-  "description": "# 错位·棱镜圣窗\n\n用 10 个玻璃合成一把棱镜大剑。支持六种镜式、可开关的棱镜领域，以及随 Boss 进度提升的九阶成长。\n\n需要支持 C# 模组和屏幕着色器的启动器。许可为 CC BY-NC 4.0，禁止商用。需要 Terraria 运行库 301720。\n\n力力丝（Design & Creative Director）、哈基米（Code & Shader）。\n\n## 2.3.0 - 2026-11-29 - 错位·棱镜圣窗\n\n- 持剑可通过触屏按钮切换棱镜领域，领域内外有独立效果和碎镜演出。\n- 六种镜式会随进度解锁，九阶成长会调整伤害、范围和领域加成。\n\n需要支持 C# 模组和屏幕着色器的启动器。许可为 CC BY-NC 4.0，禁止商用。需要 Terraria 运行库 301720。\n\n力力丝（Design & Creative Director）、哈基米（Code & Shader）。",
+  "description": "用 10 个玻璃合成一把棱镜大剑。支持六种镜式、可开关的棱镜领域，以及随 Boss 进度提升的九阶成长。\n\n# 错位·棱镜圣窗 2.3.0-r.1\n\n日期：2026-12-11\n\n- 改善棱镜圣窗持握弹幕与模组加载的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Design & Creative Director）\n- 哈基米（Code & Shader）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC BY-NC 4.0（除商用皆可）。\n",
   "localizedDescriptions": {
-    "zh-Hans": "# 错位·棱镜圣窗\n\n用 10 个玻璃合成一把棱镜大剑。支持六种镜式、可开关的棱镜领域，以及随 Boss 进度提升的九阶成长。\n\n需要支持 C# 模组和屏幕着色器的启动器。许可为 CC BY-NC 4.0，禁止商用。需要 Terraria 运行库 301720。\n\n力力丝（Design & Creative Director）、哈基米（Code & Shader）。\n\n## 2.3.0 - 2026-11-29 - 错位·棱镜圣窗\n\n- 持剑可通过触屏按钮切换棱镜领域，领域内外有独立效果和碎镜演出。\n- 六种镜式会随进度解锁，九阶成长会调整伤害、范围和领域加成。\n\n需要支持 C# 模组和屏幕着色器的启动器。许可为 CC BY-NC 4.0，禁止商用。需要 Terraria 运行库 301720。\n\n力力丝（Design & Creative Director）、哈基米（Code & Shader）。"
+    "zh-Hans": "用 10 个玻璃合成一把棱镜大剑。支持六种镜式、可开关的棱镜领域，以及随 Boss 进度提升的九阶成长。\n\n# 错位·棱镜圣窗 2.3.0-r.1\n\n日期：2026-12-11\n\n- 改善棱镜圣窗持握弹幕与模组加载的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Design & Creative Director）\n- 哈基米（Code & Shader）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC BY-NC 4.0（除商用皆可）。\n"
   },
-  "changelog": "## 2.3.0 - 2026-11-29 - 错位·棱镜圣窗\n\n- 持剑可通过触屏按钮切换棱镜领域，领域内外有独立效果和碎镜演出。\n- 六种镜式会随进度解锁，九阶成长会调整伤害、范围和领域加成。\n\n需要支持 C# 模组和屏幕着色器的启动器。许可为 CC BY-NC 4.0，禁止商用。需要 Terraria 运行库 301720。\n\n力力丝（Design & Creative Director）、哈基米（Code & Shader）。"
+  "changelog": "# 错位·棱镜圣窗 2.3.0-r.1\n\n日期：2026-12-11\n\n- 改善棱镜圣窗持握弹幕与模组加载的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Design & Creative Director）\n- 哈基米（Code & Shader）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC BY-NC 4.0（除商用皆可）。\n",
+  "localizedChangelogs": {
+    "zh-Hans": "# 错位·棱镜圣窗 2.3.0-r.1\n\n日期：2026-12-11\n\n- 改善棱镜圣窗持握弹幕与模组加载的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Design & Creative Director）\n- 哈基米（Code & Shader）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC BY-NC 4.0（除商用皆可）。\n"
+  }
 }

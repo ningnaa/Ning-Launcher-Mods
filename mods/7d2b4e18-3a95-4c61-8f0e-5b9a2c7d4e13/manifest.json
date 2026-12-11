@@ -6,7 +6,7 @@
     "zh-Hans": "另类召唤师-塔防联动扩展",
     "en-US": "AltSummoner - Tower Defense Addon"
   },
-  "version": "1.1",
+  "version": "1.1-r.1",
   "author": "木木Mokuzai",
   "authors": [
     {
@@ -21,6 +21,10 @@
       "name": "木木Mokuzai",
       "role": "移植规则与适配联动",
       "avatar": "avatar_mumu.png"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
     }
   ],
   "category": "内容扩展",
@@ -29,12 +33,12 @@
     "zh-Hans": "为《另类的召唤师》扩展哨戒召唤杖和机械臂平台。",
     "en-US": "Tower defense addon for AltSummoner with 17 sentry staves and a 4-tier hovering Mech Arm platform system."
   },
-  "description": "为《另类的召唤师》扩展哨戒召唤杖和机械臂平台。",
+  "description": "《另类的召唤师》塔防联动扩展，包含 17 把哨戒召唤杖和塔防清除杖。\n\n# 另类召唤师-塔防联动扩展 1.1-r.1\n\n日期：2026-12-11\n\n- 修复与《原版哨兵拓展》共同启用时配置身份冲突、导致模组加载失败的问题。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\n需要《另类的召唤师》作为前置。\n\n## 制作人员\n\n- Sanshiki（原模组原作者）\n- 诺谛卡（原模组柠版移植）\n- 木木Mokuzai（移植规则与适配联动）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
   "blVersion": 3,
   "entry": "AltSummonerTowerDefense.dll",
   "gameVersion": [
-    301720,
-    301800
+    301763,
+    301763
   ],
   "dependencies": [
     "AltSummoner"
@@ -42,10 +46,10 @@
   "featured": false,
   "updated": "2026-12-11",
   "localizedDescriptions": {
-    "zh-Hans": "为《另类的召唤师》扩展哨戒召唤杖和机械臂平台。"
+    "zh-Hans": "《另类的召唤师》塔防联动扩展，包含 17 把哨戒召唤杖和塔防清除杖。\n\n# 另类召唤师-塔防联动扩展 1.1-r.1\n\n日期：2026-12-11\n\n- 修复与《原版哨兵拓展》共同启用时配置身份冲突、导致模组加载失败的问题。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\n需要《另类的召唤师》作为前置。\n\n## 制作人员\n\n- Sanshiki（原模组原作者）\n- 诺谛卡（原模组柠版移植）\n- 木木Mokuzai（移植规则与适配联动）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
   },
-  "changelog": "## 另类召唤师-塔防联动扩展 1.1（2026-12-11）\n\n新增四种机械臂与召唤平台，需要启用《另类的召唤师》。\n\n适用 Terraria 运行库 301720 至 301800。制作人员 Sanshiki、诺谛卡、木木Mokuzai。\n",
+  "changelog": "# 另类召唤师-塔防联动扩展 1.1-r.1\n\n日期：2026-12-11\n\n- 修复与《原版哨兵拓展》共同启用时配置身份冲突、导致模组加载失败的问题。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Sanshiki（原模组原作者）\n- 诺谛卡（原模组柠版移植）\n- 木木Mokuzai（移植规则与适配联动）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
   "localizedChangelogs": {
-    "zh-Hans": "## 另类召唤师-塔防联动扩展 1.1（2026-12-11）\n\n新增四种机械臂与召唤平台，需要启用《另类的召唤师》。\n\n适用 Terraria 运行库 301720 至 301800。制作人员 Sanshiki、诺谛卡、木木Mokuzai。\n"
+    "zh-Hans": "# 另类召唤师-塔防联动扩展 1.1-r.1\n\n日期：2026-12-11\n\n- 修复与《原版哨兵拓展》共同启用时配置身份冲突、导致模组加载失败的问题。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Sanshiki（原模组原作者）\n- 诺谛卡（原模组柠版移植）\n- 木木Mokuzai（移植规则与适配联动）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
   }
 }

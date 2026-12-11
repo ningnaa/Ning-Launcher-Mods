@@ -2,12 +2,12 @@
   "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
   "id": "MagicStorage",
   "name": "魔法存储",
-  "version": "0.7.0.11-r.12",
+  "version": "0.7.0.11-r.13",
   "blVersion": 3,
   "entry": "MagicStorage.cs",
   "gameVersion": [
-    301720,
-    301720
+    301763,
+    301763
   ],
   "dependencies": [
     "48ca24c7-5faf-599d-b624-5c08939c28f7"
@@ -37,8 +37,8 @@
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2563309347"
     }
   ],
-  "description": "用存储核心和存储单元集中管理物品，通过制作界面使用库存合成，并可通过微光界面转化物品。\n\n- 修复联机物品提取、带自定义数据的大库存快照及存储核心升级和还原。修复私有存储的操作权限与创造单元状态同步。\n- 修复移动房主合成和微光操作后库存不变的问题，以及制作站装入或取回不同步、取回重复入包的问题。\n- 修复制作页容量显示、数量与稀有度升降序、微光结果区高度及普通物品预览报错。\n\n适用于柠版泰拉启动器 0.5.4.3（415）及 Terraria Build 1720，需要 absoluteAquarian Utilities。联机请使用相同版本。递归合成烈焰箭可能卡住游戏，此问题仍在排查。\n\nabsoluteAquarian & Contributors（原模组作者）；柠版泰拉启动器（移动版汉化与维护）；Bloa（JS 版移动界面参考）；Titan camera（JS 版移植与界面参考）。许可为 MIT。\n\n### 0.7.0.11-r.6 更新\n\n关闭存储界面时停止插入常驻界面图层，仍会完成界面关闭和鼠标状态恢复。\n\n此版本适用于柠版泰拉启动器 0.5.4.3（415）和 Terraria Build 1720。 需要 absoluteAquarian Utilities。\n\n递归合成烈焰箭仍可能卡住游戏。联机时请让房主和玩家使用相同版本。\n\n0.7.0.11-r.10　修复蓝色叶绿、泰拉等升级存储单元放置后外壳变黑或消失，分别加载方块贴图与背包图标。",
-  "updated": "2026-11-30",
+  "description": "用存储核心和存储单元集中管理物品，并通过制作界面查询和制作配方。需要 absoluteAquarian Utilities。\n\n# 魔法存储 0.7.0.11-r.13\n\n日期：2026-12-11\n\n- 修复特殊物品合堆时可能增加使用次数的问题，使用状态不同的物品分别保留。\n- 背包没有足够空间时，物品留在仓库或工作站；仍能堆叠的普通物品可以正常取出。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\nJS 和 C# 两套魔法存储按需选一套；已有仓库的存档切换前先备份。需要 absoluteAquarian Utilities。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n",
+  "updated": "2026-12-11",
   "localizedNames": {
     "zh-Hans": "魔法存储"
   },
@@ -47,8 +47,12 @@
   },
   "modRuntime": "csharp",
   "license": "MIT",
-  "changelog": "## 魔法存储 C# 版 0.7.0.11-r.12（2026-11-30）\n\n修复与瑟银等模组一起启用时，某些不发射弹幕的物品导致排序、筛选报错，进而卡在加载阶段、无法进入游戏的问题。继续使用原前置 absoluteAquarian Utilities。\n\n制作人员 · absoluteAquarian & Contributors（原模组作者）、柠版泰拉启动器（移动版汉化与维护）、Bloa（JS 版移动界面参考）、Titan camera（JS 版移植与界面参考）\n\n许可 · MIT",
+  "changelog": "# 魔法存储 0.7.0.11-r.13\n\n日期：2026-12-11\n\n- 修复特殊物品合堆时可能增加使用次数的问题，使用状态不同的物品分别保留。\n- 背包没有足够空间时，物品留在仓库或工作站；仍能堆叠的普通物品可以正常取出。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n",
   "localizedChangelogs": {
-    "zh-Hans": "## 魔法存储 C# 版 0.7.0.11-r.12（2026-11-30）\n\n修复与瑟银等模组一起启用时，某些不发射弹幕的物品导致排序、筛选报错，进而卡在加载阶段、无法进入游戏的问题。继续使用原前置 absoluteAquarian Utilities。\n\n制作人员 · absoluteAquarian & Contributors（原模组作者）、柠版泰拉启动器（移动版汉化与维护）、Bloa（JS 版移动界面参考）、Titan camera（JS 版移植与界面参考）\n\n许可 · MIT"
-  }
+    "zh-Hans": "# 魔法存储 0.7.0.11-r.13\n\n日期：2026-12-11\n\n- 修复特殊物品合堆时可能增加使用次数的问题，使用状态不同的物品分别保留。\n- 背包没有足够空间时，物品留在仓库或工作站；仍能堆叠的普通物品可以正常取出。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "用存储核心和存储单元集中管理物品，并通过制作界面查询和制作配方。需要 absoluteAquarian Utilities。\n\n# 魔法存储 0.7.0.11-r.13\n\n日期：2026-12-11\n\n- 修复特殊物品合堆时可能增加使用次数的问题，使用状态不同的物品分别保留。\n- 背包没有足够空间时，物品留在仓库或工作站；仍能堆叠的普通物品可以正常取出。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\nJS 和 C# 两套魔法存储按需选一套；已有仓库的存档切换前先备份。需要 absoluteAquarian Utilities。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n"
+  },
+  "category": ""
 }

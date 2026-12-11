@@ -1,0 +1,40 @@
+{
+  "uid": "8a7c3d52-6b1e-4f0a-9c2d-3e5b7a1c9d20",
+  "id": "BossSummonNoConsume",
+  "name": "召唤boss不消耗的召唤物",
+  "version": "1.0.0",
+  "blVersion": 3,
+  "entry": "BossSummonNoConsume.cs",
+  "gameVersion": [
+    301720,
+    301763
+  ],
+  "dependencies": [],
+  "author": "木木Mokuzai",
+  "authors": [
+    {
+      "name": "木木Mokuzai",
+      "role": "柠版原作者",
+      "avatar": "avatar_mumu.png"
+    },
+    {
+      "name": "哈基米",
+      "role": "柠版代码",
+      "avatar": "avatar_hajimi.png"
+    }
+  ],
+  "summary": "召唤首领时保留召唤物，作者说明包含灾厄适配。",
+  "description": "召唤首领时保留召唤物，作者说明包含灾厄适配。",
+  "license": "MIT",
+  "updated": "2026-12-11",
+  "localizedDescriptions": {
+    "zh-Hans": "召唤首领时保留召唤物，作者说明包含灾厄适配。"
+  },
+  "changelog": "## 召唤boss不消耗的召唤物 1.0.0（2026-12-11）\n\n首次收录首领召唤物保留功能。\n\n适用 Terraria 运行库 301720 至 301763。制作人员 木木Mokuzai、哈基米。\n",
+  "localizedChangelogs": {
+    "zh-Hans": "## 召唤boss不消耗的召唤物 1.0.0（2026-12-11）\n\n首次收录首领召唤物保留功能。\n\n适用 Terraria 运行库 301720 至 301763。制作人员 木木Mokuzai、哈基米。\n"
+  },
+  "localizedSummaries": {
+    "zh-Hans": "召唤首领时保留召唤物，作者说明包含灾厄适配。"
+  }
+}

@@ -7,10 +7,10 @@
     "en-US": "Star Family"
   },
   "localizedSummaries": {
-    "zh-Hans": "本模组内容不多，偶尔会更新一些有趣的“时尚”小垃圾。潜龙之星随在线时间慢慢变强，头顶悬浮一颗小星；与七件 Boss 遗物合成可解锁七种能力。另附多件星系武器、可捕获怪物的星星控制器与血肉培养箱；可在游戏控件里添加本模组的游戏指南，打开分品类图鉴，条目挂对应物品贴图。",
+    "zh-Hans": "提供随在线时间成长的潜龙之星、星系武器和捕获仆从。",
     "en-US": "This mod is small; we occasionally add some fun little \"fashion\" trinkets. The Hidden Dragon Star grows stronger while you stay online, with a small star floating above; combine it with seven boss relics to unlock seven powers. Includes several star weapons, a capture-minion star controller, and a flesh cultch chamber; add this mod's in-game guide from the controls menu to open a categorized illustrated guide with item icons."
   },
-  "version": "1.19.5",
+  "version": "1.19.304",
   "authors": [
     {
       "name": "Z菌大人",
@@ -18,10 +18,10 @@
       "color": "#7FE3FF"
     }
   ],
-  "category": "物品",
-  "summary": "本模组内容不多，偶尔更新有趣的时尚小垃圾；潜龙之星随在线成长，附星系武器、捕获仆从控制器、血肉培养箱，游戏控件可添加本模组游戏指南。",
+  "category": "Itens",
+  "summary": "提供随在线时间成长的潜龙之星、星系武器和捕获仆从。",
   "featured": false,
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "blVersion": 2,
   "gameVersion": [
     301720,
@@ -36,12 +36,13 @@
       "file": "docs/guide.md"
     }
   ],
-  "description": "# 星星家族 1.19.5（2026-12-06）\n\n- 捕获仆从的近战碰撞和冲刺碰撞伤害减半，弹幕伤害沿用原数值。\n- 地面仆从可在附近自主游走。修复上不去平台、站定仍播放踏步动画，以及被血肉培养箱的触手抓走的问题。\n- 修复旧版脚本语法错误导致的加载失败，并修正图鉴中的可捕捉生物头像。\n\n适用于 Terraria 1.4.5.8.6（运行库 301720），无需额外前置。\n作者 Z菌大人。\n\n本模组内容不多，偶尔更新有趣的时尚小垃圾；潜龙之星随在线成长，附星系武器、捕获仆从控制器、血肉培养箱，游戏控件可添加本模组游戏指南。\n",
-  "changelog": "# 星星家族 1.19.5（2026-12-06）\n\n- 捕获仆从的近战碰撞和冲刺碰撞伤害减半，弹幕伤害沿用原数值。\n- 地面仆从可在附近自主游走。修复上不去平台、站定仍播放踏步动画，以及被血肉培养箱的触手抓走的问题。\n- 修复旧版脚本语法错误导致的加载失败，并修正图鉴中的可捕捉生物头像。\n\n适用于 Terraria 1.4.5.8.6（运行库 301720），无需额外前置。\n作者 Z菌大人。\n",
-  "localizedChangelogs": {
-    "zh-Hans": "# 星星家族 1.19.5（2026-12-06）\n\n- 捕获仆从的近战碰撞和冲刺碰撞伤害减半，弹幕伤害沿用原数值。\n- 地面仆从可在附近自主游走。修复上不去平台、站定仍播放踏步动画，以及被血肉培养箱的触手抓走的问题。\n- 修复旧版脚本语法错误导致的加载失败，并修正图鉴中的可捕捉生物头像。\n\n适用于 Terraria 1.4.5.8.6（运行库 301720），无需额外前置。\n作者 Z菌大人。\n"
-  },
+  "updateTime": "2026-12-11",
+  "description": "提供随在线时间成长的潜龙之星、星系武器和捕获仆从。",
   "localizedDescriptions": {
-    "zh-Hans": "# 星星家族 1.19.5（2026-12-06）\n\n- 捕获仆从的近战碰撞和冲刺碰撞伤害减半，弹幕伤害沿用原数值。\n- 地面仆从可在附近自主游走。修复上不去平台、站定仍播放踏步动画，以及被血肉培养箱的触手抓走的问题。\n- 修复旧版脚本语法错误导致的加载失败，并修正图鉴中的可捕捉生物头像。\n\n适用于 Terraria 1.4.5.8.6（运行库 301720），无需额外前置。\n作者 Z菌大人。\n\n本模组内容不多，偶尔更新有趣的时尚小垃圾；潜龙之星随在线成长，附星系武器、捕获仆从控制器、血肉培养箱，游戏控件可添加本模组游戏指南。\n"
+    "zh-Hans": "提供随在线时间成长的潜龙之星、星系武器和捕获仆从。"
+  },
+  "changelog": "## 星星家族 1.19.304（2026-12-11）\n\n更新至 1.19.304。可通过游戏控件打开模组指南。\n\n适用 Terraria 运行库 301720。制作人员 Z菌大人。\n",
+  "localizedChangelogs": {
+    "zh-Hans": "## 星星家族 1.19.304（2026-12-11）\n\n更新至 1.19.304。可通过游戏控件打开模组指南。\n\n适用 Terraria 运行库 301720。制作人员 Z菌大人。\n"
   }
 }

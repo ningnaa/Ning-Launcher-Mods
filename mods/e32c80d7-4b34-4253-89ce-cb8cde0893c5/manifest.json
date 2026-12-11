@@ -1,0 +1,42 @@
+{
+  "uid": "e32c80d7-4b34-4253-89ce-cb8cde0893c5",
+  "id": "ntemint",
+  "name": "异环辅助宠物团子",
+  "localizedNames": {
+    "zh-Hans": "异环辅助宠物团子"
+  },
+  "version": "0.32",
+  "author": "欧阳小枫",
+  "authors": [
+    {
+      "name": "欧阳小枫",
+      "role": "原作者"
+    },
+    {
+      "name": "诺谛卡",
+      "role": "诺谛卡"
+    }
+  ],
+  "category": "内容扩展",
+  "summary": "可捕捉和培养薄荷，小吱会拾取掉落物。用油纸伞切换待命。",
+  "localizedSummaries": {
+    "zh-Hans": "可捕捉和培养薄荷，小吱会拾取掉落物。用油纸伞切换待命。"
+  },
+  "description": "可捕捉和培养薄荷，小吱会拾取掉落物。用油纸伞切换待命。",
+  "blVersion": 3,
+  "entry": "NTEMint.dll",
+  "gameVersion": [
+    301763,
+    301763
+  ],
+  "dependencies": [],
+  "featured": false,
+  "updated": "2026-12-11",
+  "localizedDescriptions": {
+    "zh-Hans": "可捕捉和培养薄荷，小吱会拾取掉落物。用油纸伞切换待命。"
+  },
+  "changelog": "## 异环辅助宠物团子 0.32（2026-12-11）\n\n首次收录移动版，修复捕捉、状态面板及音效，并加入待命道具。\n\n适用 Terraria 运行库 301763。制作人员 欧阳小枫、诺谛卡。\n",
+  "localizedChangelogs": {
+    "zh-Hans": "## 异环辅助宠物团子 0.32（2026-12-11）\n\n首次收录移动版，修复捕捉、状态面板及音效，并加入待命道具。\n\n适用 Terraria 运行库 301763。制作人员 欧阳小枫、诺谛卡。\n"
+  }
+}

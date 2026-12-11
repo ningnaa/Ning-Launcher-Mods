@@ -9436,7 +9436,7 @@
       "uid": "c57ce405-d5f2-447a-81e7-7180f0d6236e",
       "id": "QianLongStar",
       "name": "星星家族",
-      "version": "1.19.5",
+      "version": "1.19.304",
       "manifest": {
         "uid": "c57ce405-d5f2-447a-81e7-7180f0d6236e",
         "id": "QianLongStar",
@@ -9446,10 +9446,10 @@
           "en-US": "Star Family"
         },
         "localizedSummaries": {
-          "zh-Hans": "本模组内容不多，偶尔会更新一些有趣的“时尚”小垃圾。潜龙之星随在线时间慢慢变强，头顶悬浮一颗小星；与七件 Boss 遗物合成可解锁七种能力。另附多件星系武器、可捕获怪物的星星控制器与血肉培养箱；可在游戏控件里添加本模组的游戏指南，打开分品类图鉴，条目挂对应物品贴图。",
+          "zh-Hans": "提供随在线时间成长的潜龙之星、星系武器和捕获仆从。",
           "en-US": "This mod is small; we occasionally add some fun little \"fashion\" trinkets. The Hidden Dragon Star grows stronger while you stay online, with a small star floating above; combine it with seven boss relics to unlock seven powers. Includes several star weapons, a capture-minion star controller, and a flesh cultch chamber; add this mod's in-game guide from the controls menu to open a categorized illustrated guide with item icons."
         },
-        "version": "1.19.5",
+        "version": "1.19.304",
         "authors": [
           {
             "name": "Z菌大人",
@@ -9457,10 +9457,10 @@
             "color": "#7FE3FF"
           }
         ],
-        "category": "物品",
-        "summary": "本模组内容不多，偶尔更新有趣的时尚小垃圾；潜龙之星随在线成长，附星系武器、捕获仆从控制器、血肉培养箱，游戏控件可添加本模组游戏指南。",
+        "category": "Itens",
+        "summary": "提供随在线时间成长的潜龙之星、星系武器和捕获仆从。",
         "featured": false,
-        "updated": "2026-12-06",
+        "updated": "2026-12-11",
         "blVersion": 2,
         "gameVersion": [
           301720,
@@ -9475,35 +9475,33 @@
             "file": "docs/guide.md"
           }
         ],
-        "description": "# 星星家族 1.19.5（2026-12-06）\n\n- 捕获仆从的近战碰撞和冲刺碰撞伤害减半，弹幕伤害沿用原数值。\n- 地面仆从可在附近自主游走。修复上不去平台、站定仍播放踏步动画，以及被血肉培养箱的触手抓走的问题。\n- 修复旧版脚本语法错误导致的加载失败，并修正图鉴中的可捕捉生物头像。\n\n适用于 Terraria 1.4.5.8.6（运行库 301720），无需额外前置。\n作者 Z菌大人。\n\n本模组内容不多，偶尔更新有趣的时尚小垃圾；潜龙之星随在线成长，附星系武器、捕获仆从控制器、血肉培养箱，游戏控件可添加本模组游戏指南。\n",
-        "changelog": "# 星星家族 1.19.5（2026-12-06）\n\n- 捕获仆从的近战碰撞和冲刺碰撞伤害减半，弹幕伤害沿用原数值。\n- 地面仆从可在附近自主游走。修复上不去平台、站定仍播放踏步动画，以及被血肉培养箱的触手抓走的问题。\n- 修复旧版脚本语法错误导致的加载失败，并修正图鉴中的可捕捉生物头像。\n\n适用于 Terraria 1.4.5.8.6（运行库 301720），无需额外前置。\n作者 Z菌大人。\n",
-        "localizedChangelogs": {
-          "zh-Hans": "# 星星家族 1.19.5（2026-12-06）\n\n- 捕获仆从的近战碰撞和冲刺碰撞伤害减半，弹幕伤害沿用原数值。\n- 地面仆从可在附近自主游走。修复上不去平台、站定仍播放踏步动画，以及被血肉培养箱的触手抓走的问题。\n- 修复旧版脚本语法错误导致的加载失败，并修正图鉴中的可捕捉生物头像。\n\n适用于 Terraria 1.4.5.8.6（运行库 301720），无需额外前置。\n作者 Z菌大人。\n"
-        },
+        "updateTime": "2026-12-11",
+        "description": "提供随在线时间成长的潜龙之星、星系武器和捕获仆从。",
         "localizedDescriptions": {
-          "zh-Hans": "# 星星家族 1.19.5（2026-12-06）\n\n- 捕获仆从的近战碰撞和冲刺碰撞伤害减半，弹幕伤害沿用原数值。\n- 地面仆从可在附近自主游走。修复上不去平台、站定仍播放踏步动画，以及被血肉培养箱的触手抓走的问题。\n- 修复旧版脚本语法错误导致的加载失败，并修正图鉴中的可捕捉生物头像。\n\n适用于 Terraria 1.4.5.8.6（运行库 301720），无需额外前置。\n作者 Z菌大人。\n\n本模组内容不多，偶尔更新有趣的时尚小垃圾；潜龙之星随在线成长，附星系武器、捕获仆从控制器、血肉培养箱，游戏控件可添加本模组游戏指南。\n"
+          "zh-Hans": "提供随在线时间成长的潜龙之星、星系武器和捕获仆从。"
+        },
+        "changelog": "## 星星家族 1.19.304（2026-12-11）\n\n更新至 1.19.304。可通过游戏控件打开模组指南。\n\n适用 Terraria 运行库 301720。制作人员 Z菌大人。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "## 星星家族 1.19.304（2026-12-11）\n\n更新至 1.19.304。可通过游戏控件打开模组指南。\n\n适用 Terraria 运行库 301720。制作人员 Z菌大人。\n"
         }
       },
       "files": [
-        "manifest.json",
-        "icon.png",
-        "icon_small.png",
         "banner.png",
-        "docs/guide.md",
-        "thumbnails/QianLongStar.png",
-        "changelog.md",
-        "changelog_zh-Hans.md",
+        "description.md",
         "description_zh-Hans.md",
-        "description.md"
+        "icon.png",
+        "manifest.json",
+        "changelog.md",
+        "changelog_zh-Hans.md"
       ],
       "runtime": "js",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-QianLongStar-v1.19.5/QianLongStar-1.19.5.bl",
-        "size": 11421326,
-        "sha256": "f37221f96c73b80e335a46633d77f690edd03f0521852b1b95909ad1818b851d"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-QianLongStar-v1.19.304/QianLongStar-1.19.304.bl",
+        "sha256": "594f9cb267308bde17eb536a676d5adfa43c9ab28b62303c509532d3514817d7",
+        "size": 4221386
       },
       "publishedAt": "2026-11-20T11:26:38Z",
-      "updatedAt": "2026-12-06T06:21:47Z"
+      "updatedAt": "2026-12-11T07:31:49Z"
     },
     {
       "uid": "25dc986e-4c1b-496c-8679-eb599b3a2ce1",
@@ -10577,27 +10575,28 @@
     {
       "uid": "d6afe3f8-3d2a-47d0-b9b8-7d75c549d637",
       "id": "echoes",
-      "name": "荒原余响（时间制）",
-      "version": "2.0.21-r.1",
+      "name": "荒原余响",
+      "version": "2.0.26",
       "runtime": "js",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-echoes-v2.0.21-r.1/echoes-2.0.21-r.1.bl",
-        "size": 1160774,
-        "sha256": "40b3cc0c9d66bed8d896482157cf5897326aa2e5bf4ba2c1f88b2ae77bba452f"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-echoes-v2.0.26/echoes-2.0.26.bl",
+        "sha256": "ffc44ad80ccc3b00c544d48c6b4fd97110448b91fe08792991a4ba5dfd3f9914",
+        "size": 1157929
       },
       "files": [
-        "manifest.json",
+        "README.md",
         "icon.png",
+        "manifest.json",
         "description.md",
+        "description_zh-Hans.md",
         "changelog.md",
-        "changelog_zh-Hans.md",
-        "description_zh-Hans.md"
+        "changelog_zh-Hans.md"
       ],
       "manifest": {
         "uid": "d6afe3f8-3d2a-47d0-b9b8-7d75c549d637",
         "id": "echoes",
         "name": "荒原余响",
-        "version": "2.0.21-r.1",
+        "version": "2.0.26",
         "type": "mod",
         "blVersion": 2,
         "entry": "main.js",
@@ -10608,15 +10607,15 @@
           }
         ],
         "localizedNames": {
-          "zh-Hans": "荒原余响（时间制）",
+          "zh-Hans": "荒原余响",
           "en-US": "Echoes of the Wilds"
         },
-        "description": "## 荒原余响（时间制） 2.0.21-r.1（2026-12-01）\n\n作者授权上传。普通版与时间制共用同一个模组，请选择其中一个安装。\n\n整合与调校：朝露品栀。\n\n## 荒原余响（时间制） 2.0.21（2026-12-01）\n\n口渴、饱食、体力、体温、疲劳等生存数值随游戏内时间推进，睡眠加快时间时也会影响相应消耗。保留可调间隔的地面掉落物清理。本版与 2.0.16 共用同一模组，选择其中一个版本使用。\n\n「荒原余响」把泰拉瑞亚变成一场需要经营的生存。\n\n你不是英雄，是一个在荒原上找水、找火、找睡眠的人。\n\n【五维生存】\n口渴、饱食、体力、体温、理智。喝水、进食、烤火、睡觉，每一样都要自己张罗。\n\n【伤病会留下痕迹】\n流血会一直流；伤口放着不管会感染；骨折、腿伤、手伤、头伤各有各的代价。\n绷带、夹板、抗生素，是你和死亡之间唯一的东西。\n\n【睡眠与疲劳】\n长时间不睡，理智上限会被压低；躺进床里能回血回理智，代价是防御下降。\n\n【理智崩坏】\n黑暗、地底、夜晚、血月、日食都会磨掉你的理智。\n理智越低，画面越不安：暗角、扭曲、条带撕裂、血肉化、文字乱码、黑屏、耳鸣。\n\n【四季与光影】\n春夏秋冬各有各的光，雨、雷、冷雾、泛光都在画面里。\n\n【营地与天数】\n世界里散落着废弃营地，篝火旁有补给。每过一天，都会记下你活了多久。\n\n【为性能而设计】\n全屏特效带泄漏防护、弹幕过载自动让路、Boss 战自动收起光照增强、光影后处理降采样。\n在手机上也能稳住帧数。\n\n建议放在模组列表最后一位。",
+        "description": "加入生存、伤病、理智、四季与光影机制。",
         "localizedSummaries": {
-          "zh-Hans": "生存 · 伤病 · 理智崩坏 · 四季光影：把泰拉瑞亚变成一场真正的荒原求生 作者授权上传。",
+          "zh-Hans": "加入生存、伤病、理智、四季与光影机制。",
           "en-US": "Survival, injuries, sanity collapse and seasonal light: Terraria as a true wilderness ordeal"
         },
-        "summary": "生存 · 伤病 · 理智崩坏 · 四季光影：把泰拉瑞亚变成一场真正的荒原求生 作者授权上传。",
+        "summary": "加入生存、伤病、理智、四季与光影机制。",
         "category": "Content",
         "theme": {
           "accent": "#E8D9B0",
@@ -10625,26 +10624,20 @@
           "heading": "#F2E6CA"
         },
         "localizedDescriptions": {
-          "zh-Hans": "## 荒原余响（时间制） 2.0.21-r.1（2026-12-01）\n\n作者授权上传。普通版与时间制共用同一个模组，请选择其中一个安装。\n\n整合与调校：朝露品栀。\n\n## 荒原余响（时间制） 2.0.21（2026-12-01）\n\n口渴、饱食、体力、体温、疲劳等生存数值随游戏内时间推进，睡眠加快时间时也会影响相应消耗。保留可调间隔的地面掉落物清理。本版与 2.0.16 共用同一模组，选择其中一个版本使用。\n\n「荒原余响」把泰拉瑞亚变成一场需要经营的生存。\n\n你不是英雄，是一个在荒原上找水、找火、找睡眠的人。\n\n【五维生存】\n口渴、饱食、体力、体温、理智。喝水、进食、烤火、睡觉，每一样都要自己张罗。\n\n【伤病会留下痕迹】\n流血会一直流；伤口放着不管会感染；骨折、腿伤、手伤、头伤各有各的代价。\n绷带、夹板、抗生素，是你和死亡之间唯一的东西。\n\n【睡眠与疲劳】\n长时间不睡，理智上限会被压低；躺进床里能回血回理智，代价是防御下降。\n\n【理智崩坏】\n黑暗、地底、夜晚、血月、日食都会磨掉你的理智。\n理智越低，画面越不安：暗角、扭曲、条带撕裂、血肉化、文字乱码、黑屏、耳鸣。\n\n【四季与光影】\n春夏秋冬各有各的光，雨、雷、冷雾、泛光都在画面里。\n\n【营地与天数】\n世界里散落着废弃营地，篝火旁有补给。每过一天，都会记下你活了多久。\n\n【为性能而设计】\n全屏特效带泄漏防护、弹幕过载自动让路、Boss 战自动收起光照增强、光影后处理降采样。\n在手机上也能稳住帧数。\n\n建议放在模组列表最后一位。"
+          "zh-Hans": "加入生存、伤病、理智、四季与光影机制。"
         },
         "localizationEdition": {
           "language": "zh-Hans",
           "revision": 2,
           "baseVersion": "2.0.0"
         },
-        "updated": "2026-12-01",
-        "changelog": "## 荒原余响（时间制） 2.0.21-r.1（2026-12-01）\n\n作者授权上传。普通版与时间制共用同一个模组，请选择其中一个安装。\n\n整合与调校：朝露品栀。",
+        "updated": "2026-12-11",
+        "changelog": "## 荒原余响 2.0.26（2026-12-11）\n\n更新至 2.0.26，玩法及设置见包内说明。\n\n包内未指定 Terraria 运行库范围。制作人员 朝露品栀。\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 荒原余响（时间制） 2.0.21-r.1（2026-12-01）\n\n作者授权上传。普通版与时间制共用同一个模组，请选择其中一个安装。\n\n整合与调校：朝露品栀。"
-        },
-        "links": [
-          {
-            "title": "普通版 2.0.16-r.1（与时间制择一使用）",
-            "url": "https://gitee.com/nigngng/Ning-Launcher-Mods/releases/download/catalog-20261030/echoes-2.0.16-r.1.bl"
-          }
-        ]
+          "zh-Hans": "## 荒原余响 2.0.26（2026-12-11）\n\n更新至 2.0.26，玩法及设置见包内说明。\n\n包内未指定 Terraria 运行库范围。制作人员 朝露品栀。\n"
+        }
       },
-      "updatedAt": "2026-12-01T04:04:18Z",
+      "updatedAt": "2026-12-11T07:31:49Z",
       "publishedAt": "2026-11-28T19:31:31Z"
     },
     {
@@ -11950,13 +11943,16 @@
       "uid": "9b2f6a41-3c7d-4e58-a1b0-6d2c8f4e7a15",
       "id": "AltSummoner",
       "name": "另类的召唤师",
-      "version": "1.3",
+      "version": "1.3-r.1",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AltSummoner-v1.3/AltSummoner-1.3.bl",
-        "sha256": "826431ff7f315c4c35e8c41afe2dbf6b5f2f57ca6f4ab0f701f03abe6858960b",
-        "size": 1040766
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AltSummoner-v1.3-r.1/AltSummoner-1.3-r.1.bl",
+        "sha256": "10da93a539eb37c9a1d4d428e7f2cffb4b907d03d1a6891682c81993dcf7077a",
+        "size": 1039927
       },
       "files": [
+        "authors/avatar_donglin.png",
+        "authors/avatar_hajimi.png",
+        "authors/avatar_mumu.png",
         "banner.png",
         "changelog.md",
         "changelog_zh-Hans.md",
@@ -11965,16 +11961,13 @@
         "HjmUIExt-LICENSE.md",
         "icon.png",
         "license.md",
-        "manifest.json",
-        "authors/avatar_donglin.png",
-        "authors/avatar_hajimi.png",
-        "authors/avatar_mumu.png"
+        "manifest.json"
       ],
       "manifest": {
         "uid": "9b2f6a41-3c7d-4e58-a1b0-6d2c8f4e7a15",
         "id": "AltSummoner",
         "name": "另类的召唤师",
-        "version": "1.3",
+        "version": "1.3-r.1",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -11982,8 +11975,8 @@
         ],
         "entry": "AltSummoner.cs",
         "category": "规则",
-        "summary": "扩展召唤誓约、在场召唤物和首领宠物玩法。联机时建议仅房主使用召唤师玩法。",
-        "description": "扩展召唤誓约、在场召唤物和首领宠物玩法。联机时建议仅房主使用召唤师玩法。",
+        "summary": "立誓后同种召唤物与哨兵各保留一只。联机请使用相同版本。",
+        "description": "立誓后同种召唤物与哨兵各保留一只。联机请使用相同版本。",
         "authors": [
           {
             "name": "木木Mokuzai",
@@ -12007,19 +12000,20 @@
         ],
         "license": "MIT（附加条款：二改需原作者 + 其余两位开发者之一同意）",
         "dependencies": [],
+        "updated": "2026-12-11",
         "localizedDescriptions": {
-          "zh-Hans": "扩展召唤誓约、在场召唤物和首领宠物玩法。联机时建议仅房主使用召唤师玩法。"
+          "zh-Hans": "立誓后同种召唤物与哨兵各保留一只。联机请使用相同版本。"
         },
-        "changelog": "## 另类的召唤师 1.3\n\n立誓后每种哨兵可保留一只。调整原版哨兵的攻击方式，并加入塔防联动扩展支持。\n\n适用 Terraria 运行库 301720 至 301800。制作人员 木木Mokuzai、冬霖茆˶╸▵╺˶、哈基米 & 力力丝、billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage。\n",
+        "changelog": "## 另类的召唤师 1.3-r.1（2026-12-11）\n\n修复联机客机立誓后可以重复召唤同种召唤物和哨兵的问题。\n\n适用 Terraria 运行库 301720 至 301800。制作人员 木木Mokuzai、冬霖茆˶╸▵╺˶、哈基米 & 力力丝、billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage。\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 另类的召唤师 1.3\n\n立誓后每种哨兵可保留一只。调整原版哨兵的攻击方式，并加入塔防联动扩展支持。\n\n适用 Terraria 运行库 301720 至 301800。制作人员 木木Mokuzai、冬霖茆˶╸▵╺˶、哈基米 & 力力丝、billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage。\n"
+          "zh-Hans": "## 另类的召唤师 1.3-r.1（2026-12-11）\n\n修复联机客机立誓后可以重复召唤同种召唤物和哨兵的问题。\n\n适用 Terraria 运行库 301720 至 301800。制作人员 木木Mokuzai、冬霖茆˶╸▵╺˶、哈基米 & 力力丝、billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage。\n"
         },
         "localizedSummaries": {
-          "zh-Hans": "扩展召唤誓约、在场召唤物和首领宠物玩法。联机时建议仅房主使用召唤师玩法。"
+          "zh-Hans": "立誓后同种召唤物与哨兵各保留一只。联机请使用相同版本。"
         }
       },
       "runtime": "csharp",
-      "updatedAt": "2026-12-09T13:58:37Z"
+      "updatedAt": "2026-12-11T07:31:49Z"
     },
     {
       "uid": "ae7cdb43-db09-4bd9-9fd5-50c82ebcb831",
@@ -12282,12 +12276,12 @@
     {
       "uid": "7d2b4e18-3a95-4c61-8f0e-5b9a2c7d4e13",
       "id": "AltSummonerTowerDefense",
-      "version": "1.0",
+      "version": "1.1",
       "name": "另类召唤师-塔防联动扩展",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AltSummonerTowerDefense-v1.0/AltSummonerTowerDefense-1.0.bl",
-        "sha256": "f1776c658d7042d806f33a0623432424f9cd39776d7d9fbcf7ba8c390d6526d4",
-        "size": 2228787
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AltSummonerTowerDefense-v1.1/AltSummonerTowerDefense-1.1.bl",
+        "sha256": "250d914cb243d17655e6c126f95f5d8ee24fa1a48c98770d918b5cdadd00f7c3",
+        "size": 1689727
       },
       "files": [
         "changelog.md",
@@ -12306,7 +12300,7 @@
           "zh-Hans": "另类召唤师-塔防联动扩展",
           "en-US": "AltSummoner - Tower Defense Addon"
         },
-        "version": "1.0",
+        "version": "1.1",
         "author": "木木Mokuzai",
         "authors": [
           {
@@ -12324,33 +12318,223 @@
           }
         ],
         "category": "内容扩展",
-        "summary": "《另类的召唤师》塔防联动扩展，包含 17 把哨戒召唤杖和塔防清除杖。",
+        "summary": "为《另类的召唤师》扩展哨戒召唤杖和机械臂平台。",
         "localizedSummaries": {
-          "zh-Hans": "《另类的召唤师》塔防联动扩展，包含 17 把哨戒召唤杖和塔防清除杖。",
-          "en-US": "Tower defense addon for AltSummoner."
+          "zh-Hans": "为《另类的召唤师》扩展哨戒召唤杖和机械臂平台。",
+          "en-US": "Tower defense addon for AltSummoner with 17 sentry staves and a 4-tier hovering Mech Arm platform system."
         },
-        "description": "《另类的召唤师》塔防联动扩展，包含 17 把哨戒召唤杖和塔防清除杖。",
+        "description": "为《另类的召唤师》扩展哨戒召唤杖和机械臂平台。",
         "blVersion": 3,
         "entry": "AltSummonerTowerDefense.dll",
         "gameVersion": [
-          301763,
-          301763
+          301720,
+          301800
         ],
         "dependencies": [
           "AltSummoner"
         ],
         "featured": false,
-        "updated": "2026-12-08",
+        "updated": "2026-12-11",
         "localizedDescriptions": {
-          "zh-Hans": "《另类的召唤师》塔防联动扩展，包含 17 把哨戒召唤杖和塔防清除杖。"
+          "zh-Hans": "为《另类的召唤师》扩展哨戒召唤杖和机械臂平台。"
         },
-        "changelog": "## 另类召唤师-塔防联动扩展 1.0\n\n首次收录。需要启用《另类的召唤师》本体，建议与本体 1.3 搭配使用。\n\n适用 Terraria 运行库 301763。制作人员 Sanshiki、诺谛卡、木木Mokuzai。\n",
+        "changelog": "## 另类召唤师-塔防联动扩展 1.1（2026-12-11）\n\n新增四种机械臂与召唤平台，需要启用《另类的召唤师》。\n\n适用 Terraria 运行库 301720 至 301800。制作人员 Sanshiki、诺谛卡、木木Mokuzai。\n",
         "localizedChangelogs": {
-          "zh-Hans": "## 另类召唤师-塔防联动扩展 1.0\n\n首次收录。需要启用《另类的召唤师》本体，建议与本体 1.3 搭配使用。\n\n适用 Terraria 运行库 301763。制作人员 Sanshiki、诺谛卡、木木Mokuzai。\n"
+          "zh-Hans": "## 另类召唤师-塔防联动扩展 1.1（2026-12-11）\n\n新增四种机械臂与召唤平台，需要启用《另类的召唤师》。\n\n适用 Terraria 运行库 301720 至 301800。制作人员 Sanshiki、诺谛卡、木木Mokuzai。\n"
         }
       },
       "runtime": "csharp",
-      "updatedAt": "2026-12-09T13:58:37Z"
+      "updatedAt": "2026-12-11T07:31:49Z"
+    },
+    {
+      "uid": "8a7c3d52-6b1e-4f0a-9c2d-3e5b7a1c9d20",
+      "id": "BossSummonNoConsume",
+      "version": "1.0.0",
+      "name": "召唤boss不消耗的召唤物",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-BossSummonNoConsume-v1.0.0/BossSummonNoConsume-1.0.0.bl",
+        "sha256": "8dd3f5e4b42e76161ecb422c2890b64b50a1b4b1afbac041c9d45e7210bbc7c9",
+        "size": 116322
+      },
+      "files": [
+        "manifest.json",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "icon.png",
+        "authors/avatar_mumu.png",
+        "authors/avatar_hajimi.png",
+        "license.md"
+      ],
+      "manifest": {
+        "uid": "8a7c3d52-6b1e-4f0a-9c2d-3e5b7a1c9d20",
+        "id": "BossSummonNoConsume",
+        "name": "召唤boss不消耗的召唤物",
+        "version": "1.0.0",
+        "blVersion": 3,
+        "entry": "BossSummonNoConsume.cs",
+        "gameVersion": [
+          301720,
+          301763
+        ],
+        "dependencies": [],
+        "author": "木木Mokuzai",
+        "authors": [
+          {
+            "name": "木木Mokuzai",
+            "role": "柠版原作者",
+            "avatar": "avatar_mumu.png"
+          },
+          {
+            "name": "哈基米",
+            "role": "柠版代码",
+            "avatar": "avatar_hajimi.png"
+          }
+        ],
+        "summary": "召唤首领时保留召唤物，作者说明包含灾厄适配。",
+        "description": "召唤首领时保留召唤物，作者说明包含灾厄适配。",
+        "license": "MIT",
+        "updated": "2026-12-11",
+        "localizedDescriptions": {
+          "zh-Hans": "召唤首领时保留召唤物，作者说明包含灾厄适配。"
+        },
+        "changelog": "## 召唤boss不消耗的召唤物 1.0.0（2026-12-11）\n\n首次收录首领召唤物保留功能。\n\n适用 Terraria 运行库 301720 至 301763。制作人员 木木Mokuzai、哈基米。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "## 召唤boss不消耗的召唤物 1.0.0（2026-12-11）\n\n首次收录首领召唤物保留功能。\n\n适用 Terraria 运行库 301720 至 301763。制作人员 木木Mokuzai、哈基米。\n"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "召唤首领时保留召唤物，作者说明包含灾厄适配。"
+        }
+      },
+      "runtime": "csharp",
+      "updatedAt": "2026-12-11T07:31:49Z"
+    },
+    {
+      "uid": "e32c80d7-4b34-4253-89ce-cb8cde0893c5",
+      "id": "ntemint",
+      "version": "0.32",
+      "name": "异环辅助宠物团子",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ntemint-v0.32/ntemint-0.32.bl",
+        "sha256": "7d5d9d4047993eec85f36459ebf06dbba476851e5599a178db9c25192ed5a950",
+        "size": 515913
+      },
+      "files": [
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description.md",
+        "description_zh-Hans.md",
+        "icon.png",
+        "manifest.json"
+      ],
+      "manifest": {
+        "uid": "e32c80d7-4b34-4253-89ce-cb8cde0893c5",
+        "id": "ntemint",
+        "name": "异环辅助宠物团子",
+        "localizedNames": {
+          "zh-Hans": "异环辅助宠物团子"
+        },
+        "version": "0.32",
+        "author": "欧阳小枫",
+        "authors": [
+          {
+            "name": "欧阳小枫",
+            "role": "原作者"
+          },
+          {
+            "name": "诺谛卡",
+            "role": "诺谛卡"
+          }
+        ],
+        "category": "内容扩展",
+        "summary": "可捕捉和培养薄荷，小吱会拾取掉落物。用油纸伞切换待命。",
+        "localizedSummaries": {
+          "zh-Hans": "可捕捉和培养薄荷，小吱会拾取掉落物。用油纸伞切换待命。"
+        },
+        "description": "可捕捉和培养薄荷，小吱会拾取掉落物。用油纸伞切换待命。",
+        "blVersion": 3,
+        "entry": "NTEMint.dll",
+        "gameVersion": [
+          301763,
+          301763
+        ],
+        "dependencies": [],
+        "featured": false,
+        "updated": "2026-12-11",
+        "localizedDescriptions": {
+          "zh-Hans": "可捕捉和培养薄荷，小吱会拾取掉落物。用油纸伞切换待命。"
+        },
+        "changelog": "## 异环辅助宠物团子 0.32（2026-12-11）\n\n首次收录移动版，修复捕捉、状态面板及音效，并加入待命道具。\n\n适用 Terraria 运行库 301763。制作人员 欧阳小枫、诺谛卡。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "## 异环辅助宠物团子 0.32（2026-12-11）\n\n首次收录移动版，修复捕捉、状态面板及音效，并加入待命道具。\n\n适用 Terraria 运行库 301763。制作人员 欧阳小枫、诺谛卡。\n"
+        }
+      },
+      "runtime": "csharp",
+      "updatedAt": "2026-12-11T07:31:49Z"
+    },
+    {
+      "uid": "c6bef8e4-5c3f-47c7-ac5b-9e6b89b4f1ad",
+      "id": "ShieldSin",
+      "version": "0.3.4",
+      "name": "盾之罪",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ShieldSin-v0.3.4/ShieldSin-0.3.4.bl",
+        "sha256": "c6185649f4da9d3f6cd50cc9b14c802dbff11b515b882ee728b8f1fa5b766693",
+        "size": 46208
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "c6bef8e4-5c3f-47c7-ac5b-9e6b89b4f1ad",
+        "id": "ShieldSin",
+        "name": "盾之罪",
+        "version": "0.3.4",
+        "authors": [
+          {
+            "name": "小绿",
+            "role": "视觉与联调",
+            "color": "#7DCB8B"
+          }
+        ],
+        "category": "装备",
+        "summary": "寄存头盔、胸甲和护腿可获得其属性，集齐套装可启用套装效果。",
+        "localizedNames": {
+          "zh-Hans": "盾之罪",
+          "en-US": "ShieldSin"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "寄存头盔、胸甲和护腿可获得其属性，集齐套装可启用套装效果。",
+          "en-US": "Drop helmets, breastplates and leggings into an unlimited storage vault: their stats apply instantly, sets are detected by name, and completed sets run the game's own set-bonus logic. Multiple sets can be active at once and duplicates stack."
+        },
+        "license": "All rights reserved",
+        "updated": "2026-12-11",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301763
+        ],
+        "dependencies": [],
+        "entry": "ShieldSin.cs",
+        "icon": "icon.png",
+        "type": "mod",
+        "description": "寄存头盔、胸甲和护腿可获得其属性，集齐套装可启用套装效果。",
+        "localizedDescriptions": {
+          "zh-Hans": "寄存头盔、胸甲和护腿可获得其属性，集齐套装可启用套装效果。"
+        },
+        "changelog": "## 盾之罪 0.3.4（2026-12-11）\n\n首次收录护甲寄存、套装识别和触屏仓库。\n\n适用 Terraria 运行库 301720 至 301763。制作人员 小绿。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "## 盾之罪 0.3.4（2026-12-11）\n\n首次收录护甲寄存、套装识别和触屏仓库。\n\n适用 Terraria 运行库 301720 至 301763。制作人员 小绿。\n"
+        }
+      },
+      "runtime": "csharp",
+      "updatedAt": "2026-12-11T07:31:49Z"
     }
   ],
   "featured": [

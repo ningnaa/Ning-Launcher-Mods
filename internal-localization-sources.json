@@ -4872,6 +4872,94 @@
       "size": 458238,
       "tag": "mod-SupremeRobe-v1.2-r.2",
       "file": "SupremeRobe-1.2-r.2.bl"
+    },
+    {
+      "uid": "cf82a986-79be-5c89-a675-35c056690591",
+      "id": "BossChecklist",
+      "version": "2.2.4-r.4",
+      "baseVersion": "2.2.4-r.3",
+      "originalSha256": "c3492dcd1fcdeecd6b20153f7967f3869c0b981c118c8d9c17775240e8a6cef6",
+      "sha256": "634b4f95041b2bd945bcffe4fdd27a1f8d825c2e8679247e5737d763ae13e08d",
+      "size": 1217797,
+      "tag": "mod-BossChecklist-v2.2.4-r.4",
+      "file": "BossChecklist-2.2.4-r.4.bl"
+    },
+    {
+      "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
+      "id": "MagicStorage",
+      "version": "0.7.0.11-r.14",
+      "baseVersion": "0.7.0.11-r.13",
+      "originalSha256": "6b7dc9c7aa6bfdd0f0da592c42aea4fa15066094e5852009139c7d51c32dfa9a",
+      "sha256": "8813a28a9ae23635125700a203b00314dcc21dac3d6532c6e079d2a2f40f96f8",
+      "size": 1347370,
+      "tag": "mod-MagicStorage-v0.7.0.11-r.14",
+      "file": "MagicStorage-0.7.0.11-r.14.bl"
+    },
+    {
+      "uid": "bc7737f5-d941-4d5c-b00b-eaec2c25eee8",
+      "id": "unifiedstorage",
+      "version": "1.0.0-r.4",
+      "baseVersion": "1.0.0-r.3",
+      "originalSha256": "e79e43d50f6b639875f35a853afdd02a36a62418c7beba75c4e29a68d9f3fc17",
+      "sha256": "472450d7a0a94195dd19f08191051161ca36b2679d65d88dacd057d7a99541df",
+      "size": 439249,
+      "tag": "mod-unifiedstorage-v1.0.0-r.4",
+      "file": "unifiedstorage-1.0.0-r.4.bl"
+    },
+    {
+      "uid": "083e57c8-3d2a-5da6-abbc-0cda2f57ad2f",
+      "id": "AlchemistNPCLite",
+      "version": "1.9.9-r.4",
+      "baseVersion": "1.9.9-r.3",
+      "originalSha256": "a9ba73ad35e72a6f09be300faf0a021b5e1eb66154fd7402ed3869099555f5ac",
+      "sha256": "eed28e5919be7f3bbc3d39d66e517385f81f0101b9bb22af8953c6b5f540d65e",
+      "size": 448438,
+      "tag": "mod-AlchemistNPCLite-v1.9.9-r.4",
+      "file": "AlchemistNPCLite-1.9.9-r.4.bl"
+    },
+    {
+      "uid": "2e119783-b8aa-4ab4-9b89-8cd946c3d969",
+      "id": "AlchemistNPCLite",
+      "version": "1.03-r.5",
+      "baseVersion": "1.03-r.4",
+      "originalSha256": "033c10069cce539fd157826036477fb4db25a91037ddf310bbadc6fd741aea88",
+      "sha256": "a8ab0a15e38d173d4e8945d1db155fa45022e290fc1ee0edf997fedbc42e4fd8",
+      "size": 391448,
+      "tag": "mod-AlchemistNPCLite-v1.03-r.5",
+      "file": "AlchemistNPCLite-1.03-r.5.bl"
+    },
+    {
+      "uid": "39a69ae6-bf20-485e-a0a7-67c5e1c2844f",
+      "id": "SpearToJavelin",
+      "version": "2.5.4011-r.36",
+      "baseVersion": "2.5.4011-r.35",
+      "originalSha256": "bcef499b41736298eb3475b4e8fc668b3ddffb931632c08f6874347a0fcb0f64",
+      "sha256": "66702e62ed42f147b4920d7f190377e0d3ec198d63e11de838bdd36192258a51",
+      "size": 1465798,
+      "tag": "mod-SpearToJavelin-v2.5.4011-r.36",
+      "file": "SpearToJavelin-2.5.4011-r.36.bl"
+    },
+    {
+      "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
+      "id": "ImproveGame",
+      "version": "1.8.2-r.19",
+      "baseVersion": "1.8.2-r.18",
+      "originalSha256": "b113e883ce2b5b66f2369848082e8239d115baa95b03a9e427ffab4b16cbb8ae",
+      "sha256": "5fce3872bcaa1b88322d6f35478aa41bec2039d3194d05a4646aa841e32d4a11",
+      "size": 9434003,
+      "tag": "mod-ImproveGame-v1.8.2-r.19",
+      "file": "ImproveGame-1.8.2-r.19.bl"
+    },
+    {
+      "uid": "84bc6da0-25b1-51e4-ae8c-974401c5da35",
+      "id": "thoriummodbl",
+      "version": "1.7.2.8-r.269",
+      "baseVersion": "1.7.2.8-r.268",
+      "originalSha256": "d3ccc7ef68a03e9bdd0bb78c7507d8435ebbd2b78a3345735a3932ebe85529cb",
+      "sha256": "93d523f85a7e5fda639df14c39eaa6044b0d136f7d68a11462eab4317b1e4b9f",
+      "size": 41188733,
+      "tag": "mod-thoriummodbl-v1.7.2.8-r.269",
+      "file": "thoriummodbl-1.7.2.8-r.269.bl"
     }
   ]
 }

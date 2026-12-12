@@ -2,7 +2,7 @@
   "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
   "id": "MagicStorage",
   "name": "魔法存储",
-  "version": "0.7.0.11-r.13",
+  "version": "0.7.0.11-r.14",
   "blVersion": 3,
   "entry": "MagicStorage.cs",
   "gameVersion": [
@@ -37,8 +37,8 @@
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2563309347"
     }
   ],
-  "description": "用存储核心和存储单元集中管理物品，并通过制作界面查询和制作配方。需要 absoluteAquarian Utilities。\n\n# 魔法存储 0.7.0.11-r.13\n\n日期：2026-12-11\n\n- 修复特殊物品合堆时可能增加使用次数的问题，使用状态不同的物品分别保留。\n- 背包没有足够空间时，物品留在仓库或工作站；仍能堆叠的普通物品可以正常取出。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\nJS 和 C# 两套魔法存储按需选一套；已有仓库的存档切换前先备份。需要 absoluteAquarian Utilities。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n",
-  "updated": "2026-12-11",
+  "description": "用存储核心和存储单元集中管理物品，并通过制作界面查询和制作配方。需要 absoluteAquarian Utilities。\n\n# 魔法存储 0.7.0.11-r.14\n\n2026-12-12\n\n- 存储带脚本模组词缀的饰品时保留词缀的名称标识，修复读档或同步后不能正确取回的问题。\n- 脚本词缀需要对应的来源模组。联机时房主和其他玩家都需要使用包含此修复的版本。\n- 手持定位器、远程终端、升级物品和存储核心等工具时自动显示操作按钮。对准附近的对应设备即可使用。\n- 优化单人模式下对微光区域的判断。\n\n## 使用说明\n\n这是 C# 版魔法存储，需要 absoluteAquarian Utilities。请保留物品和词缀的来源模组。联机时房主和其他玩家需使用同一版本。与脚本版魔法存储的存档不互通。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n保留原作者许可，正文见包内 LICENSE。",
+  "updated": "2026-12-12",
   "localizedNames": {
     "zh-Hans": "魔法存储"
   },
@@ -47,12 +47,12 @@
   },
   "modRuntime": "csharp",
   "license": "MIT",
-  "changelog": "# 魔法存储 0.7.0.11-r.13\n\n日期：2026-12-11\n\n- 修复特殊物品合堆时可能增加使用次数的问题，使用状态不同的物品分别保留。\n- 背包没有足够空间时，物品留在仓库或工作站；仍能堆叠的普通物品可以正常取出。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n",
+  "changelog": "# 魔法存储 0.7.0.11-r.14\n\n2026-12-12\n\n- 存储带脚本模组词缀的饰品时保留词缀的名称标识，修复读档或同步后不能正确取回的问题。\n- 脚本词缀需要对应的来源模组。联机时房主和其他玩家都需要使用包含此修复的版本。\n- 手持定位器、远程终端、升级物品和存储核心等工具时自动显示操作按钮。对准附近的对应设备即可使用。\n- 优化单人模式下对微光区域的判断。\n\n## 使用说明\n\n这是 C# 版魔法存储，需要 absoluteAquarian Utilities。请保留物品和词缀的来源模组。联机时房主和其他玩家需使用同一版本。与脚本版魔法存储的存档不互通。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n保留原作者许可，正文见包内 LICENSE。",
   "localizedChangelogs": {
-    "zh-Hans": "# 魔法存储 0.7.0.11-r.13\n\n日期：2026-12-11\n\n- 修复特殊物品合堆时可能增加使用次数的问题，使用状态不同的物品分别保留。\n- 背包没有足够空间时，物品留在仓库或工作站；仍能堆叠的普通物品可以正常取出。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n"
+    "zh-Hans": "# 魔法存储 0.7.0.11-r.14\n\n2026-12-12\n\n- 存储带脚本模组词缀的饰品时保留词缀的名称标识，修复读档或同步后不能正确取回的问题。\n- 脚本词缀需要对应的来源模组。联机时房主和其他玩家都需要使用包含此修复的版本。\n- 手持定位器、远程终端、升级物品和存储核心等工具时自动显示操作按钮。对准附近的对应设备即可使用。\n- 优化单人模式下对微光区域的判断。\n\n## 使用说明\n\n这是 C# 版魔法存储，需要 absoluteAquarian Utilities。请保留物品和词缀的来源模组。联机时房主和其他玩家需使用同一版本。与脚本版魔法存储的存档不互通。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n保留原作者许可，正文见包内 LICENSE。"
   },
   "localizedDescriptions": {
-    "zh-Hans": "用存储核心和存储单元集中管理物品，并通过制作界面查询和制作配方。需要 absoluteAquarian Utilities。\n\n# 魔法存储 0.7.0.11-r.13\n\n日期：2026-12-11\n\n- 修复特殊物品合堆时可能增加使用次数的问题，使用状态不同的物品分别保留。\n- 背包没有足够空间时，物品留在仓库或工作站；仍能堆叠的普通物品可以正常取出。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 使用限制\n\nJS 和 C# 两套魔法存储按需选一套；已有仓库的存档切换前先备份。需要 absoluteAquarian Utilities。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n许可：保留原作者许可，正文见包内 LICENSE。\n"
+    "zh-Hans": "用存储核心和存储单元集中管理物品，并通过制作界面查询和制作配方。需要 absoluteAquarian Utilities。\n\n# 魔法存储 0.7.0.11-r.14\n\n2026-12-12\n\n- 存储带脚本模组词缀的饰品时保留词缀的名称标识，修复读档或同步后不能正确取回的问题。\n- 脚本词缀需要对应的来源模组。联机时房主和其他玩家都需要使用包含此修复的版本。\n- 手持定位器、远程终端、升级物品和存储核心等工具时自动显示操作按钮。对准附近的对应设备即可使用。\n- 优化单人模式下对微光区域的判断。\n\n## 使用说明\n\n这是 C# 版魔法存储，需要 absoluteAquarian Utilities。请保留物品和词缀的来源模组。联机时房主和其他玩家需使用同一版本。与脚本版魔法存储的存档不互通。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n保留原作者许可，正文见包内 LICENSE。"
   },
   "category": ""
 }

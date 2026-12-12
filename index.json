@@ -452,6 +452,145 @@
       "updatedAt": "2026-11-25T12:41:10Z"
     },
     {
+      "uid": "5bd9553e-8439-4ddb-a12c-805b34b855e8",
+      "id": "bosschecklist",
+      "name": "Boss Checklist",
+      "version": "1.1.1-ningzh.1",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-bosschecklist-v1.1.1-ningzh.1/bosschecklist-1.1.1-ningzh.1.bl",
+        "sha256": "2f3db7370b21f72ef79cba6f55e4f58b7e20b760fd819400a4b2878a9605972a",
+        "size": 990536
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md",
+        "changelog.md",
+        "authors/animatak.png",
+        "authors/steam.png",
+        "description_zh-Hans.md",
+        "changelog_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "5bd9553e-8439-4ddb-a12c-805b34b855e8",
+        "id": "bosschecklist",
+        "name": "Boss Checklist",
+        "version": "1.1.1-ningzh.1",
+        "authors": [
+          {
+            "name": "jopojelly",
+            "role": "原作者",
+            "avatar": "steam.png",
+            "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2669644269"
+          },
+          {
+            "name": "Animatak_",
+            "avatar": "animatak.png",
+            "color": "#841FFF",
+            "link": "https://discord.gg/lemon-studio-1422278971227115532",
+            "role": "移植"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "links": [
+          {
+            "title": "原模组",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2669644269"
+          }
+        ],
+        "category": "界面",
+        "summary": "A Boss Log book with every boss, mini-boss and event: progress checklist, spawn items and recipes, loot and collectibles, fight records, despawn messages and a boss radar.",
+        "updated": "2026-10-27",
+        "blVersion": 2,
+        "entry": "main.js",
+        "localizedSummaries": {
+          "pt-BR": "Um Boss Log com todos os chefes, minichefes e eventos: lista de progresso, itens de invocação e receitas, drops e colecionáveis, recordes de luta, mensagens de fuga e um radar de chefes.",
+          "es-ES": "Un Boss Log con todos los jefes, minijefes y eventos: lista de progreso, objetos de invocación y recetas, botín y coleccionables, récords de combate, mensajes de huida y un radar de jefes.",
+          "de-DE": "Ein Boss Log mit allen Bossen, Mini-Bossen und Ereignissen: Fortschrittsliste, Beschwörungsgegenstände und Rezepte, Beute und Sammelobjekte, Kampfrekorde, Abzugsmeldungen und ein Boss-Radar.",
+          "fr-FR": "Un Boss Log avec tous les boss, mini-boss et événements : liste de progression, objets d'invocation et recettes, butin et objets de collection, records de combat, messages de départ et un radar de boss.",
+          "it-IT": "Un Boss Log con tutti i boss, i mini-boss e gli eventi: lista dei progressi, oggetti di evocazione e ricette, bottino e collezionabili, record dei combattimenti, messaggi di fuga e un radar dei boss.",
+          "ru-RU": "Boss Log со всеми боссами, мини-боссами и событиями: список прогресса, предметы призыва и рецепты, добыча и коллекция, рекорды боёв, сообщения об уходе и радар боссов.",
+          "pl-PL": "Boss Log ze wszystkimi bossami, mini-bossami i wydarzeniami: lista postępu, przedmioty przywołujące i przepisy, łupy i kolekcja, rekordy walk, komunikaty o odejściu i radar bossów.",
+          "zh-Hans": "一本包含所有Boss、小Boss和事件的 Boss Log：进度清单、召唤物品与配方、战利品与收藏品、战斗记录、Boss离开提示以及Boss雷达。"
+        },
+        "localizedNames": {
+          "zh-Hans": "Boss 清单"
+        },
+        "localizationEdition": {
+          "language": "zh-Hans",
+          "revision": 1,
+          "baseVersion": "1.1.1"
+        }
+      },
+      "runtime": "js"
+    },
+    {
+      "uid": "dbe76e93-a141-4b42-9bbe-13e5b6984e19",
+      "id": "bosscursor",
+      "name": "Boss Cursor",
+      "version": "1.1.0-ningzh.1",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-bosscursor-v1.1.0-ningzh.1/bosscursor-1.1.0-ningzh.1.bl",
+        "sha256": "884446562dd4f9be247dddb03e98e76593c0f09ee0bf9086ce39e61e74dddf40",
+        "size": 107862
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md",
+        "changelog.md",
+        "authors/animatak.png",
+        "description_zh-Hans.md",
+        "changelog_zh-Hans.md",
+        "license.md"
+      ],
+      "manifest": {
+        "uid": "dbe76e93-a141-4b42-9bbe-13e5b6984e19",
+        "id": "bosscursor",
+        "name": "Boss Cursor",
+        "version": "1.1.0-ningzh.1",
+        "authors": [
+          {
+            "name": "Animatak_",
+            "avatar": "animatak.png",
+            "color": "#841FFF",
+            "link": "https://discord.gg/lemon-studio-1422278971227115532",
+            "role": "作者"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "category": "实用工具",
+        "updated": "2026-10-04",
+        "blVersion": 2,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "entry": "main.js",
+        "dependencies": [],
+        "localizedNames": {
+          "zh-Hans": "Boss 光标"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "用箭头指示屏幕外或远处 Boss 的方向，方便战斗时追踪目标。"
+        },
+        "localizationEdition": {
+          "language": "zh-Hans",
+          "revision": 1,
+          "baseVersion": "1.1.0"
+        }
+      },
+      "runtime": "js"
+    },
+    {
       "uid": "e2f97cd2-138a-5e31-bbab-f276bd5a9cfb",
       "id": "boss-colored-relics",
       "name": "Boss 彩色圣物（重制版）",
@@ -1725,6 +1864,72 @@
       "updatedAt": "2026-11-21T13:37:10Z"
     },
     {
+      "uid": "12754257-00fe-4c58-b21b-7af0c5faf7b3",
+      "id": "gravity-dont-flip-screen",
+      "name": "Gravitation Don't Flip the Screen",
+      "version": "1.0.0-ningzh.1",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-gravity-dont-flip-screen-v1.0.0-ningzh.1/gravity-dont-flip-screen-1.0.0-ningzh.1.bl",
+        "sha256": "304461adb25e1d0183c92872202747d6d97d81e00127f94f51c60e897bbd432d",
+        "size": 1169295
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "authors/lemon.webp",
+        "authors/steam.png",
+        "description_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "12754257-00fe-4c58-b21b-7af0c5faf7b3",
+        "id": "gravity-dont-flip-screen",
+        "name": "Gravitation Don't Flip the Screen",
+        "version": "1.0.0-ningzh.1",
+        "authors": [
+          {
+            "name": "Cyrillya",
+            "role": "原作者",
+            "avatar": "steam.png",
+            "color": "#F0F0F0",
+            "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2793971101"
+          },
+          {
+            "name": "GST378",
+            "role": "Bunny Loader 移植",
+            "avatar": "lemon.webp",
+            "color": "#FEFE00",
+            "link": "https://youtube.com/@gst_378?si=-18HzRizRpiFJrEP"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "category": "便利功能",
+        "summary": "This mod makes the gravity inversion effect not flip your screen, only the player flips.",
+        "updated": "2026-10-04",
+        "blVersion": 2,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "entry": "main.js",
+        "dependencies": [],
+        "localizedNames": {
+          "zh-Hans": "重力反转不翻转屏幕"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "反转重力时只翻转角色，不翻转整个画面。"
+        },
+        "localizationEdition": {
+          "language": "zh-Hans",
+          "revision": 1,
+          "baseVersion": "1.0.0"
+        }
+      },
+      "runtime": "js"
+    },
+    {
       "uid": "dbd792e9-9b39-4e9a-af8e-2f940f0b7b11",
       "id": "gugafen3",
       "name": "咕嘎大家族",
@@ -1838,6 +2043,76 @@
       "runtime": "js"
     },
     {
+      "uid": "469b0c4b-acfa-463b-90df-5db222a81351",
+      "id": "instantplatformfallthrough",
+      "name": "Instant Platform Fallthrough",
+      "version": "1.0.0-ningzh.1",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-instantplatformfallthrough-v1.0.0-ningzh.1/instantplatformfallthrough-1.0.0-ningzh.1.bl",
+        "sha256": "1d659ce901eb908a44ddb270c9a49c5a553a3d76db5708970b34b9047e451a12",
+        "size": 1000938
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md",
+        "license.md",
+        "authors/lemon.webp",
+        "authors/steam.png",
+        "description_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "469b0c4b-acfa-463b-90df-5db222a81351",
+        "id": "instantplatformfallthrough",
+        "name": "Instant Platform Fallthrough",
+        "version": "1.0.0-ningzh.1",
+        "authors": [
+          {
+            "name": "diniamo",
+            "role": "原作者",
+            "avatar": "steam.png",
+            "color": "#F0F0F0",
+            "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2992213994"
+          },
+          {
+            "name": "GST378",
+            "role": "Bunny Loader 移植",
+            "avatar": "lemon.webp",
+            "color": "#FEFE00",
+            "link": "https://youtube.com/@gst_378?si=-18HzRizRpiFJrEP"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "category": "便利功能",
+        "summary": "Allows you to fall through platforms instantly while holding your down key instead of stopping for a moment.",
+        "updated": "2026-10-01",
+        "blVersion": 2,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "entry": "main.js",
+        "dependencies": [],
+        "localizedNames": {
+          "zh-Hans": "平台快速下落"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "按住向下键时立即穿过平台下落，不再短暂停顿。"
+        },
+        "localizationEdition": {
+          "language": "zh-Hans",
+          "revision": 1,
+          "baseVersion": "1.0.0"
+        },
+        "license": "MIT"
+      },
+      "runtime": "js"
+    },
+    {
       "uid": "2d01296e-d4e9-4493-a107-6ee6835f349e",
       "id": "displaybase",
       "name": "Item Display Base",
@@ -1915,6 +2190,78 @@
         }
       },
       "runtime": "js"
+    },
+    {
+      "uid": "721a1ed2-9076-451c-b4d1-c1ab92c23284",
+      "id": "supreme_robe",
+      "name": "至尊长袍",
+      "version": "1.2",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-supreme_robe-v1.2/supreme_robe-1.2.bl",
+        "size": 491279,
+        "sha256": "e3a20edd0e5bba3e86254286684259e4cf7eb8c0593547df7af09633e9a35b4c"
+      },
+      "files": [
+        "manifest.json",
+        "license.md",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "icon.png",
+        "banner.png",
+        "authors/avatar.png",
+        "authors/avatar_chen.png",
+        "authors/avatar_p03.png"
+      ],
+      "manifest": {
+        "uid": "721a1ed2-9076-451c-b4d1-c1ab92c23284",
+        "id": "supreme_robe",
+        "name": "至尊长袍",
+        "version": "1.2",
+        "authors": [
+          {
+            "name": "木木Mokuzai",
+            "role": "原作者",
+            "avatar": "avatar.png",
+            "color": "#FFD166"
+          },
+          {
+            "name": "尘俞名",
+            "role": "设计&检修",
+            "avatar": "avatar_chen.png",
+            "color": "#9FD8FF"
+          },
+          {
+            "name": "p03",
+            "role": "技术支持",
+            "avatar": "avatar_p03.png",
+            "color": "#B8A1FF"
+          }
+        ],
+        "category": "装备",
+        "summary": "法师长袍模组。可选择两种宝石效果，包含饮血之袍及其专属血术。",
+        "description": "法师长袍模组。可选择两种宝石效果，包含饮血之袍及其专属血术。",
+        "license": "MIT",
+        "updated": "2026-11-20",
+        "blVersion": 2,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "entry": "main.js",
+        "dependencies": [],
+        "localizedNames": {
+          "zh-Hans": "至尊长袍"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "法师长袍模组。可选择两种宝石效果，包含饮血之袍及其专属血术。"
+        },
+        "modRuntime": "js"
+      },
+      "runtime": "js",
+      "updatedAt": "2026-11-20T00:00:00Z",
+      "publishedAt": "2026-11-20T00:00:00Z"
     },
     {
       "uid": "729873fc-a00b-33e7-a02a-6b6cd589aed6",
@@ -2034,6 +2381,127 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.0.0"
+        }
+      },
+      "runtime": "js"
+    },
+    {
+      "uid": "cefdf353-c563-4845-b253-85a851e5d84c",
+      "id": "lightsandshadows",
+      "name": "Lights And Shadows",
+      "version": "1.0.0-ningzh.1",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-lightsandshadows-v1.0.0-ningzh.1/lightsandshadows-1.0.0-ningzh.1.bl",
+        "sha256": "deede8a03d87b063d8096111fa21d0290392053fcc4cc51d9aeae4a87f3a8e06",
+        "size": 268019
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "authors/potato.png",
+        "description_zh-Hans.md",
+        "changelog_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "cefdf353-c563-4845-b253-85a851e5d84c",
+        "id": "lightsandshadows",
+        "name": "Lights And Shadows",
+        "version": "1.0.0-ningzh.1",
+        "authors": [
+          {
+            "name": "yiyang233",
+            "role": "原模组与视觉资源"
+          },
+          {
+            "name": "Potato",
+            "avatar": "potato.png",
+            "role": "Bunny Loader 移植"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "category": "视觉效果",
+        "summary": "Sunlight, moonlight, shadow rays and bloom over the world, ported from the tModLoader mod and rebuilt to run on phones.",
+        "updated": "2026-10-19",
+        "blVersion": 2,
+        "entry": "main.js",
+        "localizedNames": {
+          "zh-Hans": "光与影"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "为世界添加日光、月光、光影射线和外发光，将 tModLoader 模组移植并调整为适合手机运行。"
+        },
+        "localizationEdition": {
+          "language": "zh-Hans",
+          "revision": 1,
+          "baseVersion": "1.0.0"
+        }
+      },
+      "runtime": "js"
+    },
+    {
+      "uid": "a9538fc3-d926-43dd-a893-6d49a83da1c9",
+      "id": "lootbeams",
+      "name": "Loot Beams",
+      "version": "1.1.2-ningzh.1",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-lootbeams-v1.1.2-ningzh.1/lootbeams-1.1.2-ningzh.1.bl",
+        "sha256": "aceeffb9e96972d27c9e64fa3ea5d0d3f810e4d6200bdde253483b7ad8258e82",
+        "size": 120707
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "authors/animatak.png",
+        "authors/steam.png",
+        "description_zh-Hans.md",
+        "changelog_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "a9538fc3-d926-43dd-a893-6d49a83da1c9",
+        "id": "lootbeams",
+        "name": "Loot Beams",
+        "version": "1.1.2-ningzh.1",
+        "authors": [
+          {
+            "name": "ChemAtDark",
+            "role": "原作者",
+            "avatar": "steam.png",
+            "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2847872897"
+          },
+          {
+            "name": "Animatak_",
+            "avatar": "animatak.png",
+            "color": "#841FFF",
+            "link": "https://discord.gg/lemon-studio-1422278971227115532",
+            "role": "移植"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "category": "视觉效果",
+        "summary": "Borderlands-style light beams and glows in each dropped item's rarity color, with beam styles, glow and configurable lists.",
+        "updated": "2026-10-12",
+        "blVersion": 2,
+        "entry": "main.js",
+        "localizedNames": {
+          "zh-Hans": "掉落物光柱"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "为掉落物添加《无主之地》风格的稀有度彩色光柱与光晕，支持样式和筛选列表设置。"
+        },
+        "localizationEdition": {
+          "language": "zh-Hans",
+          "revision": 1,
+          "baseVersion": "1.1.2"
         }
       },
       "runtime": "js"
@@ -3624,6 +4092,62 @@
       "runtime": "js"
     },
     {
+      "uid": "ed06a60f-5b26-47ab-b684-e801ff88f2aa",
+      "id": "veinminer",
+      "name": "Vein Miner",
+      "version": "1.1.0-ningzh.1",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-veinminer-v1.1.0-ningzh.1/veinminer-1.1.0-ningzh.1.bl",
+        "sha256": "75b26e1a51181ca8e1d5a3579143590a754d82a26e1c843ab7e09966e048ae95",
+        "size": 49547
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "authors/animatak.png",
+        "description_zh-Hans.md",
+        "changelog_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "ed06a60f-5b26-47ab-b684-e801ff88f2aa",
+        "id": "veinminer",
+        "name": "Vein Miner",
+        "version": "1.1.0-ningzh.1",
+        "authors": [
+          {
+            "name": "Animatak_",
+            "avatar": "animatak.png",
+            "color": "#841FFF",
+            "link": "https://discord.gg/lemon-studio-1422278971227115532",
+            "role": "作者"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "category": "实用工具",
+        "summary": "Break one ore with your pickaxe and the whole vein comes with it. Add any block with /vein add.",
+        "updated": "2026-10-07",
+        "blVersion": 2,
+        "entry": "main.js",
+        "localizedNames": {
+          "zh-Hans": "连锁挖矿"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "用镐敲掉一块矿石，即可连同整条矿脉一起挖掘；使用 /vein add 可添加其他方块。"
+        },
+        "localizationEdition": {
+          "language": "zh-Hans",
+          "revision": 1,
+          "baseVersion": "1.1.0"
+        }
+      },
+      "runtime": "js"
+    },
+    {
       "uid": "ddc6440e-bcaf-4bc9-9e21-9633b49bd1bf",
       "id": "vidacheia",
       "name": "Vida Cheia",
@@ -3688,6 +4212,71 @@
           "revision": 1,
           "baseVersion": "1.0.2"
         }
+      },
+      "runtime": "js"
+    },
+    {
+      "uid": "f16fc5fd-5b01-42dc-bdbc-669bfda6c090",
+      "id": "weaponoutlite",
+      "name": "Weapon Out Lite",
+      "version": "1.1.1-ningzh.1",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-weaponoutlite-v1.1.1-ningzh.1/weaponoutlite-1.1.1-ningzh.1.bl",
+        "sha256": "c3f29ee1f348437ba9456cfe8dee3265f91a85736c3d84b0438984c43e569638",
+        "size": 168948
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "authors/animatak.png",
+        "authors/steam.png",
+        "description_zh-Hans.md",
+        "changelog_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "f16fc5fd-5b01-42dc-bdbc-669bfda6c090",
+        "id": "weaponoutlite",
+        "name": "Weapon Out Lite",
+        "version": "1.1.1-ningzh.1",
+        "authors": [
+          {
+            "name": "Flashkirby",
+            "role": "原作者",
+            "avatar": "steam.png",
+            "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3455924006"
+          },
+          {
+            "name": "Animatak_",
+            "role": "移植",
+            "avatar": "animatak.png",
+            "color": "#841FFF",
+            "link": "https://discord.gg/lemon-studio-1422278971227115532"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "category": "视觉效果",
+        "summary": "Shows the held item on your character: swords at the waist, weapons on the back, bows, books and staves in their own poses, and combat poses after attacking.",
+        "updated": "2026-10-12",
+        "blVersion": 2,
+        "entry": "main.js",
+        "localizedNames": {
+          "zh-Hans": "武器外显精简版"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "在角色身上展示当前手持物品：腰间的剑、背负的武器，以及弓、书和法杖的专属姿势，并加入攻击后的战斗姿势。"
+        },
+        "localizationEdition": {
+          "language": "zh-Hans",
+          "revision": 1,
+          "baseVersion": "1.1.1"
+        },
+        "license": "MIT"
       },
       "runtime": "js"
     },
@@ -3996,6 +4585,138 @@
       "runtime": "js"
     },
     {
+      "uid": "67770d24-4d80-41b4-bde9-9a1840caf2c8",
+      "id": "extendedzoom",
+      "name": "Zoom Tweaks",
+      "version": "0.6.2-ningzh.1",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-extendedzoom-v0.6.2-ningzh.1/extendedzoom-0.6.2-ningzh.1.bl",
+        "sha256": "4ab4081f55e1332bafad69fcb2f889a83618f3387070659e61bdde203fd1d135",
+        "size": 9347
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_zh-Hans.md",
+        "license.md"
+      ],
+      "manifest": {
+        "uid": "67770d24-4d80-41b4-bde9-9a1840caf2c8",
+        "id": "extendedzoom",
+        "name": "Zoom Tweaks",
+        "version": "0.6.2-ningzh.1",
+        "authors": [
+          {
+            "name": "VowTz",
+            "role": "作者"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "category": "物品",
+        "summary": "Zoom enhancements",
+        "license": "MIT",
+        "updated": "2026-10-18",
+        "blVersion": 2,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "entry": "main.js",
+        "dependencies": [],
+        "localizedNames": {
+          "zh-Hans": "缩放增强"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "增强游戏画面的缩放功能。"
+        },
+        "localizationEdition": {
+          "language": "zh-Hans",
+          "revision": 1,
+          "baseVersion": "0.6.2"
+        }
+      },
+      "runtime": "js"
+    },
+    {
+      "uid": "444a9868-3515-547a-b2db-f889023c76f3",
+      "id": "census",
+      "name": "人口普查：城镇居民清单",
+      "version": "0.5.2.8-r.4",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-census-v0.5.2.8-r.4/census-0.5.2.8-r.4.bl",
+        "size": 20577,
+        "sha256": "a6c02d0e2b10a475e68f354ed83c4d45f02d0369f3397ed1a48d9c7bdb24cb23"
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "444a9868-3515-547a-b2db-f889023c76f3",
+        "id": "census",
+        "name": "人口普查：城镇居民清单",
+        "version": "0.5.2.8-r.4",
+        "blVersion": 2,
+        "entry": "main.js",
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "category": "界面",
+        "updated": "2026-11-25",
+        "author": "jopojelly",
+        "authors": [
+          {
+            "name": "jopojelly",
+            "role": "原作者"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "license": "",
+        "description": "直接扩展背包内的 NPC 居住界面，显示未入住居民、入住条件与状态，并支持定位箭头。原作者 jopojelly；移植者柠娜。",
+        "localizedNames": {
+          "zh-Hans": "人口普查：城镇居民清单"
+        },
+        "portEdition": {
+          "originalName": "Census - Town NPC Checklist",
+          "sourceVersion": "0.5.2.8",
+          "sourceSha256": "9a1a8c891ea1557b446001fcf352c1d3469af5f2ca5b9f9c216a84146a6a39a9",
+          "porter": "柠娜",
+          "revision": 3
+        },
+        "links": [
+          {
+            "title": "Steam 原作",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2687866031"
+          }
+        ],
+        "summary": "在背包居住界面查看居民入住条件和状态，并定位已入住居民。",
+        "localizedSummaries": {
+          "zh-Hans": "在背包居住界面查看居民入住条件和状态，并定位已入住居民。"
+        },
+        "pages": [
+          {
+            "title": "更新日志",
+            "file": "changelog_zh-Hans.md"
+          }
+        ]
+      },
+      "updatedAt": "2026-11-25T12:41:10Z",
+      "publishedAt": "2026-11-02T16:43:28Z",
+      "runtime": "js"
+    },
+    {
       "uid": "024331b6-3e6a-33d2-9baa-5708933fd1e0",
       "id": "texture-024331b6-3e6a-33d2-9baa-5708933fd1e0",
       "name": "全NPC可爱",
@@ -4062,6 +4783,63 @@
       "publishedAt": "2026-11-02T08:28:36.280395Z"
     },
     {
+      "uid": "bcb72e90-3716-4cd1-b8a4-866a963958e5",
+      "id": "bunnysocial",
+      "name": "双倍饰品栏",
+      "version": "1.0.0-ningzh.2.fix.1",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-bunnysocial-v1.0.0-ningzh.2.fix.1/bunnysocial-1.0.0-ningzh.2.fix.1.bl",
+        "sha256": "e2a7e3caa9efd2c70b157fc5ad30ca2c3e762c5e03d968da0234040fc7fddb48",
+        "size": 1705580
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description_zh-Hans.md",
+        "changelog_zh-Hans.md",
+        "description.md",
+        "changelog.md"
+      ],
+      "manifest": {
+        "uid": "bcb72e90-3716-4cd1-b8a4-866a963958e5",
+        "id": "bunnysocial",
+        "name": "双倍饰品栏",
+        "version": "1.0.0-ningzh.2.fix.1",
+        "author": "VowTz",
+        "category": "玩法",
+        "summary": "让每个时装栏也能发挥对应装备栏的效果。",
+        "description": "时装栏中的物品也会发挥对应装备效果。",
+        "blVersion": 2,
+        "entry": "main.js",
+        "localizedNames": {
+          "zh-Hans": "双倍饰品栏"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "让每个时装栏也能发挥对应装备栏的效果。"
+        },
+        "localizationEdition": {
+          "language": "zh-Hans",
+          "revision": 2,
+          "baseVersion": "1.0.0"
+        },
+        "authors": [
+          {
+            "name": "VowTz",
+            "role": "原作者"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "updated": "2026-11-06"
+      },
+      "publishedAt": "2026-10-28T02:20:38Z",
+      "updatedAt": "2026-11-06T15:49:22Z",
+      "runtime": "js"
+    },
+    {
       "publishedAt": "2026-11-01T08:57:11Z",
       "uid": "b7c4e2f1-9a3d-4e58-8c21-6f0d5a9b3e74",
       "id": "starblessing",
@@ -4121,6 +4899,135 @@
       },
       "updatedAt": "2026-11-24T14:24:44Z",
       "runtime": "csharp"
+    },
+    {
+      "uid": "008a4524-a7c4-54ec-b814-ec7924905407",
+      "id": "recipebrowser",
+      "name": "合成表",
+      "version": "0.12.0.3-ningzh.1",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-recipebrowser-v0.12.0.3-ningzh.1/recipebrowser-0.12.0.3-ningzh.1.bl",
+        "sha256": "a0b2d7d1c32d08d5f62d7f3ce85a9d24fbc885a443a57317127bcf1395f5d2f5",
+        "size": 353054
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "008a4524-a7c4-54ec-b814-ec7924905407",
+        "id": "recipebrowser",
+        "name": "合成表",
+        "version": "0.12.0.3-ningzh.1",
+        "blVersion": 2,
+        "entry": "main.js",
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "category": "实用",
+        "author": "jopojelly",
+        "authors": [
+          {
+            "name": "jopojelly",
+            "role": "原作者"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "license": "",
+        "description": "查询配方、材料用途、物品来源与制作路径，并收藏需要的配方。",
+        "portEdition": {
+          "originalName": "Recipe Browser",
+          "sourceVersion": "0.12.0.3",
+          "sourceSha256": "efc90e330ae365244ca8f024904351e6a97668ffd4fac7cd5d936d857eb6958b",
+          "porter": "柠娜",
+          "revision": 1
+        },
+        "summary": "查询原版和模组配方、材料用途与制作路径，并浏览物品和怪物图鉴。",
+        "localizedNames": {
+          "zh-Hans": "合成表"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "查询原版和模组配方、材料用途与制作路径，并浏览物品和怪物图鉴。"
+        }
+      },
+      "updatedAt": "2026-11-02T23:52:27Z",
+      "publishedAt": "2026-11-02T23:52:27Z",
+      "runtime": "js"
+    },
+    {
+      "uid": "cd65cef1-9f13-55f7-b871-4030eb64f770",
+      "id": "shopexpander",
+      "name": "商店翻页",
+      "version": "1.8.1-ningzh.3",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-shopexpander-v1.8.1-ningzh.3/shopexpander-1.8.1-ningzh.3.bl",
+        "sha256": "027769bc55e5ae65c4af04b46f0404d43c877992d80c351ce8ddae34221a3fc2",
+        "size": 16975
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md",
+        "license.md"
+      ],
+      "manifest": {
+        "uid": "cd65cef1-9f13-55f7-b871-4030eb64f770",
+        "id": "shopexpander",
+        "name": "商店翻页",
+        "version": "1.8.1-ningzh.3",
+        "blVersion": 2,
+        "entry": "main.js",
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "category": "界面",
+        "updated": "2026-11-02",
+        "author": "DRKV、Exterminator",
+        "authors": [
+          {
+            "name": "DRKV、Exterminator",
+            "role": "原作者与维护者"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "license": "MIT",
+        "description": "在原生商店中翻阅完整商品列表，提供独立回购页及模组商店兼容接口。原作者与维护者 DRKV、Exterminator；移植者柠娜。",
+        "portEdition": {
+          "originalName": "Shop Expander",
+          "sourceVersion": "1.8.1",
+          "sourceSha256": "cf56d7d69b2228303823ce45311a0fc63e186143e9f0e11d91bd9dbd41603b1b",
+          "porter": "柠娜",
+          "revision": 3
+        },
+        "links": [
+          {
+            "title": "Steam 原作",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2828370879"
+          }
+        ],
+        "summary": "为商品较多的商店添加翻页按钮，支持购买、出售和回购。",
+        "localizedSummaries": {
+          "zh-Hans": "为商品较多的商店添加翻页按钮，支持购买、出售和回购。"
+        }
+      },
+      "updatedAt": "2026-11-02T18:42:56Z",
+      "publishedAt": "2026-11-02T16:43:28Z",
+      "runtime": "js"
     },
     {
       "uid": "6207de5c-2bf1-595d-8f44-c9a4795f8ebc",
@@ -4595,6 +5502,81 @@
       "runtime": "js"
     },
     {
+      "uid": "52ed2234-aaf3-5d86-822c-70bc86225629",
+      "id": "autotrash",
+      "name": "智能垃圾桶",
+      "version": "0.8.1.1-r.5",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-autotrash-v0.8.1.1-r.5/autotrash-0.8.1.1-r.5.bl",
+        "size": 23196,
+        "sha256": "8fb2ecf61ec73577a1f0cdd45878ec1a8c252282f84b9ff89bab2c9d6234ad46"
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "52ed2234-aaf3-5d86-822c-70bc86225629",
+        "id": "autotrash",
+        "name": "智能垃圾桶",
+        "version": "0.8.1.1-r.5",
+        "blVersion": 2,
+        "entry": "main.js",
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "category": "玩法",
+        "updated": "2026-11-25",
+        "author": "jopojelly",
+        "authors": [
+          {
+            "name": "jopojelly",
+            "role": "原作者",
+            "link": "https://github.com/JavidPack/AutoTrash"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "license": "",
+        "description": "按人物保存过滤名单，支持无价值过滤、自动售卖和最近 5 组物品分别取回。打开背包后，可从垃圾桶旁的小按钮进入图标设置面板。默认关闭自动处理；移植者柠娜。",
+        "localizedNames": {
+          "zh-Hans": "智能垃圾桶"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "背包旁的图标过滤面板、自动售卖和最近 5 组物品取回。移植者柠娜。"
+        },
+        "links": [
+          {
+            "title": "Steam 原版",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2565540604"
+          }
+        ],
+        "portEdition": {
+          "originalName": "Auto Trash",
+          "sourceVersion": "0.8.1.1",
+          "sourceSha256": "a8009619adc866e8f58f45ee9bac0741a3a5d42a45488055375e5f80fb068c97",
+          "upstreamCommit": "55741cdabe08e58798e594ffc9341762840fa187",
+          "porter": "柠娜",
+          "revision": 4
+        },
+        "pages": [
+          {
+            "title": "更新日志",
+            "file": "changelog_zh-Hans.md"
+          }
+        ]
+      },
+      "updatedAt": "2026-11-25T12:41:10Z",
+      "publishedAt": "2026-11-01T06:10:08Z",
+      "runtime": "js"
+    },
+    {
       "uid": "633c85b4-3c35-52ae-8033-8a170fe1360c",
       "id": "shorterrespawn",
       "name": "更短复活时间",
@@ -4881,6 +5863,94 @@
       "publishedAt": "2026-10-31T16:30:38Z"
     },
     {
+      "publishedAt": "2026-11-01T07:38:36Z",
+      "uid": "2e119783-b8aa-4ab4-9b89-8cd946c3d969",
+      "id": "AlchemistNPCLite",
+      "name": "炼金术师 NPC 轻量版",
+      "version": "1.03-r.5",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AlchemistNPCLite-v1.03-r.5/AlchemistNPCLite-1.03-r.5.bl",
+        "sha256": "a8ab0a15e38d173d4e8945d1db155fa45022e290fc1ee0edf997fedbc42e4fd8",
+        "size": 391448
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md",
+        "authors/durian.png"
+      ],
+      "manifest": {
+        "uid": "2e119783-b8aa-4ab4-9b89-8cd946c3d969",
+        "id": "AlchemistNPCLite",
+        "name": "炼金术师 NPC 轻量版",
+        "localizedNames": {
+          "zh-Hans": "炼金术师 NPC 轻量版"
+        },
+        "localizedSummaries": {
+          "en-US": "This mod adds 7 NPCs (Alchemist, Brewer, Jeweler, Young Brewer, Operator, Architect and Musician), who sell potions, materials and some other stuff. New combinations of potions are sold by the Young Brewer.",
+          "zh-Hans": "补充炼金师、药剂师、珠宝师、年轻药剂师、操作员、建筑师、音乐家和工匠的中文名称、对话、商店与配置说明。"
+        },
+        "version": "1.03-r.5",
+        "authors": [
+          {
+            "name": "VVV101",
+            "role": "Original tModLoader mod",
+            "color": "#7FE07A",
+            "link": "https://github.com/VVV101/AlchemistNPCLite"
+          },
+          {
+            "name": "榴莲只吃皮",
+            "role": "移植",
+            "avatar": "durian.png",
+            "color": "#E8C170"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "category": "玩法扩展",
+        "summary": "补充炼金师、药剂师、珠宝师、年轻药剂师、操作员、建筑师、音乐家和工匠的中文名称、对话、商店与配置说明。",
+        "license": "All rights reserved",
+        "updated": "2026-12-12",
+        "blVersion": 2,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "entry": "main.js",
+        "dependencies": [],
+        "links": [
+          {
+            "title": "Original (GitHub)",
+            "url": "https://github.com/VVV101/AlchemistNPCLite"
+          },
+          {
+            "title": "Discord",
+            "url": "https://discord.gg/WGKyKun"
+          }
+        ],
+        "localizationEdition": {
+          "language": "zh-Hans",
+          "revision": 2,
+          "baseVersion": "1.03"
+        },
+        "description": "炼金师、药剂师、珠宝师等八名城镇居民会随游戏进度入住，出售药水、材料和组合药剂。\n\n# 炼金术师 NPC 轻量版 1.03-r.5\n\n2026-12-12\n\n- 迷人药剂增加 1 个仆从栏。已有施法桌、召唤师药剂包、万能药剂包或终极蛋糕的同类增益时不再重复消耗。\n- 传送药剂避开有实体方块或熔岩的落点，修复海洋和丛林传送可能卡进地形的问题。\n- 混乱药剂和真·混乱药剂生效期间显示传送按钮，点击后再点按目标位置即可传送，拖动取消。\n- 优化「更强的危险感药剂」标记敌方弹幕和陷阱时的性能。\n- 海洋传送药剂优先寻找指定方向的海岸。硫磺海一侧没有珊瑚时也能前往同侧海域。\n- 修复瑟银药剂包无法识别脚本版瑟银和对应九种药剂增益的问题。\n\n## 使用说明\n\n本包为脚本版，请勿与同名 C# 版同时启用。瑟银药剂包需要脚本版瑟银。使用旧版瑟银时，请一并更新瑟银至 1.7.2.8-r.269。迷人药剂的仆从栏与施法桌增益不叠加。\n\n## 制作人员\n\n- VVV101（原模组作者）\n- 榴莲只吃皮（移植）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 All rights reserved。",
+        "localizedDescriptions": {
+          "zh-Hans": "炼金师、药剂师、珠宝师等八名城镇居民会随游戏进度入住，出售药水、材料和组合药剂。\n\n# 炼金术师 NPC 轻量版 1.03-r.5\n\n2026-12-12\n\n- 迷人药剂增加 1 个仆从栏。已有施法桌、召唤师药剂包、万能药剂包或终极蛋糕的同类增益时不再重复消耗。\n- 传送药剂避开有实体方块或熔岩的落点，修复海洋和丛林传送可能卡进地形的问题。\n- 混乱药剂和真·混乱药剂生效期间显示传送按钮，点击后再点按目标位置即可传送，拖动取消。\n- 优化「更强的危险感药剂」标记敌方弹幕和陷阱时的性能。\n- 海洋传送药剂优先寻找指定方向的海岸。硫磺海一侧没有珊瑚时也能前往同侧海域。\n- 修复瑟银药剂包无法识别脚本版瑟银和对应九种药剂增益的问题。\n\n## 使用说明\n\n本包为脚本版，请勿与同名 C# 版同时启用。瑟银药剂包需要脚本版瑟银。使用旧版瑟银时，请一并更新瑟银至 1.7.2.8-r.269。迷人药剂的仆从栏与施法桌增益不叠加。\n\n## 制作人员\n\n- VVV101（原模组作者）\n- 榴莲只吃皮（移植）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 All rights reserved。"
+        },
+        "changelog": "# 炼金术师 NPC 轻量版 1.03-r.5\n\n2026-12-12\n\n- 迷人药剂增加 1 个仆从栏。已有施法桌、召唤师药剂包、万能药剂包或终极蛋糕的同类增益时不再重复消耗。\n- 传送药剂避开有实体方块或熔岩的落点，修复海洋和丛林传送可能卡进地形的问题。\n- 混乱药剂和真·混乱药剂生效期间显示传送按钮，点击后再点按目标位置即可传送，拖动取消。\n- 优化「更强的危险感药剂」标记敌方弹幕和陷阱时的性能。\n- 海洋传送药剂优先寻找指定方向的海岸。硫磺海一侧没有珊瑚时也能前往同侧海域。\n- 修复瑟银药剂包无法识别脚本版瑟银和对应九种药剂增益的问题。\n\n## 使用说明\n\n本包为脚本版，请勿与同名 C# 版同时启用。瑟银药剂包需要脚本版瑟银。使用旧版瑟银时，请一并更新瑟银至 1.7.2.8-r.269。迷人药剂的仆从栏与施法桌增益不叠加。\n\n## 制作人员\n\n- VVV101（原模组作者）\n- 榴莲只吃皮（移植）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 All rights reserved。",
+        "localizedChangelogs": {
+          "zh-Hans": "# 炼金术师 NPC 轻量版 1.03-r.5\n\n2026-12-12\n\n- 迷人药剂增加 1 个仆从栏。已有施法桌、召唤师药剂包、万能药剂包或终极蛋糕的同类增益时不再重复消耗。\n- 传送药剂避开有实体方块或熔岩的落点，修复海洋和丛林传送可能卡进地形的问题。\n- 混乱药剂和真·混乱药剂生效期间显示传送按钮，点击后再点按目标位置即可传送，拖动取消。\n- 优化「更强的危险感药剂」标记敌方弹幕和陷阱时的性能。\n- 海洋传送药剂优先寻找指定方向的海岸。硫磺海一侧没有珊瑚时也能前往同侧海域。\n- 修复瑟银药剂包无法识别脚本版瑟银和对应九种药剂增益的问题。\n\n## 使用说明\n\n本包为脚本版，请勿与同名 C# 版同时启用。瑟银药剂包需要脚本版瑟银。使用旧版瑟银时，请一并更新瑟银至 1.7.2.8-r.269。迷人药剂的仆从栏与施法桌增益不叠加。\n\n## 制作人员\n\n- VVV101（原模组作者）\n- 榴莲只吃皮（移植）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 All rights reserved。"
+        }
+      },
+      "updatedAt": "2026-12-12T16:08:49Z",
+      "runtime": "js"
+    },
+    {
       "uid": "0f6e273f-5832-52a8-96d9-31333045ff69",
       "id": "prettyrarities",
       "name": "特效提示",
@@ -5000,6 +6070,219 @@
         "manifest.json"
       ],
       "publishedAt": "2026-11-01T08:16:33Z"
+    },
+    {
+      "uid": "39cbbdbb-9c10-544d-a334-6b60e894af84",
+      "id": "hpaware",
+      "name": "生命感知",
+      "version": "1.0.6.1-ningzh.3",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-hpaware-v1.0.6.1-ningzh.3/hpaware-1.0.6.1-ningzh.3.bl",
+        "sha256": "9a14251be029cc2dace473ab3704fb0e4ae13e0286045ec93dcb9e00326b1f14",
+        "size": 20421
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "39cbbdbb-9c10-544d-a334-6b60e894af84",
+        "id": "hpaware",
+        "name": "生命感知",
+        "version": "1.0.6.1-ningzh.3",
+        "blVersion": 2,
+        "entry": "main.js",
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "category": "辅助",
+        "updated": "2026-11-01",
+        "author": "Core",
+        "authors": [
+          {
+            "name": "Core",
+            "role": "原作者"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "license": "",
+        "description": "受伤与低血量画面提醒、角色血条、药水就绪提示和减益提示，支持灰度、音效、音乐衰减与排除名单。",
+        "portEdition": {
+          "originalName": "HP Awareness",
+          "sourceVersion": "1.0.6.1",
+          "sourceSha256": "9c82735ae5b479f0e1db2031e145ba036c9f31634e37294fcd4077660cec6999",
+          "porter": "柠娜",
+          "revision": 3
+        },
+        "links": [
+          {
+            "title": "Steam 原作",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2564503881"
+          }
+        ],
+        "summary": "显示受伤、低血量、药水冷却和减益状态提醒。",
+        "localizedSummaries": {
+          "zh-Hans": "显示受伤、低血量、药水冷却和减益状态提醒。"
+        }
+      },
+      "updatedAt": "2026-11-02T18:42:56Z",
+      "publishedAt": "2026-11-02T16:43:28Z",
+      "runtime": "js"
+    },
+    {
+      "uid": "3f4a2442-23f6-58be-ae18-3aa1ac0e405f",
+      "id": "lifesourceslight",
+      "name": "生命水晶与生命果发光",
+      "version": "1.3.0-r.4",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-lifesourceslight-v1.3.0-r.4/lifesourceslight-1.3.0-r.4.bl",
+        "sha256": "b7bc2d7df1da9c85aab2c4c82bb1c94f8fc263c6463a58501e23c180f979f5ee",
+        "size": 23147
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md",
+        "license.md"
+      ],
+      "manifest": {
+        "uid": "3f4a2442-23f6-58be-ae18-3aa1ac0e405f",
+        "id": "lifesourceslight",
+        "name": "生命水晶与生命果发光",
+        "version": "1.3.0-r.4",
+        "blVersion": 2,
+        "entry": "main.js",
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "category": "视觉",
+        "updated": "2026-11-29",
+        "author": "Chev",
+        "authors": [
+          {
+            "name": "Chev",
+            "role": "原作者",
+            "link": "https://github.com/chev2/terraria-mods"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "license": "GPL-3.0",
+        "description": "让生命水晶发出粉红色光芒、生命果发出黄色光芒。两个效果可独立开关，默认开启。原作者 Chev；移植者柠娜。",
+        "localizedNames": {
+          "zh-Hans": "生命水晶与生命果发光"
+        },
+        "links": [
+          {
+            "title": "Steam 原版",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2853619836"
+          }
+        ],
+        "portEdition": {
+          "originalName": "Heart Crystal & Life Fruit Glow",
+          "sourceVersion": "1.3.0",
+          "sourceSha256": "81bfff7f998cd79729d6bd248ef9160c60408eaf27688d5aa2cba00bc9f71edb",
+          "upstreamCommit": "d7c40e835b57d69fab55d7fd33b31da494dc2e4a",
+          "porter": "柠娜",
+          "revision": 3
+        },
+        "summary": "让生命水晶和生命果发光，两种效果可分别开关。",
+        "localizedSummaries": {
+          "zh-Hans": "让生命水晶和生命果发光，两种效果可分别开关。"
+        },
+        "changelog": "## 生命水晶与生命果发光 1.3.0-r.4（2026-11-29）\n\n整理光照特效的适用版本和使用说明。\n\n适用于 Terraria Build 301720。\n\n制作人员：Chev（原作者）、柠娜（Bunny Loader 移植者）。",
+        "localizedChangelogs": {
+          "zh-Hans": "## 生命水晶与生命果发光 1.3.0-r.4（2026-11-29）\n\n整理光照特效的适用版本和使用说明。\n\n适用于 Terraria Build 301720。\n\n制作人员：Chev（原作者）、柠娜（Bunny Loader 移植者）。"
+        }
+      },
+      "updatedAt": "2026-11-28T20:51:55Z",
+      "publishedAt": "2026-11-02T16:43:28Z",
+      "runtime": "js"
+    },
+    {
+      "uid": "e9fcf815-a05d-4e36-9303-e30a1d9a02fd",
+      "id": "autofish_bunny_community",
+      "name": "自动钓鱼",
+      "version": "0.1.0-r.1",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-autofish_bunny_community-v0.1.0-r.1/autofish-bunny-0.1.0-r.1.bl",
+        "size": 31210,
+        "sha256": "e849c07d113cb82898cd9c9fa496bc22cc6dd9fd9789d7a061ea8357fe18ff63"
+      },
+      "files": [
+        "CREDITS.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md",
+        "icon.png",
+        "manifest.json",
+        "license.md"
+      ],
+      "manifest": {
+        "uid": "e9fcf815-a05d-4e36-9303-e30a1d9a02fd",
+        "id": "autofish_bunny_community",
+        "name": "自动钓鱼",
+        "version": "0.1.0-r.1",
+        "authors": [
+          {
+            "name": "-Cyril-",
+            "role": "原版 Autofish 作者（MIT）"
+          },
+          {
+            "name": "顾楠骨",
+            "role": "基于Bunny Loader移植"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "links": [
+          {
+            "title": "Original Autofish",
+            "url": "https://github.com/Cyrillya/Autofish"
+          }
+        ],
+        "category": "实用工具",
+        "summary": "自动收线、锁定抛竿目标、声呐渔获筛选与药水续喝，支持黑名单和其他渔获名单。测试版适配，部分功能会按运行时诊断结果停用。",
+        "blVersion": 2,
+        "entry": "main.js",
+        "localizedNames": {
+          "zh-Hans": "自动钓鱼"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "自动收线、锁定抛竿目标、声呐渔获筛选与药水续喝，支持黑名单和其他渔获名单。测试版适配，部分功能会按运行时诊断结果停用。"
+        },
+        "localizationEdition": {
+          "language": "zh-Hans",
+          "revision": 1,
+          "baseVersion": "0.1.0-test1"
+        },
+        "updated": "2026-11-25",
+        "license": "MIT",
+        "pages": [
+          {
+            "title": "更新日志",
+            "file": "changelog_zh-Hans.md"
+          }
+        ]
+      },
+      "publishedAt": "2026-11-01T07:38:36Z",
+      "runtime": "js",
+      "updatedAt": "2026-11-25T12:41:10Z"
     },
     {
       "uid": "7c1e9b52-3f0a-4d8e-9a64-5b2d8c6e1f47",
@@ -5589,6 +6872,172 @@
       ],
       "publishedAt": "2026-11-17T03:33:38Z",
       "updatedAt": "2026-11-26T03:17:17Z"
+    },
+    {
+      "uid": "5c1ae0e6-28da-5db4-b929-5ca075471a5a",
+      "id": "wingslotextra",
+      "name": "额外翅膀栏",
+      "version": "1.4.9-r.3",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-wingslotextra-v1.4.9-r.3/wingslotextra-1.4.9-r.3.bl",
+        "sha256": "c2a1eee2265333c7de6527cc4b5eb5278af9c0c1baede4e6b9eca68841a42d27",
+        "size": 51810
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "5c1ae0e6-28da-5db4-b929-5ca075471a5a",
+        "id": "wingslotextra",
+        "name": "额外翅膀栏",
+        "version": "1.4.9-r.3",
+        "blVersion": 2,
+        "entry": "main.js",
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "category": "辅助",
+        "updated": "2026-12-01",
+        "author": "Aitherix、abluescarab",
+        "authors": [
+          {
+            "name": "Aitherix",
+            "role": "原作者与维护者"
+          },
+          {
+            "name": "abluescarab",
+            "role": "原始翅膀栏作者"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "license": "",
+        "description": "提供独立的功能翅膀、时装翅膀和染料槽，并支持装备方案与显示设置。",
+        "portEdition": {
+          "originalName": "Wing Slot Extra",
+          "sourceVersion": "1.4.9",
+          "sourceSha256": "bd7db8ef67ee8260d2171ccb74796c7c0744350415282c9a7794e4c8450c4db3",
+          "porter": "柠娜",
+          "revision": 2
+        },
+        "repairEdition": {
+          "revision": 1,
+          "parentVersion": "1.4.9-ningzh.2",
+          "parentSha256": "1d0253894397af91790fc77a981dae96094248985ff02c5d71afee2245cd5a9c",
+          "repairNote": "修复国内镜像附件文件名大小写导致的下载失败；功能和中文内容不变。"
+        },
+        "changelog": "## 额外翅膀栏 1.4.9-r.3（2026-12-01）\n\n修复了 Terraria 1.4.6 中，额外翅膀栏装备翅膀后持续报错的问题。翅膀的飞行效果与显示开关沿用原有设置。\n\n制作人员 · Aitherix（原作者与维护者）、abluescarab（原始翅膀栏作者）、柠娜（Bunny Loader 移植者）\n",
+        "localizedChangelogs": {
+          "zh-Hans": "## 额外翅膀栏 1.4.9-r.3（2026-12-01）\n\n修复了 Terraria 1.4.6 中，额外翅膀栏装备翅膀后持续报错的问题。翅膀的飞行效果与显示开关沿用原有设置。\n\n制作人员 · Aitherix（原作者与维护者）、abluescarab（原始翅膀栏作者）、柠娜（Bunny Loader 移植者）\n"
+        }
+      },
+      "updatedAt": "2026-12-01T00:48:23Z",
+      "publishedAt": "2026-11-03T00:18:21Z",
+      "runtime": "js"
+    },
+    {
+      "uid": "bc7737f5-d941-4d5c-b00b-eaec2c25eee8",
+      "id": "unifiedstorage",
+      "name": "魔法存储",
+      "version": "1.0.0-r.4",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-unifiedstorage-v1.0.0-r.4/unifiedstorage-1.0.0-r.4.bl",
+        "sha256": "472450d7a0a94195dd19f08191051161ca36b2679d65d88dacd057d7a99541df",
+        "size": 439249
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "changelog_zh-Hans.md",
+        "description_zh-Hans.md",
+        "authors/absoluteaquarian.png",
+        "authors/bloa.png"
+      ],
+      "manifest": {
+        "uid": "bc7737f5-d941-4d5c-b00b-eaec2c25eee8",
+        "id": "unifiedstorage",
+        "name": "魔法存储",
+        "version": "1.0.0-r.4",
+        "authors": [
+          {
+            "name": "Bloa",
+            "role": "原包移动端移植与适配",
+            "color": "#7FC8FF",
+            "avatar": "bloa.png"
+          },
+          {
+            "name": "Absoluteaquarian",
+            "role": "材质与设计",
+            "color": "#F2C14E",
+            "avatar": "absoluteaquarian.png"
+          },
+          {
+            "name": "Titan camera",
+            "role": "移植者"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "category": "实用工具",
+        "summary": "将存储单元连接到核心，集中搜索、分类、取放物品，并使用网络内的材料制作；支持容量升级和远程访问。当前移植版仅支持单人模式。",
+        "license": "MIT",
+        "featured": false,
+        "updated": "2026-12-12",
+        "blVersion": 2,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "entry": "main.js",
+        "dependencies": [],
+        "links": [
+          {
+            "title": "Bunny Loader",
+            "url": "https://github.com/JonataOliveiraa/Bunny-Loader"
+          }
+        ],
+        "localizedNames": {
+          "zh-Hans": "魔法存储"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "将存储单元连接到核心，集中搜索、分类、取放物品，并使用网络内的材料制作；支持容量升级和远程访问。当前移植版仅支持单人模式。"
+        },
+        "localizationEdition": {
+          "language": "zh-Hans",
+          "revision": 1,
+          "baseVersion": "1.0.0"
+        },
+        "repairEdition": {
+          "revision": 1,
+          "parentVersion": "1.0.0-ningzh.1",
+          "parentSha256": "cc65e30d47e0ee12b6d6644f419d4b90f57b7e82f9562f3a645255f202721e05"
+        },
+        "description": "将存储单元连接到核心，集中搜索、分类和取放物品。连接制作界面后，可以直接使用网络内的材料制作物品。手持远程访问器点按核心即可绑定。拆除单元前需要清空内容。\n\n# 魔法存储 1.0.0-r.4\n\n2026-12-12\n\n- 存储栏和背包预览显示饰品词缀，存入与取出时显示带词缀的物品名称。\n- 修正旧存储记录取回带词缀物品时的校验。\n\n## 使用说明\n\n脚本版存储界面仅支持单人模式，和 C# 版使用独立的存储数据。请保留相关物品与词缀的来源模组。\n\n## 制作人员\n\n- Kaylee Minsuh Kim、absoluteAquarian 及贡献者（原作）\n- Bloa（原包移动端移植与适配）\n- Absoluteaquarian（材质与设计）\n- Titan camera（移植者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。",
+        "changelog": "# 魔法存储 1.0.0-r.4\n\n2026-12-12\n\n- 存储栏和背包预览显示饰品词缀，存入与取出时显示带词缀的物品名称。\n- 修正旧存储记录取回带词缀物品时的校验。\n\n## 使用说明\n\n脚本版存储界面仅支持单人模式，和 C# 版使用独立的存储数据。请保留相关物品与词缀的来源模组。\n\n## 制作人员\n\n- Kaylee Minsuh Kim、absoluteAquarian 及贡献者（原作）\n- Bloa（原包移动端移植与适配）\n- Absoluteaquarian（材质与设计）\n- Titan camera（移植者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。",
+        "localizedChangelogs": {
+          "zh-Hans": "# 魔法存储 1.0.0-r.4\n\n2026-12-12\n\n- 存储栏和背包预览显示饰品词缀，存入与取出时显示带词缀的物品名称。\n- 修正旧存储记录取回带词缀物品时的校验。\n\n## 使用说明\n\n脚本版存储界面仅支持单人模式，和 C# 版使用独立的存储数据。请保留相关物品与词缀的来源模组。\n\n## 制作人员\n\n- Kaylee Minsuh Kim、absoluteAquarian 及贡献者（原作）\n- Bloa（原包移动端移植与适配）\n- Absoluteaquarian（材质与设计）\n- Titan camera（移植者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。"
+        },
+        "localizedDescriptions": {
+          "zh-Hans": "将存储单元连接到核心，集中搜索、分类和取放物品。连接制作界面后，可以直接使用网络内的材料制作物品。手持远程访问器点按核心即可绑定。拆除单元前需要清空内容。\n\n# 魔法存储 1.0.0-r.4\n\n2026-12-12\n\n- 存储栏和背包预览显示饰品词缀，存入与取出时显示带词缀的物品名称。\n- 修正旧存储记录取回带词缀物品时的校验。\n\n## 使用说明\n\n脚本版存储界面仅支持单人模式，和 C# 版使用独立的存储数据。请保留相关物品与词缀的来源模组。\n\n## 制作人员\n\n- Kaylee Minsuh Kim、absoluteAquarian 及贡献者（原作）\n- Bloa（原包移动端移植与适配）\n- Absoluteaquarian（材质与设计）\n- Titan camera（移植者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。"
+        }
+      },
+      "updatedAt": "2026-12-12T16:08:49Z",
+      "publishedAt": "2026-11-01T07:38:36Z",
+      "runtime": "js"
     },
     {
       "uid": "f7c355cb-8b92-4b31-9a92-5e3fbb23f4db",

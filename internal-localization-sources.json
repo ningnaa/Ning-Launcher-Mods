@@ -4982,6 +4982,17 @@
       "size": 53057,
       "tag": "mod-wingslotextra-v1.4.9-r.4",
       "file": "wingslotextra-js-1.4.9-r.4.bl"
+    },
+    {
+      "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
+      "id": "ImproveGame",
+      "version": "1.8.2-r.20",
+      "baseVersion": "1.8.2-r.19",
+      "originalSha256": "5fce3872bcaa1b88322d6f35478aa41bec2039d3194d05a4646aa841e32d4a11",
+      "sha256": "5b967825f37c333fe097faf510217c6c857653d71ad20562b49624fe9b490e56",
+      "size": 9428670,
+      "tag": "mod-ImproveGame-v1.8.2-r.20",
+      "file": "ImproveGame-1.8.2-r.20.bl"
     }
   ]
 }

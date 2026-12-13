@@ -4960,6 +4960,28 @@
       "size": 41188733,
       "tag": "mod-thoriummodbl-v1.7.2.8-r.269",
       "file": "thoriummodbl-1.7.2.8-r.269.bl"
+    },
+    {
+      "uid": "0437fc60-ae93-43c6-af9f-56d107fce4a4",
+      "id": "starfallrelic",
+      "version": "1.2.11-r.2",
+      "baseVersion": "1.2.11-ning.1",
+      "originalSha256": "c720eb9ad353252341dec0c87d3187958e7442f2afd3bb23bf4c5d96c0acd83d",
+      "sha256": "cc9863ad8e754f7ae3e48c22a9953ccb19dae33376c5be27a5e506faf8fe4c22",
+      "size": 7790684,
+      "tag": "mod-starfallrelic-v1.2.11-r.2",
+      "file": "starfallrelic-1.2.11-r.2.bl"
+    },
+    {
+      "uid": "5c1ae0e6-28da-5db4-b929-5ca075471a5a",
+      "id": "wingslotextra",
+      "version": "1.4.9-r.4",
+      "baseVersion": "1.4.9-r.3",
+      "originalSha256": "c2a1eee2265333c7de6527cc4b5eb5278af9c0c1baede4e6b9eca68841a42d27",
+      "sha256": "456a8ac3cdb938415aeef02f5a2731f43bfdc372994009cfa1aa98de76e45b48",
+      "size": 53057,
+      "tag": "mod-wingslotextra-v1.4.9-r.4",
+      "file": "wingslotextra-js-1.4.9-r.4.bl"
     }
   ]
 }

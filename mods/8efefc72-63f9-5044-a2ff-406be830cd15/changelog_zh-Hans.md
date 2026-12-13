@@ -1,3 +1,9 @@
+## 魔法存储 C# 版 0.7.0.11-r.15（2026-12-13）
+
+存储栏和背包改用独立副本显示物品提示，避免预览时的击退加成写回原物品。需要 absoluteAquarian Utilities，联机请使用相同版本。
+
+原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。移动版汉化与维护 柠版泰拉启动器。原许可见包内说明。
+
 # 魔法存储 0.7.0.11-r.14
 
 2026-12-12

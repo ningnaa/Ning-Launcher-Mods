@@ -12843,6 +12843,183 @@
       },
       "runtime": "csharp",
       "updatedAt": "2026-12-11T07:31:49Z"
+    },
+    {
+      "uid": "3148f760-7bd9-401e-9b39-900912f76598",
+      "id": "LittleWhale",
+      "version": "1.0.74",
+      "name": "小肥鱼",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-LittleWhale-v1.0.74/LittleWhale-1.0.74.bl",
+        "sha256": "d333edaf029f65770c596ed0dd52b15ac1ddb32f0447ea69d14879e13b707d6f",
+        "size": 7695001
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description.md",
+        "description_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "3148f760-7bd9-401e-9b39-900912f76598",
+        "id": "LittleWhale",
+        "name": "小肥鱼",
+        "localizedNames": {
+          "zh-Hans": "小肥鱼"
+        },
+        "version": "1.0.74",
+        "authors": [
+          {
+            "name": "大肥鱼 & 半山口的H",
+            "role": "原模组作者"
+          },
+          {
+            "name": "诺谛卡",
+            "role": "诺谛卡"
+          }
+        ],
+        "category": "内容扩展",
+        "summary": "城镇 NPC 小肥鱼与宠物鲸小肥鱼，附带大胃袋随身储物、建造/拆家、物品查询、技能解锁与存档备份。",
+        "localizedSummaries": {
+          "zh-Hans": "城镇 NPC 小肥鱼与宠物鲸小肥鱼，附带大胃袋随身储物、建造/拆家、物品查询、技能解锁与存档备份。"
+        },
+        "description": "﻿# 小肥鱼\n\n模组的目标很直接：少跑几趟箱子，少翻几次合成表，少在建筑和整理物资上消耗时间；需要查资料、找材料、造场地或拆旧建筑时，直接叫小肥鱼帮忙。用更少的辅助模组，做更多的事\n\n原模组作者：大肥鱼 & 半山口的H  \n柠版移植：诺谛卡\n\n## 新手起步\n\n- **新世界就能遇到**：生成新世界时，出生点上方约 100 格会放置一只无家可归的小肥鱼；准备好合格房屋后即可入住\n- **初始物资**：与小肥鱼对话，第二个对话按钮可以领取一次「初始物资」，每个角色只能领一次。里面有基础工具和材料；如果安装了更好的体验或魔法存储，还会追加建造魔杖/金字塔定位球、存储核心/制作单元/存储单元等兼容物品\n- **召唤宠物鲸**：使用神秘鲸币可以召唤或收回宠物鲸「小肥鱼」；鲸币右键可以循环切换「随机」和五种固定外观\n- **主菜单**：宠物鲸「小肥鱼」在场时，点她或按交互键打开聊天框主菜单；主菜单可以翻页，常用选项可以右键收藏并置顶\n\n## 城镇与陪伴\n\n- **小肥鱼服务**：右键对话后可以传送回家或死亡点、使用渔获交易、让她帮忙捡东西、查看刷怪监视、针对性开袋，以及备份人物/世界存档；常用服务可以收藏\n- **小肥鱼商店**：第一个对话按钮打开 11 类分类商店（默认、武器、工具、护甲、饰品、消耗品、放置物、材料、弹药、摸彩袋、杂项）；默认页出售大饭碗、神秘鲸币、拆家魔棒和宠物技能清单\n- **研究上架**：其他分类会把背包、大胃袋以及更好的体验大背包/魔法存储中达到研究数量的物品列出来出售；摸彩袋拥有 1 个即可上架，物品提示会显示研究数量门槛\n- **海滩鱼货**：在海滩还会出售渔获交易中心、白天/夜晚鱼货；安装更好的体验后，击败史莱姆王或克苏鲁之眼会出售自动钓鱼机\n- **NPC 幸福度**：喜欢海洋，讨厌渔夫\n- **宠物鲸「小肥鱼」**：支持五种外观。可以调对话音效、啰嗦程度、认真模式、Q弹 UI 和 UI 跟随；开启二刷助手后，面对已经击败过的 Boss 再次开战时，她会追敌并发射泡泡助战。二刷助手由史莱姆王必掉\n- **聊天收藏**：主菜单选项支持右键收藏/取消收藏，也可以直接点选项右侧的 ☆/★ 收藏，点星标只收藏、不会进入选项；已收藏项带 ★，按收藏顺序排在最前，顺序会写入玩家存档\n- **主菜单挂件**：主菜单有小肥鱼封面和可点击挂件，点击挂件可以切换快报\n\n## 随身储物与合成\n\n- **大胃袋**：独立的随身储物空间，容量可在配置中调整（100–3000，默认 1000）；支持搜索、分类、排序、快速堆叠、一键存入/取出和物品格操作，快速堆叠按钮可长按拖动\n- **随身合成**：提供便携工作台和合成面板，可以直接读取背包、大胃袋里的材料；可开关是否读取附近箱子里的材料，并兼容更好的体验大背包与魔法存储；面板支持可合成/全部、原版/全模组筛选、材料上下位追踪、历史记录和最大数量合成\n- **合成站页**：面板内可以切换合成站页；随身恶魔祭坛 = 魔矿锭×10 + 腐肉×10，随身猩红祭坛 = 猩红矿锭×10 + 椎骨×10，徒手合成；放进大胃袋后提供对应祭坛环境\n- **材料补充**：合成时会从已接入的背包、大胃袋和兼容存储中统计材料；缺料时会按当前接入范围补充，不需要先把材料全部搬到主背包\n\n## 查询与探索\n\n- **物品查询**：查物品来源、用途、合成材料、合成站、生物掉落和历史搜索；支持中文名、英文名以及拼音/首字母匹配，结果可以继续点选追踪；搜索结果按完全同名、前缀、包含、多词和拼音排序，显示总数并分页；物品详情页直接显示掉落 NPC、商店出售、世界箱子和微光来源，来源详情列出完整 NPC 掉落图标与商店列表\n- **背包快捷查询**：背包界面里鼠标指向物品按右键，或按 `G`，直接打开该物品的查询页；不需要先打开聊天菜单再输入名字\n- **找箱子**：直接扫描全世界箱子里的物品，去重后按名称列出；候选页提供搜索按钮，可按中文名、英文名或拼音筛选箱子里的物品；选中物品后，把所有装有它的箱子标在大地图上。候选来自箱子内容，不是只列背包物品\n- **地形扫描**：可扫描金字塔、生命水晶、生命果、微光、蜂巢、丛林神庙、发光蘑菇地、蜘蛛洞、大理石、花岗岩、陨石坑、明胶水晶、世纪之花花苞、最土的块等 14 种目标\n- **刷怪监视**：盯指定掉落并把目标标在地图上；击杀数达到配置阈值后，可以直接找小肥鱼领取保底\n- **信息菜单**：查看当前时间、附近稀有生物、生物掉落，使用「帮我捡东西」；掉落查询会保留最近查过的 NPC 记录\n\n## 建造与拆家\n\n- **六类工程**：地狱直通车、空地、贯穿世界的平台、大型战斗场地、NPC 监狱、钓鱼池\n- **可调参数**：基准点、宽高、平台间距、封边、台阶平台、环境块和池子液体；建造效率可在 1000–4000 之间调整\n- **建造材料**：方块、背景墙、平台和火把都可以在配置里选择材质；默认使用铅砖、石平台和普通火把，也可以换成木材、石板、玻璃、钻石晶莹块等\n- **建造预览**：按规划数据绘制方块、背景墙、平台、家具、火把和液体的真实贴图；支持固定/跟随角色，确认后按当前位置施工，不会先凭空改地图\n- **建造保护**：清场会保留微光及相邻物块/液体；范围内有箱子时会拒绝施工，避免把箱子埋掉或拆坏\n- **钓鱼池**：自定义宽高和液体类型（水/岩浆/蜂蜜），可选择池子在脚下或头顶，适合做钓鱼场、液体农场或装饰水池\n- **NPC 监狱**：按 1–20 间房生成，适合集中安置 NPC；大型战斗场地在平台间隔 10 格及以上时生成 14×14 环境垛，宽高或间距不足时按可用空间自动缩小，不再直接跳过\n- **拆家魔棒**：破坏/放置双页，普通、半砖和四个斜角等六种选区；放置页可开启替换原有物块和墙，带橡皮；支持画笔粗细、分类、候选物品、防误操作确认，鼠标和触屏都能用；开启确认时按住 Shift 可直接施工\n- **拆家掉落**：按原版完整掉落表计算主掉落和次级掉落，家具、平台、多格物都会正常处理；世界树树叶块、红木树叶块不会误掉树叶魔棒\n- **拆家保护**：清场和拆家都会保留微光；拆家还可以单独开关物块、背景墙、液体和宝箱，避免误拆\n\n## 快捷键、右键与收藏\n\n- **默认快捷键**：`I` 与宠物鲸交互；`G` 查询鼠标指向的物品；`L` 打开/关闭大胃袋与工作台；`K` 打开/关闭工作台；`P` 打开/关闭拆家魔棒面板。键位可以在游戏设置的快捷键里修改\n- **触屏按钮**：手机端会生成对应触摸按钮；拆家面板按钮只在手持拆家魔棒时显示，避免平时占位置\n- **背包右键**：背包界面里右键物品直接查询；神秘鲸币右键仍然切换外观，可开启袋子保留原版开袋\n- **右键桥**：PC 直接使用鼠标右键；手机端提供独立的「右键」触摸按钮，把右键状态同步给原版和依赖右键的模组。右键宠物鲸打开菜单、右键拆家魔棒开关面板、绘制中途右键取消、菜单项右键收藏都可以用\n- **右键模组**：内置右键交互能力，功能和「模组右键交互」一致；如果已经单独安装该模组，保留一个右键按钮即可，避免重复\n\n## 成长与解锁\n\n- **技能清单**：共 11 项——信息、大胃袋、帮忙捡东西、存档备份 4 项默认可用；观察物品、刷怪保底、针对性开袋、场地建造、回家、传送、渔获交易 7 项需要点亮\n- **放大“鲸”**（商人出售，基础售价 2 金）：使用后解锁「观察物品」和「刷怪保底服务」\n- **摸彩“鲸”英**（染料商出售，基础售价 4 金）：使用后解锁「针对性开袋」\n- **铸世神“鲸”**（爆破专家出售，基础售价 6 金）：使用后解锁「帮我造场地」\n- **传送魔“鲸”**（哥布林工匠出售，基础售价 5 金）：使用后解锁「回家」和「传送」\n- **渔获交易中心**（小肥鱼商店出售，海滩，基础售价 3 金）：使用后解锁「我要买渔获」\n- **二刷助手**（史莱姆王必掉）：使用后让宠物鲸在你再战已击败 Boss 时追敌助战，不属于上面的 11 项技能\n- 每种解锁道具使用后立即点亮对应技能；已经解锁时再次使用不会消耗\n- 收藏的未解锁选项不会强行显示；解锁后会自动回到主菜单的置顶位置\n\n## 配置、兼容与本地化\n\n- **聊天**：对话音效（可换成小黄鸭）、宠物啰嗦程度（0–20）、认真模式\n- **功能**：建造时是否破坏原有物块/背景墙、建造方块/墙/平台/火把材质、建造效率、建造预览是否跟随角色、拆家是否拆物块/背景墙/液体、拆家确认、Boss 战防误触\n- **UI 与界面**：大胃袋容量（100–3000）、刷怪保底阈值（1–50）、Q弹 UI、UI 跟随宠物\n- **兼容**：更好的体验大背包、魔法存储为可选兼容；没有安装时相关入口会自动跳过\n- **本地化**：中英文本地化，界面和聊天文案随语言切换\n- **适用环境**：主要按单机/本地世界设计；联机网络同步分支尚未完整移植，涉及世界箱子、存档备份等功能时以本地数据为准\n",
+        "blVersion": 3,
+        "entry": "LittleWhale.dll",
+        "gameVersion": [
+          301763,
+          301763
+        ],
+        "dependencies": [],
+        "featured": false,
+        "updated": "2026-12-13"
+      },
+      "runtime": "csharp",
+      "updatedAt": "2026-12-13T11:08:39.345896Z"
+    },
+    {
+      "uid": "e35bbdbd-d2dd-48cc-b895-e8f8c75925de",
+      "id": "NingWhipArchive",
+      "version": "1.0.0",
+      "name": "鞭子拓展-灾厄联动 v1.0.0",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-NingWhipArchive-v1.0.0/NingWhipArchive-1.0.0.bl",
+        "sha256": "97f1878b0212d72cfdb54feb46e23998f72faf5650da8eba81544f94c6d05ce0",
+        "size": 16981719
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "credits.md",
+        "description.md",
+        "description_en-US.md",
+        "description_zh-Hans.md",
+        "license.md"
+      ],
+      "manifest": {
+        "blVersion": 3,
+        "modRuntime": "csharp",
+        "type": "mod",
+        "category": "武器",
+        "author": "冬霖茆",
+        "authors": [
+          {
+            "name": "冬霖茆",
+            "role": "作者"
+          }
+        ],
+        "license": "保留所有权利",
+        "uid": "e35bbdbd-d2dd-48cc-b895-e8f8c75925de",
+        "id": "NingWhipArchive",
+        "entry": "NingWhipArchive.dll",
+        "version": "1.0.0",
+        "name": "鞭子拓展-灾厄联动 v1.0.0",
+        "gameVersion": [
+          301763,
+          301763
+        ],
+        "dependencies": [
+          "ae638aa6-fef0-5958-9587-5ac35faa698c"
+        ],
+        "summary": "45 件可挂召唤标记的兵器，22 件随进度解锁衍生攻击。",
+        "description": "# 鞭子拓展-灾厄联动 v1.0.0\n\n锈港的锚要等铃响才沉。夜行人收起折扇，四只蝶便从扇骨间飞走。到了旅途尽头，拨一下琴，七根弦会各自寻路。\n\n45 件召唤兵器，包含 25 把传统鞭、10 把混合鞭和 10 件异形兵器。快攻利于换目标、续印记，重击适合抓住短暂的破绽。45 件都能施加召唤标记；22 件另有衍生攻击：肉前 2 件、肉后至月亮领主前 6 件、月亮领主后 14 件。\n\n有专属效果的武器可由仆从或哨兵蓄势，敌人头顶的刻度记录进度。部分兵器不发射追击，只提供易伤、护身或回复。除白骨点名册外，有衍生攻击的武器直击追击共享 1.5 秒间隔。易伤和护身类效果取最高值，异常状态受敌怪免疫限制。\n\n定点攻击会留在释放处。流沙驿铃和引雷长桅铺开横线，烬中石榴先炸内圈再推开火浪，失向星鳐斜渡，天图勘误落针，失时摆横扫，折光道岔沿折线弹射。\n\n适配柠版启动器 0.5.5.1、泰拉瑞亚 1.4.6（301763），前置为柠版移植灾厄 2.2.4-r.23。\n\n作者　冬霖茆\n\n## 肉山前\n\n隼尾发条、量潮坠、流沙驿铃、蚌中灯塔、钳口拍子、蚀雨檐、缝云纸燕、琥珀王梭、白骨点名册、绯靛二重奏。\n\n## 肉山后至月亮领主前\n\n听潮蚌、系雷鸢、三冬不渡、锈港遗锚、烬中石榴、三相涡轮、冒名者的冠冕、蕨间放映机、沉沙钩、失向星鳐、熔潮摆渡人、空巢信标、陵寝垂衡、天图勘误。\n\n## 月亮领主后至神明吞噬者前\n\n缺月仪、守火人之誓、逆风翎、白昼遗骸、铜绿春汛、静默纺锤、引雷长桅、夜行折扇、溺魂灯塔、深沟咬合线、坏血陈酿。\n\n## 神明吞噬者后\n\n失时摆、蚀相轮、极夜骨笛、烬羽归巢、龙骸编钟、极限差分、折光道岔、绛庭缄、沉灰弥撒、万籁归弦。",
+        "localizedDescriptions": {
+          "zh-Hans": "# 鞭子拓展-灾厄联动 v1.0.0\n\n锈港的锚要等铃响才沉。夜行人收起折扇，四只蝶便从扇骨间飞走。到了旅途尽头，拨一下琴，七根弦会各自寻路。\n\n45 件召唤兵器，包含 25 把传统鞭、10 把混合鞭和 10 件异形兵器。快攻利于换目标、续印记，重击适合抓住短暂的破绽。45 件都能施加召唤标记；22 件另有衍生攻击：肉前 2 件、肉后至月亮领主前 6 件、月亮领主后 14 件。\n\n有专属效果的武器可由仆从或哨兵蓄势，敌人头顶的刻度记录进度。部分兵器不发射追击，只提供易伤、护身或回复。除白骨点名册外，有衍生攻击的武器直击追击共享 1.5 秒间隔。易伤和护身类效果取最高值，异常状态受敌怪免疫限制。\n\n定点攻击会留在释放处。流沙驿铃和引雷长桅铺开横线，烬中石榴先炸内圈再推开火浪，失向星鳐斜渡，天图勘误落针，失时摆横扫，折光道岔沿折线弹射。\n\n适配柠版启动器 0.5.5.1、泰拉瑞亚 1.4.6（301763），前置为柠版移植灾厄 2.2.4-r.23。\n\n作者　冬霖茆\n\n## 肉山前\n\n隼尾发条、量潮坠、流沙驿铃、蚌中灯塔、钳口拍子、蚀雨檐、缝云纸燕、琥珀王梭、白骨点名册、绯靛二重奏。\n\n## 肉山后至月亮领主前\n\n听潮蚌、系雷鸢、三冬不渡、锈港遗锚、烬中石榴、三相涡轮、冒名者的冠冕、蕨间放映机、沉沙钩、失向星鳐、熔潮摆渡人、空巢信标、陵寝垂衡、天图勘误。\n\n## 月亮领主后至神明吞噬者前\n\n缺月仪、守火人之誓、逆风翎、白昼遗骸、铜绿春汛、静默纺锤、引雷长桅、夜行折扇、溺魂灯塔、深沟咬合线、坏血陈酿。\n\n## 神明吞噬者后\n\n失时摆、蚀相轮、极夜骨笛、烬羽归巢、龙骸编钟、极限差分、折光道岔、绛庭缄、沉灰弥撒、万籁归弦。",
+          "en-US": "# 鞭子拓展-灾厄联动 v1.0.0\n\nForty-five summon weapons include 25 whips, ten hybrids and ten unconventional instruments. A quick fan keeps a mark alive. The great harbor anchor rewards a deliberate cast. The final lyre sends seven separate waves across the field.\n\nAll 45 weapons apply summon tags. Twenty-two have follow-up attacks: 2 before Hardmode, 6 before Moon Lord in Hardmode, and 14 after Moon Lord. Some of the others grant summon bonuses, wards or healing instead. Minions and sentries build the marked weapon’s effect, with progress shown above the enemy. Where available, direct-hit follow-ups share a 1.5 s cooldown; Ossuary Roll Call has its own timer. The strongest matching ward or summon bonus applies. Enemies can resist debuffs.\n\nRequires Ning Launcher 0.5.5.1, Terraria 1.4.6 build 301763 and the Ning Calamity port 2.2.4-r.23.\n\nAuthor  冬霖茆\n\n## Before Hardmode\n\nKestrel Winder, Brine Plummet, Dunepost Rattle, Nacre Beacon, Clawstep, Caustic Eaves, Cirrus Courier, Matriarch's Shuttle, Ossuary Roll Call, Viscous Counterpoint.\n\n## Hardmode to Moon Lord\n\nSounding Shell, Thunder Kite, The Tern That Stayed, Verdigris Anchorage, Embergranate, Triphase Rotor, Pretender’s Coronet, Fernlight Reel, Siltburied Hook, The Unmoored Ray, Ferryman of the Melt, Vacant Hive Beacon, Sepulchral Plumb, Errata of the Firmament.\n\n## After Moon Lord, before the Devourer\n\nThe Missing Meridian, The Stoker's Vow, Upwind Fletching, Remains of Noon, Verdigris Freshet, Spindle of Stillness, The Fulgur Mast, The Nightward Fan, The Drowned Belfry, Hadal Bite Line, The Bitter Vintage.\n\n## The Devourer to endgame\n\nThe Missing Second, Wheel of the Black Sun, Fife of the Polar Night, Backdraft Pinion, Carillon of the Last Wyrm, Finite Difference, Spectral Switchpoint, Seal of the Scarlet Court, Requiem in Cinders, The Chord That Ended All."
+        },
+        "localizedNames": {
+          "zh-Hans": "鞭子拓展-灾厄联动 v1.0.0",
+          "en-US": "鞭子拓展-灾厄联动 v1.0.0"
+        }
+      },
+      "runtime": "csharp",
+      "updatedAt": "2026-12-13T11:08:47.424890Z"
+    },
+    {
+      "uid": "9d29e31d-1d52-4b52-9e7b-280600e4cd92",
+      "id": "WhipTides",
+      "version": "0.7.2",
+      "name": "千绳志 · 原版鞭子拓展",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-WhipTides-v0.7.2/WhipTides-0.7.2.bl",
+        "sha256": "fab9a5cc54213291f69009896b58356cee4753811c7a340ad149f0e883f0ea4a",
+        "size": 576782
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "credits.md",
+        "description.md",
+        "description_en-US.md",
+        "description_zh-Hans.md",
+        "license.md"
+      ],
+      "manifest": {
+        "uid": "9d29e31d-1d52-4b52-9e7b-280600e4cd92",
+        "id": "WhipTides",
+        "name": "千绳志 · 原版鞭子拓展",
+        "version": "0.7.2",
+        "authors": [
+          {
+            "name": "冬霖茆",
+            "role": "作者"
+          }
+        ],
+        "type": "mod",
+        "category": "武器",
+        "blVersion": 3,
+        "modRuntime": "csharp",
+        "entry": "WhipTides.dll",
+        "gameVersion": [
+          301763,
+          301763
+        ],
+        "dependencies": [],
+        "summary": "八把召唤师鞭子，从孢灯索一路制作到能唤出虹门的天顶鞭。",
+        "localizedNames": {
+          "zh-Hans": "千绳志 · 原版鞭子拓展",
+          "en-US": "Whip Tides"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "八把召唤师鞭子，从孢灯索一路制作到能唤出虹门的天顶鞭。",
+          "en-US": "Eight summoner whips, from the Spore Lantern to the rainbow-gated Zenith Whip."
+        },
+        "author": "冬霖茆",
+        "description": "《千绳志》为召唤师新增八把原创鞭子。前七把用原版材料制作，配方随探索、首领战和事件解锁，不需要其他模组。\n\n## 困难模式前\n\n- **孢灯索**：用地下发光蘑菇编成。鞭击吸取少量生命，敌怪身上的孢子叠满后爆开。\n- **蜜蜡铃**：击败蜂后后用蜂蜡等材料制成。命中唤来小蜜蜂，蜂撞到敌怪才使它中毒。\n\n## 困难模式后\n\n- **逆鳞齿**：收齐机械三王的魂，铸出能召来小机械眼的鞭子。\n- **雪烛链**：击败霜月的冰雪女王后可制作。飞晶命中叠冰印，冻住的敌怪再受伤便会迸裂。\n- **日冕节**：击败石巨人后，用神庙材料制成。日门开启，三枚火球沿不同弧线飞出。\n- **异频导索**：用火星暴乱的材料制成，命中召来从船腹垂直发射激光的小飞碟。\n- **狱翼龙鞭**：完成三级撒旦军队后可制作，鞭击点燃狱炎，并唤出双足翼龙的冲撞幻影。\n\n## 月亮领主之后\n\n- **天顶鞭**：在远古操纵机旁，将 18 把原版鞭子各消耗一次，先合成**旧世鞭印**和**星轨鞭印**。用这两道鞭印、七把模组鞭各一把、12 枚夜明锭合成天顶鞭。\n- 挥舞时只出现天顶鞭本体，鞭尖斩出虹弧，挥速极快、射程极长。命中才触发原版鞭效与七把模组鞭的衍生攻击，部分效果仍按原本条件触发。\n- 虹门依次射出七枚棱镜。每枚棱镜命中都会炸开，并在同一敌怪身上加一层虹印；未续层时虹印保留 8 秒。达到 20 层时清空虹印，引发棱镜大爆炸，造成天顶鞭面板伤害的 800%。\n- 手持时可同时保留最多 26 种鞭类召唤标记；切换武器便恢复饰品提供的上限。蛇形手环协同与银护腕的延长持续时间仍然适用。独立音效和物品栏虹光动画保留。\n\n八把鞭子各有专属命中效果、音效和物品栏动画。使用原版召唤师饰品也能获得相应的射程、挥速和标记加成。\n\n作者：冬霖茆",
+        "localizedDescriptions": {
+          "zh-Hans": "《千绳志》为召唤师新增八把原创鞭子。前七把用原版材料制作，配方随探索、首领战和事件解锁，不需要其他模组。\n\n## 困难模式前\n\n- **孢灯索**：用地下发光蘑菇编成。鞭击吸取少量生命，敌怪身上的孢子叠满后爆开。\n- **蜜蜡铃**：击败蜂后后用蜂蜡等材料制成。命中唤来小蜜蜂，蜂撞到敌怪才使它中毒。\n\n## 困难模式后\n\n- **逆鳞齿**：收齐机械三王的魂，铸出能召来小机械眼的鞭子。\n- **雪烛链**：击败霜月的冰雪女王后可制作。飞晶命中叠冰印，冻住的敌怪再受伤便会迸裂。\n- **日冕节**：击败石巨人后，用神庙材料制成。日门开启，三枚火球沿不同弧线飞出。\n- **异频导索**：用火星暴乱的材料制成，命中召来从船腹垂直发射激光的小飞碟。\n- **狱翼龙鞭**：完成三级撒旦军队后可制作，鞭击点燃狱炎，并唤出双足翼龙的冲撞幻影。\n\n## 月亮领主之后\n\n- **天顶鞭**：在远古操纵机旁，将 18 把原版鞭子各消耗一次，先合成**旧世鞭印**和**星轨鞭印**。用这两道鞭印、七把模组鞭各一把、12 枚夜明锭合成天顶鞭。\n- 挥舞时只出现天顶鞭本体，鞭尖斩出虹弧，挥速极快、射程极长。命中才触发原版鞭效与七把模组鞭的衍生攻击，部分效果仍按原本条件触发。\n- 虹门依次射出七枚棱镜。每枚棱镜命中都会炸开，并在同一敌怪身上加一层虹印；未续层时虹印保留 8 秒。达到 20 层时清空虹印，引发棱镜大爆炸，造成天顶鞭面板伤害的 800%。\n- 手持时可同时保留最多 26 种鞭类召唤标记；切换武器便恢复饰品提供的上限。蛇形手环协同与银护腕的延长持续时间仍然适用。独立音效和物品栏虹光动画保留。\n\n八把鞭子各有专属命中效果、音效和物品栏动画。使用原版召唤师饰品也能获得相应的射程、挥速和标记加成。\n\n作者：冬霖茆",
+          "en-US": "Whip Tides adds eight original summoner whips. The first seven use vanilla crafting materials, and recipes unlock through exploration, boss fights, and events.\n\n## Before Hardmode\n\n- **Spore Lantern** attaches glowing spores and restores a little life on hit.\n- **Waxbell** calls a bee after a hit. Only its sting poisons the enemy.\n\n## Hardmode\n\n- **Ratchet** channels the three mechanical bosses and calls a miniature laser eye.\n- **Frost Lantern** sends a diving crystal that builds marks. A frozen enemy shatters when struck.\n- **Corona Link** opens a solar gate that sends three fireballs along separate paths.\n- **Signal Jolt** calls a saucer that fires straight down.\n- **Wyrmtalon Lash** inflicts Hellfire and shows a wyvern's charge.\n\n## After Moon Lord\n\n- **Zenith Whip**: use all 18 vanilla whips to craft the Oldworld and Starpath Lash Seals at the Ancient Manipulator. Combine the two seals with one of each of the seven mod whips and 12 Luminite Bars.\n- Only the Zenith Whip itself is drawn during a swing. Its fast, long lash leaves a single prismatic flash. Direct hits invoke vanilla whip effects and all seven mod whips' secondary attacks under their individual conditions.\n- A rainbow gate fires seven prisms. Each prism bursts on contact and adds one mark to its target. Marks last eight seconds without a refresh. At 20 marks, consume them to erupt for 800% of the Zenith Whip's displayed damage.\n- Holding the whip raises the tag limit to 26. Switching away restores the accessory-based limit. Snake Band synergy, Silver Bracer duration, the animated inventory icon, and the original sounds remain.\n\nEach whip has its own hit effects, sounds and animated inventory icon. No other mods are required.\n\nAuthor: 冬霖茆"
+        },
+        "license": "保留所有权利"
+      },
+      "runtime": "csharp",
+      "updatedAt": "2026-12-13T11:08:50.339691Z"
     }
   ],
   "featured": [

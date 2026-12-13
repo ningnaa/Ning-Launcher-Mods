@@ -1,0 +1,36 @@
+{
+  "blVersion": 3,
+  "modRuntime": "csharp",
+  "type": "mod",
+  "category": "武器",
+  "author": "冬霖茆",
+  "authors": [
+    {
+      "name": "冬霖茆",
+      "role": "作者"
+    }
+  ],
+  "license": "保留所有权利",
+  "uid": "e35bbdbd-d2dd-48cc-b895-e8f8c75925de",
+  "id": "NingWhipArchive",
+  "entry": "NingWhipArchive.dll",
+  "version": "1.0.0",
+  "name": "鞭子拓展-灾厄联动 v1.0.0",
+  "gameVersion": [
+    301763,
+    301763
+  ],
+  "dependencies": [
+    "ae638aa6-fef0-5958-9587-5ac35faa698c"
+  ],
+  "summary": "45 件可挂召唤标记的兵器，22 件随进度解锁衍生攻击。",
+  "description": "# 鞭子拓展-灾厄联动 v1.0.0\n\n锈港的锚要等铃响才沉。夜行人收起折扇，四只蝶便从扇骨间飞走。到了旅途尽头，拨一下琴，七根弦会各自寻路。\n\n45 件召唤兵器，包含 25 把传统鞭、10 把混合鞭和 10 件异形兵器。快攻利于换目标、续印记，重击适合抓住短暂的破绽。45 件都能施加召唤标记；22 件另有衍生攻击：肉前 2 件、肉后至月亮领主前 6 件、月亮领主后 14 件。\n\n有专属效果的武器可由仆从或哨兵蓄势，敌人头顶的刻度记录进度。部分兵器不发射追击，只提供易伤、护身或回复。除白骨点名册外，有衍生攻击的武器直击追击共享 1.5 秒间隔。易伤和护身类效果取最高值，异常状态受敌怪免疫限制。\n\n定点攻击会留在释放处。流沙驿铃和引雷长桅铺开横线，烬中石榴先炸内圈再推开火浪，失向星鳐斜渡，天图勘误落针，失时摆横扫，折光道岔沿折线弹射。\n\n适配柠版启动器 0.5.5.1、泰拉瑞亚 1.4.6（301763），前置为柠版移植灾厄 2.2.4-r.23。\n\n作者　冬霖茆\n\n## 肉山前\n\n隼尾发条、量潮坠、流沙驿铃、蚌中灯塔、钳口拍子、蚀雨檐、缝云纸燕、琥珀王梭、白骨点名册、绯靛二重奏。\n\n## 肉山后至月亮领主前\n\n听潮蚌、系雷鸢、三冬不渡、锈港遗锚、烬中石榴、三相涡轮、冒名者的冠冕、蕨间放映机、沉沙钩、失向星鳐、熔潮摆渡人、空巢信标、陵寝垂衡、天图勘误。\n\n## 月亮领主后至神明吞噬者前\n\n缺月仪、守火人之誓、逆风翎、白昼遗骸、铜绿春汛、静默纺锤、引雷长桅、夜行折扇、溺魂灯塔、深沟咬合线、坏血陈酿。\n\n## 神明吞噬者后\n\n失时摆、蚀相轮、极夜骨笛、烬羽归巢、龙骸编钟、极限差分、折光道岔、绛庭缄、沉灰弥撒、万籁归弦。",
+  "localizedDescriptions": {
+    "zh-Hans": "# 鞭子拓展-灾厄联动 v1.0.0\n\n锈港的锚要等铃响才沉。夜行人收起折扇，四只蝶便从扇骨间飞走。到了旅途尽头，拨一下琴，七根弦会各自寻路。\n\n45 件召唤兵器，包含 25 把传统鞭、10 把混合鞭和 10 件异形兵器。快攻利于换目标、续印记，重击适合抓住短暂的破绽。45 件都能施加召唤标记；22 件另有衍生攻击：肉前 2 件、肉后至月亮领主前 6 件、月亮领主后 14 件。\n\n有专属效果的武器可由仆从或哨兵蓄势，敌人头顶的刻度记录进度。部分兵器不发射追击，只提供易伤、护身或回复。除白骨点名册外，有衍生攻击的武器直击追击共享 1.5 秒间隔。易伤和护身类效果取最高值，异常状态受敌怪免疫限制。\n\n定点攻击会留在释放处。流沙驿铃和引雷长桅铺开横线，烬中石榴先炸内圈再推开火浪，失向星鳐斜渡，天图勘误落针，失时摆横扫，折光道岔沿折线弹射。\n\n适配柠版启动器 0.5.5.1、泰拉瑞亚 1.4.6（301763），前置为柠版移植灾厄 2.2.4-r.23。\n\n作者　冬霖茆\n\n## 肉山前\n\n隼尾发条、量潮坠、流沙驿铃、蚌中灯塔、钳口拍子、蚀雨檐、缝云纸燕、琥珀王梭、白骨点名册、绯靛二重奏。\n\n## 肉山后至月亮领主前\n\n听潮蚌、系雷鸢、三冬不渡、锈港遗锚、烬中石榴、三相涡轮、冒名者的冠冕、蕨间放映机、沉沙钩、失向星鳐、熔潮摆渡人、空巢信标、陵寝垂衡、天图勘误。\n\n## 月亮领主后至神明吞噬者前\n\n缺月仪、守火人之誓、逆风翎、白昼遗骸、铜绿春汛、静默纺锤、引雷长桅、夜行折扇、溺魂灯塔、深沟咬合线、坏血陈酿。\n\n## 神明吞噬者后\n\n失时摆、蚀相轮、极夜骨笛、烬羽归巢、龙骸编钟、极限差分、折光道岔、绛庭缄、沉灰弥撒、万籁归弦。",
+    "en-US": "# 鞭子拓展-灾厄联动 v1.0.0\n\nForty-five summon weapons include 25 whips, ten hybrids and ten unconventional instruments. A quick fan keeps a mark alive. The great harbor anchor rewards a deliberate cast. The final lyre sends seven separate waves across the field.\n\nAll 45 weapons apply summon tags. Twenty-two have follow-up attacks: 2 before Hardmode, 6 before Moon Lord in Hardmode, and 14 after Moon Lord. Some of the others grant summon bonuses, wards or healing instead. Minions and sentries build the marked weapon’s effect, with progress shown above the enemy. Where available, direct-hit follow-ups share a 1.5 s cooldown; Ossuary Roll Call has its own timer. The strongest matching ward or summon bonus applies. Enemies can resist debuffs.\n\nRequires Ning Launcher 0.5.5.1, Terraria 1.4.6 build 301763 and the Ning Calamity port 2.2.4-r.23.\n\nAuthor  冬霖茆\n\n## Before Hardmode\n\nKestrel Winder, Brine Plummet, Dunepost Rattle, Nacre Beacon, Clawstep, Caustic Eaves, Cirrus Courier, Matriarch's Shuttle, Ossuary Roll Call, Viscous Counterpoint.\n\n## Hardmode to Moon Lord\n\nSounding Shell, Thunder Kite, The Tern That Stayed, Verdigris Anchorage, Embergranate, Triphase Rotor, Pretender’s Coronet, Fernlight Reel, Siltburied Hook, The Unmoored Ray, Ferryman of the Melt, Vacant Hive Beacon, Sepulchral Plumb, Errata of the Firmament.\n\n## After Moon Lord, before the Devourer\n\nThe Missing Meridian, The Stoker's Vow, Upwind Fletching, Remains of Noon, Verdigris Freshet, Spindle of Stillness, The Fulgur Mast, The Nightward Fan, The Drowned Belfry, Hadal Bite Line, The Bitter Vintage.\n\n## The Devourer to endgame\n\nThe Missing Second, Wheel of the Black Sun, Fife of the Polar Night, Backdraft Pinion, Carillon of the Last Wyrm, Finite Difference, Spectral Switchpoint, Seal of the Scarlet Court, Requiem in Cinders, The Chord That Ended All."
+  },
+  "localizedNames": {
+    "zh-Hans": "鞭子拓展-灾厄联动 v1.0.0",
+    "en-US": "鞭子拓展-灾厄联动 v1.0.0"
+  }
+}

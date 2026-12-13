@@ -1,0 +1,38 @@
+{
+  "uid": "9d29e31d-1d52-4b52-9e7b-280600e4cd92",
+  "id": "WhipTides",
+  "name": "千绳志 · 原版鞭子拓展",
+  "version": "0.7.2",
+  "authors": [
+    {
+      "name": "冬霖茆",
+      "role": "作者"
+    }
+  ],
+  "type": "mod",
+  "category": "武器",
+  "blVersion": 3,
+  "modRuntime": "csharp",
+  "entry": "WhipTides.dll",
+  "gameVersion": [
+    301763,
+    301763
+  ],
+  "dependencies": [],
+  "summary": "八把召唤师鞭子，从孢灯索一路制作到能唤出虹门的天顶鞭。",
+  "localizedNames": {
+    "zh-Hans": "千绳志 · 原版鞭子拓展",
+    "en-US": "Whip Tides"
+  },
+  "localizedSummaries": {
+    "zh-Hans": "八把召唤师鞭子，从孢灯索一路制作到能唤出虹门的天顶鞭。",
+    "en-US": "Eight summoner whips, from the Spore Lantern to the rainbow-gated Zenith Whip."
+  },
+  "author": "冬霖茆",
+  "description": "《千绳志》为召唤师新增八把原创鞭子。前七把用原版材料制作，配方随探索、首领战和事件解锁，不需要其他模组。\n\n## 困难模式前\n\n- **孢灯索**：用地下发光蘑菇编成。鞭击吸取少量生命，敌怪身上的孢子叠满后爆开。\n- **蜜蜡铃**：击败蜂后后用蜂蜡等材料制成。命中唤来小蜜蜂，蜂撞到敌怪才使它中毒。\n\n## 困难模式后\n\n- **逆鳞齿**：收齐机械三王的魂，铸出能召来小机械眼的鞭子。\n- **雪烛链**：击败霜月的冰雪女王后可制作。飞晶命中叠冰印，冻住的敌怪再受伤便会迸裂。\n- **日冕节**：击败石巨人后，用神庙材料制成。日门开启，三枚火球沿不同弧线飞出。\n- **异频导索**：用火星暴乱的材料制成，命中召来从船腹垂直发射激光的小飞碟。\n- **狱翼龙鞭**：完成三级撒旦军队后可制作，鞭击点燃狱炎，并唤出双足翼龙的冲撞幻影。\n\n## 月亮领主之后\n\n- **天顶鞭**：在远古操纵机旁，将 18 把原版鞭子各消耗一次，先合成**旧世鞭印**和**星轨鞭印**。用这两道鞭印、七把模组鞭各一把、12 枚夜明锭合成天顶鞭。\n- 挥舞时只出现天顶鞭本体，鞭尖斩出虹弧，挥速极快、射程极长。命中才触发原版鞭效与七把模组鞭的衍生攻击，部分效果仍按原本条件触发。\n- 虹门依次射出七枚棱镜。每枚棱镜命中都会炸开，并在同一敌怪身上加一层虹印；未续层时虹印保留 8 秒。达到 20 层时清空虹印，引发棱镜大爆炸，造成天顶鞭面板伤害的 800%。\n- 手持时可同时保留最多 26 种鞭类召唤标记；切换武器便恢复饰品提供的上限。蛇形手环协同与银护腕的延长持续时间仍然适用。独立音效和物品栏虹光动画保留。\n\n八把鞭子各有专属命中效果、音效和物品栏动画。使用原版召唤师饰品也能获得相应的射程、挥速和标记加成。\n\n作者：冬霖茆",
+  "localizedDescriptions": {
+    "zh-Hans": "《千绳志》为召唤师新增八把原创鞭子。前七把用原版材料制作，配方随探索、首领战和事件解锁，不需要其他模组。\n\n## 困难模式前\n\n- **孢灯索**：用地下发光蘑菇编成。鞭击吸取少量生命，敌怪身上的孢子叠满后爆开。\n- **蜜蜡铃**：击败蜂后后用蜂蜡等材料制成。命中唤来小蜜蜂，蜂撞到敌怪才使它中毒。\n\n## 困难模式后\n\n- **逆鳞齿**：收齐机械三王的魂，铸出能召来小机械眼的鞭子。\n- **雪烛链**：击败霜月的冰雪女王后可制作。飞晶命中叠冰印，冻住的敌怪再受伤便会迸裂。\n- **日冕节**：击败石巨人后，用神庙材料制成。日门开启，三枚火球沿不同弧线飞出。\n- **异频导索**：用火星暴乱的材料制成，命中召来从船腹垂直发射激光的小飞碟。\n- **狱翼龙鞭**：完成三级撒旦军队后可制作，鞭击点燃狱炎，并唤出双足翼龙的冲撞幻影。\n\n## 月亮领主之后\n\n- **天顶鞭**：在远古操纵机旁，将 18 把原版鞭子各消耗一次，先合成**旧世鞭印**和**星轨鞭印**。用这两道鞭印、七把模组鞭各一把、12 枚夜明锭合成天顶鞭。\n- 挥舞时只出现天顶鞭本体，鞭尖斩出虹弧，挥速极快、射程极长。命中才触发原版鞭效与七把模组鞭的衍生攻击，部分效果仍按原本条件触发。\n- 虹门依次射出七枚棱镜。每枚棱镜命中都会炸开，并在同一敌怪身上加一层虹印；未续层时虹印保留 8 秒。达到 20 层时清空虹印，引发棱镜大爆炸，造成天顶鞭面板伤害的 800%。\n- 手持时可同时保留最多 26 种鞭类召唤标记；切换武器便恢复饰品提供的上限。蛇形手环协同与银护腕的延长持续时间仍然适用。独立音效和物品栏虹光动画保留。\n\n八把鞭子各有专属命中效果、音效和物品栏动画。使用原版召唤师饰品也能获得相应的射程、挥速和标记加成。\n\n作者：冬霖茆",
+    "en-US": "Whip Tides adds eight original summoner whips. The first seven use vanilla crafting materials, and recipes unlock through exploration, boss fights, and events.\n\n## Before Hardmode\n\n- **Spore Lantern** attaches glowing spores and restores a little life on hit.\n- **Waxbell** calls a bee after a hit. Only its sting poisons the enemy.\n\n## Hardmode\n\n- **Ratchet** channels the three mechanical bosses and calls a miniature laser eye.\n- **Frost Lantern** sends a diving crystal that builds marks. A frozen enemy shatters when struck.\n- **Corona Link** opens a solar gate that sends three fireballs along separate paths.\n- **Signal Jolt** calls a saucer that fires straight down.\n- **Wyrmtalon Lash** inflicts Hellfire and shows a wyvern's charge.\n\n## After Moon Lord\n\n- **Zenith Whip**: use all 18 vanilla whips to craft the Oldworld and Starpath Lash Seals at the Ancient Manipulator. Combine the two seals with one of each of the seven mod whips and 12 Luminite Bars.\n- Only the Zenith Whip itself is drawn during a swing. Its fast, long lash leaves a single prismatic flash. Direct hits invoke vanilla whip effects and all seven mod whips' secondary attacks under their individual conditions.\n- A rainbow gate fires seven prisms. Each prism bursts on contact and adds one mark to its target. Marks last eight seconds without a refresh. At 20 marks, consume them to erupt for 800% of the Zenith Whip's displayed damage.\n- Holding the whip raises the tag limit to 26. Switching away restores the accessory-based limit. Snake Band synergy, Silver Bracer duration, the animated inventory icon, and the original sounds remain.\n\nEach whip has its own hit effects, sounds and animated inventory icon. No other mods are required.\n\nAuthor: 冬霖茆"
+  },
+  "license": "保留所有权利"
+}

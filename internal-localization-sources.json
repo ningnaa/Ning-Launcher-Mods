@@ -4993,6 +4993,17 @@
       "size": 9428670,
       "tag": "mod-ImproveGame-v1.8.2-r.20",
       "file": "ImproveGame-1.8.2-r.20.bl"
+    },
+    {
+      "uid": "f7c355cb-8b92-4b31-9a92-5e3fbb23f4db",
+      "id": "split",
+      "version": "1.0.5-r.6",
+      "baseVersion": "1.0.5-r.5",
+      "originalSha256": "2a67a16ffce316468e8a5fbd11ef9da4c3c0bbe0526e90840bc8e054b2992b3f",
+      "sha256": "61c89f93943d2809d55f62e4ccba5627d1fff7da1ec427b771f9554c55a2d148",
+      "size": 42397629,
+      "tag": "mod-split-v1.0.5-r.6",
+      "file": "split-1.0.5-r.6.bl"
     }
   ]
 }

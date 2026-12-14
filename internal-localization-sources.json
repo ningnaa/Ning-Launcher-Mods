@@ -5037,6 +5037,90 @@
       "size": 1348128,
       "tag": "mod-MagicStorage-v0.7.0.11-r.15",
       "file": "MagicStorage-0.7.0.11-r.15.bl"
+    },
+    {
+      "uid": "3f9a1c62-8d47-4b1e-9a55-7c2e0d41b8f3",
+      "id": "oath",
+      "version": "10.30.4",
+      "baseVersion": null,
+      "originalSha256": "17ade0424442739380f9dbc282e3da346fac097ff7e5d3f7e551db5b51f5fb51",
+      "sha256": "ff2772d574477be7a235c5aa4e46ebba6f309ac67473cd5594a0ec684b18e5f2",
+      "size": 70587,
+      "tag": "mod-oath-v10.30.4",
+      "file": "oath-10.30.4.bl",
+      "name": "誓约"
+    },
+    {
+      "uid": "3148f760-7bd9-401e-9b39-900912f76598",
+      "id": "LittleWhale",
+      "version": "1.0.82",
+      "baseVersion": "1.0.74",
+      "originalSha256": "77ca54df0161f0389189142970be44ceeed0b63226937dde2e45373822990d46",
+      "sha256": "9f33d94a2a25d97de30d90f0cb8019d3c1a015f953db77eae4f79f535625cb34",
+      "size": 7700706,
+      "tag": "mod-LittleWhale-v1.0.82",
+      "file": "LittleWhale-1.0.82.bl",
+      "name": "小肥鱼"
+    },
+    {
+      "uid": "d224fff2-6731-4fe5-a726-ad3b8eb3c89a",
+      "id": "MeleeWeaponEffects",
+      "version": "1.9.5",
+      "baseVersion": "1.8.78",
+      "originalSha256": "c4d9ec31e65dd5aa95068a51a08843f42e600c61528e52b648ed7846bef16a24",
+      "sha256": "7970d81daee1a417338bf3de45a040a2ee1a956cabac2283a8c19f4e72f7c24b",
+      "size": 921756,
+      "tag": "mod-MeleeWeaponEffects-v1.9.5",
+      "file": "MeleeWeaponEffects-1.9.5.bl",
+      "name": "近战特效修改"
+    },
+    {
+      "uid": "11c57799-3247-4d9e-9013-3c745601d26e",
+      "id": "HattoriKatana",
+      "version": "1.7.4",
+      "baseVersion": "1.7.0",
+      "originalSha256": "c3594b189f5aec5d171c4557f907ed396dd0e68d57d56fa9b0b6d07e76173e0f",
+      "sha256": "d1ccb9c0944d74f80477a52e083f507bd69aafbeb9d5742051b44c5c1267fdcd",
+      "size": 364891,
+      "tag": "mod-HattoriKatana-v1.7.4",
+      "file": "HattoriKatana-1.7.4.bl",
+      "name": "服部的武士刀"
+    },
+    {
+      "uid": "8f4c2d61-7a3e-4b95-a1c8-3d6e0f2b9a47",
+      "id": "AutoWork",
+      "version": "0.16.4",
+      "baseVersion": "0.15.0",
+      "originalSha256": "ad02f524ee33e55fa83f97141a93319a287ffbcd98000a3e21e6c179c13e6db4",
+      "sha256": "fcdead31502b8fc88c5e9c447841a214d10094fa87c9268219967b0b4d3bbe23",
+      "size": 187534,
+      "tag": "mod-AutoWork-v0.16.4",
+      "file": "AutoWork-0.16.4.bl",
+      "name": "自动打工"
+    },
+    {
+      "uid": "59b65a20-d78d-41f4-b2ac-f767494340e5",
+      "id": "VanitySlots",
+      "version": "2.0.0",
+      "baseVersion": null,
+      "originalSha256": "f1c34c8046b35ffedb584dc2b468e3e1e0fdcb0a4f1a7df133ab31a616d153de",
+      "sha256": "9d4ee96120f1ab3a3e565c33c7b36645af323bd4938b9a686bd2a84e5b987bdc",
+      "size": 248658,
+      "tag": "mod-VanitySlots-v2.0.0",
+      "file": "VanitySlots-2.0.0.bl",
+      "name": "衣甲同效"
+    },
+    {
+      "uid": "f7c355cb-8b92-4b31-9a92-5e3fbb23f4db",
+      "id": "split",
+      "version": "1.0.5-r.7",
+      "baseVersion": "1.0.5-r.6",
+      "originalSha256": "c935655f50da4b0e1fe336e4f2c1315e2b83cf056704edd7b7279dacf8f76e9b",
+      "sha256": "607950da0a94a75d849a84281ebbbaa6d3e1c58828cdb6d306e311d64ab85a46",
+      "size": 42398462,
+      "tag": "mod-split-v1.0.5-r.7",
+      "file": "split-1.0.5-r.7.bl",
+      "name": "裂痕"
     }
   ]
 }

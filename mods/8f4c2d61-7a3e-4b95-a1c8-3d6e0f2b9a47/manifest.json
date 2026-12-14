@@ -6,38 +6,38 @@
     "zh-Hans": "自动打工",
     "en-US": "Auto Work"
   },
-  "version": "0.15.0",
+  "version": "0.16.4",
   "authors": [
     {
       "name": "小绿",
       "role": "作者",
-      "avatar": "xiaolv.png",
+      "avatar": "authors/xiaolv.png",
       "color": "#7DCB8B"
     }
   ],
   "category": "工具",
-  "summary": "提供自动钓鱼、砍树、建造、喝药和分类入箱。",
+  "summary": "自动打工是一个移动端泰拉瑞亚便利模组，把重复的采集和建造工作交给角色完成。",
   "localizedSummaries": {
-    "zh-Hans": "提供自动钓鱼、砍树、建造、喝药和分类入箱。",
-    "en-US": "Opened from a game-native touch button. Five toggles: auto fishing, auto tree chopping with item magnet, a platform-tower house builder, an arena platform builder, and auto potion drinking. All vanilla logic, real materials."
+    "zh-Hans": "自动打工是一个移动端泰拉瑞亚便利模组，把重复的采集和建造工作交给角色完成。",
+    "en-US": "A mobile convenience mod for fishing, chopping, building, arena platforms, potion use and chest sorting."
   },
   "license": "MIT",
-  "updated": "2026-12-09",
+  "updated": "2026-12-14",
   "blVersion": 3,
   "gameVersion": [
     301720,
     301763
   ],
   "dependencies": [],
-  "entry": "AutoWork.cs",
+  "entry": "AutoWork.dll",
   "icon": "icon.png",
   "type": "mod",
-  "description": "提供自动钓鱼、砍树、建造、喝药和分类入箱。",
+  "description": "## 自动打工 0.16.4（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301720 至 301763。小绿（作者）。\n\n自动打工是一个移动端泰拉瑞亚便利模组，把重复的采集和建造工作交给角色完成。\n\n主要功能：\n- 自动钓鱼：自动寻找水面、瞄准、抛竿、收杆和重抛。\n- 自动砍树：寻找附近树木，自动走位、跳跃和挥砍，并吸附附近掉落物。\n- 自动搭房：消耗背包材料建造 NPC 火柴盒。\n- 自动战斗平台：铺设多层木平台并按设置放置火把。\n- 自动喝药：按设定的生命和魔力比例使用快捷药水。\n- 分类入箱：按物品类型把背包物品整理到附近箱子。\n\n所有功能均从背包消耗真实材料，使用前请确认位置、材料和箱子状态。\n",
   "localizedDescriptions": {
-    "zh-Hans": "提供自动钓鱼、砍树、建造、喝药和分类入箱。"
+    "zh-Hans": "## 自动打工 0.16.4（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301720 至 301763。小绿（作者）。\n\n自动打工是一个移动端泰拉瑞亚便利模组，把重复的采集和建造工作交给角色完成。\n\n主要功能：\n- 自动钓鱼：自动寻找水面、瞄准、抛竿、收杆和重抛。\n- 自动砍树：寻找附近树木，自动走位、跳跃和挥砍，并吸附附近掉落物。\n- 自动搭房：消耗背包材料建造 NPC 火柴盒。\n- 自动战斗平台：铺设多层木平台并按设置放置火把。\n- 自动喝药：按设定的生命和魔力比例使用快捷药水。\n- 分类入箱：按物品类型把背包物品整理到附近箱子。\n\n所有功能均从背包消耗真实材料，使用前请确认位置、材料和箱子状态。\n"
   },
-  "changelog": "## 自动打工 0.15.0（2026-12-09）\n\n掉落物吸附改为独立开关，范围可在 4 至 24 格调整。\n\n适用 Terraria 运行库 301720 至 301763。制作人员 小绿。\n",
+  "changelog": "## 自动打工 0.16.4（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301720 至 301763。小绿（作者）。\n\n## 0.16.4\n- 更新模组功能描述。\n- 统一作者头像路径为 authors/xiaolv.png。\n",
   "localizedChangelogs": {
-    "zh-Hans": "## 自动打工 0.15.0（2026-12-09）\n\n掉落物吸附改为独立开关，范围可在 4 至 24 格调整。\n\n适用 Terraria 运行库 301720 至 301763。制作人员 小绿。\n"
+    "zh-Hans": "## 自动打工 0.16.4（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301720 至 301763。小绿（作者）。\n\n## 0.16.4\n- 更新模组功能描述。\n- 统一作者头像路径为 authors/xiaolv.png。\n"
   }
 }

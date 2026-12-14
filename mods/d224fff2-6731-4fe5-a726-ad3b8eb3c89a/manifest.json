@@ -1,17 +1,18 @@
 {
   "uid": "d224fff2-6731-4fe5-a726-ad3b8eb3c89a",
   "id": "MeleeWeaponEffects",
-  "name": "MeleeWeaponEffects",
+  "name": "近战特效修改",
   "localizedNames": {
     "zh-Hans": "近战特效修改"
   },
-  "summary": "为原版近战武器添加挥砍特效和命中反馈。",
+  "summary": "近战特效修改为可挥砍的近战武器增加刀光和打击反馈。",
   "localizedSummaries": {
-    "zh-Hans": "为原版近战武器添加挥砍特效和命中反馈。"
+    "zh-Hans": "近战特效修改为可挥砍的近战武器增加刀光和打击反馈。",
+    "en-US": "Adds classic slash visuals, hit feedback, charge attacks and mobile-friendly settings to melee weapons."
   },
-  "description": "为原版近战武器添加挥砍特效和命中反馈。",
+  "description": "## 近战特效修改 1.9.5（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301720 至 301763。WindMind（原版作者 / Original author）、小绿（手机端移植 / Mobile port）。\n\n近战特效修改为可挥砍的近战武器增加刀光和打击反馈。\n\n主要功能：\n- 经典刀光：为符合条件的近战剑添加序列帧挥砍刀光，并跟随武器颜色。\n- 交替挥砍：连续攻击时刀光方向交替，增强连击节奏。\n- 命中反馈：命中时提供短暂顿帧、方向性闪光、屏幕震动和击退反馈。\n- 蓄力斩：通过蓄力按钮释放更强的蓄力攻击。\n- 可调设置：刀光宽度、透明度、辉光、颜色、命中顿帧、震动和特效质量均可调整。\n- 轻量模式：为性能较弱的手机减少火花、尘土和额外画面反馈。\n- 气浪特效：可选的蓄力气浪效果，默认关闭。\n\n长矛、回旋镖、悠悠球、链球等非普通挥砍武器不会被接管；伤害判定和原版剑气保持独立。\n",
   "type": "mod",
-  "version": "1.8.78",
+  "version": "1.9.5",
   "authors": [
     {
       "name": "WindMind",
@@ -22,18 +23,18 @@
       "name": "小绿",
       "role": "手机端移植 / Mobile port",
       "color": "#6FE38A",
-      "avatar": "avatar_xiaolv.png"
+      "avatar": "authors/xiaolv.png"
     }
   ],
   "category": "玩法",
   "license": "MIT",
-  "updated": "2026-12-09",
-  "blVersion": 2,
+  "updated": "2026-12-14",
+  "blVersion": 3,
   "gameVersion": [
     301720,
     301763
   ],
-  "entry": "MeleeWeaponEffects.cs",
+  "entry": "MeleeWeaponEffects.dll",
   "dependencies": [],
   "links": [
     {
@@ -42,10 +43,11 @@
     }
   ],
   "localizedDescriptions": {
-    "zh-Hans": "为原版近战武器添加挥砍特效和命中反馈。"
+    "zh-Hans": "## 近战特效修改 1.9.5（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301720 至 301763。WindMind（原版作者 / Original author）、小绿（手机端移植 / Mobile port）。\n\n近战特效修改为可挥砍的近战武器增加刀光和打击反馈。\n\n主要功能：\n- 经典刀光：为符合条件的近战剑添加序列帧挥砍刀光，并跟随武器颜色。\n- 交替挥砍：连续攻击时刀光方向交替，增强连击节奏。\n- 命中反馈：命中时提供短暂顿帧、方向性闪光、屏幕震动和击退反馈。\n- 蓄力斩：通过蓄力按钮释放更强的蓄力攻击。\n- 可调设置：刀光宽度、透明度、辉光、颜色、命中顿帧、震动和特效质量均可调整。\n- 轻量模式：为性能较弱的手机减少火花、尘土和额外画面反馈。\n- 气浪特效：可选的蓄力气浪效果，默认关闭。\n\n长矛、回旋镖、悠悠球、链球等非普通挥砍武器不会被接管；伤害判定和原版剑气保持独立。\n"
   },
-  "changelog": "## MeleeWeaponEffects 1.8.78（2026-12-09）\n\n整理更新日志。自 1.8.73 以来增加收刀音、蓄力输入缓冲，并保留模组武器自身的攻击逻辑。\n\n适用 Terraria 运行库 301720 至 301763。制作人员 WindMind、小绿。\n",
+  "changelog": "## 近战特效修改 1.9.5（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301720 至 301763。WindMind（原版作者 / Original author）、小绿（手机端移植 / Mobile port）。\n\n## 1.9.5\n- 更新模组功能描述。\n- 统一作者头像路径为 authors/xiaolv.png。\n",
   "localizedChangelogs": {
-    "zh-Hans": "## MeleeWeaponEffects 1.8.78（2026-12-09）\n\n整理更新日志。自 1.8.73 以来增加收刀音、蓄力输入缓冲，并保留模组武器自身的攻击逻辑。\n\n适用 Terraria 运行库 301720 至 301763。制作人员 WindMind、小绿。\n"
-  }
+    "zh-Hans": "## 近战特效修改 1.9.5（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301720 至 301763。WindMind（原版作者 / Original author）、小绿（手机端移植 / Mobile port）。\n\n## 1.9.5\n- 更新模组功能描述。\n- 统一作者头像路径为 authors/xiaolv.png。\n"
+  },
+  "icon": "icon.png"
 }

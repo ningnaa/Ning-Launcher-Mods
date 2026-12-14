@@ -5,22 +5,22 @@
   "localizedNames": {
     "en-US": "Hattori's Katana"
   },
-  "version": "1.7.0",
+  "version": "1.7.4",
   "authors": [
     {
       "name": "小绿",
       "role": "模组作者",
-      "avatar": "xiaolv.png",
+      "avatar": "authors/xiaolv.png",
       "color": "#8BE38B"
     }
   ],
   "category": "Armas",
-  "summary": "随首领进度成长的武士刀，支持三连斩、居合和弹反。",
+  "summary": "服部的武士刀是一把来自《死亡细胞》风格的近战武器模组。",
   "localizedSummaries": {
-    "zh-Hans": "随首领进度成长的武士刀，支持三连斩、居合和弹反。",
-    "en-US": "A legendary Dead Cells katana whose cell level tracks boss progression, with stage-appropriate damage and growth perks at levels 2/5/7/10: extra third slash, post-iai invincibility, kill healing and wider bullet deflection."
+    "zh-Hans": "服部的武士刀是一把来自《死亡细胞》风格的近战武器模组。",
+    "en-US": "A Dead Cells-inspired katana with combo slashes, iai dash, cell progression and unlockable abilities."
   },
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "blVersion": 3,
   "gameVersion": [
     301763,
@@ -28,14 +28,14 @@
   ],
   "dependencies": [],
   "links": [],
-  "entry": "HattoriKatana.cs",
+  "entry": "HattoriKatana.dll",
   "icon": "icon.png",
-  "description": "随首领进度成长的武士刀，支持三连斩、居合和弹反。",
+  "description": "## 服部的武士刀 1.7.4（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301763。小绿（模组作者）。\n\n服部的武士刀是一把来自《死亡细胞》风格的近战武器模组。\n\n主要功能：\n- 三段连击：普通挥砍会根据连击阶段使用不同刀光。\n- 居合斩：蓄力后释放快速突进，对路径上的敌人造成攻击。\n- 细胞成长：武器等级会随 Boss 进度提升，并解锁额外能力。\n- 特殊能力：高等级可解锁第三刀、居合保护、击杀回血和弹幕反弹范围提升。\n- 原版资源：保留原有刀光帧图、音效和近战动作表现。\n\n这是玩法与视觉模组，不改变其他武器的行为。\n",
   "localizedDescriptions": {
-    "zh-Hans": "随首领进度成长的武士刀，支持三连斩、居合和弹反。"
+    "zh-Hans": "## 服部的武士刀 1.7.4（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301763。小绿（模组作者）。\n\n服部的武士刀是一把来自《死亡细胞》风格的近战武器模组。\n\n主要功能：\n- 三段连击：普通挥砍会根据连击阶段使用不同刀光。\n- 居合斩：蓄力后释放快速突进，对路径上的敌人造成攻击。\n- 细胞成长：武器等级会随 Boss 进度提升，并解锁额外能力。\n- 特殊能力：高等级可解锁第三刀、居合保护、击杀回血和弹幕反弹范围提升。\n- 原版资源：保留原有刀光帧图、音效和近战动作表现。\n\n这是玩法与视觉模组，不改变其他武器的行为。\n"
   },
-  "changelog": "## 服部的武士刀 1.7.0（2026-12-11）\n\n调整居合突进距离、路径判定和弹反范围，改进撞墙检测，并支持与角色冲刺衔接。\n\n适用 Terraria 运行库 301763。模组作者 小绿。原作素材署名见包内许可。\n",
+  "changelog": "## 服部的武士刀 1.7.4（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301763。小绿（模组作者）。\n\n## 1.7.4\n- 更新模组功能描述。\n- 统一作者头像路径为 authors/xiaolv.png。\n",
   "localizedChangelogs": {
-    "zh-Hans": "## 服部的武士刀 1.7.0（2026-12-11）\n\n调整居合突进距离、路径判定和弹反范围，改进撞墙检测，并支持与角色冲刺衔接。\n\n适用 Terraria 运行库 301763。模组作者 小绿。原作素材署名见包内许可。\n"
+    "zh-Hans": "## 服部的武士刀 1.7.4（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301763。小绿（模组作者）。\n\n## 1.7.4\n- 更新模组功能描述。\n- 统一作者头像路径为 authors/xiaolv.png。\n"
   }
 }

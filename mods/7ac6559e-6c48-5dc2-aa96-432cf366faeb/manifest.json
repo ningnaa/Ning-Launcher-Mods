@@ -2,7 +2,7 @@
   "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
   "id": "ImproveGame",
   "name": "更好的体验",
-  "version": "1.8.2-r.20",
+  "version": "1.8.2-r.21",
   "blVersion": 3,
   "entry": "ImproveGame.cs",
   "gameVersion": [
@@ -29,8 +29,8 @@
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2797518634"
     }
   ],
-  "description": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。\n\n# 更好的体验 1.8.2-r.20\n\n2026-12-13\n\n药水袋逐项读取药剂。暂时缺少来源的药剂保留原记录并预留位置，单人掉落再拾取后仍可随袋保存。恢复原来的来源模组并重新读档后可再次使用。不同版本的药剂不会自动互换，已覆盖丢失的数据无法补回。缺少来源时请勿联机转交药水袋。需要 SilkyUI。\n\n适用于柠版泰拉启动器 0.5.5.1，Terraria 1.4.6。\n\n## 制作人员\n\n- 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。",
-  "updated": "2026-12-13",
+  "description": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。\n\n## 更好的体验 1.8.2-r.21（2026-12-15）\n\n修复联机时空间魔杖和法爆魔杖的预览与实际范围不一致的问题，同时修复建造后客机的材料数量没有及时更新的问题。\n\n适用于 Terraria 1.4.6（301763）。拖动手指框选，松手后按预览范围操作。法爆魔杖的固定范围仍受使用距离限制。需要 SilkyUI，房主和其他玩家请使用相同版本。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。",
+  "updated": "2026-12-15",
   "localizedNames": {
     "zh-Hans": "更好的体验"
   },
@@ -39,12 +39,12 @@
   },
   "modRuntime": "csharp",
   "license": "MIT",
-  "changelog": "# 更好的体验 1.8.2-r.20\n\n2026-12-13\n\n药水袋逐项读取药剂。暂时缺少来源的药剂保留原记录并预留位置，单人掉落再拾取后仍可随袋保存。恢复原来的来源模组并重新读档后可再次使用。不同版本的药剂不会自动互换，已覆盖丢失的数据无法补回。缺少来源时请勿联机转交药水袋。需要 SilkyUI。\n\n适用于柠版泰拉启动器 0.5.5.1，Terraria 1.4.6。\n\n## 制作人员\n\n- 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。",
+  "changelog": "## 更好的体验 1.8.2-r.21（2026-12-15）\n\n修复联机时空间魔杖和法爆魔杖的预览与实际范围不一致的问题，同时修复建造后客机的材料数量没有及时更新的问题。\n\n适用于 Terraria 1.4.6（301763）。拖动手指框选，松手后按预览范围操作。法爆魔杖的固定范围仍受使用距离限制。需要 SilkyUI，房主和其他玩家请使用相同版本。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。",
   "localizedChangelogs": {
-    "zh-Hans": "# 更好的体验 1.8.2-r.20\n\n2026-12-13\n\n药水袋逐项读取药剂。暂时缺少来源的药剂保留原记录并预留位置，单人掉落再拾取后仍可随袋保存。恢复原来的来源模组并重新读档后可再次使用。不同版本的药剂不会自动互换，已覆盖丢失的数据无法补回。缺少来源时请勿联机转交药水袋。需要 SilkyUI。\n\n适用于柠版泰拉启动器 0.5.5.1，Terraria 1.4.6。\n\n## 制作人员\n\n- 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。"
+    "zh-Hans": "## 更好的体验 1.8.2-r.21（2026-12-15）\n\n修复联机时空间魔杖和法爆魔杖的预览与实际范围不一致的问题，同时修复建造后客机的材料数量没有及时更新的问题。\n\n适用于 Terraria 1.4.6（301763）。拖动手指框选，松手后按预览范围操作。法爆魔杖的固定范围仍受使用距离限制。需要 SilkyUI，房主和其他玩家请使用相同版本。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。"
   },
   "localizedDescriptions": {
-    "zh-Hans": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。\n\n# 更好的体验 1.8.2-r.20\n\n2026-12-13\n\n药水袋逐项读取药剂。暂时缺少来源的药剂保留原记录并预留位置，单人掉落再拾取后仍可随袋保存。恢复原来的来源模组并重新读档后可再次使用。不同版本的药剂不会自动互换，已覆盖丢失的数据无法补回。缺少来源时请勿联机转交药水袋。需要 SilkyUI。\n\n适用于柠版泰拉启动器 0.5.5.1，Terraria 1.4.6。\n\n## 制作人员\n\n- 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。"
+    "zh-Hans": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。\n\n## 更好的体验 1.8.2-r.21（2026-12-15）\n\n修复联机时空间魔杖和法爆魔杖的预览与实际范围不一致的问题，同时修复建造后客机的材料数量没有及时更新的问题。\n\n适用于 Terraria 1.4.6（301763）。拖动手指框选，松手后按预览范围操作。法爆魔杖的固定范围仍受使用距离限制。需要 SilkyUI，房主和其他玩家请使用相同版本。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。"
   },
   "category": ""
 }

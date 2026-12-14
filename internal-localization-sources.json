@@ -5121,6 +5121,42 @@
       "tag": "mod-split-v1.0.5-r.7",
       "file": "split-1.0.5-r.7.bl",
       "name": "裂痕"
+    },
+    {
+      "uid": "cf82a986-79be-5c89-a675-35c056690591",
+      "id": "BossChecklist",
+      "version": "2.2.4-r.5",
+      "baseVersion": "2.2.4-r.4",
+      "originalSha256": "634b4f95041b2bd945bcffe4fdd27a1f8d825c2e8679247e5737d763ae13e08d",
+      "sha256": "cb334d57132ab7cc9219778af4381277123131e96a731d78ef2499e317246bae",
+      "size": 1217850,
+      "tag": "mod-BossChecklist-v2.2.4-r.5",
+      "file": "BossChecklist-2.2.4-r.5.bl",
+      "name": "Boss 清单（C#）"
+    },
+    {
+      "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
+      "id": "ImproveGame",
+      "version": "1.8.2-r.21",
+      "baseVersion": "1.8.2-r.20",
+      "originalSha256": "5b967825f37c333fe097faf510217c6c857653d71ad20562b49624fe9b490e56",
+      "sha256": "50a8379bda9133dfe87f7358736c52fd31a7c9bbcc0bb3f0dcda3b8295fd5f94",
+      "size": 9429636,
+      "tag": "mod-ImproveGame-v1.8.2-r.21",
+      "file": "ImproveGame-1.8.2-r.21.bl",
+      "name": "更好的体验"
+    },
+    {
+      "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
+      "id": "MagicStorage",
+      "version": "0.7.0.11-r.16",
+      "baseVersion": "0.7.0.11-r.15",
+      "originalSha256": "f14a654558365f14feca4b725f0c904ce609fbcfa3396fe71dd50725aaaa430f",
+      "sha256": "6c253ac26b265c02ef563df565e809557bbf0d2c505e86ed73c144f861417972",
+      "size": 1346971,
+      "tag": "mod-MagicStorage-v0.7.0.11-r.16",
+      "file": "MagicStorage-0.7.0.11-r.16.bl",
+      "name": "魔法存储"
     }
   ]
 }

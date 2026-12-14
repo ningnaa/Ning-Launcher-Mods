@@ -7248,11 +7248,11 @@
       "uid": "cf82a986-79be-5c89-a675-35c056690591",
       "id": "BossChecklist",
       "name": "Boss 清单（C#）",
-      "version": "2.2.4-r.4",
+      "version": "2.2.4-r.5",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-BossChecklist-v2.2.4-r.4/BossChecklist-2.2.4-r.4.bl",
-        "sha256": "634b4f95041b2bd945bcffe4fdd27a1f8d825c2e8679247e5737d763ae13e08d",
-        "size": 1217797
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-BossChecklist-v2.2.4-r.5/BossChecklist-2.2.4-r.5.bl",
+        "sha256": "cb334d57132ab7cc9219778af4381277123131e96a731d78ef2499e317246bae",
+        "size": 1217850
       },
       "files": [
         "manifest.json",
@@ -7267,7 +7267,7 @@
         "uid": "cf82a986-79be-5c89-a675-35c056690591",
         "id": "BossChecklist",
         "name": "Boss 清单（C#）",
-        "version": "2.2.4-r.4",
+        "version": "2.2.4-r.5",
         "blVersion": 3,
         "entry": "BossChecklist.cs",
         "gameVersion": [
@@ -7292,8 +7292,8 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2669644269"
           }
         ],
-        "description": "在书本里查看 Boss、事件、击败记录、召唤条件和战利品。轻点背包中的书本打开清单，按住滑动可更改位置。\n\n# Boss 清单（C#） 2.2.4-r.4\n\n2026-12-12\n\n- 修复开启背包自动暂停后，关闭首领清单无法继续操作的问题。此模式下关闭清单会同时收起背包。\n\n## 使用说明\n\n这是 C# 版 Boss 清单。单人开启背包自动暂停时，关闭清单会同时收起背包。关闭自动暂停时，背包会保持打开。\n\n## 制作人员\n\n- SheepishShepherd, jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）",
-        "updated": "2026-12-12",
+        "description": "在书本里查看 Boss、事件、击败记录、召唤条件和战利品。轻点背包中的书本打开清单，按住滑动可更改位置。\n\n## Boss 清单（C#） 2.2.4-r.5（2026-12-15）\n\n关闭键移到书本右上方的独立区域，避开战利品标签。点按关闭键即可退出，手指拖出按钮再松开可取消。\n\n适用于 Terraria 1.4.6（301763）。开启背包自动暂停时，关闭清单会同时收起背包。\n\n原作 SheepishShepherd、jopojelly。移动版汉化与维护由柠版泰拉启动器负责。",
+        "updated": "2026-12-15",
         "localizedNames": {
           "zh-Hans": "Boss 清单（C#）"
         },
@@ -7301,16 +7301,16 @@
           "zh-Hans": "在书本里查看 Boss、事件、击败记录、召唤条件和战利品。轻点背包中的书本打开清单，按住滑动可更改位置。"
         },
         "modRuntime": "csharp",
-        "changelog": "# Boss 清单（C#） 2.2.4-r.4\n\n2026-12-12\n\n- 修复开启背包自动暂停后，关闭首领清单无法继续操作的问题。此模式下关闭清单会同时收起背包。\n\n## 使用说明\n\n这是 C# 版 Boss 清单。单人开启背包自动暂停时，关闭清单会同时收起背包。关闭自动暂停时，背包会保持打开。\n\n## 制作人员\n\n- SheepishShepherd, jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）",
+        "changelog": "## Boss 清单（C#） 2.2.4-r.5（2026-12-15）\n\n关闭键移到书本右上方的独立区域，避开战利品标签。点按关闭键即可退出，手指拖出按钮再松开可取消。\n\n适用于 Terraria 1.4.6（301763）。开启背包自动暂停时，关闭清单会同时收起背包。\n\n原作 SheepishShepherd、jopojelly。移动版汉化与维护由柠版泰拉启动器负责。",
         "localizedChangelogs": {
-          "zh-Hans": "# Boss 清单（C#） 2.2.4-r.4\n\n2026-12-12\n\n- 修复开启背包自动暂停后，关闭首领清单无法继续操作的问题。此模式下关闭清单会同时收起背包。\n\n## 使用说明\n\n这是 C# 版 Boss 清单。单人开启背包自动暂停时，关闭清单会同时收起背包。关闭自动暂停时，背包会保持打开。\n\n## 制作人员\n\n- SheepishShepherd, jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）"
+          "zh-Hans": "## Boss 清单（C#） 2.2.4-r.5（2026-12-15）\n\n关闭键移到书本右上方的独立区域，避开战利品标签。点按关闭键即可退出，手指拖出按钮再松开可取消。\n\n适用于 Terraria 1.4.6（301763）。开启背包自动暂停时，关闭清单会同时收起背包。\n\n原作 SheepishShepherd、jopojelly。移动版汉化与维护由柠版泰拉启动器负责。"
         },
         "localizedDescriptions": {
-          "zh-Hans": "在书本里查看 Boss、事件、击败记录、召唤条件和战利品。轻点背包中的书本打开清单，按住滑动可更改位置。\n\n# Boss 清单（C#） 2.2.4-r.4\n\n2026-12-12\n\n- 修复开启背包自动暂停后，关闭首领清单无法继续操作的问题。此模式下关闭清单会同时收起背包。\n\n## 使用说明\n\n这是 C# 版 Boss 清单。单人开启背包自动暂停时，关闭清单会同时收起背包。关闭自动暂停时，背包会保持打开。\n\n## 制作人员\n\n- SheepishShepherd, jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）"
+          "zh-Hans": "在书本里查看 Boss、事件、击败记录、召唤条件和战利品。轻点背包中的书本打开清单，按住滑动可更改位置。\n\n## Boss 清单（C#） 2.2.4-r.5（2026-12-15）\n\n关闭键移到书本右上方的独立区域，避开战利品标签。点按关闭键即可退出，手指拖出按钮再松开可取消。\n\n适用于 Terraria 1.4.6（301763）。开启背包自动暂停时，关闭清单会同时收起背包。\n\n原作 SheepishShepherd、jopojelly。移动版汉化与维护由柠版泰拉启动器负责。"
         },
         "category": ""
       },
-      "updatedAt": "2026-12-12T16:08:49Z",
+      "updatedAt": "2026-12-14T16:32:01Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },
@@ -7484,11 +7484,11 @@
       "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
       "id": "ImproveGame",
       "name": "更好的体验",
-      "version": "1.8.2-r.20",
+      "version": "1.8.2-r.21",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.20/ImproveGame-1.8.2-r.20.bl",
-        "size": 9428670,
-        "sha256": "5b967825f37c333fe097faf510217c6c857653d71ad20562b49624fe9b490e56"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.21/ImproveGame-1.8.2-r.21.bl",
+        "size": 9429636,
+        "sha256": "50a8379bda9133dfe87f7358736c52fd31a7c9bbcc0bb3f0dcda3b8295fd5f94"
       },
       "files": [
         "manifest.json",
@@ -7505,7 +7505,7 @@
         "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
         "id": "ImproveGame",
         "name": "更好的体验",
-        "version": "1.8.2-r.20",
+        "version": "1.8.2-r.21",
         "blVersion": 3,
         "entry": "ImproveGame.cs",
         "gameVersion": [
@@ -7532,8 +7532,8 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2797518634"
           }
         ],
-        "description": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。\n\n# 更好的体验 1.8.2-r.20\n\n2026-12-13\n\n药水袋逐项读取药剂。暂时缺少来源的药剂保留原记录并预留位置，单人掉落再拾取后仍可随袋保存。恢复原来的来源模组并重新读档后可再次使用。不同版本的药剂不会自动互换，已覆盖丢失的数据无法补回。缺少来源时请勿联机转交药水袋。需要 SilkyUI。\n\n适用于柠版泰拉启动器 0.5.5.1，Terraria 1.4.6。\n\n## 制作人员\n\n- 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。",
-        "updated": "2026-12-13",
+        "description": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。\n\n## 更好的体验 1.8.2-r.21（2026-12-15）\n\n修复联机时空间魔杖和法爆魔杖的预览与实际范围不一致的问题，同时修复建造后客机的材料数量没有及时更新的问题。\n\n适用于 Terraria 1.4.6（301763）。拖动手指框选，松手后按预览范围操作。法爆魔杖的固定范围仍受使用距离限制。需要 SilkyUI，房主和其他玩家请使用相同版本。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。",
+        "updated": "2026-12-15",
         "localizedNames": {
           "zh-Hans": "更好的体验"
         },
@@ -7542,16 +7542,16 @@
         },
         "modRuntime": "csharp",
         "license": "MIT",
-        "changelog": "# 更好的体验 1.8.2-r.20\n\n2026-12-13\n\n药水袋逐项读取药剂。暂时缺少来源的药剂保留原记录并预留位置，单人掉落再拾取后仍可随袋保存。恢复原来的来源模组并重新读档后可再次使用。不同版本的药剂不会自动互换，已覆盖丢失的数据无法补回。缺少来源时请勿联机转交药水袋。需要 SilkyUI。\n\n适用于柠版泰拉启动器 0.5.5.1，Terraria 1.4.6。\n\n## 制作人员\n\n- 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。",
+        "changelog": "## 更好的体验 1.8.2-r.21（2026-12-15）\n\n修复联机时空间魔杖和法爆魔杖的预览与实际范围不一致的问题，同时修复建造后客机的材料数量没有及时更新的问题。\n\n适用于 Terraria 1.4.6（301763）。拖动手指框选，松手后按预览范围操作。法爆魔杖的固定范围仍受使用距离限制。需要 SilkyUI，房主和其他玩家请使用相同版本。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。",
         "localizedChangelogs": {
-          "zh-Hans": "# 更好的体验 1.8.2-r.20\n\n2026-12-13\n\n药水袋逐项读取药剂。暂时缺少来源的药剂保留原记录并预留位置，单人掉落再拾取后仍可随袋保存。恢复原来的来源模组并重新读档后可再次使用。不同版本的药剂不会自动互换，已覆盖丢失的数据无法补回。缺少来源时请勿联机转交药水袋。需要 SilkyUI。\n\n适用于柠版泰拉启动器 0.5.5.1，Terraria 1.4.6。\n\n## 制作人员\n\n- 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。"
+          "zh-Hans": "## 更好的体验 1.8.2-r.21（2026-12-15）\n\n修复联机时空间魔杖和法爆魔杖的预览与实际范围不一致的问题，同时修复建造后客机的材料数量没有及时更新的问题。\n\n适用于 Terraria 1.4.6（301763）。拖动手指框选，松手后按预览范围操作。法爆魔杖的固定范围仍受使用距离限制。需要 SilkyUI，房主和其他玩家请使用相同版本。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。"
         },
         "localizedDescriptions": {
-          "zh-Hans": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。\n\n# 更好的体验 1.8.2-r.20\n\n2026-12-13\n\n药水袋逐项读取药剂。暂时缺少来源的药剂保留原记录并预留位置，单人掉落再拾取后仍可随袋保存。恢复原来的来源模组并重新读档后可再次使用。不同版本的药剂不会自动互换，已覆盖丢失的数据无法补回。缺少来源时请勿联机转交药水袋。需要 SilkyUI。\n\n适用于柠版泰拉启动器 0.5.5.1，Terraria 1.4.6。\n\n## 制作人员\n\n- 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。"
+          "zh-Hans": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。\n\n## 更好的体验 1.8.2-r.21（2026-12-15）\n\n修复联机时空间魔杖和法爆魔杖的预览与实际范围不一致的问题，同时修复建造后客机的材料数量没有及时更新的问题。\n\n适用于 Terraria 1.4.6（301763）。拖动手指框选，松手后按预览范围操作。法爆魔杖的固定范围仍受使用距离限制。需要 SilkyUI，房主和其他玩家请使用相同版本。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。"
         },
         "category": ""
       },
-      "updatedAt": "2026-12-13T05:42:07Z",
+      "updatedAt": "2026-12-14T16:32:01Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z",
       "summary": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。"
@@ -7560,11 +7560,11 @@
       "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
       "id": "MagicStorage",
       "name": "魔法存储",
-      "version": "0.7.0.11-r.15",
+      "version": "0.7.0.11-r.16",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MagicStorage-v0.7.0.11-r.15/MagicStorage-0.7.0.11-r.15.bl",
-        "sha256": "f14a654558365f14feca4b725f0c904ce609fbcfa3396fe71dd50725aaaa430f",
-        "size": 1348128
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MagicStorage-v0.7.0.11-r.16/MagicStorage-0.7.0.11-r.16.bl",
+        "sha256": "6c253ac26b265c02ef563df565e809557bbf0d2c505e86ed73c144f861417972",
+        "size": 1346971
       },
       "files": [
         "manifest.json",
@@ -7581,7 +7581,7 @@
         "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
         "id": "MagicStorage",
         "name": "魔法存储",
-        "version": "0.7.0.11-r.15",
+        "version": "0.7.0.11-r.16",
         "blVersion": 3,
         "entry": "MagicStorage.cs",
         "gameVersion": [
@@ -7616,8 +7616,8 @@
             "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2563309347"
           }
         ],
-        "description": "## 魔法存储 C# 版 0.7.0.11-r.15（2026-12-13）\n\n存储栏和背包改用独立副本显示物品提示，避免预览时的击退加成写回原物品。需要 absoluteAquarian Utilities，联机请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。移动版汉化与维护 柠版泰拉启动器。原许可见包内说明。\n\n用存储核心和存储单元集中管理物品，并通过制作界面查询和制作配方。需要 absoluteAquarian Utilities。\n\n# 魔法存储 0.7.0.11-r.14\n\n2026-12-12\n\n- 存储带脚本模组词缀的饰品时保留词缀的名称标识，修复读档或同步后不能正确取回的问题。\n- 脚本词缀需要对应的来源模组。联机时房主和其他玩家都需要使用包含此修复的版本。\n- 手持定位器、远程终端、升级物品和存储核心等工具时自动显示操作按钮。对准附近的对应设备即可使用。\n- 优化单人模式下对微光区域的判断。\n\n## 使用说明\n\n这是 C# 版魔法存储，需要 absoluteAquarian Utilities。请保留物品和词缀的来源模组。联机时房主和其他玩家需使用同一版本。与脚本版魔法存储的存档不互通。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n保留原作者许可，正文见包内 LICENSE。\n",
-        "updated": "2026-12-13",
+        "description": "用存储核心和存储单元集中管理物品，并通过制作界面查询和制作配方。需要 absoluteAquarian Utilities。\n\n## 魔法存储 0.7.0.11-r.16（2026-12-15）\n\n修复读档后部分相同物品因重复的旧记录分成多格显示的问题。不同词缀或附加属性的物品仍分开显示。\n\n适用于 Terraria 1.4.6（301763）。缺少来源模组时保留原有数据，不强制合并。需要 absoluteAquarian Utilities，联机请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。",
+        "updated": "2026-12-15",
         "localizedNames": {
           "zh-Hans": "魔法存储"
         },
@@ -7626,16 +7626,16 @@
         },
         "modRuntime": "csharp",
         "license": "MIT",
-        "changelog": "## 魔法存储 C# 版 0.7.0.11-r.15（2026-12-13）\n\n存储栏和背包改用独立副本显示物品提示，避免预览时的击退加成写回原物品。需要 absoluteAquarian Utilities，联机请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。移动版汉化与维护 柠版泰拉启动器。原许可见包内说明。\n\n# 魔法存储 0.7.0.11-r.14\n\n2026-12-12\n\n- 存储带脚本模组词缀的饰品时保留词缀的名称标识，修复读档或同步后不能正确取回的问题。\n- 脚本词缀需要对应的来源模组。联机时房主和其他玩家都需要使用包含此修复的版本。\n- 手持定位器、远程终端、升级物品和存储核心等工具时自动显示操作按钮。对准附近的对应设备即可使用。\n- 优化单人模式下对微光区域的判断。\n\n## 使用说明\n\n这是 C# 版魔法存储，需要 absoluteAquarian Utilities。请保留物品和词缀的来源模组。联机时房主和其他玩家需使用同一版本。与脚本版魔法存储的存档不互通。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n保留原作者许可，正文见包内 LICENSE。\n",
+        "changelog": "## 魔法存储 0.7.0.11-r.16（2026-12-15）\n\n修复读档后部分相同物品因重复的旧记录分成多格显示的问题。不同词缀或附加属性的物品仍分开显示。\n\n适用于 Terraria 1.4.6（301763）。缺少来源模组时保留原有数据，不强制合并。需要 absoluteAquarian Utilities，联机请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。",
         "localizedChangelogs": {
-          "zh-Hans": "## 魔法存储 C# 版 0.7.0.11-r.15（2026-12-13）\n\n存储栏和背包改用独立副本显示物品提示，避免预览时的击退加成写回原物品。需要 absoluteAquarian Utilities，联机请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。移动版汉化与维护 柠版泰拉启动器。原许可见包内说明。\n\n# 魔法存储 0.7.0.11-r.14\n\n2026-12-12\n\n- 存储带脚本模组词缀的饰品时保留词缀的名称标识，修复读档或同步后不能正确取回的问题。\n- 脚本词缀需要对应的来源模组。联机时房主和其他玩家都需要使用包含此修复的版本。\n- 手持定位器、远程终端、升级物品和存储核心等工具时自动显示操作按钮。对准附近的对应设备即可使用。\n- 优化单人模式下对微光区域的判断。\n\n## 使用说明\n\n这是 C# 版魔法存储，需要 absoluteAquarian Utilities。请保留物品和词缀的来源模组。联机时房主和其他玩家需使用同一版本。与脚本版魔法存储的存档不互通。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n保留原作者许可，正文见包内 LICENSE。\n"
+          "zh-Hans": "## 魔法存储 0.7.0.11-r.16（2026-12-15）\n\n修复读档后部分相同物品因重复的旧记录分成多格显示的问题。不同词缀或附加属性的物品仍分开显示。\n\n适用于 Terraria 1.4.6（301763）。缺少来源模组时保留原有数据，不强制合并。需要 absoluteAquarian Utilities，联机请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。"
         },
         "localizedDescriptions": {
-          "zh-Hans": "## 魔法存储 C# 版 0.7.0.11-r.15（2026-12-13）\n\n存储栏和背包改用独立副本显示物品提示，避免预览时的击退加成写回原物品。需要 absoluteAquarian Utilities，联机请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。移动版汉化与维护 柠版泰拉启动器。原许可见包内说明。\n\n用存储核心和存储单元集中管理物品，并通过制作界面查询和制作配方。需要 absoluteAquarian Utilities。\n\n# 魔法存储 0.7.0.11-r.14\n\n2026-12-12\n\n- 存储带脚本模组词缀的饰品时保留词缀的名称标识，修复读档或同步后不能正确取回的问题。\n- 脚本词缀需要对应的来源模组。联机时房主和其他玩家都需要使用包含此修复的版本。\n- 手持定位器、远程终端、升级物品和存储核心等工具时自动显示操作按钮。对准附近的对应设备即可使用。\n- 优化单人模式下对微光区域的判断。\n\n## 使用说明\n\n这是 C# 版魔法存储，需要 absoluteAquarian Utilities。请保留物品和词缀的来源模组。联机时房主和其他玩家需使用同一版本。与脚本版魔法存储的存档不互通。\n\n## 制作人员\n\n- absoluteAquarian & Contributors（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n- Bloa（JS 版移动界面参考）\n- Titan camera（JS 版移植与界面参考）\n\n保留原作者许可，正文见包内 LICENSE。\n"
+          "zh-Hans": "用存储核心和存储单元集中管理物品，并通过制作界面查询和制作配方。需要 absoluteAquarian Utilities。\n\n## 魔法存储 0.7.0.11-r.16（2026-12-15）\n\n修复读档后部分相同物品因重复的旧记录分成多格显示的问题。不同词缀或附加属性的物品仍分开显示。\n\n适用于 Terraria 1.4.6（301763）。缺少来源模组时保留原有数据，不强制合并。需要 absoluteAquarian Utilities，联机请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。"
         },
         "category": ""
       },
-      "updatedAt": "2026-12-13T14:26:23Z",
+      "updatedAt": "2026-12-14T16:32:01Z",
       "runtime": "csharp",
       "publishedAt": "2026-11-19T00:00:00Z"
     },

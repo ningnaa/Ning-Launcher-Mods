@@ -2,7 +2,7 @@
   "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
   "id": "ImproveGame",
   "name": "更好的体验",
-  "version": "1.8.2-r.21",
+  "version": "1.8.2-r.22",
   "blVersion": 3,
   "entry": "ImproveGame.cs",
   "gameVersion": [
@@ -29,7 +29,7 @@
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2797518634"
     }
   ],
-  "description": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。\n\n## 更好的体验 1.8.2-r.21（2026-12-15）\n\n修复联机时空间魔杖和法爆魔杖的预览与实际范围不一致的问题，同时修复建造后客机的材料数量没有及时更新的问题。\n\n适用于 Terraria 1.4.6（301763）。拖动手指框选，松手后按预览范围操作。法爆魔杖的固定范围仍受使用距离限制。需要 SilkyUI，房主和其他玩家请使用相同版本。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。",
+  "description": "## 更好的体验 1.8.2-r.22（2026-12-15）\n\n按住摇杆移动时，可用另一根手指操作空间魔杖和法爆魔杖。修复模组右键交互无法开关模式菜单，以及单人模式下砍倒高树可能报错的问题。\n\n拖动框选，松手执行，取消触摸会清除选区。需要配套的 SilkyUI。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。移动版汉化与维护 柠版泰拉启动器。原许可为 MIT。\n\n提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。\n\n## 更好的体验 1.8.2-r.21（2026-12-15）\n\n修复联机时空间魔杖和法爆魔杖的预览与实际范围不一致的问题，同时修复建造后客机的材料数量没有及时更新的问题。\n\n适用于 Terraria 1.4.6（301763）。拖动手指框选，松手后按预览范围操作。法爆魔杖的固定范围仍受使用距离限制。需要 SilkyUI，房主和其他玩家请使用相同版本。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。",
   "updated": "2026-12-15",
   "localizedNames": {
     "zh-Hans": "更好的体验"
@@ -39,12 +39,12 @@
   },
   "modRuntime": "csharp",
   "license": "MIT",
-  "changelog": "## 更好的体验 1.8.2-r.21（2026-12-15）\n\n修复联机时空间魔杖和法爆魔杖的预览与实际范围不一致的问题，同时修复建造后客机的材料数量没有及时更新的问题。\n\n适用于 Terraria 1.4.6（301763）。拖动手指框选，松手后按预览范围操作。法爆魔杖的固定范围仍受使用距离限制。需要 SilkyUI，房主和其他玩家请使用相同版本。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。",
+  "changelog": "## 更好的体验 1.8.2-r.22（2026-12-15）\n\n按住摇杆移动时，可用另一根手指操作空间魔杖和法爆魔杖。修复模组右键交互无法开关模式菜单，以及单人模式下砍倒高树可能报错的问题。\n\n拖动框选，松手执行，取消触摸会清除选区。需要配套的 SilkyUI。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。移动版汉化与维护 柠版泰拉启动器。原许可为 MIT。\n\n## 更好的体验 1.8.2-r.21（2026-12-15）\n\n修复联机时空间魔杖和法爆魔杖的预览与实际范围不一致的问题，同时修复建造后客机的材料数量没有及时更新的问题。\n\n适用于 Terraria 1.4.6（301763）。拖动手指框选，松手后按预览范围操作。法爆魔杖的固定范围仍受使用距离限制。需要 SilkyUI，房主和其他玩家请使用相同版本。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。",
   "localizedChangelogs": {
-    "zh-Hans": "## 更好的体验 1.8.2-r.21（2026-12-15）\n\n修复联机时空间魔杖和法爆魔杖的预览与实际范围不一致的问题，同时修复建造后客机的材料数量没有及时更新的问题。\n\n适用于 Terraria 1.4.6（301763）。拖动手指框选，松手后按预览范围操作。法爆魔杖的固定范围仍受使用距离限制。需要 SilkyUI，房主和其他玩家请使用相同版本。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。"
+    "zh-Hans": "## 更好的体验 1.8.2-r.22（2026-12-15）\n\n按住摇杆移动时，可用另一根手指操作空间魔杖和法爆魔杖。修复模组右键交互无法开关模式菜单，以及单人模式下砍倒高树可能报错的问题。\n\n拖动框选，松手执行，取消触摸会清除选区。需要配套的 SilkyUI。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。移动版汉化与维护 柠版泰拉启动器。原许可为 MIT。\n\n## 更好的体验 1.8.2-r.21（2026-12-15）\n\n修复联机时空间魔杖和法爆魔杖的预览与实际范围不一致的问题，同时修复建造后客机的材料数量没有及时更新的问题。\n\n适用于 Terraria 1.4.6（301763）。拖动手指框选，松手后按预览范围操作。法爆魔杖的固定范围仍受使用距离限制。需要 SilkyUI，房主和其他玩家请使用相同版本。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。"
   },
   "localizedDescriptions": {
-    "zh-Hans": "提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。\n\n## 更好的体验 1.8.2-r.21（2026-12-15）\n\n修复联机时空间魔杖和法爆魔杖的预览与实际范围不一致的问题，同时修复建造后客机的材料数量没有及时更新的问题。\n\n适用于 Terraria 1.4.6（301763）。拖动手指框选，松手后按预览范围操作。法爆魔杖的固定范围仍受使用距离限制。需要 SilkyUI，房主和其他玩家请使用相同版本。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。"
+    "zh-Hans": "## 更好的体验 1.8.2-r.22（2026-12-15）\n\n按住摇杆移动时，可用另一根手指操作空间魔杖和法爆魔杖。修复模组右键交互无法开关模式菜单，以及单人模式下砍倒高树可能报错的问题。\n\n拖动框选，松手执行，取消触摸会清除选区。需要配套的 SilkyUI。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。移动版汉化与维护 柠版泰拉启动器。原许可为 MIT。\n\n提供储存管理器、钓鱼机、药水袋、旗帜盒和多种建造工具。部分功能需在模组配置中开启。需要配套的 SilkyUI。\n\n## 更好的体验 1.8.2-r.21（2026-12-15）\n\n修复联机时空间魔杖和法爆魔杖的预览与实际范围不一致的问题，同时修复建造后客机的材料数量没有及时更新的问题。\n\n适用于 Terraria 1.4.6（301763）。拖动手指框选，松手后按预览范围操作。法爆魔杖的固定范围仍受使用距离限制。需要 SilkyUI，房主和其他玩家请使用相同版本。\n\n原作局长、Cyril、夜谷紫幽、delete、Kaelis、Lacewing、Lastprismer、合作一号、Reits、中学生、错数螺线、Zavarski、Pengolin。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。"
   },
   "category": ""
 }

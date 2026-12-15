@@ -5157,6 +5157,70 @@
       "tag": "mod-MagicStorage-v0.7.0.11-r.16",
       "file": "MagicStorage-0.7.0.11-r.16.bl",
       "name": "魔法存储"
+    },
+    {
+      "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
+      "id": "ImproveGame",
+      "version": "1.8.2-r.22",
+      "baseVersion": "1.8.2-r.21",
+      "originalSha256": "50a8379bda9133dfe87f7358736c52fd31a7c9bbcc0bb3f0dcda3b8295fd5f94",
+      "sha256": "e8205ca35b5864957bae28dfb56a729c16aaef41d3a1dc25a185dcfb334d0565",
+      "size": 9431621,
+      "tag": "mod-ImproveGame-v1.8.2-r.22",
+      "file": "ImproveGame-1.8.2-r.22.bl",
+      "name": "更好的体验"
+    },
+    {
+      "uid": "11c57799-3247-4d9e-9013-3c745601d26e",
+      "id": "HattoriKatana",
+      "version": "1.7.4-r.1",
+      "baseVersion": "1.7.4",
+      "originalSha256": "d1ccb9c0944d74f80477a52e083f507bd69aafbeb9d5742051b44c5c1267fdcd",
+      "sha256": "e2f951c8320036ad56461630c99220e19c939e2cc83dfc6845cb4f68a6493b59",
+      "size": 366169,
+      "tag": "mod-HattoriKatana-v1.7.4-r.1",
+      "file": "HattoriKatana-1.7.4-r.1.bl",
+      "name": "服部的武士刀"
+    },
+    {
+      "uid": "bc7737f5-d941-4d5c-b00b-eaec2c25eee8",
+      "id": "unifiedstorage",
+      "version": "1.0.0-r.6",
+      "baseVersion": "1.0.0-r.5",
+      "originalSha256": "87b8acf5b624e5c443e8d80c7922dbdb8f1033bbb404e87e03acf51bd08fc897",
+      "sha256": "3737d3181856f101d6e59b844387d101b3ef296c638be86e6d82d343dfbbee2e",
+      "size": 438896,
+      "tag": "mod-unifiedstorage-v1.0.0-r.6",
+      "file": "unifiedstorage-1.0.0-r.6.bl",
+      "name": "魔法存储"
+    },
+    {
+      "uid": "b1241e97-de9b-479f-a5cc-41fddc33aa83",
+      "id": "a1",
+      "version": "3.0.0",
+      "baseVersion": "2.1.2",
+      "originalSha256": "03855e033b1e35ca5ffaba0288d7225494c63f02fbfb716e11cdb09efae6412b",
+      "sha256": "cc17da71616ae3f6920c671e83ef90cc334be93a53f79437f989d7c7ae5b63fb",
+      "size": 1104592,
+      "tag": "mod-a1-v3.0.0",
+      "file": "a1-3.0.0.bl",
+      "name": "成长型武器：异界呼唤",
+      "authorPackageSha256": "a29bc889ef8613c0693fbcb4484f2f99a163c463633de6eb761c03b2220e0a04",
+      "authorVersion": "3.0.0"
+    },
+    {
+      "uid": "3148f760-7bd9-401e-9b39-900912f76598",
+      "id": "LittleWhale",
+      "version": "1.0.92",
+      "baseVersion": "1.0.82",
+      "originalSha256": "9f33d94a2a25d97de30d90f0cb8019d3c1a015f953db77eae4f79f535625cb34",
+      "sha256": "68014b34c2c2967a6c2e45879b806844da3e0b8519fd77a743f4a72a81dd8cd2",
+      "size": 7714245,
+      "tag": "mod-LittleWhale-v1.0.92",
+      "file": "LittleWhale-1.0.92.bl",
+      "name": "小肥鱼",
+      "authorPackageSha256": "da4efe265ca456f755d18ebabcb6b26cbb1b79487ca505ad94d42299b2d7251b",
+      "authorVersion": "1.0.92"
     }
   ]
 }

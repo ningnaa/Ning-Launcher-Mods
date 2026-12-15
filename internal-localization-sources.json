@@ -5221,6 +5221,18 @@
       "name": "小肥鱼",
       "authorPackageSha256": "da4efe265ca456f755d18ebabcb6b26cbb1b79487ca505ad94d42299b2d7251b",
       "authorVersion": "1.0.92"
+    },
+    {
+      "uid": "b1241e97-de9b-479f-a5cc-41fddc33aa83",
+      "id": "a1",
+      "version": "3.0.0-r.1",
+      "baseVersion": "3.0.0",
+      "originalSha256": "cc17da71616ae3f6920c671e83ef90cc334be93a53f79437f989d7c7ae5b63fb",
+      "sha256": "3c4adcd877fafca6dcdef43f7ac4808004898873e1b4c9f77584d1aaae1582e3",
+      "size": 1089308,
+      "tag": "mod-a1-v3.0.0-r.1",
+      "file": "a1-3.0.0-r.1.bl",
+      "name": "成长型武器：异界呼唤"
     }
   ]
 }

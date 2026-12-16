@@ -5233,6 +5233,60 @@
       "tag": "mod-a1-v3.0.0-r.1",
       "file": "a1-3.0.0-r.1.bl",
       "name": "成长型武器：异界呼唤"
+    },
+    {
+      "id": "HattoriKatana",
+      "uid": "11c57799-3247-4d9e-9013-3c745601d26e",
+      "name": "服部的武士刀",
+      "version": "1.7.4-r.2",
+      "baseVersion": "1.7.4-r.1",
+      "originalSha256": "e2f951c8320036ad56461630c99220e19c939e2cc83dfc6845cb4f68a6493b59",
+      "sha256": "f8ad3bec6e25ec239db4fd50241f640990b15fc9eb5101276a1a7711b819d2b7",
+      "file": "HattoriKatana-1.7.4-r.2.bl",
+      "size": 367123,
+      "tag": "mod-HattoriKatana-v1.7.4-r.2"
+    },
+    {
+      "id": "ShieldSin",
+      "uid": "c6bef8e4-5c3f-47c7-ac5b-9e6b89b4f1ad",
+      "name": "盾之罪",
+      "version": "0.7.3",
+      "baseVersion": "0.3.4",
+      "originalSha256": "c6185649f4da9d3f6cd50cc9b14c802dbff11b515b882ee728b8f1fa5b766693",
+      "sha256": "76457d7dd4f3e724c5e5558b736debaf64d83474b0f62d1a04da15d43ef8f39f",
+      "file": "ShieldSin-0.7.3.bl",
+      "size": 238820,
+      "tag": "mod-ShieldSin-v0.7.3",
+      "authorPackageSha256": "d52c45576d84ef8bab30f0136bfbaf33f879d5eac38656aa6e32b6cf43ce153f",
+      "authorVersion": "0.7.3"
+    },
+    {
+      "id": "TableForConversionProMax",
+      "uid": "8f4c2a7e-1b3d-4a55-9c21-7d6b0f3a9e12",
+      "name": "转换桌-不等价的交换 联机版",
+      "version": "1.2.0",
+      "baseVersion": "1.1.4-r.2",
+      "originalSha256": "2a449d5f2a469ecbb0374576927c63f879fc7711b3a17e325c249e21982558c9",
+      "sha256": "0e0a8e2af99a14cabfbdcb02ef8ffc8512e50cef21c350122df8d6e301bd5f81",
+      "file": "TableForConversionProMax-1.2.0.bl",
+      "size": 92290,
+      "tag": "mod-TableForConversionProMax-v1.2.0",
+      "authorPackageSha256": "27cfbb76426b7743610840f91f985ce265a6848ce5d0ff885a0560d7c427fa19",
+      "authorVersion": "1.2.0"
+    },
+    {
+      "id": "LittleWhale",
+      "uid": "3148f760-7bd9-401e-9b39-900912f76598",
+      "name": "小肥鱼",
+      "version": "1.1.3",
+      "baseVersion": "1.0.92",
+      "originalSha256": "68014b34c2c2967a6c2e45879b806844da3e0b8519fd77a743f4a72a81dd8cd2",
+      "sha256": "86a9fabb72883af432628bec8681b5ff739bf6373d74a88ec81fe1506af32b18",
+      "file": "LittleWhale-1.1.3.bl",
+      "size": 7722517,
+      "tag": "mod-LittleWhale-v1.1.3",
+      "authorPackageSha256": "745d8a30ba8c525500a239dde2a487cdeae3d0643e0dc3e20e8498c65be1a6ff",
+      "authorVersion": "1.1.3"
     }
   ]
 }

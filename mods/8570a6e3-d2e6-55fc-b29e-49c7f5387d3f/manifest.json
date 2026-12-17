@@ -1,0 +1,56 @@
+{
+  "uid": "8570a6e3-d2e6-55fc-b29e-49c7f5387d3f",
+  "id": "VervCaves",
+  "name": "更好的洞穴",
+  "version": "1.1.7-r.5",
+  "blVersion": 3,
+  "entry": "VervCaves.cs",
+  "gameVersion": [
+    301763,
+    301763
+  ],
+  "category": "世界生成",
+  "authors": [
+    {
+      "name": "Verveine",
+      "role": "原作者"
+    },
+    {
+      "name": "Chevalier",
+      "role": "原简体中文翻译"
+    },
+    {
+      "name": "Alino4kaHvoshch",
+      "role": "原俄文翻译"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
+    }
+  ],
+  "summary": "探索裂谷、峡谷和大洞室，收集三种地下饰品，利用气压、微光和重力陷阱改造洞穴。",
+  "links": [
+    {
+      "title": "Steam Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3158254975"
+    }
+  ],
+  "portEdition": {
+    "sourceVersion": "1.1.7",
+    "sourceSha256": "baa191904ee1492837d8ae27ebbbefc00e0f1388cdd8b0e0934027d42fbc55bf",
+    "revision": 5,
+    "sourceName": "Better Caves",
+    "workshopId": "3158254975"
+  },
+  "localizedNames": {
+    "zh-Hans": "更好的洞穴",
+    "en-US": "Better Caves"
+  },
+  "updated": "2026-12-17",
+  "dependencies": [],
+  "localizedSummaries": {
+    "zh-Hans": "探索裂谷、峡谷和大洞室，收集三种地下饰品，利用气压、微光和重力陷阱改造洞穴。",
+    "en-US": "Explore three new cave formations with natural platforms, traps, and accessories."
+  },
+  "license": "仅限非商业使用"
+}

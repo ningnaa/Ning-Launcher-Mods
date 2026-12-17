@@ -49,11 +49,12 @@
           "zh-Hans": "## 灾厄 2.2.4-r.24（2026-12-17）\n\n默认开启「屏外粒子裁剪」。在确认普通粒子完全离开视野后减少绘制，保留重要粒子、自定义绘制、大型贴图和镜像效果。已有设置优先，可在灾厄客户端的「性能优化」中关闭。\n\n使用星辉碎块召唤白金星舰时，如果区域信息尚未刷新，会复核附近的星辉方块数量。无法召唤时会提示所在区域、重复召唤或 Boss Rush 限制。请在星辉瘟疫地表使用。\n\n优化首领战中的弹幕、连续体节和发光绘制，保留太虚星龙炮的光束与炮口对齐修复。可在客户端「性能优化」中关闭默认开启的「首领战精简装饰（天神和神吞）」，恢复原有的余像、风雾和浓烟效果。\n\n适用 Terraria 1.4.6（301763）。只玩 C# 模组时，可在「设置 → 开发者」中关闭 QuickJS。需要使用 JS 模组时请保持开启。联机请统一双方的模组版本和加载顺序。\n\n原作 The Calamity Dev Team。移动版汉化与维护 柠版泰拉启动器。保留原许可，详见包内说明。"
         }
       },
-      "updatedAt": "2026-12-17T11:44:49.840329Z",
+      "updatedAt": "2026-12-17T14:03:41Z",
       "files": [
         "description_zh-Hans.md",
         "changelog_zh-Hans.md",
-        "license.md"
+        "license.md",
+        "icon.png"
       ]
     },
     {
@@ -13427,6 +13428,235 @@
         "sha256": "9d4ee96120f1ab3a3e565c33c7b36645af323bd4938b9a686bd2a84e5b987bdc",
         "size": 248658
       }
+    },
+    {
+      "uid": "8570a6e3-d2e6-55fc-b29e-49c7f5387d3f",
+      "id": "VervCaves",
+      "name": "更好的洞穴",
+      "version": "1.1.7-r.5",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-VervCaves-v1.1.7-r.5/VervCaves-1.1.7-r.5.bl",
+        "sha256": "ee215cc44620112c6a2e46a5ec025b51de751705aeb83567727ff5680d037807",
+        "size": 88124
+      },
+      "files": [
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description.md",
+        "description_zh-Hans.md",
+        "icon.png",
+        "manifest.json",
+        "license.md"
+      ],
+      "runtime": "csharp",
+      "manifest": {
+        "uid": "8570a6e3-d2e6-55fc-b29e-49c7f5387d3f",
+        "id": "VervCaves",
+        "name": "更好的洞穴",
+        "version": "1.1.7-r.5",
+        "blVersion": 3,
+        "entry": "VervCaves.cs",
+        "gameVersion": [
+          301763,
+          301763
+        ],
+        "category": "世界生成",
+        "authors": [
+          {
+            "name": "Verveine",
+            "role": "原作者"
+          },
+          {
+            "name": "Chevalier",
+            "role": "原简体中文翻译"
+          },
+          {
+            "name": "Alino4kaHvoshch",
+            "role": "原俄文翻译"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "summary": "探索裂谷、峡谷和大洞室，收集三种地下饰品，利用气压、微光和重力陷阱改造洞穴。",
+        "links": [
+          {
+            "title": "Steam Workshop",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3158254975"
+          }
+        ],
+        "portEdition": {
+          "sourceVersion": "1.1.7",
+          "sourceSha256": "baa191904ee1492837d8ae27ebbbefc00e0f1388cdd8b0e0934027d42fbc55bf",
+          "revision": 5,
+          "sourceName": "Better Caves",
+          "workshopId": "3158254975"
+        },
+        "localizedNames": {
+          "zh-Hans": "更好的洞穴",
+          "en-US": "Better Caves"
+        },
+        "updated": "2026-12-17",
+        "dependencies": [],
+        "localizedSummaries": {
+          "zh-Hans": "探索裂谷、峡谷和大洞室，收集三种地下饰品，利用气压、微光和重力陷阱改造洞穴。",
+          "en-US": "Explore three new cave formations with natural platforms, traps, and accessories."
+        },
+        "license": "仅限非商业使用"
+      },
+      "publishedAt": "2026-12-17T14:03:41Z",
+      "updatedAt": "2026-12-17T14:03:41Z"
+    },
+    {
+      "uid": "60cccccc-a430-5550-949b-77d5c18feaf2",
+      "id": "ColoredCalRelics",
+      "name": "灾厄彩色圣物",
+      "version": "1.0.8-r.1",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ColoredCalRelics-v1.0.8-r.1/ColoredCalRelics-1.0.8-r.1.bl",
+        "sha256": "a24ce61d2197dd5df3cc1ab354167880650a0c978d03ad0a3296c6cf491c7962",
+        "size": 63579
+      },
+      "files": [
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description.md",
+        "description_zh-Hans.md",
+        "icon.png",
+        "manifest.json",
+        "license.md"
+      ],
+      "runtime": "csharp",
+      "manifest": {
+        "uid": "60cccccc-a430-5550-949b-77d5c18feaf2",
+        "id": "ColoredCalRelics",
+        "version": "1.0.8-r.1",
+        "blVersion": 2,
+        "entry": "ColoredCalRelics.dll",
+        "type": "mod",
+        "name": "灾厄彩色圣物",
+        "modRuntime": "csharp",
+        "author": "Altixal & Myra",
+        "authors": [
+          {
+            "name": "Altixal",
+            "role": "原作者"
+          },
+          {
+            "name": "Myra",
+            "role": "原作者与彩色美术"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "category": "Visual",
+        "gameVersion": [
+          301763,
+          301763
+        ],
+        "dependencies": [
+          "ae638aa6-fef0-5958-9587-5ac35faa698c"
+        ],
+        "localizedNames": {
+          "zh-Hans": "灾厄彩色圣物",
+          "en-US": "Colored Calamity Relics"
+        },
+        "summary": "需安装并启用灾厄本体。为灾厄本体的 31 种圣物换上彩色背包图标和可摆放的悬浮雕像。",
+        "localizedSummaries": {
+          "zh-Hans": "需安装并启用灾厄本体。为灾厄本体的 31 种圣物换上彩色背包图标和可摆放的悬浮雕像。"
+        },
+        "description": "# 灾厄彩色圣物\n\n前置要求：请先安装并启用灾厄本体（CalamityMod），再启用本模组。灾厄音乐不能代替本体。\n\n为灾厄本体的 31 种圣物换上彩色背包图标和可摆放的悬浮雕像。\n\n原先摆放的金色圣物保持原样，拆下重新放置后变为彩色。停用前请先收回已摆放的彩色圣物，以免方块随模组卸载。只适用于灾厄本体，不包含原版或灾厄附属模组的圣物。\n\n原作：Altixal、Myra。彩色美术：Myra。移动版汉化与维护：柠版泰拉启动器。",
+        "links": [
+          {
+            "title": "原作创意工坊页面",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2836588773"
+          }
+        ],
+        "updated": "2026-12-17",
+        "license": "仅限非商业使用"
+      },
+      "publishedAt": "2026-12-17T14:03:41Z",
+      "updatedAt": "2026-12-17T14:03:41Z"
+    },
+    {
+      "uid": "664d66bd-aa55-5437-b49f-285fbbfcb41b",
+      "id": "UnofficialCalamityWhips",
+      "name": "非官方灾厄鞭",
+      "version": "1.2.2-r.9",
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-UnofficialCalamityWhips-v1.2.2-r.9/UnofficialCalamityWhips-1.2.2-r.9.bl",
+        "sha256": "24772324388b18cc942d199ebce5fb2547aae08267f918ad3c35f1d9b7c3e67d",
+        "size": 168833
+      },
+      "files": [
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description.md",
+        "description_zh-Hans.md",
+        "icon.png",
+        "manifest.json",
+        "license.md"
+      ],
+      "runtime": "csharp",
+      "manifest": {
+        "uid": "664d66bd-aa55-5437-b49f-285fbbfcb41b",
+        "id": "UnofficialCalamityWhips",
+        "version": "1.2.2-r.9",
+        "blVersion": 2,
+        "entry": "UnofficialCalamityWhips.dll",
+        "type": "mod",
+        "name": "非官方灾厄鞭",
+        "modRuntime": "csharp",
+        "author": "Unofficial Calamity Whips Team",
+        "authors": [
+          {
+            "name": "Poroboros",
+            "role": "原作者"
+          },
+          {
+            "name": "DT",
+            "role": "原作者"
+          },
+          {
+            "name": "Falco",
+            "role": "原作者"
+          },
+          {
+            "name": "柠版泰拉启动器",
+            "role": "移动版汉化与维护"
+          }
+        ],
+        "category": "Itens",
+        "gameVersion": [
+          301763,
+          301763
+        ],
+        "dependencies": [
+          "ae638aa6-fef0-5958-9587-5ac35faa698c"
+        ],
+        "localizedNames": {
+          "zh-Hans": "非官方灾厄鞭",
+          "en-US": "Unofficial Calamity Whips"
+        },
+        "summary": "需安装并启用灾厄本体。为灾厄召唤师补充 20 把鞭子和 8 件饰品，可调整伤害、护甲加成与召唤标记叠加。",
+        "localizedSummaries": {
+          "zh-Hans": "需安装并启用灾厄本体。为灾厄召唤师补充 20 把鞭子和 8 件饰品，可调整伤害、护甲加成与召唤标记叠加。"
+        },
+        "description": "# 非官方灾厄鞭\n\n前置要求：请先安装并启用灾厄本体（CalamityMod），再启用本模组。灾厄音乐不能代替本体。\n\n为灾厄召唤师补充 20 把鞭子和 8 件饰品，可调整伤害、护甲加成与召唤标记叠加。\n\n默认单摇杆下，凝胶双鞭的副攻击按钮可能呈灰色，无法触发副攻击；留意“刮星者”的说明。配置变更需重载，联机请保持双方模组和配置一致。建议先备份角色与世界。\n\n开发：Poroboros、DT、Falco。美术：Thyreophora、g0ldyosh、bleamy、Poroboros。特别鸣谢：Kas。社区创意：reldandle、BrodstyToasty、KumaTerra、Paige、MothEggs。移动版汉化与维护：柠版泰拉启动器。\n\n本模组为玩家作品，与灾厄开发团队无关。原作者说明其开发工作已合并至 Catalyst。",
+        "links": [
+          {
+            "title": "原作创意工坊",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2839001756"
+          }
+        ],
+        "updated": "2026-12-17",
+        "license": "仅限非商业使用"
+      },
+      "publishedAt": "2026-12-17T14:03:41Z",
+      "updatedAt": "2026-12-17T14:03:41Z"
     }
   ],
   "featured": [

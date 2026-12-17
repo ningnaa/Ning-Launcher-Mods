@@ -4110,6 +4110,75 @@
         "authors/yangjian.jpg",
         "LICENSE.txt"
       ]
+    },
+    {
+      "uid": "8570a6e3-d2e6-55fc-b29e-49c7f5387d3f",
+      "id": "VervCaves",
+      "name": "更好的洞穴",
+      "version": "1.1.7-r.5",
+      "tag": "mod-VervCaves-v1.1.7-r.5",
+      "file": "VervCaves-1.1.7-r.5.bl",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-VervCaves-v1.1.7-r.5/VervCaves-1.1.7-r.5.bl",
+      "sha256": "ee215cc44620112c6a2e46a5ec025b51de751705aeb83567727ff5680d037807",
+      "size": 88124,
+      "license": "仅限非商业使用",
+      "change": "首次发布移动版，保留原作者署名及创意工坊链接。",
+      "files": [
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description.md",
+        "description_zh-Hans.md",
+        "icon.png",
+        "manifest.json",
+        "license.md"
+      ],
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3158254975"
+    },
+    {
+      "uid": "60cccccc-a430-5550-949b-77d5c18feaf2",
+      "id": "ColoredCalRelics",
+      "name": "灾厄彩色圣物",
+      "version": "1.0.8-r.1",
+      "tag": "mod-ColoredCalRelics-v1.0.8-r.1",
+      "file": "ColoredCalRelics-1.0.8-r.1.bl",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ColoredCalRelics-v1.0.8-r.1/ColoredCalRelics-1.0.8-r.1.bl",
+      "sha256": "a24ce61d2197dd5df3cc1ab354167880650a0c978d03ad0a3296c6cf491c7962",
+      "size": 63579,
+      "license": "仅限非商业使用",
+      "change": "首次发布移动版，保留原作者署名及创意工坊链接。",
+      "files": [
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description.md",
+        "description_zh-Hans.md",
+        "icon.png",
+        "manifest.json",
+        "license.md"
+      ],
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2836588773"
+    },
+    {
+      "uid": "664d66bd-aa55-5437-b49f-285fbbfcb41b",
+      "id": "UnofficialCalamityWhips",
+      "name": "非官方灾厄鞭",
+      "version": "1.2.2-r.9",
+      "tag": "mod-UnofficialCalamityWhips-v1.2.2-r.9",
+      "file": "UnofficialCalamityWhips-1.2.2-r.9.bl",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-UnofficialCalamityWhips-v1.2.2-r.9/UnofficialCalamityWhips-1.2.2-r.9.bl",
+      "sha256": "24772324388b18cc942d199ebce5fb2547aae08267f918ad3c35f1d9b7c3e67d",
+      "size": 168833,
+      "license": "仅限非商业使用",
+      "change": "首次发布移动版，保留原作者署名及创意工坊链接。",
+      "files": [
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "description.md",
+        "description_zh-Hans.md",
+        "icon.png",
+        "manifest.json",
+        "license.md"
+      ],
+      "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2839001756"
     }
   ],
   "authorChineseSources": {

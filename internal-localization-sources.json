@@ -4179,6 +4179,57 @@
         "license.md"
       ],
       "sourceUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=2839001756"
+    },
+    {
+      "id": "VanillaBossRework",
+      "uid": "aa5b82ba-0d6d-58ff-a1f7-2d5190ad047a",
+      "name": "原版boss强化重置",
+      "version": "1.0.3",
+      "file": "VanillaBossRework-1.0.3.bl",
+      "size": 1563529,
+      "sha256": "51e4c7907b3f5e6cae29e17699c09064a6e648da0208f31f708c122d2adf9783",
+      "tag": "mod-VanillaBossRework-v1.0.3",
+      "authorPackageSha256": "db5b1b843fb2922e55f929dfd9a6119347f227ebd3862acf333809dc0304148b",
+      "authorVersion": "1.0.3",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-VanillaBossRework-v1.0.3/VanillaBossRework-1.0.3.bl",
+      "license": "MIT",
+      "change": "首次收录作者提供的移动版。",
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "license.md",
+        "authors/avatar.png"
+      ]
+    },
+    {
+      "id": "SharkWorkshop",
+      "uid": "29128443-a03e-497f-9e2d-e2b7f060627b",
+      "name": "鲨系工坊",
+      "version": "1.5.1",
+      "file": "SharkWorkshop-1.5.1.bl",
+      "size": 1990444,
+      "sha256": "db1fa5c6bddbfe8192a02a3afa68ca44de4d60284bd1875fa1b6f1c45208097d",
+      "tag": "mod-SharkWorkshop-v1.5.1",
+      "authorPackageSha256": "10b54ebe8a0096b5683dd737e810110bfdf5cff5f82bfc40890ed521c3a15257",
+      "authorVersion": "1.5.1",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SharkWorkshop-v1.5.1/SharkWorkshop-1.5.1.bl",
+      "license": "闭源 · 保留所有权利",
+      "change": "首次收录作者提供的移动版。",
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "license.md",
+        "description_zh-CN.md",
+        "changelog_zh-CN.md"
+      ]
     }
   ],
   "authorChineseSources": {
@@ -5488,6 +5539,20 @@
       "file": "thoriummodbl-1.7.2.8-r.270.bl",
       "size": 41314839,
       "tag": "mod-thoriummodbl-v1.7.2.8-r.270"
+    },
+    {
+      "id": "LittleWhale",
+      "uid": "3148f760-7bd9-401e-9b39-900912f76598",
+      "name": "小肥鱼",
+      "version": "1.1.7",
+      "file": "LittleWhale-1.1.7.bl",
+      "size": 7520892,
+      "sha256": "1f60fbea13de562a7f78f5327ed24d3713958ccca8b4f4f88bac3bc5b6f3bae6",
+      "tag": "mod-LittleWhale-v1.1.7",
+      "authorPackageSha256": "d505b09a68691069847c1f5768d964e851de34aff2f889db27a23e966fc33a26",
+      "authorVersion": "1.1.7",
+      "baseVersion": "1.1.3",
+      "originalSha256": "86a9fabb72883af432628bec8681b5ff739bf6373d74a88ec81fe1506af32b18"
     }
   ]
 }

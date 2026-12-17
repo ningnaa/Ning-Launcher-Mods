@@ -90,5 +90,4 @@ in the inventory. She sells every set, and 1 in 25 times she drops a baguette.
 Use the **Change Shop** button to flip through her pages.
 
 > [!NOTE]
-> Join the Teto Discord for updates: https://discord.gg/f5ZYcYTXTE. The
-> welcome message in chat can be turned off in the mod's config.
+> Join the Teto Discord for updates: https://discord.gg/f5ZYcYTXTE. The mod no longer sends chat messages on world entry.

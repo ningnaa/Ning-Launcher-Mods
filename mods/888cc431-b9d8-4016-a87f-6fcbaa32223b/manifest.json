@@ -2,22 +2,22 @@
   "uid": "888cc431-b9d8-4016-a87f-6fcbaa32223b",
   "id": "tetovanitysets",
   "name": "重音 Teto 时装套组",
-  "version": "1.40-ningzh.1",
+  "version": "1.40-r.2",
   "authors": [
     {
       "name": "Makeight",
-      "role": "Original mod",
+      "role": "原模组作者",
       "color": "#E8446D",
       "link": "https://discord.gg/f5ZYcYTXTE"
     },
     {
       "name": "Ink of the Eternity",
-      "role": "Coding help",
+      "role": "代码协助",
       "color": "#7FC8FF"
     },
     {
       "name": "Bloa",
-      "role": "Port to Bunny Loader",
+      "role": "Bunny Loader 移植",
       "avatar": "bloa.png"
     },
     {
@@ -26,14 +26,14 @@
     }
   ],
   "category": "物品",
-  "summary": "加入 44 套重音 Teto 时装、翅膀、背包、发型、法棍、玩偶、两种宠物和出售全部内容的重音 Teto NPC。",
+  "summary": "提供 44 套重音 Teto 时装、翅膀和宠物。进入世界时不再自动发送社区邀请。",
   "license": "All rights reserved",
   "featured": false,
-  "updated": "2026-11-03",
+  "updated": "2026-12-17",
   "blVersion": 2,
   "gameVersion": [
     301720,
-    301720
+    301763
   ],
   "entry": "main.js",
   "dependencies": [],
@@ -53,12 +53,12 @@
       "file": "docs/shop.md"
     }
   ],
-  "description": "# 重音 Teto 时装套组\n\n原作者：Makeight；代码协助：Ink of the Eternity；Bunny Loader 移植：Bloa；维护者：柠娜。\n\n制作并将 Teto 玩偶放在背包中，重音 Teto NPC 就会入住并出售全部内容。模组包含 44 套头部、身体和腿部时装，以及翅膀、背包、发型、Teto 法棍、Teto 玩偶、Pearto 和 Sukina Souzai Happyou Dragon 两种宠物。部分时装会根据移动方向翻转，翅膀适合前期使用并可免疫摔落伤害。\n\nTeto NPC 的商店分为 4 页时装、其他装饰、宠物和翅膀；使用“切换商店”按钮翻页。1.40 起，Teto NPC 需要玩家背包中有 Teto 玩偶才会入住。包内原作者未声明开放许可证，继续保留原作者所有权声明；分发前请遵守原作者要求。\n",
+  "description": "# 重音 Teto 时装套组\n\n将 Teto 玩偶放进背包后，重音 Teto NPC 即可入住。通过「切换商店」浏览 44 套时装、装饰、宠物和翅膀。原作保留所有权利，详见包内许可。\n\n## 重音 Teto 时装套组 1.40-r.2（2026-12-17）\n\n移除进入世界时自动发送的 Discord 邀请和关闭提示，同时移除对应的欢迎消息开关。作者的社区链接保留在模组详情中。\n\n适用 Terraria 1.4.6（301763）。\n\n### 制作人员\n\n- Makeight（原模组作者）\n- Ink of the Eternity（代码协助）\n- Bloa（Bunny Loader 移植）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
   "localizedNames": {
     "zh-Hans": "重音 Teto 时装套组"
   },
   "localizedSummaries": {
-    "zh-Hans": "加入 44 套重音 Teto 时装、翅膀、背包、发型、法棍、玩偶、两种宠物和出售全部内容的重音 Teto NPC。"
+    "zh-Hans": "提供 44 套重音 Teto 时装、翅膀和宠物。进入世界时不再自动发送社区邀请。"
   },
   "sourceEdition": {
     "baseVersion": "1.40",
@@ -68,5 +68,12 @@
     "language": "zh-Hans",
     "revision": 1,
     "baseVersion": "1.40"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "# 重音 Teto 时装套组\n\n将 Teto 玩偶放进背包后，重音 Teto NPC 即可入住。通过「切换商店」浏览 44 套时装、装饰、宠物和翅膀。原作保留所有权利，详见包内许可。\n\n## 重音 Teto 时装套组 1.40-r.2（2026-12-17）\n\n移除进入世界时自动发送的 Discord 邀请和关闭提示，同时移除对应的欢迎消息开关。作者的社区链接保留在模组详情中。\n\n适用 Terraria 1.4.6（301763）。\n\n### 制作人员\n\n- Makeight（原模组作者）\n- Ink of the Eternity（代码协助）\n- Bloa（Bunny Loader 移植）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+  },
+  "changelog": "## 重音 Teto 时装套组 1.40-r.2（2026-12-17）\n\n移除进入世界时自动发送的 Discord 邀请和关闭提示，同时移除对应的欢迎消息开关。作者的社区链接保留在模组详情中。\n\n适用 Terraria 1.4.6（301763）。将 Teto 玩偶放进背包后，重音 Teto NPC 即可入住。通过「切换商店」浏览 44 套时装、装饰、宠物和翅膀。原作保留所有权利，详见包内许可。\n\n### 制作人员\n\n- Makeight（原模组作者）\n- Ink of the Eternity（代码协助）\n- Bloa（Bunny Loader 移植）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+  "localizedChangelogs": {
+    "zh-Hans": "## 重音 Teto 时装套组 1.40-r.2（2026-12-17）\n\n移除进入世界时自动发送的 Discord 邀请和关闭提示，同时移除对应的欢迎消息开关。作者的社区链接保留在模组详情中。\n\n适用 Terraria 1.4.6（301763）。将 Teto 玩偶放进背包后，重音 Teto NPC 即可入住。通过「切换商店」浏览 44 套时装、装饰、宠物和翅膀。原作保留所有权利，详见包内许可。\n\n### 制作人员\n\n- Makeight（原模组作者）\n- Ink of the Eternity（代码协助）\n- Bloa（Bunny Loader 移植）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
   }
 }

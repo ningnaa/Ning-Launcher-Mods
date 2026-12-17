@@ -2,16 +2,16 @@
   "uid": "9b2f6a41-3c7d-4e58-a1b0-6d2c8f4e7a15",
   "id": "AltSummoner",
   "name": "另类的召唤师",
-  "version": "1.3-r.1",
+  "version": "1.3-r.2",
   "blVersion": 3,
   "gameVersion": [
-    301720,
-    301800
+    301763,
+    301763
   ],
   "entry": "AltSummoner.cs",
   "category": "规则",
-  "summary": "通过召唤誓约让不同种类的召唤物和哨兵并肩作战。每多一只在场伙伴，召唤伤害提高 4%，召唤暴击率提高 1 个百分点。大师和传奇模式下，23 只首领宠物也能加入战斗。联机时请让房主和客机使用同一版本。",
-  "description": "通过召唤誓约让不同种类的召唤物和哨兵并肩作战。每多一只在场伙伴，召唤伤害提高 4%，召唤暴击率提高 1 个百分点。大师和传奇模式下，23 只首领宠物也能加入战斗。联机时请让房主和客机使用同一版本。",
+  "summary": "立下召唤誓约后，同种召唤物与哨兵各保留一只。修复加载及初始化兼容问题。",
+  "description": "# 另类的召唤师\n\n立誓后只能使用召唤杖、鞭子和哨兵杖，工具和药水仍可使用。誓约不可撤回。联机双方须使用相同版本。二改需原作者及其余两位开发者之一同意，详见包内许可。\n\n## 另类的召唤师 1.3-r.2（2026-12-17）\n\n修复模组加载和初始化时的兼容问题，保留召唤誓约、同种召唤物限制和首领宠物玩法。\n\n适用 Terraria 1.4.6（301763）。\n\n### 制作人员\n\n- 木木Mokuzai（原作者）\n- 冬霖茆˶╸▵╺˶（技术支持）\n- 哈基米 & 力力丝（UI 扩展库（HjmUIExt）、Boss 宠物整合移植 & 3 只大师光宠原创 AI）\n- billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage（大师 Boss 宠物 AI 原作者（Amulet of Many Minions · MIT））\n- 柠版泰拉启动器（移动版汉化与维护）\n",
   "authors": [
     {
       "name": "木木Mokuzai",
@@ -31,19 +31,26 @@
     {
       "name": "billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage",
       "role": "大师 Boss 宠物 AI 原作者（Amulet of Many Minions · MIT）"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
     }
   ],
   "license": "MIT（附加条款：二改需原作者 + 其余两位开发者之一同意）",
   "dependencies": [],
-  "updated": "2026-12-11",
+  "updated": "2026-12-17",
   "localizedDescriptions": {
-    "zh-Hans": "通过召唤誓约让不同种类的召唤物和哨兵并肩作战。每多一只在场伙伴，召唤伤害提高 4%，召唤暴击率提高 1 个百分点。大师和传奇模式下，23 只首领宠物也能加入战斗。联机时请让房主和客机使用同一版本。"
+    "zh-Hans": "# 另类的召唤师\n\n立誓后只能使用召唤杖、鞭子和哨兵杖，工具和药水仍可使用。誓约不可撤回。联机双方须使用相同版本。二改需原作者及其余两位开发者之一同意，详见包内许可。\n\n## 另类的召唤师 1.3-r.2（2026-12-17）\n\n修复模组加载和初始化时的兼容问题，保留召唤誓约、同种召唤物限制和首领宠物玩法。\n\n适用 Terraria 1.4.6（301763）。\n\n### 制作人员\n\n- 木木Mokuzai（原作者）\n- 冬霖茆˶╸▵╺˶（技术支持）\n- 哈基米 & 力力丝（UI 扩展库（HjmUIExt）、Boss 宠物整合移植 & 3 只大师光宠原创 AI）\n- billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage（大师 Boss 宠物 AI 原作者（Amulet of Many Minions · MIT））\n- 柠版泰拉启动器（移动版汉化与维护）\n"
   },
-  "changelog": "## 另类的召唤师 1.3-r.1（2026-12-11）\n\n修复联机客机立誓后可以重复召唤同种召唤物和哨兵的问题。\n\n适用 Terraria 运行库 301720 至 301800。制作人员 木木Mokuzai、冬霖茆˶╸▵╺˶、哈基米 & 力力丝、billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage。\n",
+  "changelog": "## 另类的召唤师 1.3-r.2（2026-12-17）\n\n修复模组加载和初始化时的兼容问题，保留召唤誓约、同种召唤物限制和首领宠物玩法。\n\n适用 Terraria 1.4.6（301763）。立誓后只能使用召唤杖、鞭子和哨兵杖，工具和药水仍可使用。誓约不可撤回。联机双方须使用相同版本。二改需原作者及其余两位开发者之一同意，详见包内许可。\n\n### 制作人员\n\n- 木木Mokuzai（原作者）\n- 冬霖茆˶╸▵╺˶（技术支持）\n- 哈基米 & 力力丝（UI 扩展库（HjmUIExt）、Boss 宠物整合移植 & 3 只大师光宠原创 AI）\n- billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage（大师 Boss 宠物 AI 原作者（Amulet of Many Minions · MIT））\n- 柠版泰拉启动器（移动版汉化与维护）\n",
   "localizedChangelogs": {
-    "zh-Hans": "## 另类的召唤师 1.3-r.1（2026-12-11）\n\n修复联机客机立誓后可以重复召唤同种召唤物和哨兵的问题。\n\n适用 Terraria 运行库 301720 至 301800。制作人员 木木Mokuzai、冬霖茆˶╸▵╺˶、哈基米 & 力力丝、billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage。\n"
+    "zh-Hans": "## 另类的召唤师 1.3-r.2（2026-12-17）\n\n修复模组加载和初始化时的兼容问题，保留召唤誓约、同种召唤物限制和首领宠物玩法。\n\n适用 Terraria 1.4.6（301763）。立誓后只能使用召唤杖、鞭子和哨兵杖，工具和药水仍可使用。誓约不可撤回。联机双方须使用相同版本。二改需原作者及其余两位开发者之一同意，详见包内许可。\n\n### 制作人员\n\n- 木木Mokuzai（原作者）\n- 冬霖茆˶╸▵╺˶（技术支持）\n- 哈基米 & 力力丝（UI 扩展库（HjmUIExt）、Boss 宠物整合移植 & 3 只大师光宠原创 AI）\n- billybobmcbo, SkyanUltra, direwolf420, Metallumere, SPATULA LEMMY, frogpage（大师 Boss 宠物 AI 原作者（Amulet of Many Minions · MIT））\n- 柠版泰拉启动器（移动版汉化与维护）\n"
   },
   "localizedSummaries": {
-    "zh-Hans": "通过召唤誓约让不同种类的召唤物和哨兵并肩作战。每多一只在场伙伴，召唤伤害提高 4%，召唤暴击率提高 1 个百分点。大师和传奇模式下，23 只首领宠物也能加入战斗。联机时请让房主和客机使用同一版本。"
+    "zh-Hans": "立下召唤誓约后，同种召唤物与哨兵各保留一只。修复加载及初始化兼容问题。"
+  },
+  "localizedNames": {
+    "zh-Hans": "另类的召唤师"
   }
 }

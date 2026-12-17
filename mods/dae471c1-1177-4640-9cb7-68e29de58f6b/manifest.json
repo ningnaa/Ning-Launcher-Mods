@@ -2,11 +2,11 @@
   "uid": "dae471c1-1177-4640-9cb7-68e29de58f6b",
   "id": "consolaria",
   "name": "主机独占内容回归",
-  "version": "1.0.2-r.2",
+  "version": "1.0.2-r.3",
   "authors": [
     {
       "name": "Consolaria Team",
-      "role": "原模组",
+      "role": "原模组作者",
       "avatar": "consolaria_team.png",
       "color": "#FFFFFF",
       "link": "https://github.com/has2r/Consolaria-2.0"
@@ -17,13 +17,13 @@
     }
   ],
   "category": "Content",
-  "summary": "Tons of exclusive content from the legacy and old-gen versions, reworked and rebalanced for modern Terraria.",
+  "summary": "让天兔、奥库瑞姆等旧版独占内容重回游戏。修复一种退出世界时的存档错误。",
   "license": "MIT",
-  "updated": "2026-11-26",
+  "updated": "2026-12-17",
   "blVersion": 2,
   "gameVersion": [
     301720,
-    301720
+    301763
   ],
   "entry": "main.js",
   "dependencies": [],
@@ -57,7 +57,7 @@
     "zh-Hans": "主机独占内容回归"
   },
   "localizedSummaries": {
-    "zh-Hans": "让旧版移动端和主机版的独占内容回归，并针对现代泰拉瑞亚重新设计和平衡。"
+    "zh-Hans": "让天兔、奥库瑞姆等旧版独占内容重回游戏。修复一种退出世界时的存档错误。"
   },
   "localizationEdition": {
     "language": "zh-Hans",
@@ -65,8 +65,16 @@
     "baseVersion": "1.0.2"
   },
   "repairEdition": {
-    "revision": 1,
-    "parentVersion": "1.0.2-ningzh.1",
-    "parentSha256": "f372fabd38b6e1c64e696cea9a11496e9518cbf5b5e4e6ca93ab847f3da86f1a"
+    "revision": 3,
+    "parentVersion": "1.0.2-r.2",
+    "parentSha256": "2828c0999b1f96eba9f6e738233587653a94a29e6ad911868b4712bd27c1ad73"
+  },
+  "description": "# 主机独占内容回归\n\n带回旧版移动端和主机版的独占内容，包括天兔、不感恩的火鸡、奥库瑞姆、节日活动及相关物品。\n\n## 主机独占内容回归 1.0.2-r.3（2026-12-17）\n\n修复商人尚未安排到访时，退出世界可能无法保存世界数据的问题。旧存档缺少到访时间时会按尚未安排处理，已经排定的到访时间保持不变。\n\n适用 Terraria 1.4.6（301763）。\n\n### 包含内容\n\n- **天兔（Lepus）、不感恩的火鸡（Turkor）和奥库瑞姆（Ocram）**：全新的 AI、宝藏袋及大师模式掉落物。\n- **新增和改进的掉落物**：包括武器、盔甲等。\n- **游戏内节日活动**：春节、情人节、圣帕特里克节和啤酒节。\n- **心形神龛（Heart Shrine）**、**丛林圣所（Jungle Sanctum）**和**金字塔第二房间（Second Pyramid Room）**结构。\n- **大飞龙（Arch Wyvern）、吸血鬼矿工（Vampire Miner）、暗影木乃伊（Shadow Mummy）**以及其他被移除的敌人。\n- **独占时装**：包括角神套装、乔治套装及其他时装。\n- **多种移植宠物**，并补充额外动画。\n- **Mc MoneyPants NPC**。\n- **神圣手雷！**\n\n> [!TIP]\n> 节日内容默认始终开放，也可在配置菜单中将其限制在对应日期。\n\n> [!WARNING]\n> 这是将 tModLoader 的 Consolaria 移植到移动设备的非官方版本。\n\n---\n\n::: panel 开发者\n- has2r：程序开发、创始人。\n- peege_on：像素美术、动画、程序开发。\n- Serork：程序开发。\n:::\n::: spoiler 贡献者\n- **KondiU**：大量代码补充和版本一致性调整。\n- **DrunkenCat**：原版 Boss AI。\n- **Synoxsis**：天兔、火鸡和奥库瑞姆的主题曲。\n- **Jteoh**：异界 Boss 主题曲。\n- **Fyerow** 和 Croul：旧版奥库瑞姆主题曲。\n- **EduaRRdo**：瑟银联动内容的像素图与创意。\n- **StrikerRKT**：提取日版游戏文件。\n- **Sparcdoctor**：大量测试和内容建议。\n- **CrezyDud**：火鸡 Boss 的多人游戏修复。\n- **OnesAndZer0s**：丛林圣所的世界生成。\n- **CKnight**：大师模式圣物像素图。\n- **Heretic**：像素美术、动画和早期 Wiki 编辑。\n- **Bripe**、Obesedog、Nokilos、MeuRan：大量像素图。\n- **OrcaRequiem**：虎鲸动画重制。\n- **minichibis**：龙黄蜂像素图。\n- **cleo.**：神话飞龙风筝像素图。\n- **Lion8cake**：为提佐纳剑补充天顶剑弹幕与配方兼容补丁。\n- **Gaerzi**：日历代码优化。\n- **kittenchilly**：多人 Boss 属性缩放改进。\n- **Efromomr**：部分 Mc MoneyPants 互动台词。\n- **HenryChe**、**htoya23**：俄语本地化。\n- **Auraz**：西班牙语本地化。\n- **KaffaZ**：巴西葡萄牙语本地化。\n- **infinity_slime**：中文本地化。\n:::\n\n### 制作人员\n\n- Consolaria Team（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+  "changelog": "## 主机独占内容回归 1.0.2-r.3（2026-12-17）\n\n修复商人尚未安排到访时，退出世界可能无法保存世界数据的问题。旧存档缺少到访时间时会按尚未安排处理，已经排定的到访时间保持不变。\n\n适用 Terraria 1.4.6（301763）。带回旧版移动端和主机版的独占内容，包括天兔、不感恩的火鸡、奥库瑞姆、节日活动及相关物品。\n\n### 制作人员\n\n- Consolaria Team（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+  "localizedDescriptions": {
+    "zh-Hans": "# 主机独占内容回归\n\n带回旧版移动端和主机版的独占内容，包括天兔、不感恩的火鸡、奥库瑞姆、节日活动及相关物品。\n\n## 主机独占内容回归 1.0.2-r.3（2026-12-17）\n\n修复商人尚未安排到访时，退出世界可能无法保存世界数据的问题。旧存档缺少到访时间时会按尚未安排处理，已经排定的到访时间保持不变。\n\n适用 Terraria 1.4.6（301763）。\n\n### 包含内容\n\n- **天兔（Lepus）、不感恩的火鸡（Turkor）和奥库瑞姆（Ocram）**：全新的 AI、宝藏袋及大师模式掉落物。\n- **新增和改进的掉落物**：包括武器、盔甲等。\n- **游戏内节日活动**：春节、情人节、圣帕特里克节和啤酒节。\n- **心形神龛（Heart Shrine）**、**丛林圣所（Jungle Sanctum）**和**金字塔第二房间（Second Pyramid Room）**结构。\n- **大飞龙（Arch Wyvern）、吸血鬼矿工（Vampire Miner）、暗影木乃伊（Shadow Mummy）**以及其他被移除的敌人。\n- **独占时装**：包括角神套装、乔治套装及其他时装。\n- **多种移植宠物**，并补充额外动画。\n- **Mc MoneyPants NPC**。\n- **神圣手雷！**\n\n> [!TIP]\n> 节日内容默认始终开放，也可在配置菜单中将其限制在对应日期。\n\n> [!WARNING]\n> 这是将 tModLoader 的 Consolaria 移植到移动设备的非官方版本。\n\n---\n\n::: panel 开发者\n- has2r：程序开发、创始人。\n- peege_on：像素美术、动画、程序开发。\n- Serork：程序开发。\n:::\n::: spoiler 贡献者\n- **KondiU**：大量代码补充和版本一致性调整。\n- **DrunkenCat**：原版 Boss AI。\n- **Synoxsis**：天兔、火鸡和奥库瑞姆的主题曲。\n- **Jteoh**：异界 Boss 主题曲。\n- **Fyerow** 和 Croul：旧版奥库瑞姆主题曲。\n- **EduaRRdo**：瑟银联动内容的像素图与创意。\n- **StrikerRKT**：提取日版游戏文件。\n- **Sparcdoctor**：大量测试和内容建议。\n- **CrezyDud**：火鸡 Boss 的多人游戏修复。\n- **OnesAndZer0s**：丛林圣所的世界生成。\n- **CKnight**：大师模式圣物像素图。\n- **Heretic**：像素美术、动画和早期 Wiki 编辑。\n- **Bripe**、Obesedog、Nokilos、MeuRan：大量像素图。\n- **OrcaRequiem**：虎鲸动画重制。\n- **minichibis**：龙黄蜂像素图。\n- **cleo.**：神话飞龙风筝像素图。\n- **Lion8cake**：为提佐纳剑补充天顶剑弹幕与配方兼容补丁。\n- **Gaerzi**：日历代码优化。\n- **kittenchilly**：多人 Boss 属性缩放改进。\n- **Efromomr**：部分 Mc MoneyPants 互动台词。\n- **HenryChe**、**htoya23**：俄语本地化。\n- **Auraz**：西班牙语本地化。\n- **KaffaZ**：巴西葡萄牙语本地化。\n- **infinity_slime**：中文本地化。\n:::\n\n### 制作人员\n\n- Consolaria Team（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+  },
+  "localizedChangelogs": {
+    "zh-Hans": "## 主机独占内容回归 1.0.2-r.3（2026-12-17）\n\n修复商人尚未安排到访时，退出世界可能无法保存世界数据的问题。旧存档缺少到访时间时会按尚未安排处理，已经排定的到访时间保持不变。\n\n适用 Terraria 1.4.6（301763）。带回旧版移动端和主机版的独占内容，包括天兔、不感恩的火鸡、奥库瑞姆、节日活动及相关物品。\n\n### 制作人员\n\n- Consolaria Team（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
   }
 }

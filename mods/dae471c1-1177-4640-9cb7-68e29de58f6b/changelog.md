@@ -1,9 +1,10 @@
-## 1.0.2 - 2026-10-22
-- General fixes and improvements
+## 主机独占内容回归 1.0.2-r.3（2026-12-17）
 
-## 1.0.1 - 2026-10-21
-- Fixed some missing translations
-- Fixed Turkor boss music
+修复商人尚未安排到访时，退出世界可能无法保存世界数据的问题。旧存档缺少到访时间时会按尚未安排处理，已经排定的到访时间保持不变。
 
-## 1.0.0 - 2026-10-01
-- Initial release, ported from the original Consolaria 2.0 mod
+适用 Terraria 1.4.6（301763）。带回旧版移动端和主机版的独占内容，包括天兔、不感恩的火鸡、奥库瑞姆、节日活动及相关物品。
+
+### 制作人员
+
+- Consolaria Team（原模组作者）
+- 柠版泰拉启动器（移动版汉化与维护）

@@ -35,5 +35,6 @@
     "language": "zh-Hans",
     "revision": 1,
     "baseVersion": "1.1.0"
-  }
+  },
+  "license": "原作部分 MIT"
 }

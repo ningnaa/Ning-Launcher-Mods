@@ -14,7 +14,7 @@
   ],
   "category": "实用工具",
   "summary": "Quality-of-life tweaks, every one a toggle in Mod Configuration.",
-  "license": "MIT",
+  "license": "许可声明不一致，待作者确认",
   "updated": "2026-10-25",
   "blVersion": 2,
   "entry": "main.js",

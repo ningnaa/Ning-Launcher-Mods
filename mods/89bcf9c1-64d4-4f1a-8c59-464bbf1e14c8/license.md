@@ -1,1 +1,1 @@
-ain't no license
+本版本清单标注 MIT，但随包许可文件写明“ain't no license”。两处声明不一致，修改或再分发前请向作者确认许可范围。

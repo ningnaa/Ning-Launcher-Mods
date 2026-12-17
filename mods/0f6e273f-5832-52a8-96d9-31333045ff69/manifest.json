@@ -21,7 +21,7 @@
       "role": "移动版汉化与维护"
     }
   ],
-  "license": "",
+  "license": "仅限非商业使用",
   "description": "为物品名称添加随稀有度变化的渐变、光晕与粒子效果。\n",
   "portEdition": {
     "originalName": "Better Tooltips",

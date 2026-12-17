@@ -133,7 +133,8 @@
         "authors/animatak.png",
         "authors/steam.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "31b7ee57-73c8-4a66-ab91-c44440430ee7",
@@ -172,7 +173,8 @@
           "revision": 1,
           "baseVersion": "1.0.0"
         },
-        "description": "### 1.0.0-r.2 更新\n\n没有哥布林工匠时停止脚本的 NPC 槽位遍历，工匠出现后恢复弹幕判定。\n\n此版本适用于柠版泰拉启动器 0.5.4.3（415）和 Terraria Build 1720。"
+        "description": "### 1.0.0-r.2 更新\n\n没有哥布林工匠时停止脚本的 NPC 槽位遍历，工匠出现后恢复弹幕判定。\n\n此版本适用于柠版泰拉启动器 0.5.4.3（415）和 Terraria Build 1720。",
+        "license": "仅限非商业使用"
       },
       "runtime": "js",
       "updatedAt": "2026-11-24T14:24:43Z"
@@ -195,7 +197,8 @@
         "authors/steam.png",
         "description_zh-Hans.md",
         "changelog.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "0c2e1d93-1149-4942-adb2-860ad8a9b965",
@@ -241,7 +244,8 @@
             "title": "更新日志",
             "file": "changelog_zh-Hans.md"
           }
-        ]
+        ],
+        "license": "仅限非商业使用"
       },
       "runtime": "js",
       "updatedAt": "2026-11-25T12:41:10Z"
@@ -264,7 +268,8 @@
         "authors/jopojelly.webp",
         "authors/mantovani.webp",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "6af3b741-65ee-4f5f-99b0-77018638d9fd",
@@ -317,7 +322,8 @@
             "title": "更新日志",
             "file": "changelog_zh-Hans.md"
           }
-        ]
+        ],
+        "license": "仅限非商业使用"
       },
       "runtime": "js",
       "updatedAt": "2026-11-25T12:41:10Z"
@@ -340,7 +346,8 @@
         "authors/animatak.png",
         "authors/steam.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "c83a16d7-d5e8-459d-b5fa-d7ab63117102",
@@ -381,7 +388,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.1.0"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -403,7 +411,8 @@
         "assets/preview.png",
         "description_zh-Hans.md",
         "changelog.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "9c6ebfc9-4520-490d-942a-348c41648a4d",
@@ -449,7 +458,8 @@
             "title": "更新日志",
             "file": "changelog_zh-Hans.md"
           }
-        ]
+        ],
+        "license": "仅限非商业使用"
       },
       "runtime": "js",
       "updatedAt": "2026-11-25T12:41:10Z"
@@ -473,7 +483,8 @@
         "authors/animatak.png",
         "authors/steam.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "5bd9553e-8439-4ddb-a12c-805b34b855e8",
@@ -527,7 +538,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.1.1"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -746,7 +758,8 @@
         "authors/animatak.png",
         "authors/steam.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "e613a447-d93c-49ca-8c74-f88accbfa996",
@@ -787,7 +800,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.1.0"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -1290,7 +1304,8 @@
         "changelog.md",
         "authors/animatak.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "18be738c-3c45-4191-b666-e0801f602b2a",
@@ -1336,7 +1351,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.0.0"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -1755,7 +1771,8 @@
         "description_it-IT.md",
         "description_pl-PL.md",
         "description_pt-BR.md",
-        "description_ru-RU.md"
+        "description_ru-RU.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "064e2318-32a8-4c41-a625-bcc8388ced91",
@@ -1808,7 +1825,8 @@
           "parentVersion": "1.3.8.5-ningzh.1",
           "parentSha256": "e1b440d1e63da7b48286ab73bf8b78b9b92860e3bbfebf96a7230dcc1fd3dc60"
         },
-        "description": "# Gnorp's Builder\n\n来认识一下 **Gnorp**，一位外星建筑师，他会在第一天就搬进你的世界。和他交谈，从他的五家商店中选择一家购买**建筑球**：使用一个，建筑就会出现在你点击的位置。\n\n## 可以建造什么\n\n- 每个生物群系（森林、苔原、沙漠、丛林、海洋、蘑菇、神圣之地）的路灯和小型、中型、大型房屋，以及会根据你所在生物群系选择风格的\"生物群系\"建筑球。\n- 四种尺寸的城堡和树屋基地。\n- 地下室模块：房间、走廊、楼梯、拐角、监狱、军械库、图书馆等，可以在地下拼接在一起。\n- Boss 竞技场（简易和高级，三种尺寸）。\n- 水、熔岩、蜂蜜和微光湖（微光湖在击败月亮领主之后）。\n- 一直挖到地狱的电梯，每个生物群系一种。\n- 每个生物群系的晶塔房屋。\n- 矿车轨道，包括一条贯穿整个世界的轨道。\n- 节日房屋（情人节、爱心房屋）和几座搞笑的房屋。\n\n神圣之地的建筑在困难模式解锁。如果 Gnorp 死了，他会掉落 **Gnorpy遥控器**，可以把他带回来（也可以用虫网抓住他）。\n\n## 手机版\n\n- 建筑会在它将出现的位置显示半透明预览。\n- 默认情况下，建筑的底部中心会放在你点击的方块上：它从地面向上生长，你能看到它会延伸到哪里。\n- 点击**锚点**按钮（手持建筑球时显示）可切换到原版的四个角之一。设置中也有此选项。\n- 可选\"双击放置\"，避免误触浪费建筑球。\n- 支持多人游戏：服务器负责建造并同步区域。\n\n## 设置\n\n图片预览、粒子预览、预览不透明度、双击放置以及默认锚点。\n\n原版模组由 **Korlex** 制作，由 Animatak_ 移植。建筑来自原版文件（已内置 StructureHelper，无需其他模组）。\n\n\n## 修复说明\n\n修复出生或读档初期建筑师显示为一整串重复贴图的问题，保留原有外观、商店和建筑工具。安装更新后请完全退出并重启游戏。\n"
+        "description": "# Gnorp's Builder\n\n来认识一下 **Gnorp**，一位外星建筑师，他会在第一天就搬进你的世界。和他交谈，从他的五家商店中选择一家购买**建筑球**：使用一个，建筑就会出现在你点击的位置。\n\n## 可以建造什么\n\n- 每个生物群系（森林、苔原、沙漠、丛林、海洋、蘑菇、神圣之地）的路灯和小型、中型、大型房屋，以及会根据你所在生物群系选择风格的\"生物群系\"建筑球。\n- 四种尺寸的城堡和树屋基地。\n- 地下室模块：房间、走廊、楼梯、拐角、监狱、军械库、图书馆等，可以在地下拼接在一起。\n- Boss 竞技场（简易和高级，三种尺寸）。\n- 水、熔岩、蜂蜜和微光湖（微光湖在击败月亮领主之后）。\n- 一直挖到地狱的电梯，每个生物群系一种。\n- 每个生物群系的晶塔房屋。\n- 矿车轨道，包括一条贯穿整个世界的轨道。\n- 节日房屋（情人节、爱心房屋）和几座搞笑的房屋。\n\n神圣之地的建筑在困难模式解锁。如果 Gnorp 死了，他会掉落 **Gnorpy遥控器**，可以把他带回来（也可以用虫网抓住他）。\n\n## 手机版\n\n- 建筑会在它将出现的位置显示半透明预览。\n- 默认情况下，建筑的底部中心会放在你点击的方块上：它从地面向上生长，你能看到它会延伸到哪里。\n- 点击**锚点**按钮（手持建筑球时显示）可切换到原版的四个角之一。设置中也有此选项。\n- 可选\"双击放置\"，避免误触浪费建筑球。\n- 支持多人游戏：服务器负责建造并同步区域。\n\n## 设置\n\n图片预览、粒子预览、预览不透明度、双击放置以及默认锚点。\n\n原版模组由 **Korlex** 制作，由 Animatak_ 移植。建筑来自原版文件（已内置 StructureHelper，无需其他模组）。\n\n\n## 修复说明\n\n修复出生或读档初期建筑师显示为一整串重复贴图的问题，保留原有外观、商店和建筑工具。安装更新后请完全退出并重启游戏。\n",
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-11-02T08:28:36.253217Z",
       "runtime": "js"
@@ -1827,7 +1845,8 @@
         "manifest.json",
         "icon.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "4ef70487-0ffd-4b37-adbd-9e9a403d5307",
@@ -1871,7 +1890,8 @@
             "name": "柠版泰拉启动器",
             "role": "移动版汉化与维护"
           }
-        ]
+        ],
+        "license": "仅限非商业使用"
       },
       "runtime": "js",
       "updatedAt": "2026-11-21T13:37:10Z"
@@ -1891,7 +1911,8 @@
         "icon.png",
         "authors/lemon.webp",
         "authors/steam.png",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "12754257-00fe-4c58-b21b-7af0c5faf7b3",
@@ -1938,7 +1959,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.0.0"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -1959,7 +1981,8 @@
         "description.md",
         "changelog.md",
         "changelog_zh-Hans.md",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "dbd792e9-9b39-4e9a-af8e-2f940f0b7b11",
@@ -1994,7 +2017,8 @@
         "localizedSummaries": {
           "en-US": "Guga and Fen3 join the world as NPCs. Guga can be recruited in the Snow biome and follow you on adventures.",
           "zh-Hans": "雪原可遇见咕嘎，用鱼邀请它入住，之后可带它一起冒险。模组也包含在新世界重生点出现的 3 分。"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js",
       "updatedAt": "2026-11-18T16:38:00Z"
@@ -2016,7 +2040,8 @@
         "changelog.md",
         "authors/animatak.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "47f60fb6-0b46-453e-b19e-389867412da8",
@@ -2051,7 +2076,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.2.0"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -2148,7 +2174,8 @@
         "content/Content/Items/DisplayBaseItemGranite.png",
         "description_zh-Hans.md",
         "changelog_zh-Hans.md",
-        "docs/crafting_zh-Hans.md"
+        "docs/crafting_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "2d01296e-d4e9-4493-a107-6ee6835f349e",
@@ -2200,7 +2227,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.0.2"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -2353,7 +2381,8 @@
         "icon.png",
         "description.md",
         "authors/0.jpg",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "adbf3a32-2952-41cc-8d97-7c3b1575785d",
@@ -2375,7 +2404,7 @@
         ],
         "category": "玩法",
         "summary": "为游戏添加自定义世界难度（原版只有普通/专家/大师/旅行难度），并加入传奇难度。.",
-        "license": "",
+        "license": "仅限非商业使用",
         "updated": "2026-10-16",
         "blVersion": 2,
         "gameVersion": [
@@ -2415,7 +2444,8 @@
         "changelog.md",
         "authors/potato.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "cefdf353-c563-4845-b253-85a851e5d84c",
@@ -2452,7 +2482,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.0.0"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -2474,7 +2505,8 @@
         "authors/animatak.png",
         "authors/steam.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "a9538fc3-d926-43dd-a893-6d49a83da1c9",
@@ -2515,7 +2547,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.1.2"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -2567,7 +2600,8 @@
         "doc/PlacedVisuals/Fire.png",
         "doc/PlacedVisuals/Water.png",
         "doc/PlacedVisuals/Wind.png",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "024d3144-6342-4dbe-93b6-3eec25f7e23e",
@@ -2607,7 +2641,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.0.0"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -2769,7 +2804,8 @@
         "banner.png",
         "description.md",
         "authors/steam.png",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "005ff90e-02cd-4caa-ba96-953378fca597",
@@ -2809,7 +2845,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.0.0"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -2831,7 +2868,8 @@
         "authors/animatak.png",
         "authors/steam.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "96640ec6-506d-457f-a695-8e212bd07184",
@@ -2883,7 +2921,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.0.0"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -2905,7 +2944,8 @@
         "authors/animatak.png",
         "authors/steam.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "421e4df1-c2d7-45ec-86ec-563ccc597273",
@@ -2946,7 +2986,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.0.0"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -2968,7 +3009,8 @@
         "description.md",
         "changelog.md",
         "changelog_zh-Hans.md",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "b22b17d1-185c-481d-9033-eb1ebaf3b397",
@@ -3011,7 +3053,8 @@
         "changelog": "## Orycto（Alpha） 1.2-r.4（2026-12-02）\n\n修复单人世界中开启液体节流后仍按原速更新的问题。开启后液体流动可能变慢。默认关闭，联机和加载世界期间使用游戏原有的更新频率。\n\n制作人员：vowtz（原作者）、柠娜（维护者）。",
         "localizedChangelogs": {
           "zh-Hans": "## Orycto（Alpha） 1.2-r.4（2026-12-02）\n\n修复单人世界中开启液体节流后仍按原速更新的问题。开启后液体流动可能变慢。默认关闭，联机和加载世界期间使用游戏原有的更新频率。\n\n制作人员：vowtz（原作者）、柠娜（维护者）。"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-01T18:58:00Z",
       "runtime": "js"
@@ -3091,7 +3134,8 @@
         "authors/animatak.png",
         "authors/steam.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "3cfaa0a0-6ddf-4484-900e-6c482ef4e1c7",
@@ -3145,7 +3189,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "2.8.2"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -3167,7 +3212,8 @@
         "authors/animatak.png",
         "authors/steam.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "ae7c31e7-a0d5-4064-995d-acedf7fd5afc",
@@ -3229,7 +3275,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.0.5"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -3301,7 +3348,8 @@
         "icon.png",
         "banner.png",
         "authors/lemon.webp",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "0dc6638d-65f8-415b-8b1f-818e818b3f6d",
@@ -3341,7 +3389,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.0.0"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -3546,7 +3595,8 @@
         "description.md",
         "changelog.md",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "cd8c4f20-bc13-4b47-a508-305a6fc05ae2",
@@ -3580,7 +3630,8 @@
             "name": "柠版泰拉启动器",
             "role": "移动版汉化与维护"
           }
-        ]
+        ],
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -3607,7 +3658,8 @@
         "assets/logo.png",
         "assets/items.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "30f21a81-4240-420b-a9ba-924e917fc571",
@@ -3687,7 +3739,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.0.3"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -3707,7 +3760,8 @@
         "description.md",
         "authors/bloa.png",
         "authors/steam.png",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "c344c0ce-136d-4e57-b58f-0a1239fbc302",
@@ -3752,7 +3806,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "0.3.1"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "publishedAt": "2026-10-22T16:56:20Z",
       "runtime": "js"
@@ -3775,7 +3830,8 @@
         "authors/animatak.png",
         "authors/steam.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "5f0b0d15-6ee8-4e03-aafb-825d9ba5ca19",
@@ -3816,7 +3872,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.0.1"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -3839,7 +3896,8 @@
         "authors/castorzeira.png",
         "docs/background.jpg",
         "changelog_zh-Hans.md",
-        "description.md"
+        "description.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "7b1e9c52-3f4a-4d6e-9a18-5c2d8e0f41a7",
@@ -3884,7 +3942,8 @@
         "changelog": "# 俯视角模式（测试版） 0.31.0-r.3\n\n日期：2026-12-11\n\n- 修复碎屑高度读取错误导致的运行报错。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Castorzeira\n",
         "localizedChangelogs": {
           "zh-Hans": "# 俯视角模式（测试版） 0.31.0-r.3\n\n日期：2026-12-11\n\n- 修复碎屑高度读取错误导致的运行报错。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Castorzeira\n"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "publishedAt": "2026-10-26T17:28:54Z",
       "runtime": "js",
@@ -4060,7 +4119,8 @@
         "changelog.md",
         "authors/animatak.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "35117929-e61f-42bc-97c5-773228761b99",
@@ -4102,7 +4162,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.1.2"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -4123,7 +4184,8 @@
         "changelog.md",
         "authors/animatak.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "ed06a60f-5b26-47ab-b684-e801ff88f2aa",
@@ -4158,7 +4220,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.1.0"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -4547,7 +4610,8 @@
         "authors/animatak.png",
         "authors/steam.png",
         "description_zh-Hans.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "55e1d4c5-3dc5-4c73-acaa-52a5bf0750f5",
@@ -4595,7 +4659,8 @@
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.2.0"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "js"
     },
@@ -4672,7 +4737,8 @@
         "description.md",
         "changelog.md",
         "changelog_zh-Hans.md",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "444a9868-3515-547a-b2db-f889023c76f3",
@@ -4698,7 +4764,7 @@
             "role": "移动版汉化与维护"
           }
         ],
-        "license": "",
+        "license": "仅限非商业使用",
         "description": "直接扩展背包内的 NPC 居住界面，显示未入住居民、入住条件与状态，并支持定位箭头。原作者 jopojelly；移植者柠娜。",
         "localizedNames": {
           "zh-Hans": "人口普查：城镇居民清单"
@@ -4814,7 +4880,8 @@
         "description_zh-Hans.md",
         "changelog_zh-Hans.md",
         "description.md",
-        "changelog.md"
+        "changelog.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "bcb72e90-3716-4cd1-b8a4-866a963958e5",
@@ -4848,7 +4915,8 @@
             "role": "移动版汉化与维护"
           }
         ],
-        "updated": "2026-11-06"
+        "updated": "2026-11-06",
+        "license": "仅限非商业使用"
       },
       "publishedAt": "2026-10-28T02:20:38Z",
       "updatedAt": "2026-11-06T15:49:22Z",
@@ -4932,7 +5000,8 @@
         "description.md",
         "changelog.md",
         "changelog_zh-Hans.md",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "008a4524-a7c4-54ec-b814-ec7924905407",
@@ -4957,7 +5026,7 @@
             "role": "移动版汉化与维护"
           }
         ],
-        "license": "",
+        "license": "仅限非商业使用",
         "description": "查询配方、材料用途、物品来源与制作路径，并收藏需要的配方。",
         "portEdition": {
           "originalName": "Recipe Browser",
@@ -5059,7 +5128,8 @@
         "manifest.json",
         "icon.png",
         "changelog_zh-Hans.md",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "6207de5c-2bf1-595d-8f44-c9a4795f8ebc",
@@ -5090,7 +5160,7 @@
             "role": "移动版汉化与维护"
           }
         ],
-        "license": "",
+        "license": "仅限非商业使用",
         "localizedNames": {
           "zh-Hans": "堆叠上限增强"
         },
@@ -5130,7 +5200,8 @@
         "authors/0.png",
         "description_zh-Hans.md",
         "changelog_zh-Hans.md",
-        "changelog.md"
+        "changelog.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "22b95101-7032-49ab-92a8-468f3030aa41",
@@ -5148,7 +5219,7 @@
         ],
         "category": "Utilidade",
         "summary": "一个直观的工具界面：难度切换、实体清除、碰撞箱、天气与时间、相机与拍照模式、调试信息。",
-        "license": "",
+        "license": "仅限非商业使用",
         "updated": "2026-12-01",
         "blVersion": 2,
         "gameVersion": [
@@ -5533,7 +5604,8 @@
         "icon.png",
         "changelog.md",
         "changelog_zh-Hans.md",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "52ed2234-aaf3-5d86-822c-70bc86225629",
@@ -5560,7 +5632,7 @@
             "role": "移动版汉化与维护"
           }
         ],
-        "license": "",
+        "license": "仅限非商业使用",
         "description": "按人物保存过滤名单，支持无价值过滤、自动售卖和最近 5 组物品分别取回。打开背包后，可从垃圾桶旁的小按钮进入图标设置面板。默认关闭自动处理；移植者柠娜。",
         "localizedNames": {
           "zh-Hans": "智能垃圾桶"
@@ -5609,7 +5681,8 @@
         "description.md",
         "changelog.md",
         "changelog_zh-Hans.md",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "633c85b4-3c35-52ae-8033-8a170fe1360c",
@@ -5635,7 +5708,7 @@
             "role": "移动版汉化与维护"
           }
         ],
-        "license": "",
+        "license": "仅限非商业使用",
         "description": "自定义普通、专家及 Boss 战的复活时间，支持倍率、精确秒数和 Boss 离场后缩短倒计时。联机采用房主设置。",
         "localizedNames": {
           "zh-Hans": "更短复活时间"
@@ -5984,7 +6057,8 @@
         "description.md",
         "changelog.md",
         "changelog_zh-Hans.md",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "0f6e273f-5832-52a8-96d9-31333045ff69",
@@ -6009,7 +6083,7 @@
             "role": "移动版汉化与维护"
           }
         ],
-        "license": "",
+        "license": "仅限非商业使用",
         "description": "为物品名称添加随稀有度变化的渐变、光晕与粒子效果。",
         "portEdition": {
           "originalName": "Better Tooltips",
@@ -6105,7 +6179,8 @@
         "description.md",
         "changelog.md",
         "changelog_zh-Hans.md",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "39cbbdbb-9c10-544d-a334-6b60e894af84",
@@ -6131,7 +6206,7 @@
             "role": "移动版汉化与维护"
           }
         ],
-        "license": "",
+        "license": "仅限非商业使用",
         "description": "受伤与低血量画面提醒、角色血条、药水就绪提示和减益提示，支持灰度、音效、音乐衰减与排除名单。",
         "portEdition": {
           "originalName": "HP Awareness",
@@ -6540,7 +6615,8 @@
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
         "icon.png",
-        "manifest.json"
+        "manifest.json",
+        "license.md"
       ],
       "manifest": {
         "uid": "dc3f4de8-1c59-4d92-a986-3ea0e4b42e15",
@@ -6584,7 +6660,8 @@
           "parentVersion": "1.0.9-bunny.9.ningzh.2.fix.1",
           "parentSha256": "8439bfe9aed54c82447c6f32ecd25d45141de87918105191f067a9ed88bc2a08",
           "revision": 2
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "publishedAt": "2026-10-29T10:39:39Z",
       "updatedAt": "2026-11-02T01:53:52Z",
@@ -6915,7 +6992,8 @@
         "description.md",
         "changelog.md",
         "changelog_zh-Hans.md",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "5c1ae0e6-28da-5db4-b929-5ca075471a5a",
@@ -6949,7 +7027,7 @@
             "role": "移动版汉化与维护"
           }
         ],
-        "license": "",
+        "license": "仅限非商业使用",
         "description": "在背包装备区域增加独立的功能翅膀、时装翅膀和染料栏，支持切换装备方案、隐藏翅膀和多翅膀依次飞行。\n\n## 额外翅膀栏 1.4.9-r.4（2026-12-12）\n\n- 修复在 Terraria 1.4.6 中开启多翅膀后，加载模组和进入世界时报错的问题。\n- 机制开启后，功能翅膀栏和普通饰品栏的不同翅膀可接续飞行。飞行时间较长的翅膀优先，落地后恢复飞行时间。\n\n## 使用说明\n\n在模组配置中开启「实验性：多翅膀依次飞行」。同种翅膀的飞行时间不会叠加，时装翅膀只影响外观。停用模组前，请先将三个装备方案中的翅膀和染料取回背包。\n\n旧版模组物品缺少来源时，会保留原记录等待恢复。多人掉落和拾取仍需留意物品归属。\n\n## 制作人员\n\n- Aitherix（原作者与维护者）\n- abluescarab（原始翅膀栏作者）\n- 柠娜（Bunny Loader 移植者）\n- 柠版泰拉启动器（移动版汉化与维护）",
         "portEdition": {
           "originalName": "Wing Slot Extra",
@@ -7287,7 +7365,8 @@
         "changelog.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
-        "credits.md"
+        "credits.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "cf82a986-79be-5c89-a675-35c056690591",
@@ -7334,7 +7413,8 @@
         "localizedDescriptions": {
           "zh-Hans": "在书本里查看 Boss、事件、击败记录、召唤条件和战利品。轻点背包中的书本打开清单，按住滑动可更改位置。\n\n## Boss 清单（C#） 2.2.4-r.5（2026-12-15）\n\n关闭键移到书本右上方的独立区域，避开战利品标签。点按关闭键即可退出，手指拖出按钮再松开可取消。\n\n适用于 Terraria 1.4.6（301763）。开启背包自动暂停时，关闭清单会同时收起背包。\n\n原作 SheepishShepherd、jopojelly。移动版汉化与维护由柠版泰拉启动器负责。"
         },
-        "category": ""
+        "category": "",
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-14T16:32:01Z",
       "runtime": "csharp",
@@ -7687,7 +7767,8 @@
         "changelog.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
-        "credits.md"
+        "credits.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "1ce07241-de75-5cb4-a0c5-11cc3007fdaa",
@@ -7744,7 +7825,8 @@
         "localizedChangelogs": {
           "zh-Hans": "# 连锁挖矿 0.8.9-r.3\n\n日期：2026-12-11\n\n- 改善连锁挖矿配置与物品处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- CrazyContraption（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
         },
-        "category": ""
+        "category": "",
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
@@ -7767,7 +7849,8 @@
         "changelog.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
-        "credits.md"
+        "credits.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "b220e16f-63d6-5e25-bfcc-ddd5758616d6",
@@ -7820,7 +7903,8 @@
         "localizedChangelogs": {
           "zh-Hans": "# 武器展示 1.20.1-r.3\n\n日期：2026-12-11\n\n- 改善武器展示、掉落物光照与状态同步的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 逆风而行的信鸽, 阿汪, Cyril（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
         },
-        "category": ""
+        "category": "",
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
@@ -8029,7 +8113,8 @@
           "revision": 6,
           "parentVersion": "0.3.0-r.5",
           "parentSha256": "124c8bb45b327f1e76efedf7de34ea0a853e5a4cffeca288b8360766838c562d"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-17T12:13:22Z",
       "runtime": "csharp",
@@ -8148,7 +8233,8 @@
         "changelog.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
-        "credits.md"
+        "credits.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "ee508d07-bbc9-564c-9c43-b842b9bdc1fc",
@@ -8205,7 +8291,8 @@
         "localizedChangelogs": {
           "zh-Hans": "# 合成表（C#） 0.12.0.3-r.5\n\n日期：2026-12-11\n\n- 修复排序与筛选面板打开时报错的问题，配方页和物品页可正常切换，面板关闭后可再次打开。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
         },
-        "category": ""
+        "category": "",
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
@@ -8228,7 +8315,8 @@
         "changelog.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
-        "credits.md"
+        "credits.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "34f04ac5-5441-5e40-8219-4eb7eed3d3aa",
@@ -8276,7 +8364,8 @@
         "changelog": "# 智能垃圾桶（C#） 0.8.1.1-r.2\n\n日期：2026-12-11\n\n- 改善智能垃圾桶配置、物品记录和列表界面的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
         "localizedChangelogs": {
           "zh-Hans": "# 智能垃圾桶（C#） 0.8.1.1-r.2\n\n日期：2026-12-11\n\n- 改善智能垃圾桶配置、物品记录和列表界面的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
@@ -8299,7 +8388,8 @@
         "changelog.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
-        "credits.md"
+        "credits.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "b126964a-bf9f-5958-abff-d4dadca9133e",
@@ -8347,7 +8437,8 @@
         "changelog": "# 城镇居民清单（C#） 0.5.2.8-r.2\n\n日期：2026-12-11\n\n- 改善城镇居民清单及住房信息界面的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
         "localizedChangelogs": {
           "zh-Hans": "# 城镇居民清单（C#） 0.5.2.8-r.2\n\n日期：2026-12-11\n\n- 改善城镇居民清单及住房信息界面的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
@@ -8444,7 +8535,8 @@
         "changelog.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
-        "credits.md"
+        "credits.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "083e57c8-3d2a-5da6-abbc-0cda2f57ad2f",
@@ -8501,7 +8593,8 @@
         "localizedChangelogs": {
           "zh-Hans": "# 炼金术师 NPC 精简版（C#） 1.9.9-r.4\n\n2026-12-12\n\n- 迷人药剂增加 1 个仆从栏。已有施法桌、召唤师药剂包、万能药剂包或终极蛋糕的同类增益时不再重复消耗。\n- 传送药剂避开有实体方块或熔岩的落点，修复海洋和丛林传送可能卡进地形的问题。\n- 混乱药剂和真·混乱药剂生效期间显示传送按钮，点击后再点按目标位置即可传送，拖动取消。\n- 优化「更强的危险感药剂」标记敌方弹幕和陷阱时的性能。\n- 海洋传送药剂优先寻找指定方向的海岸。硫磺海一侧没有珊瑚时也能前往同侧海域。\n- 修复部分加载顺序下缺少灾厄药剂包的问题，按对应配方使用伏特加并获得四种增益。\n- 双用途传送药剂、模拟控制单元和全局传送器支持手持副操作。优化传送落点搜索。\n- 全屏地图长按目标约一秒再松手即可传送，拖动或缩放会取消。优先使用改良世界传送装置。\n- 修复单人使用招募道具时居民未生成却扣除道具的问题。\n\n## 使用说明\n\n本包为 C# 版，请勿与同名脚本版同时启用。灾厄药剂包需要灾厄模组和对应材料。迷人药剂的仆从栏与施法桌增益不叠加。\n\n## 制作人员\n\n- Gregg/VVV101, b2mauler, Rockman Zeta, somebody0214, RebooT, drh（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）"
         },
-        "category": ""
+        "category": "",
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-12T16:08:49Z",
       "runtime": "csharp",
@@ -8524,7 +8617,8 @@
         "changelog.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
-        "credits.md"
+        "credits.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "b0cb720e-32bb-5201-8d10-1383f60c9539",
@@ -8581,7 +8675,8 @@
         "localizedDescriptions": {
           "zh-Hans": "增加独立的翅膀功能栏、时装栏和染料栏，支持装备方案与多翅膀接力飞行。\n\n# 额外翅膀栏（C#） 1.4.9-r.5\n\n日期：2026-12-11\n\n- 修复角色初始化时翅膀列表与飞行储备尚未就绪的问题。\n- 修正额外翅膀栏旧物品恢复的玩家归属判断，避免在不属于本地玩家的场景执行恢复。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Aitherix（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
         },
-        "category": ""
+        "category": "",
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
@@ -8604,7 +8699,8 @@
         "changelog.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
-        "credits.md"
+        "credits.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "6e06c101-1ba8-59de-9c81-85e624dff471",
@@ -8661,7 +8757,8 @@
         "localizedChangelogs": {
           "zh-Hans": "# 时装栏生效 1.7-r.3\n\n日期：2026-12-11\n\n- 改善时装栏装备生效功能的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
         },
-        "category": ""
+        "category": "",
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
@@ -8758,7 +8855,8 @@
         "changelog.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
-        "credits.md"
+        "credits.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "347f5e68-c209-5177-b999-d0b7953b346f",
@@ -8805,7 +8903,8 @@
         "localizedChangelogs": {
           "zh-Hans": "# 动作视觉增强 1.3.4.1-r.2\n\n日期：2026-12-11\n\n- 改善角色动作、颈部绘制与配置处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Orion（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
         },
-        "category": ""
+        "category": "",
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
@@ -8828,7 +8927,8 @@
         "changelog.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
-        "credits.md"
+        "credits.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "88185e1f-b5e9-540a-85d5-03f73ff919aa",
@@ -8881,7 +8981,8 @@
         "localizedSummaries": {
           "zh-Hans": "反转重力时保持画面方向，并适配瞄准、智能光标、抓钩与其他互动。"
         },
-        "modRuntime": "csharp"
+        "modRuntime": "csharp",
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-11-25T12:41:10Z",
       "runtime": "csharp",
@@ -8904,7 +9005,8 @@
         "changelog.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
-        "credits.md"
+        "credits.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "975fcf89-1436-5ff1-9054-25e0fa9fe382",
@@ -8961,7 +9063,8 @@
         "localizedChangelogs": {
           "zh-Hans": "# 生命感知（C#） 1.0.6.1-r.3\n\n日期：2026-12-11\n\n- 改善生命感知血条、减益显示与玩家状态的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Core（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
         },
-        "category": ""
+        "category": "",
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
@@ -9051,7 +9154,8 @@
         "changelog.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
-        "credits.md"
+        "credits.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "b712d722-c62c-5dbb-a770-c9bc5d0b7024",
@@ -9098,7 +9202,8 @@
         "localizedChangelogs": {
           "zh-Hans": "# 光影 1.5-r.4\n\n日期：2026-12-11\n\n- 改善光影配置的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- yiyang233（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
         },
-        "category": ""
+        "category": "",
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
@@ -9121,7 +9226,8 @@
         "changelog.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
-        "credits.md"
+        "credits.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "fcdb0fd4-ff58-5e43-a81e-bed6b3bf11fc",
@@ -9169,7 +9275,8 @@
         "changelog": "# 掉落光柱（C#） 1.9.4.5-r.4\n\n日期：2026-12-11\n\n- 改善掉落光柱的物品、配置与显示处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- ChemAtDark（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
         "localizedChangelogs": {
           "zh-Hans": "# 掉落光柱（C#） 1.9.4.5-r.4\n\n日期：2026-12-11\n\n- 改善掉落光柱的物品、配置与显示处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- ChemAtDark（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
@@ -9414,7 +9521,8 @@
         "description.md",
         "changelog.md",
         "changelog_zh-Hans.md",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "ff473253-19a9-5430-b822-9cf4ed952608",
@@ -9465,7 +9573,8 @@
         "changelog": "# DPS 统计 0.5.3-r.2\n\n日期：2026-12-11\n\n- 改善伤害统计及统计面板的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原作者）\n- Hankan（原作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
         "localizedChangelogs": {
           "zh-Hans": "# DPS 统计 0.5.3-r.2\n\n日期：2026-12-11\n\n- 改善伤害统计及统计面板的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原作者）\n- Hankan（原作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-11T12:43:53Z",
       "runtime": "csharp",
@@ -9487,7 +9596,8 @@
         "description.md",
         "changelog.md",
         "changelog_zh-Hans.md",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "b7c4e9f2-6d1a-4c8b-9e3f-202611190007",
@@ -9521,7 +9631,8 @@
           "zh-Hans": "成长型七彩法杖，随 Boss 进度解锁镶嵌槽。可自由插拔七曜宝石，集齐后可切换蓄力虹炮。"
         },
         "updated": "2026-11-19",
-        "modRuntime": "js"
+        "modRuntime": "js",
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-11-19T00:00:00Z",
       "runtime": "js",
@@ -9739,7 +9850,8 @@
         "changelog": "## 星星家族 1.19.304（2026-12-11）\n\n更新至 1.19.304。可通过游戏控件打开模组指南。\n\n适用 Terraria 运行库 301720。制作人员 Z菌大人。\n",
         "localizedChangelogs": {
           "zh-Hans": "## 星星家族 1.19.304（2026-12-11）\n\n更新至 1.19.304。可通过游戏控件打开模组指南。\n\n适用 Terraria 运行库 301720。制作人员 Z菌大人。\n"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "files": [
         "banner.png",
@@ -9748,7 +9860,8 @@
         "icon.png",
         "manifest.json",
         "changelog.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "runtime": "js",
       "download": {
@@ -9950,7 +10063,8 @@
         "localizedChangelogs": {
           "zh-Hans": "# 咒术回战·先行版 1.0.44-r.1\n\n日期：2026-12-11\n\n- 改善手机技能按钮的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 冬霖茆˶╸▵╺˶（模组作者）\n- 勺鸽ovo（领域背景图来源（抖音））\n- 柠版泰拉启动器（移动版汉化与维护）\n"
         },
-        "category": ""
+        "category": "",
+        "license": "仅限非商业使用"
       },
       "files": [
         "manifest.json",
@@ -9959,7 +10073,8 @@
         "changelog.md",
         "changelog_zh-Hans.md",
         "description_zh-Hans.md",
-        "credits.md"
+        "credits.md",
+        "license.md"
       ],
       "runtime": "csharp",
       "download": {
@@ -10202,7 +10317,8 @@
         "changelog.md",
         "changelog_zh-Hans.md",
         "authors/creator.png",
-        "authors/sanfen.png"
+        "authors/sanfen.png",
+        "license.md"
       ],
       "manifest": {
         "uid": "d27d11c1-b4b5-4bda-870c-34fc1906b3d8",
@@ -10236,7 +10352,8 @@
         "description": "# 小肥鱼随身宠物\n\n旅商有概率售卖召唤道具，可召唤小肥鱼随行。\n\n旅商有 50% 的概率售卖召唤道具「跨次元米饭」，可以装备到宠物栏。\n\n适用于支持 JS 模组的柠版泰拉启动器及 Terraria Build 1720。原包未声明独立许可证。\n\n制作人员为3分制作🤔（模组制作）。\n\n交流群 1134656798。\n",
         "localizedDescriptions": {
           "zh-Hans": "# 小肥鱼随身宠物\n\n旅商有概率售卖召唤道具，可召唤小肥鱼随行。\n\n旅商有 50% 的概率售卖召唤道具「跨次元米饭」，可以装备到宠物栏。\n\n适用于支持 JS 模组的柠版泰拉启动器及 Terraria Build 1720。原包未声明独立许可证。\n\n制作人员为3分制作🤔（模组制作）。\n\n交流群 1134656798。\n"
-        }
+        },
+        "license": "仅限非商业使用"
       }
     },
     {
@@ -10660,7 +10777,8 @@
         "description.md",
         "changelog.md",
         "changelog_zh-Hans.md",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "e96ab5e2-8bd6-483e-8be1-33a1f4f57101",
@@ -10695,7 +10813,8 @@
             "title": "更新日志",
             "file": "changelog_zh-Hans.md"
           }
-        ]
+        ],
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-11-26T15:21:38Z"
     },
@@ -10913,7 +11032,8 @@
         "description.md",
         "description_zh-Hans.md",
         "changelog.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "d6afe3f8-3d2a-47d0-b9b8-7d75c549d637",
@@ -10958,7 +11078,8 @@
         "changelog": "## 荒原余响 2.0.26（2026-12-11）\n\n更新至 2.0.26，玩法及设置见包内说明。\n\n包内未指定 Terraria 运行库范围。制作人员 朝露品栀。\n",
         "localizedChangelogs": {
           "zh-Hans": "## 荒原余响 2.0.26（2026-12-11）\n\n更新至 2.0.26，玩法及设置见包内说明。\n\n包内未指定 Terraria 运行库范围。制作人员 朝露品栀。\n"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-11T07:31:49Z",
       "publishedAt": "2026-11-28T19:31:31Z"
@@ -11052,7 +11173,8 @@
         "description.md",
         "changelog.md",
         "changelog_zh-Hans.md",
-        "description_zh-Hans.md"
+        "description_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "d26b8bee-a6f3-41ea-9129-8347156e50a8",
@@ -11075,7 +11197,8 @@
         "localizedDescriptions": {
           "zh-Hans": "# 史莱姆王号令皇冠\n\n一个用于柠版泰拉启动器（BunnyLoader）的饰品模组。\n\n## 获取方式\n\n仅在 **专家 / 大师 / 传奇** 难度下，打开 **史莱姆王宝藏袋** 时有 **70% 概率**获得本饰品；经典与旅途难度不会掉落。\n\n## 效果\n\n佩戴 **史莱姆王号令皇冠** 后，会在你周围随机生成下列 **13 种**史莱姆作为**友军**：\n\n丛林史莱姆、史莱姆宝宝、紫史莱姆、红史莱姆、绿史莱姆、蓝史莱姆、黄史莱姆、黑史莱姆、沙史莱姆、冰雪史莱姆、**尖刺冰雪史莱姆、尖刺丛林史莱姆、尖刺史莱姆**。\n\n- 友军上限 **10 只**；**一旦召唤满 10 只，会进入 2 分钟补员冷却**——冷却期间即使有友军死亡也不会补充，冷却结束后才恢复补充。\n- 友军会**始终跟随玩家**，被限制在**以玩家为中心的 10 格方形范围内**，不会远离。\n- 友军会**主动扑向附近（约 30 格内）的敌怪和 Boss**，靠近后用原版接触伤害结算攻击。\n- **尖刺冰雪史莱姆、尖刺丛林史莱姆、尖刺史莱姆**会用各自的**原版弹幕**攻击（冰刺 / 丛林尖刺 / 史莱姆尖刺），弹幕外观与飞行均为原版。\n- **攻击力为原版的 40%**；被攻击的敌怪会反击友军。\n- 友军死亡后**不会掉落任何物品或钱币**（不影响野外同种怪的正常掉落）。\n- 友军**始终不攻击玩家、不把玩家当敌对目标**（这是召唤物的固有属性）；友军名额之间**不互相攻击**。\n- 每只友军头顶有 **▼ 金色箭头** 标记，便于区分。\n- 玩家会获得一个 **史莱姆军团** buff 图标，实时显示当前数量（x/10）。\n\n## 注意\n\n- 友军外观就是对应的原版怪物本身，头顶 ▼ 箭头用于区分。\n- 本模组面向单人游戏；多人联机下友军以本地客户端为准。\n- 友军 NPC 会占用正常刷怪名额并被计入 NPC 上限；数量维持在 10 只，对性能影响很小。\n\n## 1.1.4 - 2026-11-29 - 史莱姆王号令皇冠\n\n- 皇冠可在专家、大师和传奇难度下从史莱姆王宝藏袋获得，概率为 70%。\n- 佩戴后最多召唤 10 只指定史莱姆。满员后进入两分钟补员冷却，尖刺史莱姆使用自己的弹幕。\n\n面向单人玩法。适用于支持 Format 2 JS 模组的启动器。\n\n3分制作🤔（作者）。"
         },
-        "changelog": "## 1.1.4 - 2026-11-29 - 史莱姆王号令皇冠\n\n- 皇冠可在专家、大师和传奇难度下从史莱姆王宝藏袋获得，概率为 70%。\n- 佩戴后最多召唤 10 只指定史莱姆。满员后进入两分钟补员冷却，尖刺史莱姆使用自己的弹幕。\n\n面向单人玩法。适用于支持 Format 2 JS 模组的启动器。\n\n3分制作🤔（作者）。"
+        "changelog": "## 1.1.4 - 2026-11-29 - 史莱姆王号令皇冠\n\n- 皇冠可在专家、大师和传奇难度下从史莱姆王宝藏袋获得，概率为 70%。\n- 佩戴后最多召唤 10 只指定史莱姆。满员后进入两分钟补员冷却，尖刺史莱姆使用自己的弹幕。\n\n面向单人玩法。适用于支持 Format 2 JS 模组的启动器。\n\n3分制作🤔（作者）。",
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-11-28T19:31:31Z",
       "publishedAt": "2026-11-28T19:31:31Z"
@@ -11996,7 +12119,8 @@
         "changelog": "## 可成长终极武器 0.3.198-r.2（2026-12-17）\n\n成长面板仅在界面层绘制，避免重复绘制。保留原有按键、触屏入口与成长规则。\n\n适用 Terraria 1.4.6（301763）。四把武器可以在工作台合成，能力随世界首领进度成长。\n\n### 制作人员\n\n- Dragon_BOI（原作者）\n- 诺谛卡（柠版移植）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
         "localizedChangelogs": {
           "zh-Hans": "## 可成长终极武器 0.3.198-r.2（2026-12-17）\n\n成长面板仅在界面层绘制，避免重复绘制。保留原有按键、触屏入口与成长规则。\n\n适用 Terraria 1.4.6（301763）。四把武器可以在工作台合成，能力随世界首领进度成长。\n\n### 制作人员\n\n- Dragon_BOI（原作者）\n- 诺谛卡（柠版移植）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "csharp",
       "files": [
@@ -12005,7 +12129,8 @@
         "description.md",
         "description_zh-Hans.md",
         "icon.png",
-        "manifest.json"
+        "manifest.json",
+        "license.md"
       ],
       "updatedAt": "2026-12-17T12:13:22Z",
       "download": {
@@ -12109,7 +12234,8 @@
         "icon.png",
         "manifest.json",
         "changelog.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "runtime": "csharp",
       "download": {
@@ -12151,7 +12277,8 @@
         },
         "localizedDescriptions": {
           "zh-Hans": "# 原版召唤 AI 强化 2.3.5（2026-12-06）\n\n- 修正地面召唤物落地时的抖动和平台贴合问题。地面召唤物确实卡住约 1.5 秒后才回位。\n- 双子召唤物恢复原版冲撞。仍使用全局无敌帧的召唤攻击改用按类型独立计时。\n- 提供自动索敌、护主和远程半锁定。\n\n适用于 Terraria 运行库 301720 至 301763，无需额外前置。\n作者 冬霖茆。\n\n# 原版召唤 AI 强化 2.3.5\n\n**只改 AI。不新增武器、不新增召唤物、不换皮。** 原版的贴图、数值、Buff、原生攻击全部保留。\n\n## 地面召唤物保持地面\n\n矮人、蜘蛛、海盗、史莱姆、吸血鬼青蛙、雀、小雪怪这些原版在地面走的召唤物，现在会**继续在地面行走、跳跃、扑击**，不再漂浮；地面判定收紧到脚下 2 像素内，平台表面也按实际高度判定，不会再隔着一格“吸地”或在平台上半空悬浮。索敌、护主和弧线攻击逻辑保持不变。\n\n## 骗伤修复（独立无敌计时）\n\n原版有些召唤物/召唤物弹幕还在用敌人的**全局无敌帧**，打得太快会把无敌帧一直占住，导致你手里的武器打不中——这就是骗伤。现在所有仍在用全局无敌帧的召唤物和召唤物弹幕（双子激光、小鬼火球、矮人长矛、蜘蛛、星尘龙、吸血鬼青蛙、小雪怪等）都改成**按类型独立的无敌计时**，不会再占用玩家的全局无敌帧。刃杖、致命球、黄蜂这类本来就用局部/独立计时的保持原样。\n\n## 分两层\n\n1. **所有召唤物共享**：\n   - 自动索敌（玩家右键指定的目标优先）\n   - 自动护主：你掉血后的 150 tick 内，优先打正在追你或贴在你身边的敌人；生命低于 35% 时持续护主\n   - 远程半锁定：自动聚焦光标附近的敌人，远程召唤物的弹幕轻微拐弯\n2. **只替换被吐槽的召唤物移动 AI**：换成血蝙蝠式「头顶编队 → 弧线俯冲 → 命中急停再索敌」+ 致命球冲撞。没被吐槽的强势召唤物保留原生移动，避免改坏。\n\n## 按社区吐槽逐项改\n\n| 召唤物 | 被吐槽的点 | 本次改动 |\n|---|---|---|\n| 致命球法杖 | 卡在方块后面、不会穿墙回来；慢 | 全程穿墙，取消撞墙反弹卡死；保留命中回弹；速度 +20% |\n| 矮人法杖 | 长矛瞄准差，连静止目标都会打空 | 保持地面行走；长矛加入半锁定制导；贴身到约 170 像素再投 |\n| 蜘蛛法杖 | 地面 AI 追不上飞行敌人，容易卡地形 | 保持地面行走，但会跳跃/扑击越过地形；速度 +30% |\n| 海盗法杖 | 地面 AI、慢，打不到空中 Boss | 保持地面行走 + 跳跃扑击；速度 +28%；对空会连续高跳 |\n| 双子魔眼法杖 | 慢、偶尔卡住 | 速度 +15%，射击位拉近到约 175 像素 |\n| 黄蜂 / 小鬼 | 站得远、毒刺/火球容易空 | 射击位拉近到 150/160 像素，弹幕半锁定制导 |\n| 吸血鬼青蛙 | 舌头短、静态无敌帧 | 贴身到约 120 像素；无敌帧是伤害系统，不改数值 |\n| 乌鸦 | 慢，穿过一排敌人只打一下 | 速度 +15%，弧线俯冲更容易反复贴身 |\n| 史莱姆 / 雀 / 小雪怪 | 移动慢、跟不上 | 速度 +25% / +20% / +30% |\n\n## 保留原生移动的（本来就不差）\n\n血红法杖、刃杖、星尘细胞法杖、沙漠虎法杖、UFO 法杖、禁戒法杖、藤壶法杖等；星尘之龙、泰拉棱镜、星尘守卫、哨戒类完全不改，避免破坏多节结构或哨戒定位。\n\n## 说明\n\n手机端没有稳定的自定义 Shader 通道；蝙蝠环/冲击环/锁定标记都用 Dust 程序化绘制，公式参考灾厄的 CircularAoETelegraph / BlueStatic / HeavenlyGaleLightning。\n"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "updatedAt": "2026-12-06T06:21:47Z"
     },
@@ -12440,7 +12567,8 @@
         "description.md",
         "description_zh-Hans.md",
         "icon.png",
-        "manifest.json"
+        "manifest.json",
+        "license.md"
       ],
       "manifest": {
         "uid": "ae7cdb43-db09-4bd9-9fd5-50c82ebcb831",
@@ -12483,7 +12611,8 @@
         "changelog": "## 原版哨兵拓展 0.1.5-r.1（2026-12-08）\n\n移植原版哨兵的索敌和攻击调整，统一哨兵槽位，并提供可配置的召唤疲劳系统。\n\n适用 Terraria 运行库：301763。\n\n制作人员：Sanshiki、诺谛卡。\n",
         "localizedChangelogs": {
           "zh-Hans": "## 原版哨兵拓展 0.1.5-r.1（2026-12-08）\n\n移植原版哨兵的索敌和攻击调整，统一哨兵槽位，并提供可配置的召唤疲劳系统。\n\n适用 Terraria 运行库：301763。\n\n制作人员：Sanshiki、诺谛卡。\n"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "csharp",
       "updatedAt": "2026-12-08T10:59:02Z"
@@ -12576,7 +12705,8 @@
         "description.md",
         "description_zh-Hans.md",
         "changelog.md",
-        "changelog_zh-Hans.md"
+        "changelog_zh-Hans.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "35bcfa01-aa3f-4de9-b179-60994f8059a2",
@@ -12615,7 +12745,8 @@
         "changelog": "## 遇到问题就通灵 0.2.16（2026-12-09）\n\n首次收录。契约用 98 银币合成，无需制作站。通灵冷却 20 秒，通灵守护持续 4 秒。\n\n适用 Terraria 运行库：301763。\n\n制作人员：诺谛卡。\n",
         "localizedChangelogs": {
           "zh-Hans": "## 遇到问题就通灵 0.2.16（2026-12-09）\n\n首次收录。契约用 98 银币合成，无需制作站。通灵冷却 20 秒，通灵守护持续 4 秒。\n\n适用 Terraria 运行库：301763。\n\n制作人员：诺谛卡。\n"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "csharp",
       "updatedAt": "2026-12-08T17:04:26Z"
@@ -12704,7 +12835,8 @@
         "description_zh-Hans.md",
         "icon.png",
         "manifest.json",
-        "authors/avatar_mumu.png"
+        "authors/avatar_mumu.png",
+        "license.md"
       ],
       "manifest": {
         "uid": "7d2b4e18-3a95-4c61-8f0e-5b9a2c7d4e13",
@@ -12759,7 +12891,8 @@
         "changelog": "# 另类召唤师-塔防联动扩展 1.1-r.1\n\n日期：2026-12-11\n\n- 修复与《原版哨兵拓展》共同启用时配置身份冲突、导致模组加载失败的问题。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Sanshiki（原模组原作者）\n- 诺谛卡（原模组柠版移植）\n- 木木Mokuzai（移植规则与适配联动）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
         "localizedChangelogs": {
           "zh-Hans": "# 另类召唤师-塔防联动扩展 1.1-r.1\n\n日期：2026-12-11\n\n- 修复与《原版哨兵拓展》共同启用时配置身份冲突、导致模组加载失败的问题。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- Sanshiki（原模组原作者）\n- 诺谛卡（原模组柠版移植）\n- 木木Mokuzai（移植规则与适配联动）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "csharp",
       "updatedAt": "2026-12-11T12:43:53Z"
@@ -12844,7 +12977,8 @@
         "description.md",
         "description_zh-Hans.md",
         "icon.png",
-        "manifest.json"
+        "manifest.json",
+        "license.md"
       ],
       "manifest": {
         "uid": "e32c80d7-4b34-4253-89ce-cb8cde0893c5",
@@ -12890,7 +13024,8 @@
         "changelog": "## 异环辅助宠物团子 0.32-r.1（2026-12-17）\n\n修复状态面板在地形和界面两个阶段重复绘制文字的问题。保留原有面板开关及宠物养成规则。\n\n适用 Terraria 1.4.6（301763）。用猫薄荷生成野生薄荷，靠近后用捕虫网捕捉。薄荷可以培养，小吱会帮忙拾取物品。使用浔的油纸伞可以让它们原地待命或恢复跟随。\n\n### 制作人员\n\n- 欧阳小枫（原作者）\n- 诺谛卡（诺谛卡）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
         "localizedChangelogs": {
           "zh-Hans": "## 异环辅助宠物团子 0.32-r.1（2026-12-17）\n\n修复状态面板在地形和界面两个阶段重复绘制文字的问题。保留原有面板开关及宠物养成规则。\n\n适用 Terraria 1.4.6（301763）。用猫薄荷生成野生薄荷，靠近后用捕虫网捕捉。薄荷可以培养，小吱会帮忙拾取物品。使用浔的油纸伞可以让它们原地待命或恢复跟随。\n\n### 制作人员\n\n- 欧阳小枫（原作者）\n- 诺谛卡（诺谛卡）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "csharp",
       "updatedAt": "2026-12-17T12:13:22Z"
@@ -12982,7 +13117,8 @@
         "changelog_zh-Hans.md",
         "description.md",
         "description_zh-Hans.md",
-        "changelog_en-US.md"
+        "changelog_en-US.md",
+        "license.md"
       ],
       "manifest": {
         "uid": "3148f760-7bd9-401e-9b39-900912f76598",
@@ -13024,7 +13160,8 @@
         "localizedChangelogs": {
           "en-US": "# Changelog\n\n## 1.1.3\n\n- Fixed the draggable main-menu widget wrongly following taps elsewhere on screen; drag gestures now lock to one touch coordinate chain\n- The widget is now drawn only once after the menu is fully drawn, removing flicker when it overlaps other UI\n\n## 1.1.2\n\n- The storage bag and workbench grids now support drag-to-scroll by touching and sliding anywhere in the content area, instead of only dragging the thin scrollbar on the right\n- Once a swipe passes the threshold the press is treated as scrolling and no longer triggers slots or buttons; taps still work as normal\n\n## 1.1.1\n\n- Fixed the stutter introduced in 1.1.0: material counting no longer walks every owned item type to test recipe groups; it only checks members of the relevant group, so opening the workbench is smooth again\n- Inventory signature and craftable-recipe refresh are throttled to avoid needless per-frame scans\n\n## 1.1.0\n\n- Fixed workbench crafting consuming only the group-substitute material while leaving the other ingredient untouched: a Gold Pickaxe (12 Gold Bars + 3 Wood) used to eat only wood and keep every gold bar; now both ingredients are deducted correctly\n\n## 1.0.99\n\n- Right-click lookup now only responds to the on-screen \"right-click\" shortcut button; finger taps on chests, NPCs or item use are no longer treated as right-clicks, so interacting while holding an item no longer opens the lookup page\n\n## 1.0.98\n\n- Quick lookup is available again through two entries: right-click on an item slot, or the on-screen hotkey button\n- The right-click lookup only counts presses started after the inventory/chest was already open, so the click that opens a chest or talks to an NPC no longer triggers it\n\n## 1.0.97\n\n- Quick lookup now remembers the last item hovered while the inventory was open, so pressing the hotkey still works after your finger leaves the item slot\n- Right-clicking a talkable NPC no longer also opens the pet menu when the whale overlaps that NPC; the NPC dialogue/shop wins\n\n## 1.0.96\n\n- Quick lookup now only responds to the hotkey (G by default, or the on-screen keybind button while the inventory is open); right-click no longer opens the lookup page and is fully left to vanilla chest opening and item use\n\n## 1.0.95\n\n- The \"← Prev / Next →\" page bar in the pet chat now uses touch-aware hit testing and a wider finger tolerance on both segments, so paging no longer fails intermittently on phones\n\n## 1.0.94\n\n- Right-clicking a chest no longer gets hijacked into the pet menu while the whale overlaps it; the chest opens first\n- The same right-click that opens a chest no longer pops the item lookup page afterwards\n\n## 1.0.93\n\n- The pet chat no longer disables the smart cursor across the whole chat area; item use is only blocked while a finger is actually pressed on a clickable option, grid cell or page bar\n\n## 1.0.92\n\n- The crafting grid now shows 5 rows instead of 6, freeing height for the material panel and the bottom buttons so recipes with many materials no longer push the buttons off screen; the whole panel sits 12 px higher and the scrollbar and scroll range follow the new row count\n\n## 1.0.91\n\n- Chat lines given a lighter tone; repeated line endings trimmed to five\n\n## 1.0.90\n\n- Shimmer line wording completed\n\n## 1.0.89\n\n- Fixed a typo in the desert sandstorm line\n\n## 1.0.88\n\n- Beginner chat lines grew from 5 to 40: 32 biome tips (ocean 3, space 3, hell 4, corruption 2, crimson 1, snow 1, desert surface 2, desert underground 2, hallow 1, glowing mushroom 2, underground 2, jungle 3, dungeon 3, town 3) plus 8 trivia lines in the idle pool; every line is 1-45 characters, no full stops, a lighter tone; the table now holds 153 lines\n\n## 1.0.87\n\n- Added 30 beginner-facing chat lines: 25 tied to biomes (ocean, space, hell, corruption/crimson, snow, desert surface and underground, hallow, glowing mushroom, underground, jungle, dungeon, town) and 5 trivia lines in the idle pool; longest line 38 characters, bilingual\n\n## 1.0.86\n\n- Tapping blank space outside a panel now closes it (storage/crafting, crafting, build, shop, demolition), giving a way out when device differences cover the panel; hit testing follows each panel's actual drawn area and existing hit functions, so panel edges and every in-panel widget count as inside and are never misread\n\n## 1.0.84\n\n- Author credit changed to 玖月酱; the original authors remain credited\n\n## 1.0.83\n\n- Hit-region rebuild now also tracks screen size and the exact visible-slot order; rotation/resolution changes and reordering can no longer leave stale click tags or geometry\n- UI text cache bypasses itself when the language API is unavailable, so a language switch can never pin old-language strings\n\n## 1.0.82\n\n- Runtime optimization: hover and hit tests now walk only elements that actually exist (70 slots + visible categories + 10 buttons) instead of 500 ids every frame; when the panel layout, scroll position and page content are unchanged, the hit regions and the UI element geometry are no longer rebuilt and the whole UI tree is no longer recalculated every frame\n\n## 1.0.81\n\n- Fixed the station page's deposit-all button pulling every inventory item into the station page: the station page now only accepts crafting stations, matching what the page is for\n\n## 1.0.80\n\n- Runtime cleanup: removed the high-frequency diagnostic logs (one per touch release, one every 5 s, one every 2 s while a panel is open) and the full slot scan + snapshot written on every open/close/deposit/withdraw/sort, so normal play no longer pays that cost; the description files no longer carry a BOM. The pack declares no dependencies and the code contains no SilkUI references, so SilkUI is not required\n\n## 1.0.79\n\n- Runtime polish: while the storage or crafting panel is open, chat options no longer take the same tap (closing the panel can no longer be swallowed by a chat option), and \"open storage\" / \"open crafting\" chat requests are ignored while that panel is already open or inside the close lockout\n\n## 1.0.78\n\n- Fixed the storage panel refusing to close and flickering: the open path re-queued itself whenever the pet chat had content, resetting the fade every frame and reopening right after each close; now open is a no-op while already open, the self-requeue is gone, and closing cancels any queued open so closed is final\n\n## 1.0.77\n\n- Fixed the storage panel refusing to stay closed and flickering: the touch toggle only de-duplicated same-frame calls and kept toggling every frame while a finger was held down; now throttled by a real 0.25 s window, with all toggle requests ignored during a short close lockout so the closing tap cannot leak into the HUD buttons\n\n## 1.0.76\n\n- 修复关闭大胃袋时面板多画一帧导致的闪烁，关闭改为与原生背包同时消失\n\n## 1.0.75\n\n- 修复大胃袋里存有当前未安装模组的物品时，读取人物存档报缺失物品依赖、无法进入游戏；缺失条目会保留到重新安装该模组后恢复\n\n## 1.0.74\n\n- 修复回家和传送在未使用死亡点时只回到世界出生点，改为优先使用床设置的重生点\n\n## 1.0.73\n\n- 大型战斗场地面板进一步缩小并压缩行距，确保全部选项和确定取消按钮完整显示在屏幕内\n\n## 1.0.72\n\n- 缩小大型战斗场地面板，按屏幕高度自适应，避免超出屏幕\n\n## 1.0.71\n\n- 大型战斗场地改为独立参数面板，基准点、尺寸、间距、封边、锤台阶、背景墙和环境集中设置\n\n## 1.0.70\n\n- 修复大胃袋拾取物品时点击穿透到底层槽位和按钮\n\n## 1.0.69\n\n- 工作台面板整体上移，避免底部按钮被屏幕挡住\n\n## 1.0.68\n\n- 工作台成品格支持长按连续制作\n\n## 1.0.17\n\n- 主菜单可拖动的小肥鱼加入台词：柠姐姐是好人~ ヾ(≧▽≦*)o\n\n## 1.0.16\n\n- 加入宠物鲸「小肥鱼」的新台词：柠姐姐是好人~ ヾ(≧▽≦*)o\n\n## 1.0.4\n\n- 加入聊天框主菜单收藏：右键选项或点右侧 ☆ 收藏，已收藏项带 ★ 并按收藏顺序置顶；收藏顺序写入玩家存档\n\n## 1.0.3\n\n- 加入背包快捷查询：鼠标指向物品按右键或 `G`，直接查看来源、用途和配方\n- 加入神秘鲸币右键切换外观\n\n## 0.9.303\n\n- 补全建造与拆家：真实图格贴图预览、微光保护、钓鱼池脚下/头顶两种基准点、大型战斗场地 14×14 环境垛\n\n## 0.9.257\n\n- 加入 11 类分类商店与研究数量提示，并接入魔法存储，可读取附近存储核心和存储单元\n- 加入大胃袋「快速堆叠进大胃袋」按钮\n\n## 0.9.235\n\n- 加入 NPC 幸福度\n- 加入更好的体验/魔法存储兼容物品：自动钓机商店、开局礼包建造魔杖/金字塔定位球、魔法存储核心/制作单元/存储单元\n- 新世界加入小肥鲸\n\n## 0.9.209\n\n- 加入物品查询：来源、用途、合成材料、合成站、生物掉落和历史搜索\n- 加入找箱定位：扫描全世界箱子，选中物品后把箱子标在大地图\n- 加入 14 种地形扫描\n- 加入刷怪监视与保底\n- 加入信息菜单：时间、附近稀有生物、生物掉落和「帮我捡东西」\n\n## 0.9.195\n\n- 加入随身恶魔祭坛、随身猩红祭坛合成站\n- 加入二刷助手：面对已击败 Boss 的再次战斗，宠物鲸小肥鱼会助战\n- 加入宠物技能解锁系统\n- 加入渔获交易",
           "zh-Hans": "## 小肥鱼 1.1.3（2026-12-16）\n\n修复主菜单小肥鱼误跟手和画面重叠时的闪烁。大胃袋与工作台支持滑动列表，修复合成时部分材料未扣除的问题。\n\n轻点选中物品，按住上下拖动可滚动。主要面向单人和本地世界，存档备份以本地数据为准。\n\n原模组作者 大肥鱼 & 半山口的H。柠版移植与维护 玖月酱。\n\n# 更新日志\n\n## 1.1.3\n\n- 修主菜单可拖动小肥鱼误跟手：点屏幕别处不再被误判为点中挂件，拖动期间锁定同一条触摸坐标链\n- 主菜单挂件改为整张菜单画完后只画一次，消除与其他界面重叠时的闪烁\n\n## 1.1.2\n\n- 大胃袋和工作台的内容区支持手指按住上下滑动滚动列表，不用再按住右侧细滚动条才能拖动\n- 滑动超过阈值后本次按下按滑动处理，不会误触格子/按钮；轻点仍是正常点击\n\n## 1.1.1\n\n- 修 1.1.0 引入的卡顿：材料统计不再逐个遍历所有持有物去比对替代组，改成只查组内成员，打开工作台恢复流畅\n- 背包签名与可用配方刷新降频，减少每帧的无谓扫描\n\n## 1.1.0\n\n- 修工作台合成只扣同组材料、不扣另一种材料的问题：金镐（金锭×12 + 木头×3）以前只吃木头、金锭一个不少，现在两种材料都会按数量扣掉\n\n## 1.0.99\n\n- 右键查询改成只认屏幕上的「右键」快捷键按钮：手指点头开箱子、点 NPC、用物品都不再被当成右键，背包开着拿东西交互不会被误判成查询\n\n## 1.0.98\n\n- 快捷查询恢复两种入口：在物品格上按右键可以直接查，界面上的快捷键按钮同样可用\n- 右键查询只认「背包/箱子界面已经打开之后」按下的那一下，用右键去开箱子、点 NPC 的那次不会误触发\n\n## 1.0.97\n\n- 快捷查询记住背包界面里最后悬停过的物品：按快捷键时手指已经离开物品格也能查到，不再点了没反应\n- 小肥鱼和能对话的 NPC 叠在一起时，右键点 NPC 不会再顺带弹出宠物菜单，优先走 NPC 对话/商店\n\n## 1.0.96\n\n- 快捷查询改为只认快捷键（默认 G 或背包界面上的快捷键按钮）：右键不再触发物品查询，右键完整留给原版开箱子和使用物品\n\n## 1.0.95\n\n- 聊天里「← 上一页 / 下一页 →」改成触摸优先判定，左右两段各放宽一圈手指容差，手机上点翻页不再时灵时不灵\n\n## 1.0.94\n\n- 小肥鱼站在箱子上时，右键点箱子不会再被抢成宠物菜单，优先交给原版开箱子\n- 用右键点开箱子的那一下不会再顺带弹出物品查询页\n\n## 1.0.93\n\n- 小肥鱼说话时不再屏蔽聊天那片区域的智能光标：只有手指按在真正可点的选项、格子或翻页上时才拦截物品使用\n\n## 1.0.92\n\n- 工作台物品区由 6 排改为 5 排，省下的高度让给材料详情和底部按钮，材料多的配方（如附魔剑）不再把四个按钮顶到屏幕外；面板整体上移 12 像素，滚动条长度与滚动范围同步按 5 排重算\n\n## 1.0.91\n\n- 台词统一成俏皮口吻：句尾补语气词和「～」，重复的「哦」压到 5 个（都是原有句子的）\n\n## 1.0.90\n\n- 台词「将物品丢进微光可以分解成合成物或上一级物」补全为「上一级物品」\n\n## 1.0.89\n\n- 修正台词错别字：「沙漠有时会挂起沙尘暴」改为「刮起」\n\n## 1.0.88\n\n- 萌新台词扩到 40 条：群系小攻略 32 条（海洋 3、太空 3、地狱 4、腐化 2、猩红 1、雪原 1、沙漠地表 2、沙漠地下 2、神圣 1、发光蘑菇地 2、地下 2、丛林 3、地牢 3、城镇 3）+ 8 条冷知识进空闲随机池；单句 1–45 字、不带句号、口吻更俏皮；台词表共 153 条\n\n## 1.0.87\n\n- 加入 30 条萌新向台词：25 条按群系触发（海洋、太空、地狱、腐化/猩红、雪原、沙漠地表与地下、神圣、发光蘑菇地、地下、丛林、地牢、城镇），5 条冷知识进空闲随机池；单句最长 38 字，中英双语\n\n## 1.0.86\n\n- 点面板外的空白处即可关闭面板（大胃袋/工作台、合成、建造、商店、拆家），面板被设备差异挡住时有了退出通道；判定用各面板实际绘制的区域与既有命中函数，面板边缘和面板内元素都算面板内\n- 1.0.85 的返回键通道在柠版移动端收不到按键事件（返回键在底层被独占处理），不再作为主通道，改用上面的点外部关闭\n\n## 1.0.84\n\n- 作者署名改为玖月酱，原模组作者署名保留\n\n## 1.0.83\n\n- 命中区重建补上屏幕尺寸与可见槽位顺序签名：转屏/分辨率变化、槽位重排后不会再留下旧点击标签或旧几何\n- 语言接口不可用时 UI 文案缓存直接绕过，切语言不会把旧语言文案钉死\n\n## 1.0.82\n\n- 运行优化：悬停与命中检测只遍历真实存在的元素（70 个格子 + 当前分类 + 10 个按钮），不再每帧空跑 500 个 id；面板布局、滚动位置和页面内容都没变时，不再重建命中区、不再整棵 UI 树重算几何\n\n## 1.0.81\n\n- 修复大胃袋合成站页的一键存入把整包物品都倒进站页：现在该页只收制作站，和页面用途一致\n\n## 1.0.80\n\n- 优化运行开销：移除高频诊断日志（每次抬手一条、每 5 秒一条、面板开启时每 2 秒一条），以及开合/存取/整理时全量扫槽位写快照；正常游玩不再付这份开销。描述文件去掉 BOM。清单不声明依赖、代码里也没有 SilkyUI 引用，不再需要 SilkUI\n\n## 1.0.79\n\n- 优化运行：储物/工作台面板开着时，聊天选项不再接收同一次点击（关闭面板那一下不会再被聊天选项吃掉）；面板已经打开或处在关闭静默窗口时，聊天里的“打开大胃袋/打开工作台”请求也不再排队重开\n\n## 1.0.78\n\n- 修复大胃袋关不掉、反复闪烁：打开逻辑在对话栏有内容时会把自己重新塞回队列，每帧清零重画、关闭后下一帧又被开回来；现在已打开时直接短路、去掉自排队、关闭即取消排队请求，关闭改为最终态\n\n## 1.0.77\n\n- 修复大胃袋关不掉、反复闪烁：触摸打开键只做了同帧去重，手指压着时会逐帧开/关对冲；改为 0.25 秒真实时间窗，并在关闭后的静默窗口内彻底不接开关请求，关闭那一下也不会漏回到底部按键\n\n## 1.0.76\n\n- 修复关闭大胃袋时面板多画一帧导致的闪烁，关闭改为与原生背包同时消失\n\n## 1.0.75\n\n- 修复大胃袋里存有当前未安装模组的物品时，读取人物存档报缺失物品依赖、无法进入游戏；缺失条目会保留到重新安装该模组后恢复\n\n## 1.0.74\n\n- 修复回家和传送在未使用死亡点时只回到世界出生点，改为优先使用床设置的重生点\n\n## 1.0.73\n\n- 大型战斗场地面板进一步缩小并压缩行距，确保全部选项和确定取消按钮完整显示在屏幕内\n\n## 1.0.72\n\n- 缩小大型战斗场地面板，按屏幕高度自适应，避免超出屏幕\n\n## 1.0.71\n\n- 大型战斗场地改为独立参数面板，基准点、尺寸、间距、封边、锤台阶、背景墙和环境集中设置\n\n## 1.0.70\n\n- 修复大胃袋拾取物品时点击穿透到底层槽位和按钮\n\n## 1.0.69\n\n- 工作台面板整体上移，避免底部按钮被屏幕挡住\n\n## 1.0.68\n\n- 工作台成品格支持长按连续制作\n\n## 1.0.17\n\n- 主菜单可拖动的小肥鱼加入台词：柠姐姐是好人~ ヾ(≧▽≦*)o\n\n## 1.0.16\n\n- 加入宠物鲸「小肥鱼」的新台词：柠姐姐是好人~ ヾ(≧▽≦*)o\n\n## 1.0.4\n\n- 加入聊天框主菜单收藏：右键选项或点右侧 ☆ 收藏，已收藏项带 ★ 并按收藏顺序置顶；收藏顺序写入玩家存档\n\n## 1.0.3\n\n- 加入背包快捷查询：鼠标指向物品按右键或 `G`，直接查看来源、用途和配方\n- 加入神秘鲸币右键切换外观\n\n## 0.9.303\n\n- 补全建造与拆家：真实图格贴图预览、微光保护、钓鱼池脚下/头顶两种基准点、大型战斗场地 14×14 环境垛\n\n## 0.9.257\n\n- 加入 11 类分类商店与研究数量提示，并接入魔法存储，可读取附近存储核心和存储单元\n- 加入大胃袋「快速堆叠进大胃袋」按钮\n\n## 0.9.235\n\n- 加入 NPC 幸福度\n- 加入更好的体验/魔法存储兼容物品：自动钓机商店、开局礼包建造魔杖/金字塔定位球、魔法存储核心/制作单元/存储单元\n- 新世界加入小肥鲸\n\n## 0.9.209\n\n- 加入物品查询：来源、用途、合成材料、合成站、生物掉落和历史搜索\n- 加入找箱定位：扫描全世界箱子，选中物品后把箱子标在大地图\n- 加入 14 种地形扫描\n- 加入刷怪监视与保底\n- 加入信息菜单：时间、附近稀有生物、生物掉落和「帮我捡东西」\n\n## 0.9.195\n\n- 加入随身恶魔祭坛、随身猩红祭坛合成站\n- 加入二刷助手：面对已击败 Boss 的再次战斗，宠物鲸小肥鱼会助战\n- 加入宠物技能解锁系统\n- 加入渔获交易"
-        }
+        },
+        "license": "仅限非商业使用"
       },
       "runtime": "csharp",
       "updatedAt": "2026-12-16T06:25:56Z"

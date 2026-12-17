@@ -50,5 +50,6 @@
     "language": "zh-Hans",
     "revision": 1,
     "baseVersion": "2.8.2"
-  }
+  },
+  "license": "仅限非商业使用"
 }

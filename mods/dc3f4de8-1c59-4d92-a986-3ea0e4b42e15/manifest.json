@@ -40,5 +40,6 @@
     "parentVersion": "1.0.9-bunny.9.ningzh.2.fix.1",
     "parentSha256": "8439bfe9aed54c82447c6f32ecd25d45141de87918105191f067a9ed88bc2a08",
     "revision": 2
-  }
+  },
+  "license": "仅限非商业使用"
 }

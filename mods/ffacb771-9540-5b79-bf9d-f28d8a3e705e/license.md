@@ -1,3 +1,7 @@
+## 柠版目录使用说明
+
+通过柠版目录获取的本模组仅限非商业使用。此限制不代表原作者授予了修改、转载或再分发的权利。涉及原作或第三方素材时，请遵守各自的授权条款。
+
 ## 第三方依赖许可
 
 下列 MIT 条款适用于包中列出的 Microsoft.Extensions.DependencyInjection 及其 Abstractions 组件。SilkyUIFramework 本身未标明独立许可。

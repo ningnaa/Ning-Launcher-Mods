@@ -30,5 +30,6 @@
     "zh-Hans": "成长型七彩法杖，随 Boss 进度解锁镶嵌槽。可自由插拔七曜宝石，集齐后可切换蓄力虹炮。"
   },
   "updated": "2026-11-19",
-  "modRuntime": "js"
+  "modRuntime": "js",
+  "license": "仅限非商业使用"
 }

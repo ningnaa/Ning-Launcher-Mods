@@ -48,5 +48,6 @@
     "revision": 6,
     "parentVersion": "0.3.0-r.5",
     "parentSha256": "124c8bb45b327f1e76efedf7de34ea0a853e5a4cffeca288b8360766838c562d"
-  }
+  },
+  "license": "仅限非商业使用"
 }

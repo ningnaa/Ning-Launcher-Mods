@@ -49,5 +49,6 @@
       "title": "更新日志",
       "file": "changelog_zh-Hans.md"
     }
-  ]
+  ],
+  "license": "仅限非商业使用"
 }

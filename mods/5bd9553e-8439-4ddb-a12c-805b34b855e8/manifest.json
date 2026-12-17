@@ -1,8 +1,8 @@
 {
   "uid": "5bd9553e-8439-4ddb-a12c-805b34b855e8",
   "id": "bosschecklist",
-  "name": "Boss Checklist",
-  "version": "1.1.1-ningzh.1",
+  "name": "Boss 清单（JS）",
+  "version": "1.1.1-r.2",
   "authors": [
     {
       "name": "jopojelly",
@@ -29,8 +29,8 @@
     }
   ],
   "category": "界面",
-  "summary": "A Boss Log book with every boss, mini-boss and event: progress checklist, spawn items and recipes, loot and collectibles, fight records, despawn messages and a boss radar.",
-  "updated": "2026-10-27",
+  "summary": "在清单里查看灾厄等 C# 模组首领，并追踪单人世界已保存的灾厄进度。",
+  "updated": "2026-12-18",
   "blVersion": 2,
   "entry": "main.js",
   "localizedSummaries": {
@@ -41,15 +41,27 @@
     "it-IT": "Un Boss Log con tutti i boss, i mini-boss e gli eventi: lista dei progressi, oggetti di evocazione e ricette, bottino e collezionabili, record dei combattimenti, messaggi di fuga e un radar dei boss.",
     "ru-RU": "Boss Log со всеми боссами, мини-боссами и событиями: список прогресса, предметы призыва и рецепты, добыча и коллекция, рекорды боёв, сообщения об уходе и радар боссов.",
     "pl-PL": "Boss Log ze wszystkimi bossami, mini-bossami i wydarzeniami: lista postępu, przedmioty przywołujące i przepisy, łupy i kolekcja, rekordy walk, komunikaty o odejściu i radar bossów.",
-    "zh-Hans": "一本包含所有Boss、小Boss和事件的 Boss Log：进度清单、召唤物品与配方、战利品与收藏品、战斗记录、Boss离开提示以及Boss雷达。"
+    "zh-Hans": "在清单里查看灾厄等 C# 模组首领，并追踪单人世界已保存的灾厄进度。"
   },
   "localizedNames": {
-    "zh-Hans": "Boss 清单"
+    "zh-Hans": "Boss 清单（JS）"
   },
   "localizationEdition": {
     "language": "zh-Hans",
     "revision": 1,
     "baseVersion": "1.1.1"
+  },
+  "gameVersion": [
+    301763,
+    301763
+  ],
+  "description": "## Boss 清单（JS） 1.1.1-r.2（2026-12-18）\n\n自动补录已加载的 JS 和 C# 模组中标记为 Boss 的敌人，保留主动注册的清单条目。\n\n同时启用灾厄 C# 版时，自动显示灾厄 2.2.4 注册的 Boss 和小 Boss，无需调整加载顺序。单人模式打开清单时同步灾厄已保存的击败进度。\n\n自动补录的首领可能没有专属掉落表或召唤说明。适用于 Terraria 1.4.6（301763）。仅限非商业使用。\n\n原作者 jopojelly。移动移植 Animatak_。移动版汉化与维护 柠版泰拉启动器。\n\n# Boss Checklist\n\n追踪你世界中的每个Boss、小Boss和事件。Boss Log 是一本记录你全部进度的书：如何召唤每个条目、它会掉落什么、你的战斗表现如何。布局与PC版模组相同，并为触屏而设计。\n\n## 打开 Boss Log\n\n- **触控按钮**：在游戏的操控编辑器中把 **Boss Log** 和 **Boss Checklist** 动作加入你的操控（设置 > 操控，自定义布局，编辑：模组动作位于栏位动作列表的末尾）。每个按钮可打开和关闭对应的界面。\n- 打开 Boss Log 或清单会关闭物品栏（以及另一个界面）。点击书本外部，或打开物品栏、地图或暂停菜单即可关闭它们。\n\n## 触控操作\n\n| 手势 | 作用 |\n| --- | --- |\n| 点击 | 打开页面、选择标签、切换筛选或固定物品说明。 |\n| 按住手指 | 显示手指下方内容的说明，以及目录条目的头像图标。按住半秒即可不点击地阅读。 |\n| 长按 | PC版的右键：将目录条目标记为已击败或取消标记、比较某个记录类别、隐藏经典清单中的条目；开启**重置选项**后，可清除标记、隐藏条目、物品和记录。 |\n| 拖动 | 滚动列表和长文本。 |\n| 向左或向右滑动 | 翻页。 |\n\n## 书本\n\n- **目录**：困难模式前后的清单，带勾选标记、高亮显示下一个条目以及进度条（点击进度条可在条目类型和模组之间切换）。左侧的标签可打开Boss、小Boss和事件的筛选，以及选择隐藏哪些条目的隐藏列表。\n- 右上角的**指示器**可切换\"仅Boss\"、自动清单和渐进模式。\n- **条目页面**：肖像、头像图标和三个子页面：\n  - **召唤信息**：如何召唤、召唤物品及其配方（含材料和制作站）。\n  - **战利品与收藏品**：宝藏袋、圣物、宠物、纪念章、面具、八音盒、专家物品以及所有掉落物。已获得的物品会被勾选，大师专属、专家专属和锁定的物品会被标注。\n  - **记录**：上一次尝试、首次胜利、个人最佳，以及多人模式下的世界记录：战斗时间、受到的攻击次数和击杀/死亡。小Boss显示你的击杀数，事件显示其旗帜。\n- **渐进模式**会隐藏你尚未击败的内容的名称和页面，让你可以盲玩。第一次打开书本时会询问你。\n- **制作人员**列出原作贡献者以及所有注册了条目的模组。\n\n## 其他功能\n\n- **经典清单**：右侧的紧凑面板，显示清单。点击条目可查看召唤方法，点击**更多信息**可在 Boss Log 中打开其页面；长按可隐藏该条目。\n- **Boss雷达**：屏幕边缘的箭头指向屏幕外的Boss。\n- **地图上的物品**：宝藏袋和月亮碎片（以及可选的暗影鳞片和组织样本）会显示在地图上。\n- **聊天消息**：当Boss离开、当骷髅王之手或天界柱等部分被击败、以及月亮事件结束时。\n- **复活音效**：在复活倒计时的最后3秒播放。\n- 所有功能都可以在模组的两个配置中开启或关闭。\n\n## 给模组作者\n\n其他模组可以通过 `Call` 添加条目，使用与原版模组相同的消息：`LogBoss`、`LogMiniBoss`、`LogEvent`、`SubmitEntryLoot`、`SubmitEntryCollectibles`、`SubmitEntrySpawnItems`、`SubmitEventNPCs` 和 `GetBossInfoDictionary`。添加数据的调用必须在 `AddRecipes` 之前进行（在 `PostSetupContent` 中）。\n\n```js\nconst ref = new Ref();\nif (ModLoader.TryGetMod('bosschecklist', ref)) {\n    ref.value.Call('LogBoss', bl.mod, 'MyBoss', 5.5, () => MyWorld.downedMyBoss, [ModContent.NPCType(MyBoss)], {\n        spawnItems: [ModContent.ItemType(MySummon)],\n        collectibles: [ModContent.ItemType(MyTrophy)],\n        spawnInfo: 'Use [i:' + ModContent.ItemType(MySummon) + '] at night.',\n    });\n}\n```\n\n`GetEntry`（使用条目键，如 `Terraria KingSlime`）和 `IsDowned` 返回单个条目。\n",
+  "changelog": "## Boss 清单（JS） 1.1.1-r.2（2026-12-18）\n\n自动补录已加载的 JS 和 C# 模组中标记为 Boss 的敌人，保留主动注册的清单条目。\n\n同时启用灾厄 C# 版时，自动显示灾厄 2.2.4 注册的 Boss 和小 Boss，无需调整加载顺序。单人模式打开清单时同步灾厄已保存的击败进度。\n\n自动补录的首领可能没有专属掉落表或召唤说明。适用于 Terraria 1.4.6（301763）。仅限非商业使用。\n\n原作者 jopojelly。移动移植 Animatak_。移动版汉化与维护 柠版泰拉启动器。\n\n# 更新内容\n\n## 1.1.1\n\n- 修复了多人游戏客户端无法打开 Boss Log 的问题：加入服务器后贴图仍然有效。\n- 描述和更新日志支持泰拉瑞亚的所有语言。\n\n## 1.1.0\n\n- 使用 Bunny Loader 新的UI为触屏重新制作了界面：触控按钮可打开 Boss Log 和清单，点击打开条目，长按将其标记为已击败。\n- 时间以天、小时、分钟和秒显示。\n\n## 1.0.2\n\n- 修复了一些显示错误的文本。\n\n## 1.0.1\n\n- 修复了一些贴图错误。\n\n## 1.0.0\n\n- 首个版本。\n",
+  "localizedDescriptions": {
+    "zh-Hans": "## Boss 清单（JS） 1.1.1-r.2（2026-12-18）\n\n自动补录已加载的 JS 和 C# 模组中标记为 Boss 的敌人，保留主动注册的清单条目。\n\n同时启用灾厄 C# 版时，自动显示灾厄 2.2.4 注册的 Boss 和小 Boss，无需调整加载顺序。单人模式打开清单时同步灾厄已保存的击败进度。\n\n自动补录的首领可能没有专属掉落表或召唤说明。适用于 Terraria 1.4.6（301763）。仅限非商业使用。\n\n原作者 jopojelly。移动移植 Animatak_。移动版汉化与维护 柠版泰拉启动器。\n\n# Boss Checklist\n\n追踪你世界中的每个Boss、小Boss和事件。Boss Log 是一本记录你全部进度的书：如何召唤每个条目、它会掉落什么、你的战斗表现如何。布局与PC版模组相同，并为触屏而设计。\n\n## 打开 Boss Log\n\n- **触控按钮**：在游戏的操控编辑器中把 **Boss Log** 和 **Boss Checklist** 动作加入你的操控（设置 > 操控，自定义布局，编辑：模组动作位于栏位动作列表的末尾）。每个按钮可打开和关闭对应的界面。\n- 打开 Boss Log 或清单会关闭物品栏（以及另一个界面）。点击书本外部，或打开物品栏、地图或暂停菜单即可关闭它们。\n\n## 触控操作\n\n| 手势 | 作用 |\n| --- | --- |\n| 点击 | 打开页面、选择标签、切换筛选或固定物品说明。 |\n| 按住手指 | 显示手指下方内容的说明，以及目录条目的头像图标。按住半秒即可不点击地阅读。 |\n| 长按 | PC版的右键：将目录条目标记为已击败或取消标记、比较某个记录类别、隐藏经典清单中的条目；开启**重置选项**后，可清除标记、隐藏条目、物品和记录。 |\n| 拖动 | 滚动列表和长文本。 |\n| 向左或向右滑动 | 翻页。 |\n\n## 书本\n\n- **目录**：困难模式前后的清单，带勾选标记、高亮显示下一个条目以及进度条（点击进度条可在条目类型和模组之间切换）。左侧的标签可打开Boss、小Boss和事件的筛选，以及选择隐藏哪些条目的隐藏列表。\n- 右上角的**指示器**可切换\"仅Boss\"、自动清单和渐进模式。\n- **条目页面**：肖像、头像图标和三个子页面：\n  - **召唤信息**：如何召唤、召唤物品及其配方（含材料和制作站）。\n  - **战利品与收藏品**：宝藏袋、圣物、宠物、纪念章、面具、八音盒、专家物品以及所有掉落物。已获得的物品会被勾选，大师专属、专家专属和锁定的物品会被标注。\n  - **记录**：上一次尝试、首次胜利、个人最佳，以及多人模式下的世界记录：战斗时间、受到的攻击次数和击杀/死亡。小Boss显示你的击杀数，事件显示其旗帜。\n- **渐进模式**会隐藏你尚未击败的内容的名称和页面，让你可以盲玩。第一次打开书本时会询问你。\n- **制作人员**列出原作贡献者以及所有注册了条目的模组。\n\n## 其他功能\n\n- **经典清单**：右侧的紧凑面板，显示清单。点击条目可查看召唤方法，点击**更多信息**可在 Boss Log 中打开其页面；长按可隐藏该条目。\n- **Boss雷达**：屏幕边缘的箭头指向屏幕外的Boss。\n- **地图上的物品**：宝藏袋和月亮碎片（以及可选的暗影鳞片和组织样本）会显示在地图上。\n- **聊天消息**：当Boss离开、当骷髅王之手或天界柱等部分被击败、以及月亮事件结束时。\n- **复活音效**：在复活倒计时的最后3秒播放。\n- 所有功能都可以在模组的两个配置中开启或关闭。\n\n## 给模组作者\n\n其他模组可以通过 `Call` 添加条目，使用与原版模组相同的消息：`LogBoss`、`LogMiniBoss`、`LogEvent`、`SubmitEntryLoot`、`SubmitEntryCollectibles`、`SubmitEntrySpawnItems`、`SubmitEventNPCs` 和 `GetBossInfoDictionary`。添加数据的调用必须在 `AddRecipes` 之前进行（在 `PostSetupContent` 中）。\n\n```js\nconst ref = new Ref();\nif (ModLoader.TryGetMod('bosschecklist', ref)) {\n    ref.value.Call('LogBoss', bl.mod, 'MyBoss', 5.5, () => MyWorld.downedMyBoss, [ModContent.NPCType(MyBoss)], {\n        spawnItems: [ModContent.ItemType(MySummon)],\n        collectibles: [ModContent.ItemType(MyTrophy)],\n        spawnInfo: 'Use [i:' + ModContent.ItemType(MySummon) + '] at night.',\n    });\n}\n```\n\n`GetEntry`（使用条目键，如 `Terraria KingSlime`）和 `IsDowned` 返回单个条目。\n"
+  },
+  "localizedChangelogs": {
+    "zh-Hans": "## Boss 清单（JS） 1.1.1-r.2（2026-12-18）\n\n自动补录已加载的 JS 和 C# 模组中标记为 Boss 的敌人，保留主动注册的清单条目。\n\n同时启用灾厄 C# 版时，自动显示灾厄 2.2.4 注册的 Boss 和小 Boss，无需调整加载顺序。单人模式打开清单时同步灾厄已保存的击败进度。\n\n自动补录的首领可能没有专属掉落表或召唤说明。适用于 Terraria 1.4.6（301763）。仅限非商业使用。\n\n原作者 jopojelly。移动移植 Animatak_。移动版汉化与维护 柠版泰拉启动器。\n\n# 更新内容\n\n## 1.1.1\n\n- 修复了多人游戏客户端无法打开 Boss Log 的问题：加入服务器后贴图仍然有效。\n- 描述和更新日志支持泰拉瑞亚的所有语言。\n\n## 1.1.0\n\n- 使用 Bunny Loader 新的UI为触屏重新制作了界面：触控按钮可打开 Boss Log 和清单，点击打开条目，长按将其标记为已击败。\n- 时间以天、小时、分钟和秒显示。\n\n## 1.0.2\n\n- 修复了一些显示错误的文本。\n\n## 1.0.1\n\n- 修复了一些贴图错误。\n\n## 1.0.0\n\n- 首个版本。\n"
   },
   "license": "仅限非商业使用"
 }

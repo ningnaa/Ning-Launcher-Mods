@@ -4230,6 +4230,58 @@
         "description_zh-CN.md",
         "changelog_zh-CN.md"
       ]
+    },
+    {
+      "id": "WineFox",
+      "uid": "57ef4ff4-cafb-4e02-99db-9a2e4ae02491",
+      "name": "酒狐 NPC 仆从",
+      "version": "0.15.0",
+      "file": "WineFox-0.15.0.bl",
+      "size": 10445797,
+      "sha256": "6dc2fe7aae29b108855ca54b30a8eb94ab376607d0de10ac8f0ceacee8df46d9",
+      "tag": "mod-WineFox-v0.15.0",
+      "authorPackageSha256": "cca8dc91dba0c7d615361f2d0446ce6ad619eef666cf19261f107670916bab72",
+      "authorVersion": "0.15.0",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-WineFox-v0.15.0/WineFox-0.15.0.bl",
+      "license": "作者授权分发",
+      "change": "首次收录作者授权的移动版。",
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "license.md",
+        "changelog_en-US.md",
+        "description_en-US.md"
+      ]
+    },
+    {
+      "id": "fgpt",
+      "uid": "2c6e07b2-82e7-538c-8a74-03b35ab5d6f3",
+      "name": "环境瓶与全能辅助 (fgpt)",
+      "version": "0.99.1",
+      "file": "fgpt-0.99.1.bl",
+      "size": 408272,
+      "sha256": "973401a1e2d66a19166c480f6028f9c6a5fd76becadb8c24dd1059690b740b11",
+      "tag": "mod-fgpt-v0.99.1",
+      "authorPackageSha256": "8e53c036673712dbb663daa0385feb08d717d898fad03e5d0bd877fc4a7c4c66",
+      "authorVersion": "0.99.1",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-fgpt-v0.99.1/fgpt-0.99.1.bl",
+      "license": "Open Source (!hideCode / !hideResources)",
+      "change": "首次收录作者授权的移动版。",
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "license.md",
+        "authors/yangjian.png",
+        "description_en-US.md"
+      ]
     }
   ],
   "authorChineseSources": {
@@ -5553,6 +5605,60 @@
       "authorVersion": "1.1.7",
       "baseVersion": "1.1.3",
       "originalSha256": "86a9fabb72883af432628bec8681b5ff739bf6373d74a88ec81fe1506af32b18"
+    },
+    {
+      "id": "bosschecklist",
+      "uid": "5bd9553e-8439-4ddb-a12c-805b34b855e8",
+      "name": "Boss 清单（JS）",
+      "version": "1.1.1-r.2",
+      "file": "bosschecklist-1.1.1-r.2.bl",
+      "size": 994932,
+      "sha256": "0f05e26d624f60a46eb26c12c9258186022ebd7b047c14417f8168484407f3fe",
+      "tag": "mod-bosschecklist-v1.1.1-r.2",
+      "baseVersion": "1.1.1-ningzh.1",
+      "originalSha256": "2f3db7370b21f72ef79cba6f55e4f58b7e20b760fd819400a4b2878a9605972a",
+      "change": "自动补录已加载的 JS 和 C# 模组中标记为 Boss 的敌人，保留主动注册的清单条目。"
+    },
+    {
+      "id": "gnorpbuilder",
+      "uid": "064e2318-32a8-4c41-a625-bcc8388ced91",
+      "name": "Gnorp 建筑师",
+      "version": "1.3.8.5-r.2",
+      "file": "gnorpbuilder-1.3.8.5-r.2.bl",
+      "size": 4904803,
+      "sha256": "75526e37ba8707c81bad54f48744a00aec46fd8eca395b448abdafa1b4d09795",
+      "tag": "mod-gnorpbuilder-v1.3.8.5-r.2",
+      "baseVersion": "1.3.8.5-ningzh.1.fix.1",
+      "originalSha256": "6934964c6d29fc59575903d743fec3fafcc1d365234b76f17e8b6d61069b8d24",
+      "change": "建筑球的锚点、预览和放置提示只作用于建筑球。修复开启建筑师后，其他模组物品的说明行可能缺失的问题。"
+    },
+    {
+      "id": "unifiedstorage",
+      "uid": "bc7737f5-d941-4d5c-b00b-eaec2c25eee8",
+      "name": "魔法存储",
+      "version": "1.0.0-r.7",
+      "file": "unifiedstorage-1.0.0-r.7.bl",
+      "size": 441804,
+      "sha256": "e19821fb16f32bac1f47e7ca354516795fcbe94cba418a6ae3999bfcd73741bc",
+      "tag": "mod-unifiedstorage-v1.0.0-r.7",
+      "baseVersion": "1.0.0-r.6",
+      "originalSha256": "3737d3181856f101d6e59b844387d101b3ef296c638be86e6d82d343dfbbee2e",
+      "change": "修复存储核心或单元的记录缺失时，界面打不开或可用容量变少的问题。"
+    },
+    {
+      "id": "ModRightClickInteract",
+      "uid": "b48e2a91-7c3d-4e58-9f22-1a6d8c4e9b70",
+      "name": "模组右键交互",
+      "version": "1.1.3",
+      "file": "ModRightClickInteract-1.1.3.bl",
+      "size": 294437,
+      "sha256": "c34c825583ba6dbdd2505dc54746a75e4a1cc565062e538cb76165377aeda72c",
+      "tag": "mod-ModRightClickInteract-v1.1.3",
+      "authorPackageSha256": "7b7633b9b632aef9f7da338e2cb1d91d76424b80bbc0af69c59f9c90978f4caa",
+      "authorVersion": "1.1.3",
+      "baseVersion": "1.1.1-r.1",
+      "originalSha256": "5499e8876200b99700152e0eb5328f40b0a122138094d19e74da729421ba1b28",
+      "change": "为支持副攻击的模组武器增加触屏右键。支持点按、长按蓄力或引导，以及松开触发。"
     }
   ]
 }

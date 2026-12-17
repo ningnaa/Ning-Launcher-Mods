@@ -1,34 +1,38 @@
-# What's new
+## Gnorp 建筑师 1.3.8.5-r.2（2026-12-18）
+
+建筑球的锚点、预览和放置提示只作用于建筑球。修复开启建筑师后，其他模组物品的说明行可能缺失的问题。
+
+适用于 Terraria 1.4.6（301763）。保留原有建筑球、商店和放置设置。仅限非商业使用。
+
+原作者 Korlex。移动移植 Animatak_。移动版汉化与维护 柠版泰拉启动器。
+
+# 1.3.8.5-ningzh.1.fix.1（2026-11-02）
+
+修复出生或读档初期建筑师显示为一整串重复贴图的问题，保留原有外观、商店和建筑工具。
+
+# 更新内容
 
 ## 1.3.8.5
 
-- Gnorp now uses the right sprite when sitting (the frame was one off on
-  mobile).
-- Translated into every Terraria language: German, French, Spanish, Italian,
-  Russian, Polish and Chinese.
+- Gnorp 坐下时现在使用正确的贴图（手机上的帧之前错了一格）。
+- 翻译为泰拉瑞亚的所有语言：德语、法语、西班牙语、意大利语、俄语、波兰语和中文。
 
 ## 1.3.8.4
 
-- The preview (image, dust outline and Anchor button) no longer stays on an
-  empty slot after the last globe is used.
+- 用完最后一个建筑球后，预览（图片、粒子轮廓和锚点按钮）不再留在空栏位上。
 
 ## 1.3.8.3
 
-- New default anchor point: bottom center. The building rises from the block
-  you tap, so you can see how far it goes. The four corners are still there.
-- The touch button is now called Anchor.
+- 新的默认锚点：底部中间。建筑从你点击的方块向上生长，你能看到它延伸到哪里。四个角仍然可用。
+- 触控按钮现在叫"锚点"。
 
 ## 1.3.8.2
 
-- The building preview image is now drawn with the world (right after NPCs),
-  using the game zoom: it was offset and followed the screen zoom.
+- 预览图片现在与世界一起绘制（紧接在NPC之后），使用游戏缩放：之前会偏移并跟随屏幕缩放。
 
 ## 1.3.8.1
 
-- Port of Gnorp's Builder 1.3.8.1 to Bunny Loader.
-- The 116 buildings were converted from the StructureHelper files and are built
-  by the mod itself (no StructureHelper needed).
-- Mobile: the corner is changed with the Anchor touch button (right click on PC)
-  or in the settings; globes do not auto reuse; tooltip details always shown.
-- Multiplayer: clients ask the server, which checks the request, builds and
-  syncs the area.
+- 将 Gnorp's Builder 1.3.8.1 移植到 Bunny Loader。
+- 116 座建筑从 StructureHelper 文件转换而来，由模组自身建造（无需 StructureHelper）。
+- 手机版：用"锚点"触控按钮（PC上为右键）或在设置中更改角；建筑球不会自动重复使用；描述的详细信息始终显示。
+- 多人游戏：玩家向服务器发出请求，服务器检查请求、建造并同步区域。

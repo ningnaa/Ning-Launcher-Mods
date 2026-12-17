@@ -1,41 +1,44 @@
+## Gnorp 建筑师 1.3.8.5-r.2（2026-12-18）
+
+建筑球的锚点、预览和放置提示只作用于建筑球。修复开启建筑师后，其他模组物品的说明行可能缺失的问题。
+
+适用于 Terraria 1.4.6（301763）。保留原有建筑球、商店和放置设置。仅限非商业使用。
+
+原作者 Korlex。移动移植 Animatak_。移动版汉化与维护 柠版泰拉启动器。
+
 # Gnorp's Builder
 
-Meet **Gnorp**, an alien builder who moves into your world on day one. Talk to
-him and pick one of his five shops to buy **globes**: use one and the building
-appears right where you tapped.
+来认识一下 **Gnorp**，一位外星建筑师，他会在第一天就搬进你的世界。和他交谈，从他的五家商店中选择一家购买**建筑球**：使用一个，建筑就会出现在你点击的位置。
 
-## What you can build
+## 可以建造什么
 
-- Lamp posts and small, medium and large houses for every biome (Forest,
-  Tundra, Desert, Jungle, Ocean, Mushroom, Hallow), plus "Biome" globes that
-  pick the style of the biome you are standing in.
-- Castles and tree bases in four sizes.
-- Basement modules: rooms, hallways, staircases, corners, prisons, an armory,
-  a library and more, that snap together underground.
-- Boss arenas (simple and advanced, in three sizes).
-- Water, lava, honey and shimmer lakes (shimmer after the Moon Lord).
-- Elevators that dig a shaft all the way down to the Underworld, one per biome.
-- Pylon houses for every biome.
-- Minecart tracks, including one that crosses the whole world.
-- Holiday houses (Valentine, heart house) and a few silly ones.
+- 每个生物群系（森林、苔原、沙漠、丛林、海洋、蘑菇、神圣之地）的路灯和小型、中型、大型房屋，以及会根据你所在生物群系选择风格的"生物群系"建筑球。
+- 四种尺寸的城堡和树屋基地。
+- 地下室模块：房间、走廊、楼梯、拐角、监狱、军械库、图书馆等，可以在地下拼接在一起。
+- Boss 竞技场（简易和高级，三种尺寸）。
+- 水、熔岩、蜂蜜和微光湖（微光湖在击败月亮领主之后）。
+- 一直挖到地狱的电梯，每个生物群系一种。
+- 每个生物群系的晶塔房屋。
+- 矿车轨道，包括一条贯穿整个世界的轨道。
+- 节日房屋（情人节、爱心房屋）和几座搞笑的房屋。
 
-Hallow buildings unlock in Hardmode. If Gnorp dies he drops **Gnorp's Pilot**,
-which brings him back (he can also be caught with a bug net).
+神圣之地的建筑在困难模式解锁。如果 Gnorp 死了，他会掉落 **Gnorpy遥控器**，可以把他带回来（也可以用虫网抓住他）。
 
-## On mobile
+## 手机版
 
-- The building shows as a translucent preview where it will go.
-- By default the building goes with its bottom center on the block you tap,
-  so it grows up from the ground and you can see how far it will reach.
-- Tap the **Anchor** button (shown while holding a globe) to switch to one of
-  the four corners of the original. It is also in the settings.
-- Optional "double tap to place" setting, so a stray tap does not waste a globe.
-- Works in multiplayer: the server builds and syncs the area.
+- 建筑会在它将出现的位置显示半透明预览。
+- 默认情况下，建筑的底部中心会放在你点击的方块上：它从地面向上生长，你能看到它会延伸到哪里。
+- 点击**锚点**按钮（手持建筑球时显示）可切换到原版的四个角之一。设置中也有此选项。
+- 可选"双击放置"，避免误触浪费建筑球。
+- 支持多人游戏：服务器负责建造并同步区域。
 
-## Settings
+## 设置
 
-Image preview, dust outline preview, preview opacity, double tap placement and
-the default anchor point.
+图片预览、粒子预览、预览不透明度、双击放置以及默认锚点。
 
-Original mod by **Korlex**, ported by Animatak_. The buildings come from the
-original files (StructureHelper is built in, no extra mod needed).
+原版模组由 **Korlex** 制作，由 Animatak_ 移植。建筑来自原版文件（已内置 StructureHelper，无需其他模组）。
+
+
+## 修复说明
+
+修复出生或读档初期建筑师显示为一整串重复贴图的问题，保留原有外观、商店和建筑工具。

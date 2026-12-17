@@ -1,26 +1,33 @@
-# Changelog
+## Boss 清单（JS） 1.1.1-r.2（2026-12-18）
+
+自动补录已加载的 JS 和 C# 模组中标记为 Boss 的敌人，保留主动注册的清单条目。
+
+同时启用灾厄 C# 版时，自动显示灾厄 2.2.4 注册的 Boss 和小 Boss，无需调整加载顺序。单人模式打开清单时同步灾厄已保存的击败进度。
+
+自动补录的首领可能没有专属掉落表或召唤说明。适用于 Terraria 1.4.6（301763）。仅限非商业使用。
+
+原作者 jopojelly。移动移植 Animatak_。移动版汉化与维护 柠版泰拉启动器。
+
+# 更新内容
 
 ## 1.1.1
 
-- Fixed the Boss Log not opening on multiplayer clients: textures stay valid
-  after joining a server.
-- Description and changelog in every Terraria language.
+- 修复了多人游戏客户端无法打开 Boss Log 的问题：加入服务器后贴图仍然有效。
+- 描述和更新日志支持泰拉瑞亚的所有语言。
 
 ## 1.1.0
 
-- Interface rebuilt for touch with Bunny Loader's new UI: touch buttons open
-  the Boss Log and the checklist, a tap opens an entry and a long-press marks
-  it as defeated.
-- Times shown in days, hours, minutes and seconds.
+- 使用 Bunny Loader 新的UI为触屏重新制作了界面：触控按钮可打开 Boss Log 和清单，点击打开条目，长按将其标记为已击败。
+- 时间以天、小时、分钟和秒显示。
 
 ## 1.0.2
 
-- Fixed some texts that showed incorrectly.
+- 修复了一些显示错误的文本。
 
 ## 1.0.1
 
-- Fixed some texture bugs.
+- 修复了一些贴图错误。
 
 ## 1.0.0
 
-- First release.
+- 首个版本。

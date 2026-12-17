@@ -468,12 +468,12 @@
     {
       "uid": "5bd9553e-8439-4ddb-a12c-805b34b855e8",
       "id": "bosschecklist",
-      "name": "Boss Checklist",
-      "version": "1.1.1-ningzh.1",
+      "name": "Boss 清单（JS）",
+      "version": "1.1.1-r.2",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-bosschecklist-v1.1.1-ningzh.1/bosschecklist-1.1.1-ningzh.1.bl",
-        "sha256": "2f3db7370b21f72ef79cba6f55e4f58b7e20b760fd819400a4b2878a9605972a",
-        "size": 990536
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-bosschecklist-v1.1.1-r.2/bosschecklist-1.1.1-r.2.bl",
+        "sha256": "0f05e26d624f60a46eb26c12c9258186022ebd7b047c14417f8168484407f3fe",
+        "size": 994932
       },
       "files": [
         "manifest.json",
@@ -490,8 +490,8 @@
       "manifest": {
         "uid": "5bd9553e-8439-4ddb-a12c-805b34b855e8",
         "id": "bosschecklist",
-        "name": "Boss Checklist",
-        "version": "1.1.1-ningzh.1",
+        "name": "Boss 清单（JS）",
+        "version": "1.1.1-r.2",
         "authors": [
           {
             "name": "jopojelly",
@@ -518,8 +518,8 @@
           }
         ],
         "category": "界面",
-        "summary": "A Boss Log book with every boss, mini-boss and event: progress checklist, spawn items and recipes, loot and collectibles, fight records, despawn messages and a boss radar.",
-        "updated": "2026-10-27",
+        "summary": "在清单里查看灾厄等 C# 模组首领，并追踪单人世界已保存的灾厄进度。",
+        "updated": "2026-12-18",
         "blVersion": 2,
         "entry": "main.js",
         "localizedSummaries": {
@@ -530,19 +530,32 @@
           "it-IT": "Un Boss Log con tutti i boss, i mini-boss e gli eventi: lista dei progressi, oggetti di evocazione e ricette, bottino e collezionabili, record dei combattimenti, messaggi di fuga e un radar dei boss.",
           "ru-RU": "Boss Log со всеми боссами, мини-боссами и событиями: список прогресса, предметы призыва и рецепты, добыча и коллекция, рекорды боёв, сообщения об уходе и радар боссов.",
           "pl-PL": "Boss Log ze wszystkimi bossami, mini-bossami i wydarzeniami: lista postępu, przedmioty przywołujące i przepisy, łupy i kolekcja, rekordy walk, komunikaty o odejściu i radar bossów.",
-          "zh-Hans": "一本包含所有Boss、小Boss和事件的 Boss Log：进度清单、召唤物品与配方、战利品与收藏品、战斗记录、Boss离开提示以及Boss雷达。"
+          "zh-Hans": "在清单里查看灾厄等 C# 模组首领，并追踪单人世界已保存的灾厄进度。"
         },
         "localizedNames": {
-          "zh-Hans": "Boss 清单"
+          "zh-Hans": "Boss 清单（JS）"
         },
         "localizationEdition": {
           "language": "zh-Hans",
           "revision": 1,
           "baseVersion": "1.1.1"
         },
+        "gameVersion": [
+          301763,
+          301763
+        ],
+        "description": "## Boss 清单（JS） 1.1.1-r.2（2026-12-18）\n\n自动补录已加载的 JS 和 C# 模组中标记为 Boss 的敌人，保留主动注册的清单条目。\n\n同时启用灾厄 C# 版时，自动显示灾厄 2.2.4 注册的 Boss 和小 Boss，无需调整加载顺序。单人模式打开清单时同步灾厄已保存的击败进度。\n\n自动补录的首领可能没有专属掉落表或召唤说明。适用于 Terraria 1.4.6（301763）。仅限非商业使用。\n\n原作者 jopojelly。移动移植 Animatak_。移动版汉化与维护 柠版泰拉启动器。\n\n# Boss Checklist\n\n追踪你世界中的每个Boss、小Boss和事件。Boss Log 是一本记录你全部进度的书：如何召唤每个条目、它会掉落什么、你的战斗表现如何。布局与PC版模组相同，并为触屏而设计。\n\n## 打开 Boss Log\n\n- **触控按钮**：在游戏的操控编辑器中把 **Boss Log** 和 **Boss Checklist** 动作加入你的操控（设置 > 操控，自定义布局，编辑：模组动作位于栏位动作列表的末尾）。每个按钮可打开和关闭对应的界面。\n- 打开 Boss Log 或清单会关闭物品栏（以及另一个界面）。点击书本外部，或打开物品栏、地图或暂停菜单即可关闭它们。\n\n## 触控操作\n\n| 手势 | 作用 |\n| --- | --- |\n| 点击 | 打开页面、选择标签、切换筛选或固定物品说明。 |\n| 按住手指 | 显示手指下方内容的说明，以及目录条目的头像图标。按住半秒即可不点击地阅读。 |\n| 长按 | PC版的右键：将目录条目标记为已击败或取消标记、比较某个记录类别、隐藏经典清单中的条目；开启**重置选项**后，可清除标记、隐藏条目、物品和记录。 |\n| 拖动 | 滚动列表和长文本。 |\n| 向左或向右滑动 | 翻页。 |\n\n## 书本\n\n- **目录**：困难模式前后的清单，带勾选标记、高亮显示下一个条目以及进度条（点击进度条可在条目类型和模组之间切换）。左侧的标签可打开Boss、小Boss和事件的筛选，以及选择隐藏哪些条目的隐藏列表。\n- 右上角的**指示器**可切换\"仅Boss\"、自动清单和渐进模式。\n- **条目页面**：肖像、头像图标和三个子页面：\n  - **召唤信息**：如何召唤、召唤物品及其配方（含材料和制作站）。\n  - **战利品与收藏品**：宝藏袋、圣物、宠物、纪念章、面具、八音盒、专家物品以及所有掉落物。已获得的物品会被勾选，大师专属、专家专属和锁定的物品会被标注。\n  - **记录**：上一次尝试、首次胜利、个人最佳，以及多人模式下的世界记录：战斗时间、受到的攻击次数和击杀/死亡。小Boss显示你的击杀数，事件显示其旗帜。\n- **渐进模式**会隐藏你尚未击败的内容的名称和页面，让你可以盲玩。第一次打开书本时会询问你。\n- **制作人员**列出原作贡献者以及所有注册了条目的模组。\n\n## 其他功能\n\n- **经典清单**：右侧的紧凑面板，显示清单。点击条目可查看召唤方法，点击**更多信息**可在 Boss Log 中打开其页面；长按可隐藏该条目。\n- **Boss雷达**：屏幕边缘的箭头指向屏幕外的Boss。\n- **地图上的物品**：宝藏袋和月亮碎片（以及可选的暗影鳞片和组织样本）会显示在地图上。\n- **聊天消息**：当Boss离开、当骷髅王之手或天界柱等部分被击败、以及月亮事件结束时。\n- **复活音效**：在复活倒计时的最后3秒播放。\n- 所有功能都可以在模组的两个配置中开启或关闭。\n\n## 给模组作者\n\n其他模组可以通过 `Call` 添加条目，使用与原版模组相同的消息：`LogBoss`、`LogMiniBoss`、`LogEvent`、`SubmitEntryLoot`、`SubmitEntryCollectibles`、`SubmitEntrySpawnItems`、`SubmitEventNPCs` 和 `GetBossInfoDictionary`。添加数据的调用必须在 `AddRecipes` 之前进行（在 `PostSetupContent` 中）。\n\n```js\nconst ref = new Ref();\nif (ModLoader.TryGetMod('bosschecklist', ref)) {\n    ref.value.Call('LogBoss', bl.mod, 'MyBoss', 5.5, () => MyWorld.downedMyBoss, [ModContent.NPCType(MyBoss)], {\n        spawnItems: [ModContent.ItemType(MySummon)],\n        collectibles: [ModContent.ItemType(MyTrophy)],\n        spawnInfo: 'Use [i:' + ModContent.ItemType(MySummon) + '] at night.',\n    });\n}\n```\n\n`GetEntry`（使用条目键，如 `Terraria KingSlime`）和 `IsDowned` 返回单个条目。\n",
+        "changelog": "## Boss 清单（JS） 1.1.1-r.2（2026-12-18）\n\n自动补录已加载的 JS 和 C# 模组中标记为 Boss 的敌人，保留主动注册的清单条目。\n\n同时启用灾厄 C# 版时，自动显示灾厄 2.2.4 注册的 Boss 和小 Boss，无需调整加载顺序。单人模式打开清单时同步灾厄已保存的击败进度。\n\n自动补录的首领可能没有专属掉落表或召唤说明。适用于 Terraria 1.4.6（301763）。仅限非商业使用。\n\n原作者 jopojelly。移动移植 Animatak_。移动版汉化与维护 柠版泰拉启动器。\n\n# 更新内容\n\n## 1.1.1\n\n- 修复了多人游戏客户端无法打开 Boss Log 的问题：加入服务器后贴图仍然有效。\n- 描述和更新日志支持泰拉瑞亚的所有语言。\n\n## 1.1.0\n\n- 使用 Bunny Loader 新的UI为触屏重新制作了界面：触控按钮可打开 Boss Log 和清单，点击打开条目，长按将其标记为已击败。\n- 时间以天、小时、分钟和秒显示。\n\n## 1.0.2\n\n- 修复了一些显示错误的文本。\n\n## 1.0.1\n\n- 修复了一些贴图错误。\n\n## 1.0.0\n\n- 首个版本。\n",
+        "localizedDescriptions": {
+          "zh-Hans": "## Boss 清单（JS） 1.1.1-r.2（2026-12-18）\n\n自动补录已加载的 JS 和 C# 模组中标记为 Boss 的敌人，保留主动注册的清单条目。\n\n同时启用灾厄 C# 版时，自动显示灾厄 2.2.4 注册的 Boss 和小 Boss，无需调整加载顺序。单人模式打开清单时同步灾厄已保存的击败进度。\n\n自动补录的首领可能没有专属掉落表或召唤说明。适用于 Terraria 1.4.6（301763）。仅限非商业使用。\n\n原作者 jopojelly。移动移植 Animatak_。移动版汉化与维护 柠版泰拉启动器。\n\n# Boss Checklist\n\n追踪你世界中的每个Boss、小Boss和事件。Boss Log 是一本记录你全部进度的书：如何召唤每个条目、它会掉落什么、你的战斗表现如何。布局与PC版模组相同，并为触屏而设计。\n\n## 打开 Boss Log\n\n- **触控按钮**：在游戏的操控编辑器中把 **Boss Log** 和 **Boss Checklist** 动作加入你的操控（设置 > 操控，自定义布局，编辑：模组动作位于栏位动作列表的末尾）。每个按钮可打开和关闭对应的界面。\n- 打开 Boss Log 或清单会关闭物品栏（以及另一个界面）。点击书本外部，或打开物品栏、地图或暂停菜单即可关闭它们。\n\n## 触控操作\n\n| 手势 | 作用 |\n| --- | --- |\n| 点击 | 打开页面、选择标签、切换筛选或固定物品说明。 |\n| 按住手指 | 显示手指下方内容的说明，以及目录条目的头像图标。按住半秒即可不点击地阅读。 |\n| 长按 | PC版的右键：将目录条目标记为已击败或取消标记、比较某个记录类别、隐藏经典清单中的条目；开启**重置选项**后，可清除标记、隐藏条目、物品和记录。 |\n| 拖动 | 滚动列表和长文本。 |\n| 向左或向右滑动 | 翻页。 |\n\n## 书本\n\n- **目录**：困难模式前后的清单，带勾选标记、高亮显示下一个条目以及进度条（点击进度条可在条目类型和模组之间切换）。左侧的标签可打开Boss、小Boss和事件的筛选，以及选择隐藏哪些条目的隐藏列表。\n- 右上角的**指示器**可切换\"仅Boss\"、自动清单和渐进模式。\n- **条目页面**：肖像、头像图标和三个子页面：\n  - **召唤信息**：如何召唤、召唤物品及其配方（含材料和制作站）。\n  - **战利品与收藏品**：宝藏袋、圣物、宠物、纪念章、面具、八音盒、专家物品以及所有掉落物。已获得的物品会被勾选，大师专属、专家专属和锁定的物品会被标注。\n  - **记录**：上一次尝试、首次胜利、个人最佳，以及多人模式下的世界记录：战斗时间、受到的攻击次数和击杀/死亡。小Boss显示你的击杀数，事件显示其旗帜。\n- **渐进模式**会隐藏你尚未击败的内容的名称和页面，让你可以盲玩。第一次打开书本时会询问你。\n- **制作人员**列出原作贡献者以及所有注册了条目的模组。\n\n## 其他功能\n\n- **经典清单**：右侧的紧凑面板，显示清单。点击条目可查看召唤方法，点击**更多信息**可在 Boss Log 中打开其页面；长按可隐藏该条目。\n- **Boss雷达**：屏幕边缘的箭头指向屏幕外的Boss。\n- **地图上的物品**：宝藏袋和月亮碎片（以及可选的暗影鳞片和组织样本）会显示在地图上。\n- **聊天消息**：当Boss离开、当骷髅王之手或天界柱等部分被击败、以及月亮事件结束时。\n- **复活音效**：在复活倒计时的最后3秒播放。\n- 所有功能都可以在模组的两个配置中开启或关闭。\n\n## 给模组作者\n\n其他模组可以通过 `Call` 添加条目，使用与原版模组相同的消息：`LogBoss`、`LogMiniBoss`、`LogEvent`、`SubmitEntryLoot`、`SubmitEntryCollectibles`、`SubmitEntrySpawnItems`、`SubmitEventNPCs` 和 `GetBossInfoDictionary`。添加数据的调用必须在 `AddRecipes` 之前进行（在 `PostSetupContent` 中）。\n\n```js\nconst ref = new Ref();\nif (ModLoader.TryGetMod('bosschecklist', ref)) {\n    ref.value.Call('LogBoss', bl.mod, 'MyBoss', 5.5, () => MyWorld.downedMyBoss, [ModContent.NPCType(MyBoss)], {\n        spawnItems: [ModContent.ItemType(MySummon)],\n        collectibles: [ModContent.ItemType(MyTrophy)],\n        spawnInfo: 'Use [i:' + ModContent.ItemType(MySummon) + '] at night.',\n    });\n}\n```\n\n`GetEntry`（使用条目键，如 `Terraria KingSlime`）和 `IsDowned` 返回单个条目。\n"
+        },
+        "localizedChangelogs": {
+          "zh-Hans": "## Boss 清单（JS） 1.1.1-r.2（2026-12-18）\n\n自动补录已加载的 JS 和 C# 模组中标记为 Boss 的敌人，保留主动注册的清单条目。\n\n同时启用灾厄 C# 版时，自动显示灾厄 2.2.4 注册的 Boss 和小 Boss，无需调整加载顺序。单人模式打开清单时同步灾厄已保存的击败进度。\n\n自动补录的首领可能没有专属掉落表或召唤说明。适用于 Terraria 1.4.6（301763）。仅限非商业使用。\n\n原作者 jopojelly。移动移植 Animatak_。移动版汉化与维护 柠版泰拉启动器。\n\n# 更新内容\n\n## 1.1.1\n\n- 修复了多人游戏客户端无法打开 Boss Log 的问题：加入服务器后贴图仍然有效。\n- 描述和更新日志支持泰拉瑞亚的所有语言。\n\n## 1.1.0\n\n- 使用 Bunny Loader 新的UI为触屏重新制作了界面：触控按钮可打开 Boss Log 和清单，点击打开条目，长按将其标记为已击败。\n- 时间以天、小时、分钟和秒显示。\n\n## 1.0.2\n\n- 修复了一些显示错误的文本。\n\n## 1.0.1\n\n- 修复了一些贴图错误。\n\n## 1.0.0\n\n- 首个版本。\n"
+        },
         "license": "仅限非商业使用"
       },
-      "runtime": "js"
+      "runtime": "js",
+      "updatedAt": "2026-12-17T19:40:31Z"
     },
     {
       "uid": "dbe76e93-a141-4b42-9bbe-13e5b6984e19",
@@ -1744,11 +1757,11 @@
       "uid": "064e2318-32a8-4c41-a625-bcc8388ced91",
       "id": "gnorpbuilder",
       "name": "Gnorp 建筑师",
-      "version": "1.3.8.5-ningzh.1.fix.1",
+      "version": "1.3.8.5-r.2",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-gnorpbuilder-v1.3.8.5-ningzh.1.fix.1/gnorpbuilder-1.3.8.5-ningzh.1.fix.1.bl",
-        "sha256": "6934964c6d29fc59575903d743fec3fafcc1d365234b76f17e8b6d61069b8d24",
-        "size": 4902359
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-gnorpbuilder-v1.3.8.5-r.2/gnorpbuilder-1.3.8.5-r.2.bl",
+        "sha256": "75526e37ba8707c81bad54f48744a00aec46fd8eca395b448abdafa1b4d09795",
+        "size": 4904803
       },
       "files": [
         "manifest.json",
@@ -1779,7 +1792,7 @@
         "uid": "064e2318-32a8-4c41-a625-bcc8388ced91",
         "id": "gnorpbuilder",
         "name": "Gnorp 建筑师",
-        "version": "1.3.8.5-ningzh.1.fix.1",
+        "version": "1.3.8.5-r.2",
         "authors": [
           {
             "name": "Korlex",
@@ -1810,7 +1823,7 @@
           "pl-PL": "Gnorp, kosmiczny NPC budowniczy, sprzedaje kule, które natychmiast budują domy, zamki, areny, windy, pylony, jeziora i tory wagonika tam, gdzie dotkniesz.",
           "zh-Hans": "外星建筑师城镇NPC Gnorp 出售建筑球，可以在你点击的位置立即建造房屋、城堡、竞技场、电梯、晶塔、湖泊和矿车轨道。"
         },
-        "updated": "2026-11-02",
+        "updated": "2026-12-18",
         "blVersion": 2,
         "entry": "main.js",
         "localizedNames": {
@@ -1826,10 +1839,21 @@
           "parentVersion": "1.3.8.5-ningzh.1",
           "parentSha256": "e1b440d1e63da7b48286ab73bf8b78b9b92860e3bbfebf96a7230dcc1fd3dc60"
         },
-        "description": "# Gnorp's Builder\n\n来认识一下 **Gnorp**，一位外星建筑师，他会在第一天就搬进你的世界。和他交谈，从他的五家商店中选择一家购买**建筑球**：使用一个，建筑就会出现在你点击的位置。\n\n## 可以建造什么\n\n- 每个生物群系（森林、苔原、沙漠、丛林、海洋、蘑菇、神圣之地）的路灯和小型、中型、大型房屋，以及会根据你所在生物群系选择风格的\"生物群系\"建筑球。\n- 四种尺寸的城堡和树屋基地。\n- 地下室模块：房间、走廊、楼梯、拐角、监狱、军械库、图书馆等，可以在地下拼接在一起。\n- Boss 竞技场（简易和高级，三种尺寸）。\n- 水、熔岩、蜂蜜和微光湖（微光湖在击败月亮领主之后）。\n- 一直挖到地狱的电梯，每个生物群系一种。\n- 每个生物群系的晶塔房屋。\n- 矿车轨道，包括一条贯穿整个世界的轨道。\n- 节日房屋（情人节、爱心房屋）和几座搞笑的房屋。\n\n神圣之地的建筑在困难模式解锁。如果 Gnorp 死了，他会掉落 **Gnorpy遥控器**，可以把他带回来（也可以用虫网抓住他）。\n\n## 手机版\n\n- 建筑会在它将出现的位置显示半透明预览。\n- 默认情况下，建筑的底部中心会放在你点击的方块上：它从地面向上生长，你能看到它会延伸到哪里。\n- 点击**锚点**按钮（手持建筑球时显示）可切换到原版的四个角之一。设置中也有此选项。\n- 可选\"双击放置\"，避免误触浪费建筑球。\n- 支持多人游戏：服务器负责建造并同步区域。\n\n## 设置\n\n图片预览、粒子预览、预览不透明度、双击放置以及默认锚点。\n\n原版模组由 **Korlex** 制作，由 Animatak_ 移植。建筑来自原版文件（已内置 StructureHelper，无需其他模组）。\n\n\n## 修复说明\n\n修复出生或读档初期建筑师显示为一整串重复贴图的问题，保留原有外观、商店和建筑工具。安装更新后请完全退出并重启游戏。\n",
+        "description": "## Gnorp 建筑师 1.3.8.5-r.2（2026-12-18）\n\n建筑球的锚点、预览和放置提示只作用于建筑球。修复开启建筑师后，其他模组物品的说明行可能缺失的问题。\n\n适用于 Terraria 1.4.6（301763）。保留原有建筑球、商店和放置设置。仅限非商业使用。\n\n原作者 Korlex。移动移植 Animatak_。移动版汉化与维护 柠版泰拉启动器。\n\n# Gnorp's Builder\n\n来认识一下 **Gnorp**，一位外星建筑师，他会在第一天就搬进你的世界。和他交谈，从他的五家商店中选择一家购买**建筑球**：使用一个，建筑就会出现在你点击的位置。\n\n## 可以建造什么\n\n- 每个生物群系（森林、苔原、沙漠、丛林、海洋、蘑菇、神圣之地）的路灯和小型、中型、大型房屋，以及会根据你所在生物群系选择风格的\"生物群系\"建筑球。\n- 四种尺寸的城堡和树屋基地。\n- 地下室模块：房间、走廊、楼梯、拐角、监狱、军械库、图书馆等，可以在地下拼接在一起。\n- Boss 竞技场（简易和高级，三种尺寸）。\n- 水、熔岩、蜂蜜和微光湖（微光湖在击败月亮领主之后）。\n- 一直挖到地狱的电梯，每个生物群系一种。\n- 每个生物群系的晶塔房屋。\n- 矿车轨道，包括一条贯穿整个世界的轨道。\n- 节日房屋（情人节、爱心房屋）和几座搞笑的房屋。\n\n神圣之地的建筑在困难模式解锁。如果 Gnorp 死了，他会掉落 **Gnorpy遥控器**，可以把他带回来（也可以用虫网抓住他）。\n\n## 手机版\n\n- 建筑会在它将出现的位置显示半透明预览。\n- 默认情况下，建筑的底部中心会放在你点击的方块上：它从地面向上生长，你能看到它会延伸到哪里。\n- 点击**锚点**按钮（手持建筑球时显示）可切换到原版的四个角之一。设置中也有此选项。\n- 可选\"双击放置\"，避免误触浪费建筑球。\n- 支持多人游戏：服务器负责建造并同步区域。\n\n## 设置\n\n图片预览、粒子预览、预览不透明度、双击放置以及默认锚点。\n\n原版模组由 **Korlex** 制作，由 Animatak_ 移植。建筑来自原版文件（已内置 StructureHelper，无需其他模组）。\n\n\n## 修复说明\n\n修复出生或读档初期建筑师显示为一整串重复贴图的问题，保留原有外观、商店和建筑工具。\n",
+        "gameVersion": [
+          301763,
+          301763
+        ],
+        "changelog": "## Gnorp 建筑师 1.3.8.5-r.2（2026-12-18）\n\n建筑球的锚点、预览和放置提示只作用于建筑球。修复开启建筑师后，其他模组物品的说明行可能缺失的问题。\n\n适用于 Terraria 1.4.6（301763）。保留原有建筑球、商店和放置设置。仅限非商业使用。\n\n原作者 Korlex。移动移植 Animatak_。移动版汉化与维护 柠版泰拉启动器。\n\n# 1.3.8.5-ningzh.1.fix.1（2026-11-02）\n\n修复出生或读档初期建筑师显示为一整串重复贴图的问题，保留原有外观、商店和建筑工具。\n\n# 更新内容\n\n## 1.3.8.5\n\n- Gnorp 坐下时现在使用正确的贴图（手机上的帧之前错了一格）。\n- 翻译为泰拉瑞亚的所有语言：德语、法语、西班牙语、意大利语、俄语、波兰语和中文。\n\n## 1.3.8.4\n\n- 用完最后一个建筑球后，预览（图片、粒子轮廓和锚点按钮）不再留在空栏位上。\n\n## 1.3.8.3\n\n- 新的默认锚点：底部中间。建筑从你点击的方块向上生长，你能看到它延伸到哪里。四个角仍然可用。\n- 触控按钮现在叫\"锚点\"。\n\n## 1.3.8.2\n\n- 预览图片现在与世界一起绘制（紧接在NPC之后），使用游戏缩放：之前会偏移并跟随屏幕缩放。\n\n## 1.3.8.1\n\n- 将 Gnorp's Builder 1.3.8.1 移植到 Bunny Loader。\n- 116 座建筑从 StructureHelper 文件转换而来，由模组自身建造（无需 StructureHelper）。\n- 手机版：用\"锚点\"触控按钮（PC上为右键）或在设置中更改角；建筑球不会自动重复使用；描述的详细信息始终显示。\n- 多人游戏：玩家向服务器发出请求，服务器检查请求、建造并同步区域。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "## Gnorp 建筑师 1.3.8.5-r.2（2026-12-18）\n\n建筑球的锚点、预览和放置提示只作用于建筑球。修复开启建筑师后，其他模组物品的说明行可能缺失的问题。\n\n适用于 Terraria 1.4.6（301763）。保留原有建筑球、商店和放置设置。仅限非商业使用。\n\n原作者 Korlex。移动移植 Animatak_。移动版汉化与维护 柠版泰拉启动器。\n\n# 1.3.8.5-ningzh.1.fix.1（2026-11-02）\n\n修复出生或读档初期建筑师显示为一整串重复贴图的问题，保留原有外观、商店和建筑工具。\n\n# 更新内容\n\n## 1.3.8.5\n\n- Gnorp 坐下时现在使用正确的贴图（手机上的帧之前错了一格）。\n- 翻译为泰拉瑞亚的所有语言：德语、法语、西班牙语、意大利语、俄语、波兰语和中文。\n\n## 1.3.8.4\n\n- 用完最后一个建筑球后，预览（图片、粒子轮廓和锚点按钮）不再留在空栏位上。\n\n## 1.3.8.3\n\n- 新的默认锚点：底部中间。建筑从你点击的方块向上生长，你能看到它延伸到哪里。四个角仍然可用。\n- 触控按钮现在叫\"锚点\"。\n\n## 1.3.8.2\n\n- 预览图片现在与世界一起绘制（紧接在NPC之后），使用游戏缩放：之前会偏移并跟随屏幕缩放。\n\n## 1.3.8.1\n\n- 将 Gnorp's Builder 1.3.8.1 移植到 Bunny Loader。\n- 116 座建筑从 StructureHelper 文件转换而来，由模组自身建造（无需 StructureHelper）。\n- 手机版：用\"锚点\"触控按钮（PC上为右键）或在设置中更改角；建筑球不会自动重复使用；描述的详细信息始终显示。\n- 多人游戏：玩家向服务器发出请求，服务器检查请求、建造并同步区域。\n"
+        },
+        "localizedDescriptions": {
+          "zh-Hans": "## Gnorp 建筑师 1.3.8.5-r.2（2026-12-18）\n\n建筑球的锚点、预览和放置提示只作用于建筑球。修复开启建筑师后，其他模组物品的说明行可能缺失的问题。\n\n适用于 Terraria 1.4.6（301763）。保留原有建筑球、商店和放置设置。仅限非商业使用。\n\n原作者 Korlex。移动移植 Animatak_。移动版汉化与维护 柠版泰拉启动器。\n\n# Gnorp's Builder\n\n来认识一下 **Gnorp**，一位外星建筑师，他会在第一天就搬进你的世界。和他交谈，从他的五家商店中选择一家购买**建筑球**：使用一个，建筑就会出现在你点击的位置。\n\n## 可以建造什么\n\n- 每个生物群系（森林、苔原、沙漠、丛林、海洋、蘑菇、神圣之地）的路灯和小型、中型、大型房屋，以及会根据你所在生物群系选择风格的\"生物群系\"建筑球。\n- 四种尺寸的城堡和树屋基地。\n- 地下室模块：房间、走廊、楼梯、拐角、监狱、军械库、图书馆等，可以在地下拼接在一起。\n- Boss 竞技场（简易和高级，三种尺寸）。\n- 水、熔岩、蜂蜜和微光湖（微光湖在击败月亮领主之后）。\n- 一直挖到地狱的电梯，每个生物群系一种。\n- 每个生物群系的晶塔房屋。\n- 矿车轨道，包括一条贯穿整个世界的轨道。\n- 节日房屋（情人节、爱心房屋）和几座搞笑的房屋。\n\n神圣之地的建筑在困难模式解锁。如果 Gnorp 死了，他会掉落 **Gnorpy遥控器**，可以把他带回来（也可以用虫网抓住他）。\n\n## 手机版\n\n- 建筑会在它将出现的位置显示半透明预览。\n- 默认情况下，建筑的底部中心会放在你点击的方块上：它从地面向上生长，你能看到它会延伸到哪里。\n- 点击**锚点**按钮（手持建筑球时显示）可切换到原版的四个角之一。设置中也有此选项。\n- 可选\"双击放置\"，避免误触浪费建筑球。\n- 支持多人游戏：服务器负责建造并同步区域。\n\n## 设置\n\n图片预览、粒子预览、预览不透明度、双击放置以及默认锚点。\n\n原版模组由 **Korlex** 制作，由 Animatak_ 移植。建筑来自原版文件（已内置 StructureHelper，无需其他模组）。\n\n\n## 修复说明\n\n修复出生或读档初期建筑师显示为一整串重复贴图的问题，保留原有外观、商店和建筑工具。\n"
+        },
         "license": "仅限非商业使用"
       },
-      "updatedAt": "2026-11-02T08:28:36.253217Z",
+      "updatedAt": "2026-12-17T19:40:31Z",
       "runtime": "js"
     },
     {
@@ -7066,11 +7090,11 @@
       "uid": "bc7737f5-d941-4d5c-b00b-eaec2c25eee8",
       "id": "unifiedstorage",
       "name": "魔法存储",
-      "version": "1.0.0-r.6",
+      "version": "1.0.0-r.7",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-unifiedstorage-v1.0.0-r.6/unifiedstorage-1.0.0-r.6.bl",
-        "sha256": "3737d3181856f101d6e59b844387d101b3ef296c638be86e6d82d343dfbbee2e",
-        "size": 438896
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-unifiedstorage-v1.0.0-r.7/unifiedstorage-1.0.0-r.7.bl",
+        "sha256": "e19821fb16f32bac1f47e7ca354516795fcbe94cba418a6ae3999bfcd73741bc",
+        "size": 441804
       },
       "files": [
         "manifest.json",
@@ -7088,7 +7112,7 @@
         "uid": "bc7737f5-d941-4d5c-b00b-eaec2c25eee8",
         "id": "unifiedstorage",
         "name": "魔法存储",
-        "version": "1.0.0-r.6",
+        "version": "1.0.0-r.7",
         "authors": [
           {
             "name": "Bloa",
@@ -7112,14 +7136,14 @@
           }
         ],
         "category": "实用工具",
-        "summary": "将存储单元连接到核心，集中搜索、分类、取放物品，并使用网络内的材料制作；支持容量升级和远程访问。当前移植版仅支持单人模式。",
+        "summary": "修复存储核心或单元的记录缺失时，界面打不开或可用容量变少的问题。",
         "license": "MIT",
         "featured": false,
-        "updated": "2026-12-15",
+        "updated": "2026-12-18",
         "blVersion": 2,
         "gameVersion": [
-          301720,
-          301720
+          301763,
+          301763
         ],
         "entry": "main.js",
         "dependencies": [],
@@ -7133,7 +7157,7 @@
           "zh-Hans": "魔法存储"
         },
         "localizedSummaries": {
-          "zh-Hans": "将存储单元连接到核心，集中搜索、分类、取放物品，并使用网络内的材料制作；支持容量升级和远程访问。当前移植版仅支持单人模式。"
+          "zh-Hans": "修复存储核心或单元的记录缺失时，界面打不开或可用容量变少的问题。"
         },
         "localizationEdition": {
           "language": "zh-Hans",
@@ -7145,16 +7169,16 @@
           "parentVersion": "1.0.0-ningzh.1",
           "parentSha256": "cc65e30d47e0ee12b6d6644f419d4b90f57b7e82f9562f3a645255f202721e05"
         },
-        "description": "## 魔法存储 JS 版 1.0.0-r.6（2026-12-15）\n\n修复拆除存储方块下方的工匠作坊等家具时可能报错或退出游戏的问题。\n\n拆除存储单元本身仍需先清空。JS 版仅支持单人模式，存储数据与 C# 版不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可为 MIT。\n\n## 魔法存储 JS 版 1.0.0-r.5（2026-12-13）\n\n修复有击退加成时持续查看物品导致击退百分比不断增长的问题。正常词缀和增益仍会显示。仅支持单人模式，存储数据与 C# 版不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可见包内说明。\n\n将存储单元连接到核心，集中搜索、分类和取放物品。连接制作界面后，可以直接使用网络内的材料制作物品。手持远程访问器点按核心即可绑定。拆除单元前需要清空内容。\n\n# 魔法存储 1.0.0-r.4\n\n2026-12-12\n\n- 存储栏和背包预览显示饰品词缀，存入与取出时显示带词缀的物品名称。\n- 修正旧存储记录取回带词缀物品时的校验。\n\n## 使用说明\n\n脚本版存储界面仅支持单人模式，和 C# 版使用独立的存储数据。请保留相关物品与词缀的来源模组。\n\n## 制作人员\n\n- Kaylee Minsuh Kim、absoluteAquarian 及贡献者（原作）\n- Bloa（原包移动端移植与适配）\n- Absoluteaquarian（材质与设计）\n- Titan camera（移植者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。",
-        "changelog": "## 魔法存储 JS 版 1.0.0-r.6（2026-12-15）\n\n修复拆除存储方块下方的工匠作坊等家具时可能报错或退出游戏的问题。\n\n拆除存储单元本身仍需先清空。JS 版仅支持单人模式，存储数据与 C# 版不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可为 MIT。\n\n## 魔法存储 JS 版 1.0.0-r.5（2026-12-13）\n\n修复有击退加成时持续查看物品导致击退百分比不断增长的问题。正常词缀和增益仍会显示。仅支持单人模式，存储数据与 C# 版不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可见包内说明。\n\n# 魔法存储 1.0.0-r.4\n\n2026-12-12\n\n- 存储栏和背包预览显示饰品词缀，存入与取出时显示带词缀的物品名称。\n- 修正旧存储记录取回带词缀物品时的校验。\n\n## 使用说明\n\n脚本版存储界面仅支持单人模式，和 C# 版使用独立的存储数据。请保留相关物品与词缀的来源模组。\n\n## 制作人员\n\n- Kaylee Minsuh Kim、absoluteAquarian 及贡献者（原作）\n- Bloa（原包移动端移植与适配）\n- Absoluteaquarian（材质与设计）\n- Titan camera（移植者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。",
-        "localizedChangelogs": {
-          "zh-Hans": "## 魔法存储 JS 版 1.0.0-r.6（2026-12-15）\n\n修复拆除存储方块下方的工匠作坊等家具时可能报错或退出游戏的问题。\n\n拆除存储单元本身仍需先清空。JS 版仅支持单人模式，存储数据与 C# 版不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可为 MIT。\n\n## 魔法存储 JS 版 1.0.0-r.5（2026-12-13）\n\n修复有击退加成时持续查看物品导致击退百分比不断增长的问题。正常词缀和增益仍会显示。仅支持单人模式，存储数据与 C# 版不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可见包内说明。\n\n# 魔法存储 1.0.0-r.4\n\n2026-12-12\n\n- 存储栏和背包预览显示饰品词缀，存入与取出时显示带词缀的物品名称。\n- 修正旧存储记录取回带词缀物品时的校验。\n\n## 使用说明\n\n脚本版存储界面仅支持单人模式，和 C# 版使用独立的存储数据。请保留相关物品与词缀的来源模组。\n\n## 制作人员\n\n- Kaylee Minsuh Kim、absoluteAquarian 及贡献者（原作）\n- Bloa（原包移动端移植与适配）\n- Absoluteaquarian（材质与设计）\n- Titan camera（移植者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。"
-        },
+        "description": "## 魔法存储 JS 版 1.0.0-r.7（2026-12-18）\n\n修复存储核心或单元的记录缺失时，界面打不开或可用容量变少的问题。\n\n请先备份世界及附档。在单人世界中直接点按核心、访问终端或制作界面，可为方块完整、只有一个核心的网络补建缺失的空记录。已有记录会保留。补建的单元为基础等级，无法还原已丢失的物品、升级和工作站。如有完整旧备份，请优先使用备份。\n\n适用于 Terraria 1.4.6（301763）。仅支持单人模式，与 C# 版存储数据不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可为 MIT。\n\n## 魔法存储 JS 版 1.0.0-r.6（2026-12-15）\n\n修复拆除存储方块下方的工匠作坊等家具时可能报错或退出游戏的问题。\n\n拆除存储单元本身仍需先清空。JS 版仅支持单人模式，存储数据与 C# 版不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可为 MIT。\n\n## 魔法存储 JS 版 1.0.0-r.5（2026-12-13）\n\n修复有击退加成时持续查看物品导致击退百分比不断增长的问题。正常词缀和增益仍会显示。仅支持单人模式，存储数据与 C# 版不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可见包内说明。\n\n将存储单元连接到核心，集中搜索、分类和取放物品。连接制作界面后，可以直接使用网络内的材料制作物品。手持远程访问器点按核心即可绑定。拆除单元前需要清空内容。\n\n# 魔法存储 1.0.0-r.4\n\n2026-12-12\n\n- 存储栏和背包预览显示饰品词缀，存入与取出时显示带词缀的物品名称。\n- 修正旧存储记录取回带词缀物品时的校验。\n\n## 使用说明\n\n脚本版存储界面仅支持单人模式，和 C# 版使用独立的存储数据。请保留相关物品与词缀的来源模组。\n\n## 制作人员\n\n- Kaylee Minsuh Kim、absoluteAquarian 及贡献者（原作）\n- Bloa（原包移动端移植与适配）\n- Absoluteaquarian（材质与设计）\n- Titan camera（移植者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。\n",
+        "changelog": "## 魔法存储 JS 版 1.0.0-r.7（2026-12-18）\n\n修复存储核心或单元的记录缺失时，界面打不开或可用容量变少的问题。\n\n请先备份世界及附档。在单人世界中直接点按核心、访问终端或制作界面，可为方块完整、只有一个核心的网络补建缺失的空记录。已有记录会保留。补建的单元为基础等级，无法还原已丢失的物品、升级和工作站。如有完整旧备份，请优先使用备份。\n\n适用于 Terraria 1.4.6（301763）。仅支持单人模式，与 C# 版存储数据不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可为 MIT。\n\n## 魔法存储 JS 版 1.0.0-r.6（2026-12-15）\n\n修复拆除存储方块下方的工匠作坊等家具时可能报错或退出游戏的问题。\n\n拆除存储单元本身仍需先清空。JS 版仅支持单人模式，存储数据与 C# 版不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可为 MIT。\n\n## 魔法存储 JS 版 1.0.0-r.5（2026-12-13）\n\n修复有击退加成时持续查看物品导致击退百分比不断增长的问题。正常词缀和增益仍会显示。仅支持单人模式，存储数据与 C# 版不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可见包内说明。\n\n# 魔法存储 1.0.0-r.4\n\n2026-12-12\n\n- 存储栏和背包预览显示饰品词缀，存入与取出时显示带词缀的物品名称。\n- 修正旧存储记录取回带词缀物品时的校验。\n\n## 使用说明\n\n脚本版存储界面仅支持单人模式，和 C# 版使用独立的存储数据。请保留相关物品与词缀的来源模组。\n\n## 制作人员\n\n- Kaylee Minsuh Kim、absoluteAquarian 及贡献者（原作）\n- Bloa（原包移动端移植与适配）\n- Absoluteaquarian（材质与设计）\n- Titan camera（移植者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。\n",
         "localizedDescriptions": {
-          "zh-Hans": "## 魔法存储 JS 版 1.0.0-r.6（2026-12-15）\n\n修复拆除存储方块下方的工匠作坊等家具时可能报错或退出游戏的问题。\n\n拆除存储单元本身仍需先清空。JS 版仅支持单人模式，存储数据与 C# 版不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可为 MIT。\n\n## 魔法存储 JS 版 1.0.0-r.5（2026-12-13）\n\n修复有击退加成时持续查看物品导致击退百分比不断增长的问题。正常词缀和增益仍会显示。仅支持单人模式，存储数据与 C# 版不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可见包内说明。\n\n将存储单元连接到核心，集中搜索、分类和取放物品。连接制作界面后，可以直接使用网络内的材料制作物品。手持远程访问器点按核心即可绑定。拆除单元前需要清空内容。\n\n# 魔法存储 1.0.0-r.4\n\n2026-12-12\n\n- 存储栏和背包预览显示饰品词缀，存入与取出时显示带词缀的物品名称。\n- 修正旧存储记录取回带词缀物品时的校验。\n\n## 使用说明\n\n脚本版存储界面仅支持单人模式，和 C# 版使用独立的存储数据。请保留相关物品与词缀的来源模组。\n\n## 制作人员\n\n- Kaylee Minsuh Kim、absoluteAquarian 及贡献者（原作）\n- Bloa（原包移动端移植与适配）\n- Absoluteaquarian（材质与设计）\n- Titan camera（移植者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。"
+          "zh-Hans": "## 魔法存储 JS 版 1.0.0-r.7（2026-12-18）\n\n修复存储核心或单元的记录缺失时，界面打不开或可用容量变少的问题。\n\n请先备份世界及附档。在单人世界中直接点按核心、访问终端或制作界面，可为方块完整、只有一个核心的网络补建缺失的空记录。已有记录会保留。补建的单元为基础等级，无法还原已丢失的物品、升级和工作站。如有完整旧备份，请优先使用备份。\n\n适用于 Terraria 1.4.6（301763）。仅支持单人模式，与 C# 版存储数据不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可为 MIT。\n\n## 魔法存储 JS 版 1.0.0-r.6（2026-12-15）\n\n修复拆除存储方块下方的工匠作坊等家具时可能报错或退出游戏的问题。\n\n拆除存储单元本身仍需先清空。JS 版仅支持单人模式，存储数据与 C# 版不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可为 MIT。\n\n## 魔法存储 JS 版 1.0.0-r.5（2026-12-13）\n\n修复有击退加成时持续查看物品导致击退百分比不断增长的问题。正常词缀和增益仍会显示。仅支持单人模式，存储数据与 C# 版不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可见包内说明。\n\n将存储单元连接到核心，集中搜索、分类和取放物品。连接制作界面后，可以直接使用网络内的材料制作物品。手持远程访问器点按核心即可绑定。拆除单元前需要清空内容。\n\n# 魔法存储 1.0.0-r.4\n\n2026-12-12\n\n- 存储栏和背包预览显示饰品词缀，存入与取出时显示带词缀的物品名称。\n- 修正旧存储记录取回带词缀物品时的校验。\n\n## 使用说明\n\n脚本版存储界面仅支持单人模式，和 C# 版使用独立的存储数据。请保留相关物品与词缀的来源模组。\n\n## 制作人员\n\n- Kaylee Minsuh Kim、absoluteAquarian 及贡献者（原作）\n- Bloa（原包移动端移植与适配）\n- Absoluteaquarian（材质与设计）\n- Titan camera（移植者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。\n"
+        },
+        "localizedChangelogs": {
+          "zh-Hans": "## 魔法存储 JS 版 1.0.0-r.7（2026-12-18）\n\n修复存储核心或单元的记录缺失时，界面打不开或可用容量变少的问题。\n\n请先备份世界及附档。在单人世界中直接点按核心、访问终端或制作界面，可为方块完整、只有一个核心的网络补建缺失的空记录。已有记录会保留。补建的单元为基础等级，无法还原已丢失的物品、升级和工作站。如有完整旧备份，请优先使用备份。\n\n适用于 Terraria 1.4.6（301763）。仅支持单人模式，与 C# 版存储数据不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可为 MIT。\n\n## 魔法存储 JS 版 1.0.0-r.6（2026-12-15）\n\n修复拆除存储方块下方的工匠作坊等家具时可能报错或退出游戏的问题。\n\n拆除存储单元本身仍需先清空。JS 版仅支持单人模式，存储数据与 C# 版不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可为 MIT。\n\n## 魔法存储 JS 版 1.0.0-r.5（2026-12-13）\n\n修复有击退加成时持续查看物品导致击退百分比不断增长的问题。正常词缀和增益仍会显示。仅支持单人模式，存储数据与 C# 版不互通。\n\n原作 Kaylee Minsuh Kim、absoluteAquarian 及贡献者。移动版移植与适配 Bloa、Titan camera。材质与设计 Absoluteaquarian。移动版汉化与维护 柠版泰拉启动器。原许可见包内说明。\n\n# 魔法存储 1.0.0-r.4\n\n2026-12-12\n\n- 存储栏和背包预览显示饰品词缀，存入与取出时显示带词缀的物品名称。\n- 修正旧存储记录取回带词缀物品时的校验。\n\n## 使用说明\n\n脚本版存储界面仅支持单人模式，和 C# 版使用独立的存储数据。请保留相关物品与词缀的来源模组。\n\n## 制作人员\n\n- Kaylee Minsuh Kim、absoluteAquarian 及贡献者（原作）\n- Bloa（原包移动端移植与适配）\n- Absoluteaquarian（材质与设计）\n- Titan camera（移植者）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n原许可为 MIT。\n"
         }
       },
-      "updatedAt": "2026-12-15T13:49:59Z",
+      "updatedAt": "2026-12-17T19:40:31Z",
       "publishedAt": "2026-11-01T07:38:36Z",
       "runtime": "js"
     },
@@ -12145,7 +12169,7 @@
       "id": "ModRightClickInteract",
       "publishedAt": "2026-12-03T03:27:31Z",
       "name": "模组右键交互",
-      "version": "1.1.1-r.1",
+      "version": "1.1.3",
       "manifest": {
         "uid": "b48e2a91-7c3d-4e58-9f22-1a6d8c4e9b70",
         "id": "ModRightClickInteract",
@@ -12155,7 +12179,7 @@
           "zh-Hans": "模组右键交互",
           "en-US": "Mod Right-Click Interact"
         },
-        "version": "1.1.1-r.1",
+        "version": "1.1.3",
         "authors": [
           {
             "name": "杨间",
@@ -12168,25 +12192,21 @@
           }
         ],
         "category": "辅助",
-        "summary": "为触屏增加模组右键按钮，修复部分运行环境中无法加载的问题。",
+        "summary": "为支持副攻击的模组武器增加触屏右键。支持点按、长按蓄力或引导，以及松开触发。",
         "localizedSummaries": {
-          "zh-Hans": "为触屏增加模组右键按钮，修复部分运行环境中无法加载的问题。",
-          "en-US": "Standalone right-click touch button and keybind with tap, hold and release support. The button pauses while game settings or the pause menu is open."
+          "zh-Hans": "为支持副攻击的模组武器增加触屏右键。支持点按、长按蓄力或引导，以及松开触发。",
+          "en-US": "Standalone universal right-click touch button & keybind for Bunny Loader / NingLoader 0.5.6.1+ (CoreCLR & Mono, Terraria 1.4.6): tap alt-fire, continuous hold/charge, release, zero menu interference."
         },
         "license": "MIT",
-        "updated": "2026-12-17",
+        "updated": "2026-12-18",
         "blVersion": 3,
         "dependencies": [],
         "links": [],
         "entry": "ModRightClickInteract.dll",
-        "description": "# 模组右键交互\n\n在控制布局中添加「模组右键交互」，可以移动按钮或调整大小。适用于支持右键动作的 C# 模组，打开游戏设置或暂停菜单时按钮会暂时隐藏。\n\n## 模组右键交互 1.1.1-r.1（2026-12-17）\n\n修复在 0.5.6.1 中因程序集格式不兼容而无法加载的问题。保留点按、长按蓄力和松手触发。\n\n适用 Terraria 1.4.6（301763）。\n\n### 制作人员\n\n- 杨间（独立移动交互模块）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
-        "localizedDescriptions": {
-          "zh-Hans": "# 模组右键交互\n\n在控制布局中添加「模组右键交互」，可以移动按钮或调整大小。适用于支持右键动作的 C# 模组，打开游戏设置或暂停菜单时按钮会暂时隐藏。\n\n## 模组右键交互 1.1.1-r.1（2026-12-17）\n\n修复在 0.5.6.1 中因程序集格式不兼容而无法加载的问题。保留点按、长按蓄力和松手触发。\n\n适用 Terraria 1.4.6（301763）。\n\n### 制作人员\n\n- 杨间（独立移动交互模块）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
-        },
-        "changelog": "## 模组右键交互 1.1.1-r.1（2026-12-17）\n\n修复在 0.5.6.1 中因程序集格式不兼容而无法加载的问题。保留点按、长按蓄力和松手触发。\n\n适用 Terraria 1.4.6（301763）。在控制布局中添加「模组右键交互」，可以移动按钮或调整大小。适用于支持右键动作的 C# 模组，打开游戏设置或暂停菜单时按钮会暂时隐藏。\n\n### 制作人员\n\n- 杨间（独立移动交互模块）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
-        "localizedChangelogs": {
-          "zh-Hans": "## 模组右键交互 1.1.1-r.1（2026-12-17）\n\n修复在 0.5.6.1 中因程序集格式不兼容而无法加载的问题。保留点按、长按蓄力和松手触发。\n\n适用 Terraria 1.4.6（301763）。在控制布局中添加「模组右键交互」，可以移动按钮或调整大小。适用于支持右键动作的 C# 模组，打开游戏设置或暂停菜单时按钮会暂时隐藏。\n\n### 制作人员\n\n- 杨间（独立移动交互模块）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
-        },
+        "gameVersion": [
+          301763,
+          301763
+        ],
         "pages": [
           {
             "title": "更新日志",
@@ -12198,10 +12218,14 @@
           }
         ],
         "modRuntime": "csharp",
-        "gameVersion": [
-          301763,
-          301763
-        ]
+        "description": "## 模组右键交互 1.1.3（2026-12-18）\n\n为支持副攻击的模组武器增加触屏右键。支持点按、长按蓄力或引导，以及松开触发。\n\n在控制布局里添加「模组右键交互」，可移动按钮并调整大小。打开游戏设置或暂停后，按键暂时停止响应。适用于 Terraria 1.4.6（301763）。\n\n作者 杨间。移动版汉化与维护 柠版泰拉启动器。采用 MIT 许可。\n\n## 使用说明\n\n点按用于单次副攻击，持续按住用于蓄力和引导，松开后由武器决定释放动作。具体效果取决于武器是否实现了右键功能。\n",
+        "localizedDescriptions": {
+          "zh-Hans": "## 模组右键交互 1.1.3（2026-12-18）\n\n为支持副攻击的模组武器增加触屏右键。支持点按、长按蓄力或引导，以及松开触发。\n\n在控制布局里添加「模组右键交互」，可移动按钮并调整大小。打开游戏设置或暂停后，按键暂时停止响应。适用于 Terraria 1.4.6（301763）。\n\n作者 杨间。移动版汉化与维护 柠版泰拉启动器。采用 MIT 许可。\n\n## 使用说明\n\n点按用于单次副攻击，持续按住用于蓄力和引导，松开后由武器决定释放动作。具体效果取决于武器是否实现了右键功能。\n"
+        },
+        "changelog": "## 模组右键交互 1.1.3（2026-12-18）\n\n为支持副攻击的模组武器增加触屏右键。支持点按、长按蓄力或引导，以及松开触发。\n\n在控制布局里添加「模组右键交互」，可移动按钮并调整大小。打开游戏设置或暂停后，按键暂时停止响应。适用于 Terraria 1.4.6（301763）。\n\n作者 杨间。移动版汉化与维护 柠版泰拉启动器。采用 MIT 许可。\n\n## 模组右键交互 1.1.1-r.1（2026-12-17）\n\n修复在 0.5.6.1 中因程序集格式不兼容而无法加载的问题。保留点按、长按蓄力和松手触发。\n\n适用 Terraria 1.4.6（301763）。在控制布局中添加「模组右键交互」，可以移动按钮或调整大小。适用于支持右键动作的 C# 模组，打开游戏设置或暂停菜单时按钮会暂时隐藏。\n\n### 制作人员\n\n- 杨间（独立移动交互模块）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+        "localizedChangelogs": {
+          "zh-Hans": "## 模组右键交互 1.1.3（2026-12-18）\n\n为支持副攻击的模组武器增加触屏右键。支持点按、长按蓄力或引导，以及松开触发。\n\n在控制布局里添加「模组右键交互」，可移动按钮并调整大小。打开游戏设置或暂停后，按键暂时停止响应。适用于 Terraria 1.4.6（301763）。\n\n作者 杨间。移动版汉化与维护 柠版泰拉启动器。采用 MIT 许可。\n\n## 模组右键交互 1.1.1-r.1（2026-12-17）\n\n修复在 0.5.6.1 中因程序集格式不兼容而无法加载的问题。保留点按、长按蓄力和松手触发。\n\n适用 Terraria 1.4.6（301763）。在控制布局中添加「模组右键交互」，可以移动按钮或调整大小。适用于支持右键动作的 C# 模组，打开游戏设置或暂停菜单时按钮会暂时隐藏。\n\n### 制作人员\n\n- 杨间（独立移动交互模块）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+        }
       },
       "runtime": "csharp",
       "files": [
@@ -12215,11 +12239,11 @@
         "LICENSE.txt",
         "license.md"
       ],
-      "updatedAt": "2026-12-17T12:13:22Z",
+      "updatedAt": "2026-12-17T19:40:31Z",
       "download": {
-        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ModRightClickInteract-v1.1.1-r.1/ModRightClickInteract-1.1.1-r.1.bl",
-        "size": 284056,
-        "sha256": "5499e8876200b99700152e0eb5328f40b0a122138094d19e74da729421ba1b28"
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ModRightClickInteract-v1.1.3/ModRightClickInteract-1.1.3.bl",
+        "size": 294437,
+        "sha256": "c34c825583ba6dbdd2505dc54746a75e4a1cc565062e538cb76165377aeda72c"
       }
     },
     {
@@ -13794,6 +13818,145 @@
       },
       "version": "1.5.1",
       "updatedAt": "2026-12-17T14:52:29Z"
+    },
+    {
+      "uid": "57ef4ff4-cafb-4e02-99db-9a2e4ae02491",
+      "id": "WineFox",
+      "publishedAt": "2026-12-17T19:40:31Z",
+      "runtime": "csharp",
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "license.md",
+        "changelog_en-US.md",
+        "description_en-US.md"
+      ],
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-WineFox-v0.15.0/WineFox-0.15.0.bl",
+        "sha256": "6dc2fe7aae29b108855ca54b30a8eb94ab376607d0de10ac8f0ceacee8df46d9",
+        "size": 10445797
+      },
+      "name": "酒狐 NPC 仆从",
+      "version": "0.15.0",
+      "manifest": {
+        "uid": "57ef4ff4-cafb-4e02-99db-9a2e4ae02491",
+        "id": "WineFox",
+        "name": "酒狐 NPC 仆从",
+        "localizedNames": {
+          "zh-Hans": "酒狐 NPC 仆从",
+          "en-US": "WineFox NPC Companion"
+        },
+        "version": "0.15.0",
+        "authors": [
+          {
+            "name": "dreamtheme",
+            "role": "原模组作者"
+          },
+          {
+            "name": "诺谛卡",
+            "role": "柠版移植"
+          }
+        ],
+        "category": "内容扩展",
+        "summary": "修复收回酒狐后其召唤物、哨兵和套装效果残留或转给玩家的问题。酒狐会跟随主人战斗，支持互动、喂食、任务与随身储物。",
+        "localizedSummaries": {
+          "zh-Hans": "修复收回酒狐后其召唤物、哨兵和套装效果残留或转给玩家的问题。酒狐会跟随主人战斗，支持互动、喂食、任务与随身储物。",
+          "en-US": "A Bun/BunnyLoader port of WineFox NPC Companion by dreamtheme. WineFox follows and protects her owner and fights alongside her with melee, ranged, magic, whip and summon weapons, covering vanilla weapons, bows with special ammo, rockets, charge/channel weapons and independent-AI melee weapons (modded weapons and right-click alternate modes are not included). She automatically uses summon staves in her weapon slots to fill her own independent summon pool without consuming the player's summon slots or affecting the player's own summons, with support for sentries, Stardust Guardian set effects, the Palworld crossover special summons and LittleWhale pet linkage. Her combat stats come from her own equipment while also syncing the owner's player buffs. Storing her into the talisman immediately clears wine-fox-summoned minions, sentries, her LittleWhale and set effects such as the Stardust Guardian, and they are taken over normally after re-summoning. Features petting, feeding, affection, voiced lines, cake healing in combat, lighting and projectile dodging. Includes the WineFox talisman, portable storage, interaction panel, scrollable quest system, compendium, weapon slots and multiple accessories."
+        },
+        "description": "## 酒狐 NPC 仆从 0.15.0（2026-12-18）\n\n修复收回酒狐后其召唤物、哨兵和套装效果残留或转给玩家的问题。酒狐会跟随主人战斗，支持互动、喂食、任务与随身储物。\n\n使用酒狐魂符召唤或收回同伴。玩家自己召唤的仆从会保留。酒狐支持多种原版武器，暂不支持模组武器及左右键模式切换。适用于 Terraria 1.4.6（301763）。\n\n原模组作者 dreamtheme。柠版移植 诺谛卡。经授权分发。\n\n## 招募与互动\n\n- 使用「酒狐魂符」可把酒狐召唤到指定位置，或再次收回魂符中；物品名会随酒狐是否在符内变化；收回时会立即清除酒狐补召的召唤物、哨兵、小肥鱼以及星辰守卫等套装效果，不会残留或变成玩家召唤物，重新召唤后可恢复接管\n- 通过互动面板与酒狐对话、摸摸、喂食；喂食与互动可提升好感度\n- 酒狐拥有日常与战斗语音台词；战斗中也可喂食蛋糕恢复状态\n- 酒狐可提供随身储物与任务单，支持在面板中确认或拒绝任务；任务列表与新建任务列表支持触屏上下滑动\n- 面板大小、蓝发女仆新皮肤等可在模组设置中调整\n\n## 跟随与战斗\n\n- 酒狐会跟随并保护主人，玩家作战时也会参与攻击\n- 可使用近战、远程、魔法、鞭类与召唤武器，也可使用酒狐专属武器槽\n- 覆盖原版常规武器、弓与特殊弹药、火箭、蓄力/引导武器及日耀喷发剑这类独立 AI 近战；模组武器与左右键切换模式暂不纳入\n- 会自动使用武器槽中的召唤杖补满酒狐的独立召唤栏；不占用玩家召唤栏、不影响玩家自己召唤，召唤物图标在玩家 Buff 栏显示，召唤物跟随酒狐\n- 支持哨兵与星辰守卫套装效果；哨兵可随距离重新部署\n- 支持帕鲁联动特殊召唤物火绒狐、捣蛋猫，可在设置中分别切换召唤模式或手持持续使用模式\n- 支持小肥鱼（LittleWhale）联动：酒狐「物品存储」里放有「神秘鲸币」时自动召唤小肥鱼，取出后收回；玩家召唤/收回小肥鱼时酒狐同步召唤/收回\n- 酒狐装备按独立玩家面板计算，召唤类装备的召唤位与召唤伤害加成会在酒狐身上生效；同时同步主人的玩家 Buff\n- 鞭子命中后的挥鞭速度增益会作用于酒狐，挥鞭节奏按原版动画时间结算\n- 具备照明与弹幕闪避能力；可在战斗中吃蛋糕回复\n- 好感度与饰品会进一步强化酒狐的生存和输出能力\n\n## 任务、图鉴与建造\n\n- 任务系统会按酒狐当前安排发布任务，可在任务面板中查看并确认或拒绝\n- 任务包含战斗、搭平台、主动防御、采种与建筑类内容；建筑任务可先查看预览再确认施工\n- 任务面板新增「找小肥鱼帮忙建水池」「找小肥鱼帮忙建蜂蜜池」「找小肥鱼帮忙建岩浆池」：无需确认，酒狐会在头顶冒出台词并下令小肥鱼在酒狐脚下低一格处固定建造 20×20 的对应液体池\n- 「酒狐图鉴」用于查看酒狐及相关内容\n\n## 饰品与道具\n\n- 酒狐专属饰品：梦云水晶、双心之链、绀珠之药、绀珠之药（无限~）、魂之书、樱眷发簪、流转之心、烬华之戒、紫荆冠刺等\n- 玩家与酒狐通用饰品：嗜血之心、混沌之书、芳心织囊、低吟之戒、救赎之戒、超级元素史莱姆、磐石水晶、法术强化核心等\n- 其他道具：酒狐魂符、寻风之铃、酒狐图鉴、法术超限、不死图腾等\n",
+        "blVersion": 3,
+        "entry": "WineFox.dll",
+        "gameVersion": [
+          301763,
+          301763
+        ],
+        "dependencies": [],
+        "featured": false,
+        "updated": "2026-12-18",
+        "type": "mod",
+        "license": "作者授权分发",
+        "localizedDescriptions": {
+          "zh-Hans": "## 酒狐 NPC 仆从 0.15.0（2026-12-18）\n\n修复收回酒狐后其召唤物、哨兵和套装效果残留或转给玩家的问题。酒狐会跟随主人战斗，支持互动、喂食、任务与随身储物。\n\n使用酒狐魂符召唤或收回同伴。玩家自己召唤的仆从会保留。酒狐支持多种原版武器，暂不支持模组武器及左右键模式切换。适用于 Terraria 1.4.6（301763）。\n\n原模组作者 dreamtheme。柠版移植 诺谛卡。经授权分发。\n\n## 招募与互动\n\n- 使用「酒狐魂符」可把酒狐召唤到指定位置，或再次收回魂符中；物品名会随酒狐是否在符内变化；收回时会立即清除酒狐补召的召唤物、哨兵、小肥鱼以及星辰守卫等套装效果，不会残留或变成玩家召唤物，重新召唤后可恢复接管\n- 通过互动面板与酒狐对话、摸摸、喂食；喂食与互动可提升好感度\n- 酒狐拥有日常与战斗语音台词；战斗中也可喂食蛋糕恢复状态\n- 酒狐可提供随身储物与任务单，支持在面板中确认或拒绝任务；任务列表与新建任务列表支持触屏上下滑动\n- 面板大小、蓝发女仆新皮肤等可在模组设置中调整\n\n## 跟随与战斗\n\n- 酒狐会跟随并保护主人，玩家作战时也会参与攻击\n- 可使用近战、远程、魔法、鞭类与召唤武器，也可使用酒狐专属武器槽\n- 覆盖原版常规武器、弓与特殊弹药、火箭、蓄力/引导武器及日耀喷发剑这类独立 AI 近战；模组武器与左右键切换模式暂不纳入\n- 会自动使用武器槽中的召唤杖补满酒狐的独立召唤栏；不占用玩家召唤栏、不影响玩家自己召唤，召唤物图标在玩家 Buff 栏显示，召唤物跟随酒狐\n- 支持哨兵与星辰守卫套装效果；哨兵可随距离重新部署\n- 支持帕鲁联动特殊召唤物火绒狐、捣蛋猫，可在设置中分别切换召唤模式或手持持续使用模式\n- 支持小肥鱼（LittleWhale）联动：酒狐「物品存储」里放有「神秘鲸币」时自动召唤小肥鱼，取出后收回；玩家召唤/收回小肥鱼时酒狐同步召唤/收回\n- 酒狐装备按独立玩家面板计算，召唤类装备的召唤位与召唤伤害加成会在酒狐身上生效；同时同步主人的玩家 Buff\n- 鞭子命中后的挥鞭速度增益会作用于酒狐，挥鞭节奏按原版动画时间结算\n- 具备照明与弹幕闪避能力；可在战斗中吃蛋糕回复\n- 好感度与饰品会进一步强化酒狐的生存和输出能力\n\n## 任务、图鉴与建造\n\n- 任务系统会按酒狐当前安排发布任务，可在任务面板中查看并确认或拒绝\n- 任务包含战斗、搭平台、主动防御、采种与建筑类内容；建筑任务可先查看预览再确认施工\n- 任务面板新增「找小肥鱼帮忙建水池」「找小肥鱼帮忙建蜂蜜池」「找小肥鱼帮忙建岩浆池」：无需确认，酒狐会在头顶冒出台词并下令小肥鱼在酒狐脚下低一格处固定建造 20×20 的对应液体池\n- 「酒狐图鉴」用于查看酒狐及相关内容\n\n## 饰品与道具\n\n- 酒狐专属饰品：梦云水晶、双心之链、绀珠之药、绀珠之药（无限~）、魂之书、樱眷发簪、流转之心、烬华之戒、紫荆冠刺等\n- 玩家与酒狐通用饰品：嗜血之心、混沌之书、芳心织囊、低吟之戒、救赎之戒、超级元素史莱姆、磐石水晶、法术强化核心等\n- 其他道具：酒狐魂符、寻风之铃、酒狐图鉴、法术超限、不死图腾等\n"
+        },
+        "changelog": "## 酒狐 NPC 仆从 0.15.0（2026-12-18）\n\n修复收回酒狐后其召唤物、哨兵和套装效果残留或转给玩家的问题。酒狐会跟随主人战斗，支持互动、喂食、任务与随身储物。\n\n使用酒狐魂符召唤或收回同伴。玩家自己召唤的仆从会保留。酒狐支持多种原版武器，暂不支持模组武器及左右键模式切换。适用于 Terraria 1.4.6（301763）。\n\n原模组作者 dreamtheme。柠版移植 诺谛卡。经授权分发。\n\n## 0.14.243\n- 修复收起酒狐后酒狐的召唤物变成主人的召唤物留在场上、重新召唤酒狐也不接管的问题：酒狐召唤物实际归属主人玩家，现将按酒狐召唤登记表逐只清除狐狸补召的召唤物与哨兵（玩家自己的召唤物不受影响），并同步清理帕鲁联动召唤标志与对应召唤 Buff\n\n## 0.14.242\n- 修复收起酒狐后，酒狐的召唤物、哨兵、小肥鱼以及星辰守卫等套装效果残留不消失的问题：收回魂符时立即清理合成玩家槽位上的全部弹幕、召唤物登记、小肥鱼状态与对应召唤 Buff，并释放合成玩家\n\n## 0.14.241\n- 性能减负：酒狐装备与 Buff 指纹每帧只计算一次，同一帧内防御、移速、攻速等重复查询直接复用结果\n- 性能减负：备用玩家试穿失败区分多人永久不适用与单人临时失败，单人失败改为间隔一段时间再重试，避免每帧反复试穿\n- 性能减负：归属弹幕全表扫描改为定时扫描，新弹幕在首次更新前即时登记，保证连锁/延迟弹幕不脱管\n- 性能减负：附属召唤物保活改查已登记集合不再全表扫描；受击恐慌、脑混沌与无敌计时合并为一次字典查询，并合并保活 Buff 判定\n\n## 0.14.240\n- 自查修复：远程武器向目标接近的距离分支仍写死 3.4 移速，未接入酒狐跑速倍率，现改为随移速装备生效\n- 自查修复：魔光护符与暗影套的 1.15 倍移速在合成玩家试穿计算里漏乘，现已计入酒狐实际跑速\n- 自查修复：备用玩家试穿偶发失败后会永久缓存失败结果，导致后续不再重算防御与移速；现失败时不写指纹并允许下帧重试\n- 自查补齐：混沌之脑闪避时获得 80 帧无敌（带十字项链/星星面纱为 120 帧），交错心形项链受击后获得 42 帧无敌，避免多段伤害在同一次闪避/受击里连续打中\n\n## 0.14.239\n- 修复酒狐防御只算护甲基础防御，盾类饰品的防御、护佑/守卫/装甲/坚硬等防御词条以及护甲防御词条不生效的问题：酒狐防御现在改读合成玩家的完整防御面板\n- 修复酒狐跑速只认梦水晶，靴子、魔光护符、迅捷词条等移速加成不生效的问题：跑速现在按合成玩家的移速与最大跑速结算\n- 修复同一件装备重洗词条后酒狐伤害/攻速缓存不刷新的问题：装备指纹补入装备词条前缀\n- 补齐受伤触发饰品：恐慌项链、甜心项链、交错心形项链受击后触发 8 秒恐慌加速；混沌之脑受击时概率闪避并触发 4 秒暴击/召唤伤害增益\n\n## 0.14.238\n- 找小肥鱼建水池、蜂蜜池、岩浆池改为下达任务后立刻在酒狐头顶显示台词气泡，等待 5 秒后再让小肥鱼开始建造\n\n## 0.14.237\n- 任务单的新建任务列表与任务列表改为固定高度可滑动界面，支持触屏上下拖动和鼠标滚轮滚动，不再把全部任务纵向挤在一页\n- 找小肥鱼帮忙建水池、蜂蜜池、岩浆池的头顶台词末尾补上感叹号\n\n## 0.14.236\n- 任务面板三项改名为「找小肥鱼帮忙建水池」「找小肥鱼帮忙建蜂蜜池」「找小肥鱼帮忙建岩浆池」，并加宽名称列避免与需求列重叠\n- 酒狐的触发台词改为在头顶浮现气泡，不再发到消息栏\n- 建池落点相对之前下移一格方块\n\n## 0.14.235\n- 酒狐任务面板新增「水池」「蜂蜜池」「岩浆池」三个任务，固定 20×20、无需额外确认或输入参数\n- 点击任务后酒狐会说“好的主人～我让小肥鱼建个20×20的水池/蜂蜜池/岩浆池”，并调用小肥鱼建造服务在酒狐脚下施工；水池用水、蜂蜜池用蜂蜜、岩浆池用岩浆\n- 需酒狐的小肥鱼在线；施工期间任务显示“小肥鱼施工中”，建完后自动完成\n\n## 0.14.234\n- 新增小肥鱼（LittleWhale）联动：酒狐「物品存储」中放有「神秘鲸币」时自动召唤自己的小肥鱼，取出鲸币后自动收回（不消耗鲸币）\n- 玩家召唤小肥鱼时酒狐同步召唤；玩家用「神秘鲸币」或 Buff 取消时，酒狐也同步取消，期间保持合成玩家在线以维持宠物 Buff 与跟随\n- 小肥鱼宠物 Buff 改为由联动模块显式控制，不再依赖同步玩家 Buff 或星尘套/长驻套装碰巧保持合成玩家在线才出现\n\n## 0.14.233\n- 自查修复：幽灵套（兜帽 1503 / 面具 2189）纳入持续在线，幽灵治疗球 298 与幽灵追击弹 356 的 Update 临时切到合成槽位，修复 Main.myPlayer 判定失效导致治疗球不回血、幽灵弹击杀目标后不重新索敌\n- 自查修复：山铜花瓣 221、叶绿水晶体 226/227、钛金碎片 908、禁戒沙暴 656、星尘细胞 613/614 等套装自动弹幕同样纳入 Update 上下文切换，修复其原版 AI 与伤害结算里 Main.myPlayer == owner 判定失效\n- 自查修复：合成玩家套装自动弹幕的命中统一按酒狐命中结算饰品效果，避免落入合成玩家自身回血分支\n- 补齐神圣/古神圣套装全部 4 种头部变体（553/558/559/4873 与 4896-4899）的持续在线，修复戴非默认头盔时闪避不生效\n\n## 0.14.232\n- 自查修复：合成玩家作为弹幕 owner 触发原版命中回调后，找酒狐/酒狐佩戴错误使用合成槽位，导致嗜血之心、混沌之书、元素减益等酒狐饰品命中效果丢失；现统一解析回真玩家结算\n- 自查修复：日耀护盾反击弹幕 608 在生成并立即 Kill 结算爆炸时 Main.myPlayer 未切到合成槽位，导致 Damage 跳过 PVE/PVP 不造成伤害；现临时切换并在结束后恢复\n- 自查修复：酒狐武器弹幕命中时敌对标记写回真玩家，保持原有仇恨记录归属\n\n## 0.14.231\n- 全面适配原版护甲套装效果到酒狐：合成玩家自身装备作为命中与受击触发来源，酒狐触发霜冻、幽灵治疗/追击、星云强化、甲虫蓄力、钯金再生、山铜花瓣、钛金风暴、神圣保护、叶绿水晶叶、星辰守卫等命中/特效不再落到主人或失效\n- 新增受击类套装适配：神圣套闪避与冷却、日耀护盾消耗与爆炸、甲虫防御层数减伤、海龟/仙人掌反伤、耐力减伤；脱掉套装即停止\n- 新增主动/状态类套装自动适配：蘑菇套隐身叠层、星旋套隐身自动激活、禁戒套自动朝目标召唤神龙、星云强化自动吸收；木套/金属套/铂金套额外防御正确计入酒狐防御\n- 熔岩套/雪套提供对应 Debuff 免疫，猩红套缓慢回血，角斗士套免疫击退；全套带持续层数/冷却的套装在酒狐穿戴期间保持合成玩家在线\n- 调整合成弹幕命中上下文为合成玩家自身，并修复其触发掉落物的本地预留归属；套装自动生成的弹幕不再被误登记为武器首发弹幕\n\n## 0.14.230\n- 修复合成玩家自身套装 Buff 被玩家 Buff 同步每帧清掉的问题：日耀护盾、甲虫防御/进攻层数、叶绿水晶叶、星云 Buff 不再被覆盖\n- 日耀、甲虫、叶绿、星云等需要逐帧计数的套装在酒狐穿戴期间保持合成玩家在线，脱战后不再丢失套装计数\n- 不再把主人身上的甲虫/日耀/星云套装 Buff 同步给酒狐，仍只保留酒狐自身装备结算出的套装增益\n\n## 0.14.229\n- 修复酒狐脱掉或更换装备后旧套装效果未清除的问题：脱掉星尘套后星辰守卫会立即消失\n- 换装/脱装时先清理合成玩家的旧套装状态，再按新装备重新结算，避免残留上一套的套装效果\n- 不再把玩家身上的套装标记类 Buff（星尘守卫、星尘龙、泰拉棱镜）同步给酒狐，避免混用玩家套装效果\n\n## 0.14.228\n- 更新模组简介，补全当前武器适配范围、独立召唤栏、哨兵、星辰守卫套装与帕鲁联动召唤物等内容\n- 完善原版常规武器适配：覆盖近战、远程、魔法、鞭类、召唤、弓与特殊弹药、火箭、蓄力/引导武器及日耀喷发剑这类独立 AI 近战；模组武器与左右键切换模式不在范围内\n- 修复部分弓发射时不改变弹药形态（如日暮、蜜蜂弓等）以及部分蓄力武器蓄满后不释放的问题\n- 修复火绒狐喷火起点与方向偏移；火绒狐、捣蛋猫支持在设置中分别切换召唤模式与手持持续使用模式\n- 完善独立召唤栏与哨兵：修复哨兵无伤害、固定召唤点无法重新召唤、星辰守卫套装效果失效等问题，并支持哨兵距离过远后重新部署\n- 酒狐战斗属性按自身装备计算并同步主人的玩家 Buff，饰品和套装只取酒狐身上的配置，避免与玩家增益重复乘算\n- 修复鞭子命中后的挥鞭速度增益未生效，以及酒狐挥鞭额外多出 20 帧冷却的问题\n",
+        "localizedChangelogs": {
+          "zh-Hans": "## 酒狐 NPC 仆从 0.15.0（2026-12-18）\n\n修复收回酒狐后其召唤物、哨兵和套装效果残留或转给玩家的问题。酒狐会跟随主人战斗，支持互动、喂食、任务与随身储物。\n\n使用酒狐魂符召唤或收回同伴。玩家自己召唤的仆从会保留。酒狐支持多种原版武器，暂不支持模组武器及左右键模式切换。适用于 Terraria 1.4.6（301763）。\n\n原模组作者 dreamtheme。柠版移植 诺谛卡。经授权分发。\n\n## 0.14.243\n- 修复收起酒狐后酒狐的召唤物变成主人的召唤物留在场上、重新召唤酒狐也不接管的问题：酒狐召唤物实际归属主人玩家，现将按酒狐召唤登记表逐只清除狐狸补召的召唤物与哨兵（玩家自己的召唤物不受影响），并同步清理帕鲁联动召唤标志与对应召唤 Buff\n\n## 0.14.242\n- 修复收起酒狐后，酒狐的召唤物、哨兵、小肥鱼以及星辰守卫等套装效果残留不消失的问题：收回魂符时立即清理合成玩家槽位上的全部弹幕、召唤物登记、小肥鱼状态与对应召唤 Buff，并释放合成玩家\n\n## 0.14.241\n- 性能减负：酒狐装备与 Buff 指纹每帧只计算一次，同一帧内防御、移速、攻速等重复查询直接复用结果\n- 性能减负：备用玩家试穿失败区分多人永久不适用与单人临时失败，单人失败改为间隔一段时间再重试，避免每帧反复试穿\n- 性能减负：归属弹幕全表扫描改为定时扫描，新弹幕在首次更新前即时登记，保证连锁/延迟弹幕不脱管\n- 性能减负：附属召唤物保活改查已登记集合不再全表扫描；受击恐慌、脑混沌与无敌计时合并为一次字典查询，并合并保活 Buff 判定\n\n## 0.14.240\n- 自查修复：远程武器向目标接近的距离分支仍写死 3.4 移速，未接入酒狐跑速倍率，现改为随移速装备生效\n- 自查修复：魔光护符与暗影套的 1.15 倍移速在合成玩家试穿计算里漏乘，现已计入酒狐实际跑速\n- 自查修复：备用玩家试穿偶发失败后会永久缓存失败结果，导致后续不再重算防御与移速；现失败时不写指纹并允许下帧重试\n- 自查补齐：混沌之脑闪避时获得 80 帧无敌（带十字项链/星星面纱为 120 帧），交错心形项链受击后获得 42 帧无敌，避免多段伤害在同一次闪避/受击里连续打中\n\n## 0.14.239\n- 修复酒狐防御只算护甲基础防御，盾类饰品的防御、护佑/守卫/装甲/坚硬等防御词条以及护甲防御词条不生效的问题：酒狐防御现在改读合成玩家的完整防御面板\n- 修复酒狐跑速只认梦水晶，靴子、魔光护符、迅捷词条等移速加成不生效的问题：跑速现在按合成玩家的移速与最大跑速结算\n- 修复同一件装备重洗词条后酒狐伤害/攻速缓存不刷新的问题：装备指纹补入装备词条前缀\n- 补齐受伤触发饰品：恐慌项链、甜心项链、交错心形项链受击后触发 8 秒恐慌加速；混沌之脑受击时概率闪避并触发 4 秒暴击/召唤伤害增益\n\n## 0.14.238\n- 找小肥鱼建水池、蜂蜜池、岩浆池改为下达任务后立刻在酒狐头顶显示台词气泡，等待 5 秒后再让小肥鱼开始建造\n\n## 0.14.237\n- 任务单的新建任务列表与任务列表改为固定高度可滑动界面，支持触屏上下拖动和鼠标滚轮滚动，不再把全部任务纵向挤在一页\n- 找小肥鱼帮忙建水池、蜂蜜池、岩浆池的头顶台词末尾补上感叹号\n\n## 0.14.236\n- 任务面板三项改名为「找小肥鱼帮忙建水池」「找小肥鱼帮忙建蜂蜜池」「找小肥鱼帮忙建岩浆池」，并加宽名称列避免与需求列重叠\n- 酒狐的触发台词改为在头顶浮现气泡，不再发到消息栏\n- 建池落点相对之前下移一格方块\n\n## 0.14.235\n- 酒狐任务面板新增「水池」「蜂蜜池」「岩浆池」三个任务，固定 20×20、无需额外确认或输入参数\n- 点击任务后酒狐会说“好的主人～我让小肥鱼建个20×20的水池/蜂蜜池/岩浆池”，并调用小肥鱼建造服务在酒狐脚下施工；水池用水、蜂蜜池用蜂蜜、岩浆池用岩浆\n- 需酒狐的小肥鱼在线；施工期间任务显示“小肥鱼施工中”，建完后自动完成\n\n## 0.14.234\n- 新增小肥鱼（LittleWhale）联动：酒狐「物品存储」中放有「神秘鲸币」时自动召唤自己的小肥鱼，取出鲸币后自动收回（不消耗鲸币）\n- 玩家召唤小肥鱼时酒狐同步召唤；玩家用「神秘鲸币」或 Buff 取消时，酒狐也同步取消，期间保持合成玩家在线以维持宠物 Buff 与跟随\n- 小肥鱼宠物 Buff 改为由联动模块显式控制，不再依赖同步玩家 Buff 或星尘套/长驻套装碰巧保持合成玩家在线才出现\n\n## 0.14.233\n- 自查修复：幽灵套（兜帽 1503 / 面具 2189）纳入持续在线，幽灵治疗球 298 与幽灵追击弹 356 的 Update 临时切到合成槽位，修复 Main.myPlayer 判定失效导致治疗球不回血、幽灵弹击杀目标后不重新索敌\n- 自查修复：山铜花瓣 221、叶绿水晶体 226/227、钛金碎片 908、禁戒沙暴 656、星尘细胞 613/614 等套装自动弹幕同样纳入 Update 上下文切换，修复其原版 AI 与伤害结算里 Main.myPlayer == owner 判定失效\n- 自查修复：合成玩家套装自动弹幕的命中统一按酒狐命中结算饰品效果，避免落入合成玩家自身回血分支\n- 补齐神圣/古神圣套装全部 4 种头部变体（553/558/559/4873 与 4896-4899）的持续在线，修复戴非默认头盔时闪避不生效\n\n## 0.14.232\n- 自查修复：合成玩家作为弹幕 owner 触发原版命中回调后，找酒狐/酒狐佩戴错误使用合成槽位，导致嗜血之心、混沌之书、元素减益等酒狐饰品命中效果丢失；现统一解析回真玩家结算\n- 自查修复：日耀护盾反击弹幕 608 在生成并立即 Kill 结算爆炸时 Main.myPlayer 未切到合成槽位，导致 Damage 跳过 PVE/PVP 不造成伤害；现临时切换并在结束后恢复\n- 自查修复：酒狐武器弹幕命中时敌对标记写回真玩家，保持原有仇恨记录归属\n\n## 0.14.231\n- 全面适配原版护甲套装效果到酒狐：合成玩家自身装备作为命中与受击触发来源，酒狐触发霜冻、幽灵治疗/追击、星云强化、甲虫蓄力、钯金再生、山铜花瓣、钛金风暴、神圣保护、叶绿水晶叶、星辰守卫等命中/特效不再落到主人或失效\n- 新增受击类套装适配：神圣套闪避与冷却、日耀护盾消耗与爆炸、甲虫防御层数减伤、海龟/仙人掌反伤、耐力减伤；脱掉套装即停止\n- 新增主动/状态类套装自动适配：蘑菇套隐身叠层、星旋套隐身自动激活、禁戒套自动朝目标召唤神龙、星云强化自动吸收；木套/金属套/铂金套额外防御正确计入酒狐防御\n- 熔岩套/雪套提供对应 Debuff 免疫，猩红套缓慢回血，角斗士套免疫击退；全套带持续层数/冷却的套装在酒狐穿戴期间保持合成玩家在线\n- 调整合成弹幕命中上下文为合成玩家自身，并修复其触发掉落物的本地预留归属；套装自动生成的弹幕不再被误登记为武器首发弹幕\n\n## 0.14.230\n- 修复合成玩家自身套装 Buff 被玩家 Buff 同步每帧清掉的问题：日耀护盾、甲虫防御/进攻层数、叶绿水晶叶、星云 Buff 不再被覆盖\n- 日耀、甲虫、叶绿、星云等需要逐帧计数的套装在酒狐穿戴期间保持合成玩家在线，脱战后不再丢失套装计数\n- 不再把主人身上的甲虫/日耀/星云套装 Buff 同步给酒狐，仍只保留酒狐自身装备结算出的套装增益\n\n## 0.14.229\n- 修复酒狐脱掉或更换装备后旧套装效果未清除的问题：脱掉星尘套后星辰守卫会立即消失\n- 换装/脱装时先清理合成玩家的旧套装状态，再按新装备重新结算，避免残留上一套的套装效果\n- 不再把玩家身上的套装标记类 Buff（星尘守卫、星尘龙、泰拉棱镜）同步给酒狐，避免混用玩家套装效果\n\n## 0.14.228\n- 更新模组简介，补全当前武器适配范围、独立召唤栏、哨兵、星辰守卫套装与帕鲁联动召唤物等内容\n- 完善原版常规武器适配：覆盖近战、远程、魔法、鞭类、召唤、弓与特殊弹药、火箭、蓄力/引导武器及日耀喷发剑这类独立 AI 近战；模组武器与左右键切换模式不在范围内\n- 修复部分弓发射时不改变弹药形态（如日暮、蜜蜂弓等）以及部分蓄力武器蓄满后不释放的问题\n- 修复火绒狐喷火起点与方向偏移；火绒狐、捣蛋猫支持在设置中分别切换召唤模式与手持持续使用模式\n- 完善独立召唤栏与哨兵：修复哨兵无伤害、固定召唤点无法重新召唤、星辰守卫套装效果失效等问题，并支持哨兵距离过远后重新部署\n- 酒狐战斗属性按自身装备计算并同步主人的玩家 Buff，饰品和套装只取酒狐身上的配置，避免与玩家增益重复乘算\n- 修复鞭子命中后的挥鞭速度增益未生效，以及酒狐挥鞭额外多出 20 帧冷却的问题\n"
+        }
+      },
+      "updatedAt": "2026-12-17T19:40:31Z"
+    },
+    {
+      "uid": "2c6e07b2-82e7-538c-8a74-03b35ab5d6f3",
+      "id": "fgpt",
+      "publishedAt": "2026-12-17T19:40:31Z",
+      "runtime": "csharp",
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "license.md",
+        "authors/yangjian.png",
+        "description_en-US.md"
+      ],
+      "download": {
+        "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-fgpt-v0.99.1/fgpt-0.99.1.bl",
+        "sha256": "973401a1e2d66a19166c480f6028f9c6a5fd76becadb8c24dd1059690b740b11",
+        "size": 408272
+      },
+      "name": "环境瓶与全能辅助 (fgpt)",
+      "version": "0.99.1",
+      "manifest": {
+        "uid": "2c6e07b2-82e7-538c-8a74-03b35ab5d6f3",
+        "id": "fgpt",
+        "name": "环境瓶与全能辅助 (fgpt)",
+        "type": "mod",
+        "version": "0.99.1",
+        "authors": [
+          {
+            "name": "杨间",
+            "avatar": "yangjian.png",
+            "color": "#E53935",
+            "role": "移植"
+          },
+          {
+            "name": "水星嗷",
+            "role": "原作者"
+          }
+        ],
+        "category": "便利功能",
+        "summary": "新增环境瓶、场地整理、蓝图建造、史莱姆商店和战斗统计等功能。修复加载物品时可能闪退，以及唯一收纳袋和坐骑循环器使用中的稳定性问题。",
+        "license": "Open Source (!hideCode / !hideResources)",
+        "updated": "2026-12-18",
+        "blVersion": 2,
+        "gameVersion": [
+          301720,
+          301763
+        ],
+        "entry": "fgpt.cs",
+        "dependencies": [],
+        "localizedNames": {
+          "zh-Hans": "环境瓶与全能辅助 (fgpt)"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "新增环境瓶、场地整理、蓝图建造、史莱姆商店和战斗统计等功能。修复加载物品时可能闪退，以及唯一收纳袋和坐骑循环器使用中的稳定性问题。"
+        },
+        "description": "## 环境瓶与全能辅助 (fgpt) 0.99.1（2026-12-18）\n\n新增环境瓶、场地整理、蓝图建造、史莱姆商店和战斗统计等功能。修复加载物品时可能闪退，以及唯一收纳袋和坐骑循环器使用中的稳定性问题。\n\n可通过模组配置和触屏按键使用辅助功能。使用大范围清理或建造工具前请备份世界。作者标注的游戏范围为 301720 至 301763。\n\n原作者 水星嗷。移动版移植 杨间。原许可说明见包内 license.md。\n\n## 功能说明\n\n1. **环境切换体系**：环境瓶、模组环境瓶、复古瓶，支持自由切换玩家当前所处群系与环境判定。\n2. **场地修整与建筑蓝图**：一键战斗平台、平台铺设工具、液体清理工具、大范围地图框选清理（含小地图专属图层）、蓝图结构建造器、FGPT 油漆工具、钻石平台与恶魔血物块。\n3. **史莱姆商店系统**：完整涵盖 8 类城镇/特殊史莱姆专属商店与动态商品解锁。\n4. **装备、收纳与合成辅助**：唯一收纳袋（便携收纳与弹药/合成联动）、无限合成护符、词缀选择与循环切换 UI、负重磁铁、微光传送、时间扭曲装置、轮回镜、记忆寻物药水、动态 Boss 召唤物、宝箱怪诱饵、假人守护者 NPC。\n5. **信息显示与 DPS 面板**：15 项扩展信息显示（DPS、仇恨、护甲穿透、攻速、暴击、伤害加成、减伤、当前环境、生命再生、幸运、魔力消耗、魔力再生、近战加成、仆从、哨兵）与可交互 DPS 统计面板。\n",
+        "localizedDescriptions": {
+          "zh-Hans": "## 环境瓶与全能辅助 (fgpt) 0.99.1（2026-12-18）\n\n新增环境瓶、场地整理、蓝图建造、史莱姆商店和战斗统计等功能。修复加载物品时可能闪退，以及唯一收纳袋和坐骑循环器使用中的稳定性问题。\n\n可通过模组配置和触屏按键使用辅助功能。使用大范围清理或建造工具前请备份世界。作者标注的游戏范围为 301720 至 301763。\n\n原作者 水星嗷。移动版移植 杨间。原许可说明见包内 license.md。\n\n## 功能说明\n\n1. **环境切换体系**：环境瓶、模组环境瓶、复古瓶，支持自由切换玩家当前所处群系与环境判定。\n2. **场地修整与建筑蓝图**：一键战斗平台、平台铺设工具、液体清理工具、大范围地图框选清理（含小地图专属图层）、蓝图结构建造器、FGPT 油漆工具、钻石平台与恶魔血物块。\n3. **史莱姆商店系统**：完整涵盖 8 类城镇/特殊史莱姆专属商店与动态商品解锁。\n4. **装备、收纳与合成辅助**：唯一收纳袋（便携收纳与弹药/合成联动）、无限合成护符、词缀选择与循环切换 UI、负重磁铁、微光传送、时间扭曲装置、轮回镜、记忆寻物药水、动态 Boss 召唤物、宝箱怪诱饵、假人守护者 NPC。\n5. **信息显示与 DPS 面板**：15 项扩展信息显示（DPS、仇恨、护甲穿透、攻速、暴击、伤害加成、减伤、当前环境、生命再生、幸运、魔力消耗、魔力再生、近战加成、仆从、哨兵）与可交互 DPS 统计面板。\n"
+        },
+        "changelog": "## 环境瓶与全能辅助 (fgpt) 0.99.1（2026-12-18）\n\n新增环境瓶、场地整理、蓝图建造、史莱姆商店和战斗统计等功能。修复加载物品时可能闪退，以及唯一收纳袋和坐骑循环器使用中的稳定性问题。\n\n可通过模组配置和触屏按键使用辅助功能。使用大范围清理或建造工具前请备份世界。作者标注的游戏范围为 301720 至 301763。\n\n原作者 水星嗷。移动版移植 杨间。原许可说明见包内 license.md。\n\n## v0.99.0\n- 完整移植 PC tModLoader `fgpt` v0.99 全部功能、贴图与中英双语本地化文本。\n",
+        "localizedChangelogs": {
+          "zh-Hans": "## 环境瓶与全能辅助 (fgpt) 0.99.1（2026-12-18）\n\n新增环境瓶、场地整理、蓝图建造、史莱姆商店和战斗统计等功能。修复加载物品时可能闪退，以及唯一收纳袋和坐骑循环器使用中的稳定性问题。\n\n可通过模组配置和触屏按键使用辅助功能。使用大范围清理或建造工具前请备份世界。作者标注的游戏范围为 301720 至 301763。\n\n原作者 水星嗷。移动版移植 杨间。原许可说明见包内 license.md。\n\n## v0.99.0\n- 完整移植 PC tModLoader `fgpt` v0.99 全部功能、贴图与中英双语本地化文本。\n"
+        }
+      },
+      "updatedAt": "2026-12-17T19:40:31Z"
     }
   ],
   "featured": [

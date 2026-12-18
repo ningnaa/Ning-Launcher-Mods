@@ -1,3 +1,11 @@
+## 原版哨兵拓展（Vanilla Sentry Expansion） 0.1.5-r.2（2026-12-18）
+
+修复联机时机械眼球激光塔的火焰可能误伤队友的问题。
+
+适用 Terraria 1.4.6（301763）。火焰现在使用独立的友方召唤弹幕，保留激光、火焰的攻击节奏和原版双子魔眼的敌对攻击。联机时房主和其他玩家都需要使用同一版哨兵拓展。
+
+原作者 Sanshiki。柠版移植 诺谛卡。移动版汉化与维护 柠版泰拉启动器。仅限非商业使用。
+
 ## 原版哨兵拓展 0.1.5-r.1（2026-12-08）
 
 移植原版哨兵的索敌和攻击调整，统一哨兵槽位，并提供可配置的召唤疲劳系统。
@@ -6,19 +14,19 @@
 
 制作人员：Sanshiki、诺谛卡。
 
-# Changelog
+# 更新日志
 
 ## 0.1.5
 
-- Ported the vanilla sentry override system: retargeting, aiming, and firing behavior for Ballista, Flameburst, Lightning Aura, Explosive Trap, Queen Spider, Houndius Shootius, Frost Hydra, Moonlord Turret, and Rainbow Crystal sentries.
-- Unified the sentry cap: all sentries share one max-turret slot pool; the earliest summoned sentry is removed first when the cap is reached.
+- 移植原版哨兵增强系统：覆写弩炮台、烈焰风暴、闪电光环、爆裂陷阱、蜘蛛王眼球、寒霜九头蛇、月球领主水晶等原版哨兵的索敌、瞄准与开火行为。
+- 统一哨兵上限：所有哨兵共用同一上限槽位，超出时最早召唤的哨兵自动退场。
 
 ## 0.1.4
 
-- Added the eight-flag system: raise the flag for a buff, plant it to attract sentries, and interact again to recall it; mobile right-click interaction is supported.
-- Added accessories: Sentry Anchor, Enemy Eradicator Cloak, Heart of Democracy Defender Cloak.
-- Added the summon fatigue system: summoning sentries and minions together scales down your damage; summon fatigue and sentry self-damage can be toggled in the mod config.
+- 上线八面令旗系统：举旗获得增益，插地吸引哨兵，再次交互回收；接入移动端右键交互。
+- 上线饰品：哨兵锚、歼敌战士披肩、民主之心捍卫者披肩。
+- 上线召唤疲劳系统：同时召唤哨兵与仆从时按数量削减伤害，可在模组参数中开关召唤疲惫与哨兵自伤。
 
 ## 0.1.0
 
-- Bunny Loader port complete; 17 sentry staves released.
+- 完成柠版（Bunny Loader）移植，17 把哨戒召唤杖上线。

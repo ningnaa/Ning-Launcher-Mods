@@ -5751,6 +5751,32 @@
       "authorVersion": "0.99.2",
       "baseVersion": "0.99.1",
       "originalSha256": "973401a1e2d66a19166c480f6028f9c6a5fd76becadb8c24dd1059690b740b11"
+    },
+    {
+      "id": "ImproveGame",
+      "name": "更好的体验",
+      "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
+      "version": "1.8.2-r.24",
+      "tag": "mod-ImproveGame-v1.8.2-r.24",
+      "sha256": "4a01ea874f09b590635f2619079ed3c2e950caefb082ee393082216dabf7aec2",
+      "size": 9341748,
+      "file": "ImproveGame-1.8.2-r.24.bl",
+      "baseVersion": "1.8.2-r.23",
+      "originalSha256": "bdc7af38f1c447d591be9c08fdd9208df2ac253c87fe57c531410d29d861633a",
+      "change": "修复工具使用速度提升倍率对挖掘、砍伐、锤击和剪线不生效，以及拉到最大后加速失效的问题。"
+    },
+    {
+      "id": "vanillasentryexpansion",
+      "name": "原版哨兵拓展",
+      "uid": "ae7cdb43-db09-4bd9-9fd5-50c82ebcb831",
+      "version": "0.1.5-r.2",
+      "tag": "mod-vanillasentryexpansion-v0.1.5-r.2",
+      "sha256": "ad2938327bff833ec93973dbc8b78eb82f714a29becb95ed50f117aea3895ff2",
+      "size": 1990915,
+      "file": "vanillasentryexpansion-0.1.5-r.2.bl",
+      "baseVersion": "0.1.5-r.1",
+      "originalSha256": "4e7b3b14e3e4cd46764a95b118ffd5b20cd9fcfbb4fe44a1de610f4914ebc604",
+      "change": "修复联机时机械眼球激光塔的火焰可能误伤队友的问题。"
     }
   ]
 }

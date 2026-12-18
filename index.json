@@ -13931,7 +13931,7 @@
           }
         ],
         "category": "便利功能",
-        "summary": "环境瓶、蓝图建造、史莱姆商店与伤害统计。本版修复平台误铺泥土、清理指令失效和触屏操作问题。",
+        "summary": "环境瓶与场地整理工具。",
         "license": "Open Source (!hideCode / !hideResources)",
         "updated": "2026-12-18",
         "blVersion": 2,
@@ -13945,12 +13945,12 @@
           "zh-Hans": "环境瓶与全能辅助 (fgpt)"
         },
         "localizedSummaries": {
-          "zh-Hans": "环境瓶、蓝图建造、史莱姆商店与伤害统计。本版修复平台误铺泥土、清理指令失效和触屏操作问题。"
+          "zh-Hans": "环境瓶与场地整理工具。"
         },
-        "description": "可用环境瓶切换环境，用平台、液体清理和蓝图工具整理场地。另有八类史莱姆商店、唯一收纳袋、无限合成护符、词缀选择、15 项信息显示和伤害统计面板。\n\n大范围建造或清理前请先备份世界。选好两个点后，在聊天框输入 p 或 /p 确认清理，输入 c 或 /c 取消。复制粘贴工具可在背包点「打开」切换模式。作者标注的游戏版本范围为 301720 至 301763。\n\n## 环境瓶与全能辅助 (fgpt) 0.99.2（2026-12-18）\n\n修复一键平台和平台工具误铺泥土的问题，恢复聊天确认清理。修复寻物、复制、说明书翻页、词缀按钮重叠和伤害统计面板拖动。范围放置轮盘可单指点选，环境瓶可一次关闭所有已开启的环境。\n\n原作者 水星嗷。移动版移植与本版修订 杨间。原许可说明见包内 license.md。\n",
+        "description": "使用建造或清理工具前请先备份世界。",
         "localizedDescriptions": {
-          "zh-Hans": "可用环境瓶切换环境，用平台、液体清理和蓝图工具整理场地。另有八类史莱姆商店、唯一收纳袋、无限合成护符、词缀选择、15 项信息显示和伤害统计面板。\n\n大范围建造或清理前请先备份世界。选好两个点后，在聊天框输入 p 或 /p 确认清理，输入 c 或 /c 取消。复制粘贴工具可在背包点「打开」切换模式。作者标注的游戏版本范围为 301720 至 301763。\n\n## 环境瓶与全能辅助 (fgpt) 0.99.2（2026-12-18）\n\n修复一键平台和平台工具误铺泥土的问题，恢复聊天确认清理。修复寻物、复制、说明书翻页、词缀按钮重叠和伤害统计面板拖动。范围放置轮盘可单指点选，环境瓶可一次关闭所有已开启的环境。\n\n原作者 水星嗷。移动版移植与本版修订 杨间。原许可说明见包内 license.md。\n",
-          "en-US": "# Environment Bottle & QoL Suite (fgpt) 0.99.2 (2026-12-18)\n\nBuild arenas and blueprints, change biomes, browse Slime Shops and track damage. This version fixes unwanted dirt blocks during platform placement and restores the clear-area commands and touch controls.\n\nBack up your world first. After selecting two points, enter p or /p in chat to confirm clearing, or c or /c to cancel. Game builds 301720 through 301763.\n\nOriginal mod by 水星嗷. Mobile port by 杨间. See license.md.\n"
+          "zh-Hans": "使用建造或清理工具前请先备份世界。",
+          "en-US": "Biome and building tools."
         },
         "changelog": "## 环境瓶与全能辅助 (fgpt) 0.99.2（2026-12-18）\n\n修复一键平台和平台工具误铺泥土的问题，恢复聊天确认清理。修复寻物、复制、说明书翻页、词缀按钮重叠和伤害统计面板拖动。范围放置轮盘可单指点选，环境瓶可一次关闭所有已开启的环境。\n\n大范围建造或清理前请先备份世界。选好两个点后，在聊天框输入 p 或 /p 确认清理，输入 c 或 /c 取消。复制粘贴工具可在背包点「打开」切换模式。作者标注的游戏版本范围为 301720 至 301763。\n\n原作者 水星嗷。移动版移植与本版修订 杨间。原许可说明见包内 license.md。\n",
         "localizedChangelogs": {

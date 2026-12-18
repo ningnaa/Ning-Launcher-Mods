@@ -4282,6 +4282,84 @@
         "authors/yangjian.png",
         "description_en-US.md"
       ]
+    },
+    {
+      "id": "UiLayoutMove",
+      "uid": "4263c59e-c464-4545-bb9b-550bc02f578c",
+      "name": "移动端UI",
+      "version": "1.0",
+      "file": "UiLayoutMove-1.0.bl",
+      "size": 1107805,
+      "sha256": "26a5a12eb3c91b5d57eddde867be69ecec59281be0dc406be49afd788c027b46",
+      "tag": "mod-UiLayoutMove-v1.0",
+      "authorPackageSha256": "d8f43ff6783c92025bf37ff97b25a442e3059f6236af385738e39f3fcf594e65",
+      "authorVersion": "1.0",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-UiLayoutMove-v1.0/UiLayoutMove-1.0.bl",
+      "license": "保留所有权利（未经作者同意授权）",
+      "change": "首次收录作者提供的移动版。",
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "license.md",
+        "banner.png",
+        "authors/avatar.png"
+      ]
+    },
+    {
+      "id": "SharkWorkshopVanilla",
+      "uid": "265ad500-75b2-489c-aeb4-db8705efbb49",
+      "name": "鲨系工坊 · 普通版",
+      "version": "1.6.3",
+      "file": "SharkWorkshopVanilla-1.6.3.bl",
+      "size": 2070114,
+      "sha256": "09a1139ef2be938b97ecb2a1b71db56315adc8ecbe04c109920f39acab76e26e",
+      "tag": "mod-SharkWorkshopVanilla-v1.6.3",
+      "authorPackageSha256": "4514c742faba118a93b467143d14e1ddb89aa6e0857bcb22ebf083616026b666",
+      "authorVersion": "1.6.3",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SharkWorkshopVanilla-v1.6.3/SharkWorkshopVanilla-1.6.3.bl",
+      "license": "闭源 · 保留所有权利",
+      "change": "首次收录作者提供的移动版。",
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "license.md",
+        "description_zh-CN.md",
+        "changelog_zh-CN.md"
+      ]
+    },
+    {
+      "id": "MorePetsBar",
+      "uid": "01a86187-eca9-4ccb-b1b9-2df7db00871e",
+      "name": "更多宠物栏（More Pets Slots）",
+      "version": "0.53",
+      "file": "MorePetsBar-0.53.bl",
+      "size": 162677,
+      "sha256": "7aa7f99ee71c1da7b7a9882642bf5df10779b603c553a8c512292330b17bc646",
+      "tag": "mod-MorePetsBar-v0.53",
+      "authorPackageSha256": "5957565835d78133e138235a108c1c30dca8fe643925ebc63b81966ee88ad1c4",
+      "authorVersion": "0.53",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MorePetsBar-v0.53/MorePetsBar-0.53.bl",
+      "license": "仅限非商业使用",
+      "change": "首次收录作者提供的移动版。",
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "license.md",
+        "description_en-US.md",
+        "changelog_en-US.md"
+      ]
     }
   ],
   "authorChineseSources": {
@@ -5659,6 +5737,20 @@
       "baseVersion": "1.1.1-r.1",
       "originalSha256": "5499e8876200b99700152e0eb5328f40b0a122138094d19e74da729421ba1b28",
       "change": "为支持副攻击的模组武器增加触屏右键。支持点按、长按蓄力或引导，以及松开触发。"
+    },
+    {
+      "id": "fgpt",
+      "uid": "2c6e07b2-82e7-538c-8a74-03b35ab5d6f3",
+      "name": "环境瓶与全能辅助 (fgpt)",
+      "version": "0.99.2",
+      "file": "fgpt-0.99.2.bl",
+      "size": 419234,
+      "sha256": "78cb0bb23da65e5ae3db95fe2ed00de72c1ff5d9df7bbfd30a80d487119b74c6",
+      "tag": "mod-fgpt-v0.99.2",
+      "authorPackageSha256": "ff075d62c5ce5df487ba95f4613d492258bdded980d3825848dad895fd6fd069",
+      "authorVersion": "0.99.2",
+      "baseVersion": "0.99.1",
+      "originalSha256": "973401a1e2d66a19166c480f6028f9c6a5fd76becadb8c24dd1059690b740b11"
     }
   ]
 }

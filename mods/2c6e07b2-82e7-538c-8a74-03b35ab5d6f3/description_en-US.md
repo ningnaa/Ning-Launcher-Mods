@@ -1,12 +1,7 @@
-# Environment Bottle & QoL Suite (fgpt v0.99 Complete PE Port)
+# Environment Bottle & QoL Suite (fgpt) 0.99.2 (2026-12-18)
 
-Ported by: **杨间** | Original Author: **水星嗷**  
-Target Loader: **Ning Terraria Launcher v0.5.5.1+ (BunnyLoader v2 / C# Runtime / Terraria PE 1.4.5)**
+Build arenas and blueprints, change biomes, browse Slime Shops and track damage. This version fixes unwanted dirt blocks during platform placement and restores the clear-area commands and touch controls.
 
-## Features Included
-- **Biome & Environment Control**: Environment Bottle, Mod Environment Bottle, Retro Bottle.
-- **Arena & Structure Tools**: One-Click Arena Platform, Platform Layer, Liquid Clearer, Mass Clear Tool (with interactive Map Layer), Structure Blueprint Builder, Paint Tool, Diamond Platform & Demon Blood tiles.
-- **Slime Shops**: 8 specialized Slime NPC shops with progression unlocks.
-- **Storage, Crafting & Reforge**: Unique Storage Bag, Unlimited Crafting Charm, Interactive Prefix Selector UI, Dynamic Boss Summon, Mimic Bait, Time Warp Device, Shimmer Teleport, Reincarnation Mirror, Dummy Guardian NPC.
-- **DPS Meter & 15 Info Displays**: Interactive DPS statistics panel plus 15 custom Info Displays.
-- **Mobile & IL2CPP Native Adaptation**: All keybinds automatically map to BunnyLoader on-screen TouchButtons; all PC CIL hooks have been cleanly ported to native BunnyLoader hooks for rock-solid Android IL2CPP stability and mobile Host & Play multiplayer compatibility.
+Back up your world first. After selecting two points, enter p or /p in chat to confirm clearing, or c or /c to cancel. Game builds 301720 through 301763.
+
+Original mod by 水星嗷. Mobile port by 杨间. See license.md.

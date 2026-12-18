@@ -5777,6 +5777,21 @@
       "baseVersion": "0.1.5-r.1",
       "originalSha256": "4e7b3b14e3e4cd46764a95b118ffd5b20cd9fcfbb4fe44a1de610f4914ebc604",
       "change": "修复联机时机械眼球激光塔的火焰可能误伤队友的问题。"
+    },
+    {
+      "id": "UiLayoutMove",
+      "uid": "4263c59e-c464-4545-bb9b-550bc02f578c",
+      "name": "移动端UI",
+      "version": "1.1.0",
+      "file": "UiLayoutMove-1.1.0.bl",
+      "tag": "mod-UiLayoutMove-v1.1.0",
+      "authorVersion": "1.1.0",
+      "authorPackageSha256": "2fb6369cbbe96cb271e8225d8eb9df5a023bab121a4f02b753b9be3ce1669d7a",
+      "baseVersion": "1.0",
+      "originalSha256": "26a5a12eb3c91b5d57eddde867be69ecec59281be0dc406be49afd788c027b46",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-UiLayoutMove-v1.1.0/UiLayoutMove-1.1.0.bl",
+      "size": 1115785,
+      "sha256": "01a64bcd8370805eaf7f7c8b5111152c593615525cb9f5f012a6f7deed49110b"
     }
   ]
 }

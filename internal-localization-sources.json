@@ -5792,6 +5792,17 @@
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-UiLayoutMove-v1.1.0/UiLayoutMove-1.1.0.bl",
       "size": 1115785,
       "sha256": "01a64bcd8370805eaf7f7c8b5111152c593615525cb9f5f012a6f7deed49110b"
+    },
+    {
+      "uid": "b220e16f-63d6-5e25-bfcc-ddd5758616d6",
+      "id": "WeaponDisplay",
+      "version": "1.20.1-r.4",
+      "baseVersion": "1.20.1-r.3",
+      "originalSha256": "144a6b15618835026e61d4dbefaae59fc36ea376b9bdeb968185dc9cc7d8242f",
+      "sha256": "e9779b397f26a54dabdb1e8e9a0ade55984c51dc225cd4a18cfd3dbb6932287a",
+      "size": 382670,
+      "tag": "mod-WeaponDisplay-v1.20.1-r.4",
+      "file": "WeaponDisplay-1.20.1-r.4.bl"
     }
   ]
 }

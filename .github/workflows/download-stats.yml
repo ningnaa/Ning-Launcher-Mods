@@ -24,6 +24,8 @@ jobs:
           sparse-checkout: |
             .github
             index.json
+            index-v2.json
+            catalog-parts
             stats.json
           sparse-checkout-cone-mode: false
       - name: Count downloads

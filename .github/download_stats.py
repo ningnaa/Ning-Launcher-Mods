@@ -27,6 +27,8 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+import catalog_index
+
 REPO = os.environ.get("GITHUB_REPOSITORY", "ningnaa/Ning-Launcher-Mods")
 FORMAT = 1
 
@@ -166,7 +168,7 @@ def write(root: Path, downloads: dict[str, int], assets: dict | None = None) -> 
 
 def main() -> int:
     root = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(".")
-    index = json.loads((root / "index.json").read_text(encoding="utf-8"))
+    index = catalog_index.load(root)
     downloads, assets = accumulate(index, fetch_releases(), read_stats(root))
     changed = write(root, downloads, assets)
     print(f"{sum(downloads.values())} downloads em {len(downloads)} mods"

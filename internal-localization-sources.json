@@ -4360,6 +4360,104 @@
         "description_en-US.md",
         "changelog_en-US.md"
       ]
+    },
+    {
+      "id": "DancingWithTheDragon",
+      "uid": "bc7eaf6c-f680-4d0d-830f-a73825f394d5",
+      "version": "0.59.1",
+      "name": "与龙共舞",
+      "sha256": "5f482846c5cde9b9403819363db25ae7411db1d508da3e020765ec11d904861a",
+      "size": 2133127,
+      "file": "DancingWithTheDragon-0.59.1.bl",
+      "tag": "mod-DancingWithTheDragon-v0.59.1",
+      "authorPackageSha256": "83f6633ee97eb9ecb4a25bd88774f4cbcd288f2cb3b693380e61bc50a9d1a3ac",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-DancingWithTheDragon-v0.59.1/DancingWithTheDragon-0.59.1.bl",
+      "authorVersion": "0.59.1",
+      "license": "仅限非商业使用",
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "license.md"
+      ],
+      "change": "收录作者授权的移动版。"
+    },
+    {
+      "id": "celestial_scythe",
+      "uid": "01012865-7c45-455b-b16c-5ad0d94e52f9",
+      "version": "1.0.0-r.1",
+      "name": "天界使 A 包",
+      "sha256": "838c64e825c6798535fb91dd07f05f1412e78943603028db249625084533b7f3",
+      "size": 41095966,
+      "file": "celestial_scythe-1.0.0-r.1.bl",
+      "tag": "mod-celestial_scythe-v1.0.0-r.1",
+      "authorPackageSha256": "19b988ac77dc6be019ecc3db6de351f127952b309bd3943462978d5fb4f702a1",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-celestial_scythe-v1.0.0-r.1/celestial_scythe-1.0.0-r.1.bl",
+      "authorVersion": "1.0.0",
+      "license": "All Rights Reserved",
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "license.md",
+        "banner.png"
+      ],
+      "change": "收录作者授权的移动版，天界使双包需同时启用。"
+    },
+    {
+      "id": "FiveBosses",
+      "uid": "4b7e1a52-9c33-4f11-8f0b-7a2e3c5d6e21",
+      "version": "1.0.0-r.1",
+      "name": "天界使 B 包",
+      "sha256": "128bfbfcba7310b818000917666546f019df64c8f6c8fbce7e6e64c84008c23b",
+      "size": 41238110,
+      "file": "FiveBosses-1.0.0-r.1.bl",
+      "tag": "mod-FiveBosses-v1.0.0-r.1",
+      "authorPackageSha256": "38968b9b27fca1dac42047610832fcf8db381e8015d9c4657fa99486a024a02f",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-FiveBosses-v1.0.0-r.1/FiveBosses-1.0.0-r.1.bl",
+      "authorVersion": "1.0.0",
+      "license": "All Rights Reserved",
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "license.md",
+        "banner.png"
+      ],
+      "change": "收录作者授权的移动版，天界使双包需同时启用。"
+    },
+    {
+      "id": "cultivation-panel",
+      "uid": "62632ce5-9a7b-4cbf-b56c-cd5aabb86a67",
+      "version": "2.0.104",
+      "name": "重生之我在泰拉瑞亚获得种族系统",
+      "sha256": "1a2a0730f44a34112f2f4710c8f49d75302025d82c5612f72fa6c21eac5a540e",
+      "size": 14126861,
+      "file": "cultivation-panel-2.0.104.bl",
+      "tag": "mod-cultivation-panel-v2.0.104",
+      "authorPackageSha256": "39da1c2ada661e43c062563c89be9e145fb3f2b519e52152442d8a478f54def0",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-cultivation-panel-v2.0.104/cultivation-panel-2.0.104.bl",
+      "authorVersion": "2.0.104",
+      "license": "MIT",
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "license.md"
+      ],
+      "change": "收录作者授权的移动版。"
     }
   ],
   "authorChineseSources": {
@@ -5803,6 +5901,36 @@
       "size": 382670,
       "tag": "mod-WeaponDisplay-v1.20.1-r.4",
       "file": "WeaponDisplay-1.20.1-r.4.bl"
+    },
+    {
+      "id": "LittleWhale",
+      "uid": "3148f760-7bd9-401e-9b39-900912f76598",
+      "version": "1.1.8",
+      "name": "小肥鱼",
+      "sha256": "0ff94024525e32311cf99cfac2fd57cde08a59e353d0d3b8f5d8bdd5192da6bc",
+      "size": 7523126,
+      "file": "LittleWhale-1.1.8.bl",
+      "tag": "mod-LittleWhale-v1.1.8",
+      "authorPackageSha256": "0bc56179f077097814a90186c6a71ec3127acc9761a45a92092c591a680b8b32",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-LittleWhale-v1.1.8/LittleWhale-1.1.8.bl",
+      "authorVersion": "1.1.8",
+      "baseVersion": "1.1.7",
+      "originalSha256": "1f60fbea13de562a7f78f5327ed24d3713958ccca8b4f4f88bac3bc5b6f3bae6"
+    },
+    {
+      "id": "oath",
+      "uid": "3f9a1c62-8d47-4b1e-9a55-7c2e0d41b8f3",
+      "version": "10.34.23",
+      "name": "传说",
+      "sha256": "5b1a790665146ecbcfe36fdf83bd071b46eef7e67efc166e120891373a8c1067",
+      "size": 6499969,
+      "file": "oath-10.34.23.bl",
+      "tag": "mod-oath-v10.34.23",
+      "authorPackageSha256": "7b440cb7d3eb2bc304fdba0575ecba680f424bb0b34dcc07db9723e0bd00f157",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-oath-v10.34.23/oath-10.34.23.bl",
+      "authorVersion": "10.34.23",
+      "baseVersion": "10.30.4",
+      "originalSha256": "ff2772d574477be7a235c5aa4e46ebba6f309ac67473cd5594a0ec684b18e5f2"
     }
   ]
 }

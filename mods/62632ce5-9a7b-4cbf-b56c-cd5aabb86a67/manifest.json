@@ -1,0 +1,45 @@
+{
+  "uid": "62632ce5-9a7b-4cbf-b56c-cd5aabb86a67",
+  "id": "cultivation-panel",
+  "name": "重生之我在泰拉瑞亚获得种族系统",
+  "type": "mod",
+  "version": "2.0.104",
+  "authors": [
+    {
+      "name": "3分制作🤔",
+      "role": "开发"
+    }
+  ],
+  "category": "Armas",
+  "summary": "选择种族，体验不同形态与专属技能。修复贴地弹幕过早消失的问题。",
+  "license": "MIT",
+  "updated": "2026-12-19",
+  "blVersion": 2,
+  "gameVersion": [
+    301720,
+    301763
+  ],
+  "entry": "CultivationPanelMod.cs",
+  "dependencies": [],
+  "localizedNames": {
+    "zh-Hans": "重生之我在泰拉瑞亚获得种族系统",
+    "en-US": "Reborn: I Obtained a Race System in Terraria"
+  },
+  "localizedSummaries": {
+    "zh-Hans": "选择种族，体验不同形态与专属技能。修复贴地弹幕过早消失的问题。",
+    "en-US": "Choose a race and use its skills. Low-flying projectiles no longer count the ground as a wall."
+  },
+  "localizationEdition": {
+    "language": "zh-Hans",
+    "revision": 1,
+    "baseVersion": "1.9.2"
+  },
+  "description": "选择种族，体验不同形态与专属技能。修复贴地弹幕过早消失的问题。\n\n非人形状态可使用原版工具、方块和消耗品，不能使用普通武器。工具面板的切换功能当前停用。\n\n## 2.0.104 更新\n\n调整种族技能弹幕的地面与墙体判定。贴地飞行时不再把脚下地面计入穿墙次数，落回地面后正常消失。\n\n原作与维护 3分制作🤔。许可 MIT。\n",
+  "changelog": "## 重生之我在泰拉瑞亚获得种族系统 2.0.104（2026-12-19）\n\n调整种族技能弹幕的地面与墙体判定。贴地飞行时不再把脚下地面计入穿墙次数，落回地面后正常消失。\n\n非人形状态可使用原版工具、方块和消耗品，不能使用普通武器。工具面板的切换功能当前停用。 适用于 Terraria 1.4.6（301763）。\n\n原作与维护 3分制作🤔。许可 MIT。\n",
+  "localizedDescriptions": {
+    "zh-Hans": "选择种族，体验不同形态与专属技能。修复贴地弹幕过早消失的问题。\n\n非人形状态可使用原版工具、方块和消耗品，不能使用普通武器。工具面板的切换功能当前停用。\n\n## 2.0.104 更新\n\n调整种族技能弹幕的地面与墙体判定。贴地飞行时不再把脚下地面计入穿墙次数，落回地面后正常消失。\n\n原作与维护 3分制作🤔。许可 MIT。\n"
+  },
+  "localizedChangelogs": {
+    "zh-Hans": "## 重生之我在泰拉瑞亚获得种族系统 2.0.104（2026-12-19）\n\n调整种族技能弹幕的地面与墙体判定。贴地飞行时不再把脚下地面计入穿墙次数，落回地面后正常消失。\n\n非人形状态可使用原版工具、方块和消耗品，不能使用普通武器。工具面板的切换功能当前停用。 适用于 Terraria 1.4.6（301763）。\n\n原作与维护 3分制作🤔。许可 MIT。\n"
+  }
+}

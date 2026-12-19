@@ -6023,6 +6023,54 @@
       "authorVersion": "1.1.0",
       "baseVersion": "1.1.0",
       "originalSha256": "01a64bcd8370805eaf7f7c8b5111152c593615525cb9f5f012a6f7deed49110b"
+    },
+    {
+      "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
+      "id": "MagicStorage",
+      "name": "魔法存储",
+      "version": "0.7.0.11-r.17",
+      "file": "MagicStorage-0.7.0.11-r.17.bl",
+      "sha256": "e14e60d422fbb21c64f345c14e92e362cc94ec258d45746f640d714cb98da531",
+      "size": 1349424,
+      "tag": "mod-MagicStorage-v0.7.0.11-r.17",
+      "sourceSha256": "1071861d2ac27ebf71bc2b4c83dd8016ef7ae703e1285ddc56ef3bc6751fea40",
+      "change": "生态球可放进制作站。减少「全部存入」时重复查询配方造成的卡顿。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MagicStorage-v0.7.0.11-r.17/MagicStorage-0.7.0.11-r.17.bl",
+      "authorVersion": "0.7.0.11-r.16",
+      "baseVersion": "0.7.0.11-r.16",
+      "originalSha256": "6c253ac26b265c02ef563df565e809557bbf0d2c505e86ed73c144f861417972"
+    },
+    {
+      "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
+      "id": "ImproveGame",
+      "name": "更好的体验",
+      "version": "1.8.2-r.26",
+      "file": "ImproveGame-1.8.2-r.26.bl",
+      "sha256": "40057217cdd0b28340abecb2489875193eab0ba0c8f67b7401bd079327da4be4",
+      "size": 9345905,
+      "tag": "mod-ImproveGame-v1.8.2-r.26",
+      "sourceSha256": "03cbe5e525ecb4d5e7377d77246af90e0070f63546ceadf225bb9f3b9a74d538",
+      "change": "自动钓鱼机遇到缺失的物品或词缀时会暂存原记录，其他装备和渔获正常读取。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.26/ImproveGame-1.8.2-r.26.bl",
+      "authorVersion": "1.8.2-r.25",
+      "baseVersion": "1.8.2-r.25",
+      "originalSha256": "028dcdcf959e803f9596beabdebcbe6f015d69db64090cac6cc0a772cddd6fac"
+    },
+    {
+      "uid": "ee508d07-bbc9-564c-9c43-b842b9bdc1fc",
+      "id": "RecipeBrowser",
+      "name": "合成表（C#）",
+      "version": "0.12.0.3-r.6",
+      "file": "RecipeBrowser-0.12.0.3-r.6.bl",
+      "sha256": "d95274843c13c59cab181316201ec3a91c6e35f3af32ef487861f921cf90a487",
+      "size": 563054,
+      "tag": "mod-RecipeBrowser-v0.12.0.3-r.6",
+      "sourceSha256": "404992cc333eda4e7e44d5b54399d8a245e1d7a5edb92f7f5e550e8031bbe8f2",
+      "change": "优化进入世界时的合成表图标加载，减少集中创建绘图对象造成的开销。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-RecipeBrowser-v0.12.0.3-r.6/RecipeBrowser-0.12.0.3-r.6.bl",
+      "authorVersion": "0.12.0.3-r.5",
+      "baseVersion": "0.12.0.3-r.5",
+      "originalSha256": "cd30108be9c42d82d566af5683eda46172fe5946b1bcc1b2ba164da6de441ccf"
     }
   ]
 }

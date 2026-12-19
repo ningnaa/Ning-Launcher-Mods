@@ -2,7 +2,7 @@
   "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
   "id": "MagicStorage",
   "name": "魔法存储",
-  "version": "0.7.0.11-r.16",
+  "version": "0.7.0.11-r.17",
   "blVersion": 3,
   "entry": "MagicStorage.cs",
   "gameVersion": [
@@ -30,29 +30,29 @@
       "role": "JS 版移植与界面参考"
     }
   ],
-  "summary": "用存储核心和存储单元集中管理物品，并通过制作界面查询和制作配方。需要 absoluteAquarian Utilities。",
+  "summary": "生态球可放进制作站。减少「全部存入」时重复查询配方造成的卡顿。",
   "links": [
     {
       "title": "Steam 原作",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2563309347"
     }
   ],
-  "description": "用存储核心和存储单元集中管理物品，并通过制作界面查询和制作配方。需要 absoluteAquarian Utilities。\n\n## 魔法存储 0.7.0.11-r.16（2026-12-15）\n\n修复读档后部分相同物品因重复的旧记录分成多格显示的问题。不同词缀或附加属性的物品仍分开显示。\n\n适用于 Terraria 1.4.6（301763）。缺少来源模组时保留原有数据，不强制合并。需要 absoluteAquarian Utilities，联机请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。",
-  "updated": "2026-12-15",
+  "description": "通过存储核心和存储单元集中管理物品，在制作界面查询配方和合成。需要 absoluteAquarian Utilities 1.0.6.2-r.3。\n\n切换到「制作站」，点击右侧背包里的生态球安装一颗。要取回时，点选左侧已安装的生态球，再点击一次。\n\n## 魔法存储 0.7.0.11-r.17（2026-12-19）\n\n- 修复生态球无法放入制作站的问题。安装后可提供水、熔岩、蜂蜜、雪原、灵雾、篝火和恶魔祭坛的制作条件。取出后按剩余制作站重新计算。\n- 物品已收藏、同类制作站已安装或槽位已满时给出提示。\n- 优化「全部存入」后的配方刷新，减少批量移动物品时的卡顿。\n\n适用于 Terraria 1.4.6（301763）。需要 absoluteAquarian Utilities 1.0.6.2-r.3。联机时请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。移动版汉化与维护由柠版泰拉启动器负责。沿用 MIT 许可。\n",
+  "updated": "2026-12-19",
   "localizedNames": {
     "zh-Hans": "魔法存储"
   },
   "localizedSummaries": {
-    "zh-Hans": "用存储核心和存储单元集中管理物品，并通过制作界面查询和制作配方。需要 absoluteAquarian Utilities。"
+    "zh-Hans": "生态球可放进制作站。减少「全部存入」时重复查询配方造成的卡顿。"
   },
-  "modRuntime": "csharp",
   "license": "MIT",
-  "changelog": "## 魔法存储 0.7.0.11-r.16（2026-12-15）\n\n修复读档后部分相同物品因重复的旧记录分成多格显示的问题。不同词缀或附加属性的物品仍分开显示。\n\n适用于 Terraria 1.4.6（301763）。缺少来源模组时保留原有数据，不强制合并。需要 absoluteAquarian Utilities，联机请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。",
+  "changelog": "## 魔法存储 0.7.0.11-r.17（2026-12-19）\n\n- 修复生态球无法放入制作站的问题。安装后可提供水、熔岩、蜂蜜、雪原、灵雾、篝火和恶魔祭坛的制作条件。取出后按剩余制作站重新计算。\n- 物品已收藏、同类制作站已安装或槽位已满时给出提示。\n- 优化「全部存入」后的配方刷新，减少批量移动物品时的卡顿。\n\n适用于 Terraria 1.4.6（301763）。需要 absoluteAquarian Utilities 1.0.6.2-r.3。联机时请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。移动版汉化与维护由柠版泰拉启动器负责。沿用 MIT 许可。\n\n## 魔法存储 0.7.0.11-r.16（2026-12-15）\n\n修复读档后部分相同物品因重复的旧记录分成多格显示的问题。不同词缀或附加属性的物品仍分开显示。\n\n适用于 Terraria 1.4.6（301763）。缺少来源模组时保留原有数据，不强制合并。需要 absoluteAquarian Utilities，联机请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。\n",
   "localizedChangelogs": {
-    "zh-Hans": "## 魔法存储 0.7.0.11-r.16（2026-12-15）\n\n修复读档后部分相同物品因重复的旧记录分成多格显示的问题。不同词缀或附加属性的物品仍分开显示。\n\n适用于 Terraria 1.4.6（301763）。缺少来源模组时保留原有数据，不强制合并。需要 absoluteAquarian Utilities，联机请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。"
+    "zh-Hans": "## 魔法存储 0.7.0.11-r.17（2026-12-19）\n\n- 修复生态球无法放入制作站的问题。安装后可提供水、熔岩、蜂蜜、雪原、灵雾、篝火和恶魔祭坛的制作条件。取出后按剩余制作站重新计算。\n- 物品已收藏、同类制作站已安装或槽位已满时给出提示。\n- 优化「全部存入」后的配方刷新，减少批量移动物品时的卡顿。\n\n适用于 Terraria 1.4.6（301763）。需要 absoluteAquarian Utilities 1.0.6.2-r.3。联机时请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。移动版汉化与维护由柠版泰拉启动器负责。沿用 MIT 许可。\n\n## 魔法存储 0.7.0.11-r.16（2026-12-15）\n\n修复读档后部分相同物品因重复的旧记录分成多格显示的问题。不同词缀或附加属性的物品仍分开显示。\n\n适用于 Terraria 1.4.6（301763）。缺少来源模组时保留原有数据，不强制合并。需要 absoluteAquarian Utilities，联机请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。\n"
   },
   "localizedDescriptions": {
-    "zh-Hans": "用存储核心和存储单元集中管理物品，并通过制作界面查询和制作配方。需要 absoluteAquarian Utilities。\n\n## 魔法存储 0.7.0.11-r.16（2026-12-15）\n\n修复读档后部分相同物品因重复的旧记录分成多格显示的问题。不同词缀或附加属性的物品仍分开显示。\n\n适用于 Terraria 1.4.6（301763）。缺少来源模组时保留原有数据，不强制合并。需要 absoluteAquarian Utilities，联机请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。原许可为 MIT。移动版汉化与维护由柠版泰拉启动器负责。"
+    "zh-Hans": "通过存储核心和存储单元集中管理物品，在制作界面查询配方和合成。需要 absoluteAquarian Utilities 1.0.6.2-r.3。\n\n切换到「制作站」，点击右侧背包里的生态球安装一颗。要取回时，点选左侧已安装的生态球，再点击一次。\n\n## 魔法存储 0.7.0.11-r.17（2026-12-19）\n\n- 修复生态球无法放入制作站的问题。安装后可提供水、熔岩、蜂蜜、雪原、灵雾、篝火和恶魔祭坛的制作条件。取出后按剩余制作站重新计算。\n- 物品已收藏、同类制作站已安装或槽位已满时给出提示。\n- 优化「全部存入」后的配方刷新，减少批量移动物品时的卡顿。\n\n适用于 Terraria 1.4.6（301763）。需要 absoluteAquarian Utilities 1.0.6.2-r.3。联机时请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。移动版汉化与维护由柠版泰拉启动器负责。沿用 MIT 许可。\n"
   },
-  "category": ""
+  "category": "",
+  "modRuntime": "csharp"
 }

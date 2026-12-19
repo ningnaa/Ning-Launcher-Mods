@@ -9,3 +9,12 @@
 开发：Poroboros、DT、Falco。美术：Thyreophora、g0ldyosh、bleamy、Poroboros。特别鸣谢：Kas。社区创意：reldandle、BrodstyToasty、KumaTerra、Paige、MothEggs。移动版汉化与维护：柠版泰拉启动器。
 
 本模组为玩家作品，与灾厄开发团队无关。原作者说明其开发工作已合并至 Catalyst。
+
+## 非官方灾厄鞭 1.2.2-r.10（2026-12-19）
+
+- 修复普通鞭子像长剑一样直线伸出的情况，挥动时按鞭子的弧线展开并收回。
+- 修正鞭子长度和命中范围异常，保留特殊鞭子的蓄力操作。
+
+适用于 Terraria 1.4.6（301763）。需要先启用灾厄本体。默认单摇杆布局下，凝胶双鞭的副攻击键可能无法使用。
+
+原作 Poroboros、DT、Falco。移动版汉化与维护由柠版泰拉启动器负责。保留原美术与社区贡献者署名，仅限非商业使用。

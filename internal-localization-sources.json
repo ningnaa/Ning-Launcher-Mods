@@ -4458,6 +4458,34 @@
         "license.md"
       ],
       "change": "收录作者授权的移动版。"
+    },
+    {
+      "uid": "c8e4a2b7-9f31-4d6e-a185-7b3d9c0f42e1",
+      "id": "SoulDevouringClaws",
+      "name": "噬魂魔爪",
+      "version": "4.2.0",
+      "file": "SoulDevouringClaws-4.2.0.bl",
+      "sha256": "b3d34638f37ab024491a0609808e62f321dddad998a2689c1c0bc11e05658d13",
+      "size": 4783965,
+      "tag": "mod-SoulDevouringClaws-v4.2.0",
+      "sourceSha256": "19fc52780ba151074256445cc8762aad429de548c7b34c63af705afad87c4b8d",
+      "change": "成长型召唤武器，包含五阶魔爪、双阵同召、双鞭共鸣、星尘龙鞭与 12 枚首领魂印。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SoulDevouringClaws-v4.2.0/SoulDevouringClaws-4.2.0.bl",
+      "authorVersion": "4.2.0",
+      "license": "仅限非商业使用",
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_zh-Hans.md",
+        "changelog.md",
+        "changelog_zh-Hans.md",
+        "license.md",
+        "banner.png",
+        "icon_small.png",
+        "authors/author_avatar.png"
+      ],
+      "authorPackageSha256": "19fc52780ba151074256445cc8762aad429de548c7b34c63af705afad87c4b8d"
     }
   ],
   "authorChineseSources": {
@@ -5931,6 +5959,70 @@
       "authorVersion": "10.34.23",
       "baseVersion": "10.30.4",
       "originalSha256": "ff2772d574477be7a235c5aa4e46ebba6f309ac67473cd5594a0ec684b18e5f2"
+    },
+    {
+      "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
+      "id": "ImproveGame",
+      "name": "更好的体验",
+      "version": "1.8.2-r.25",
+      "file": "ImproveGame-1.8.2-r.25.bl",
+      "sha256": "028dcdcf959e803f9596beabdebcbe6f015d69db64090cac6cc0a772cddd6fac",
+      "size": 9342576,
+      "tag": "mod-ImproveGame-v1.8.2-r.25",
+      "sourceSha256": "72c333000f4b1eb20a8921d25e5263b3b528cff5f62d0db49fd430f870f0b390",
+      "change": "修复开启无限仆从后反复重召、复活后越来越卡的问题。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.25/ImproveGame-1.8.2-r.25.bl",
+      "authorVersion": "1.8.2-r.24",
+      "baseVersion": "1.8.2-r.24",
+      "originalSha256": "4a01ea874f09b590635f2619079ed3c2e950caefb082ee393082216dabf7aec2"
+    },
+    {
+      "uid": "b220e16f-63d6-5e25-bfcc-ddd5758616d6",
+      "id": "WeaponDisplay",
+      "name": "武器展示",
+      "version": "1.20.1-r.5",
+      "file": "WeaponDisplay-1.20.1-r.5.bl",
+      "sha256": "d48b3cee9962c5d9a0511a29cb15bd1728fe90c874a64b692be79b9dae8acb3e",
+      "size": 389252,
+      "tag": "mod-WeaponDisplay-v1.20.1-r.5",
+      "sourceSha256": "f69f7f41c6d56b665819fd1b8cd22b1537a889eb177a296e0ee39bd88d7835af",
+      "change": "改善模组武器背显和挥砍效果，保留武器原有的攻击动作与判定。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-WeaponDisplay-v1.20.1-r.5/WeaponDisplay-1.20.1-r.5.bl",
+      "authorVersion": "1.20.1-r.4",
+      "baseVersion": "1.20.1-r.4",
+      "originalSha256": "e9779b397f26a54dabdb1e8e9a0ade55984c51dc225cd4a18cfd3dbb6932287a"
+    },
+    {
+      "uid": "664d66bd-aa55-5437-b49f-285fbbfcb41b",
+      "id": "UnofficialCalamityWhips",
+      "name": "非官方灾厄鞭",
+      "version": "1.2.2-r.10",
+      "file": "UnofficialCalamityWhips-1.2.2-r.10.bl",
+      "sha256": "35d7ec9ea9bd1360946a1bd2ee348899d2c483794b9a03fea7ac92c6bae49d0f",
+      "size": 171942,
+      "tag": "mod-UnofficialCalamityWhips-v1.2.2-r.10",
+      "sourceSha256": "5fcec34ba6a8f33a2378d6ef9ffe5c1894c4377bcdefe5e071399c9cf41f055a",
+      "change": "修复普通鞭子挥动时轨迹异常的问题，鞭身、鞭梢和命中范围沿同一条弧线移动。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-UnofficialCalamityWhips-v1.2.2-r.10/UnofficialCalamityWhips-1.2.2-r.10.bl",
+      "authorVersion": "1.2.2-r.9",
+      "baseVersion": "1.2.2-r.9",
+      "originalSha256": "24772324388b18cc942d199ebce5fb2547aae08267f918ad3c35f1d9b7c3e67d"
+    },
+    {
+      "uid": "4263c59e-c464-4545-bb9b-550bc02f578c",
+      "id": "UiLayoutMove",
+      "name": "移动端UI",
+      "version": "1.1.0-r.1",
+      "file": "UiLayoutMove-1.1.0-r.1.bl",
+      "sha256": "e1a1897ac402ae785b57edca038ed7500ed52b8ede5e8e00772bb08eb11cab39",
+      "size": 1117184,
+      "tag": "mod-UiLayoutMove-v1.1.0-r.1",
+      "sourceSha256": "af24981a6898ce6d54775c19379ac3982bbec2c1a37a39ec72dba1ae0dd7c5d3",
+      "change": "修复再次进入世界后信息按钮位置上下颠倒的问题，改善切换布局时的稳定性。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-UiLayoutMove-v1.1.0-r.1/UiLayoutMove-1.1.0-r.1.bl",
+      "authorVersion": "1.1.0",
+      "baseVersion": "1.1.0",
+      "originalSha256": "01a64bcd8370805eaf7f7c8b5111152c593615525cb9f5f012a6f7deed49110b"
     }
   ]
 }

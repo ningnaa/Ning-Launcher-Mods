@@ -1,7 +1,7 @@
 {
   "uid": "c7ded378-30bb-5589-8a60-7504dbe0ea9e",
   "id": "TetraForge",
-  "name": "Terra Forge",
+  "name": "泰拉锻造（Terra Forge）",
   "version": "1.1.1",
   "authors": [
     {
@@ -23,5 +23,10 @@
   "updated": "2026-12-20",
   "category": "内容扩展",
   "description": "锻造成品按主材、器型与工艺命名，调整了部分链锤的出手与连续命中间隔。徒手用 3 份木材和 1 份凝胶制作《锻造手册》。\n\n原包仅标注支持运行库 301720。\n\n开发 gpt，制作 牢大。目录维护 柠版泰拉启动器。\n",
-  "license": "仅限非商业使用"
+  "license": "仅限非商业使用",
+  "localizedNames": {
+    "zh-Hans": "泰拉锻造（Terra Forge）",
+    "zh-CN": "泰拉锻造（Terra Forge）",
+    "en-US": "Terra Forge"
+  }
 }

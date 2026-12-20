@@ -1,3 +1,10 @@
+## 选择版本
+
+- **灾厄版 1.13.1**　使用上方「下载模组」按钮，需启用灾厄 2.2.4-r.27。
+- **普通版 1.6.3**　无需灾厄，含 10 套配件。[下载普通版](https://gitee.com/nigngng/Ning-Launcher-Mods/releases/download/catalog-20261030/SharkWorkshopVanilla-1.6.3.bl) · [备用下载](https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SharkWorkshopVanilla-v1.6.3/SharkWorkshopVanilla-1.6.3.bl)
+
+两个版本只能启用一个。普通版使用独立的物品标识，旧物品不会自动迁移。切换前请备份角色和世界。
+
 # 鲨系工坊 · 灾厄版 v1.13.1
 
 给迷你鲨和巨兽鲨装上枪口、瞄准镜、枪身、枪托、握把和弹匣。打开控件中的工坊，选部位即可装卸。枪身拆下后无法开火。弹匣决定主弹种，枪口不改变弹种。击败血肉墙后可安装副弹匣。

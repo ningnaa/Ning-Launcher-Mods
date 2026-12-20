@@ -4486,6 +4486,71 @@
         "authors/author_avatar.png"
       ],
       "authorPackageSha256": "19fc52780ba151074256445cc8762aad429de548c7b34c63af705afad87c4b8d"
+    },
+    {
+      "uid": "29128443-a03e-497f-9e2d-e2b7f060627b",
+      "id": "SharkWorkshop",
+      "name": "鲨系工坊 · 灾厄版",
+      "version": "1.13.1",
+      "file": "SharkWorkshop-1.13.1.bl",
+      "tag": "mod-SharkWorkshop-v1.13.1",
+      "sourceSha256": "0992fc9909e461df92cc55b749cb8a6403568e8e417720b823a294cc8152967f",
+      "change": "适配灾厄 2.2.4-r.27。噪声贴图尚未就绪时先显示工坊自身的顶点特效，稍后再加载贴图。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SharkWorkshop-v1.13.1/SharkWorkshop-1.13.1.bl",
+      "sha256": "9b2c5099bec3aea51784ecd701fa750a6fbf582a5385de2ed53dad7e9edf9b48",
+      "size": 3786156
+    },
+    {
+      "uid": "7ef08149-98d6-5584-9ada-1f85023d8fe3",
+      "id": "MinecraftVanilla",
+      "name": "minecraft",
+      "version": "1.1.4",
+      "file": "MinecraftVanilla-1.1.4.bl",
+      "tag": "mod-MinecraftVanilla-v1.1.4",
+      "sourceSha256": "cb0fc1a04be9272a21bd60059c735fcb54b09e636b7e27f1dd1eff66a8981909",
+      "change": "首次收录。探索 11 种结构，按房间寻找战利品。每座海底神殿都有海洋之心，还可重复使用祭坛召唤、访问商店、参与试炼与袭击。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MinecraftVanilla-v1.1.4/MinecraftVanilla-1.1.4.bl",
+      "sha256": "ff6eaec447039f6c98c433227f1184199734fc5ea2ebc9b344e9fdf3b07395f9",
+      "size": 7932811
+    },
+    {
+      "uid": "3148f760-7bd9-401e-9b39-900912f76598",
+      "id": "LittleWhale",
+      "name": "小肥鱼",
+      "version": "1.1.20",
+      "file": "LittleWhale-1.1.20.bl",
+      "tag": "mod-LittleWhale-v1.1.20",
+      "sourceSha256": "a9bbe3e417376acc18b36f6aa6812372b8d0a2e74a2e92ca4760ccec4d9e70cd",
+      "change": "修复主背包已满时，大胃袋一键取出或退回单堆物品会占用钱币栏、弹药栏的问题。放不下的物品继续留在大胃袋。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-LittleWhale-v1.1.20/LittleWhale-1.1.20.bl",
+      "sha256": "9a35993892f40c8080c2bc4466adfd1e6e9042ae42fc77af8afabe21c49ca6fa",
+      "size": 7548881
+    },
+    {
+      "uid": "745018a4-e74b-4535-9dbd-840892d6343b",
+      "id": "GuCultivation",
+      "name": "蛊真人修仙",
+      "version": "1.0.0",
+      "file": "GuCultivation-1.0.0.bl",
+      "tag": "mod-GuCultivation-v1.0.0",
+      "sourceSha256": "4dc867e5e1cfadccbb5d7236b5613da396ed3627536456ecbf34c17c8498b4da",
+      "change": "首次收录。夜间寻找发光的月兰花，用炼蛊炉炼制蛊虫。包含元石与八只蛊虫，攻击蛊会随境界提升而增强。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-GuCultivation-v1.0.0/GuCultivation-1.0.0.bl",
+      "sha256": "65a776e650b182efa5936a34896fc15f90249555a0c9f4d7e69ac0284a6169ed",
+      "size": 47696
+    },
+    {
+      "uid": "c7ded378-30bb-5589-8a60-7504dbe0ea9e",
+      "id": "TetraForge",
+      "name": "Terra Forge",
+      "version": "1.1.1",
+      "file": "TetraForge-1.1.1.bl",
+      "tag": "mod-TetraForge-v1.1.1",
+      "sourceSha256": "973de1d00088ae1d9312e6b84d180f0d6e24462c5de48a86ae44e8af95801bbc",
+      "change": "锻造成品按主材、器型与工艺命名，调整了部分链锤的出手与连续命中间隔。徒手用 3 份木材和 1 份凝胶制作《锻造手册》。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-TetraForge-v1.1.1/TetraForge-1.1.1.bl",
+      "sha256": "a4e5834854637a3370ab2c9379417825b7d9c574f6dac7b4ed93d4127743bf39",
+      "size": 29892605
     }
   ],
   "authorChineseSources": {

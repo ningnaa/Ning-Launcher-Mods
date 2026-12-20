@@ -1,0 +1,33 @@
+{
+  "uid": "7ef08149-98d6-5584-9ada-1f85023d8fe3",
+  "id": "MinecraftVanilla",
+  "name": "minecraft",
+  "version": "1.1.4",
+  "authors": [
+    {
+      "name": "GPT",
+      "role": "Mobile adaptation"
+    },
+    {
+      "name": "牢大"
+    }
+  ],
+  "summary": "Minecraft for NingLoader. Eleven structures with room-specific Terraria loot, a guaranteed Heart of the Sea in each monument, reusable altar summons, native shops, trials and raids.",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": [],
+  "entry": "MinecraftVanilla.dll",
+  "updated": "2026-12-20",
+  "category": "内容扩展",
+  "localizedNames": {
+    "zh-Hans": "我的世界（Minecraft）"
+  },
+  "localizedSummaries": {
+    "zh-Hans": "首次收录。探索 11 种结构，按房间寻找战利品。每座海底神殿都有海洋之心，还可重复使用祭坛召唤、访问商店、参与试炼与袭击。"
+  },
+  "description": "首次收录。探索 11 种结构，按房间寻找战利品。每座海底神殿都有海洋之心，还可重复使用祭坛召唤、访问商店、参与试炼与袭击。\n\n原包仅标注支持运行库 301720。\n\n制作 牢大，移动版适配 GPT。目录维护 柠版泰拉启动器。\n",
+  "license": "仅限非商业使用"
+}

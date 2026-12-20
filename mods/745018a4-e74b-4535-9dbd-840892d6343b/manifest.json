@@ -1,0 +1,22 @@
+{
+  "uid": "745018a4-e74b-4535-9dbd-840892d6343b",
+  "id": "GuCultivation",
+  "name": "蛊真人修仙",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "灵光"
+    },
+    {
+      "name": "myr"
+    }
+  ],
+  "type": "mod",
+  "category": "内容扩展",
+  "summary": "炼蛊成仙：炼蛊炉、夜里发光的月兰花与八只蛊虫，境界越高攻击蛊越强。",
+  "updated": "2026-12-20",
+  "blVersion": 3,
+  "entry": "GuCultivation.cs",
+  "description": "首次收录。夜间寻找发光的月兰花，用炼蛊炉炼制蛊虫。包含元石与八只蛊虫，攻击蛊会随境界提升而增强。\n\n需要支持 C# 源码模组的启动器。\n\n制作 灵光、myr。目录维护 柠版泰拉启动器。\n",
+  "license": "仅限非商业使用"
+}

@@ -2,8 +2,7 @@
   "uid": "be81ae6a-ac8a-4d23-bcd1-2bb8d056d37d",
   "id": "wmitf",
   "name": "Which Mod Is This From?",
-  "version": "1.0.0-ningzh.1",
-  "license": "MIT",
+  "version": "1.0.0-r.2",
   "authors": [
     {
       "name": "HilariousWalnut34",
@@ -24,9 +23,9 @@
       "role": "移动版汉化与维护"
     }
   ],
-  "category": "实用工具",
-  "summary": "When you look at a modded item, block or NPC, WMITF will show you the name of the mod which it came from.",
-  "updated": "2026-10-02",
+  "category": "Utility",
+  "summary": "仅对模组物品添加物品来源提示。",
+  "updated": "2026-12-21",
   "blVersion": 2,
   "gameVersion": [
     301720,
@@ -38,11 +37,21 @@
     "zh-Hans": "这来自哪个模组？"
   },
   "localizedSummaries": {
-    "zh-Hans": "查看模组物品、方块或 NPC 时，显示它们所属的模组名称。"
+    "zh-Hans": "仅对模组物品添加物品来源提示。"
   },
   "localizationEdition": {
     "language": "zh-Hans",
     "revision": 1,
     "baseVersion": "1.0.0"
+  },
+  "description": "查看模组物品、方块或 NPC 时显示来源模组名称。\n\n## 这来自哪个模组？ 1.0.0-r.2（2026-12-21）\n\n修正混装时物品归属提示的作用范围，原版物品不再套用模组物品的来源提示。\n\n适用 Terraria 运行库 301720。查看模组物品时可在提示中辨认来源。本次不调整方块和 NPC 的提示规则。\n\n原作 HilariousWalnut34。Bunny Loader 移植 GST378。移动版汉化与维护 柠版泰拉启动器。沿用 MIT 许可。",
+  "changelog": "## 这来自哪个模组？ 1.0.0-r.2（2026-12-21）\n\n修正混装时物品归属提示的作用范围，原版物品不再套用模组物品的来源提示。\n\n适用 Terraria 运行库 301720。查看模组物品时可在提示中辨认来源。本次不调整方块和 NPC 的提示规则。\n\n原作 HilariousWalnut34。Bunny Loader 移植 GST378。移动版汉化与维护 柠版泰拉启动器。沿用 MIT 许可。",
+  "license": "MIT",
+  "modRuntime": "js",
+  "localizedDescriptions": {
+    "zh-Hans": "查看模组物品、方块或 NPC 时显示来源模组名称。\n\n## 这来自哪个模组？ 1.0.0-r.2（2026-12-21）\n\n修正混装时物品归属提示的作用范围，原版物品不再套用模组物品的来源提示。\n\n适用 Terraria 运行库 301720。查看模组物品时可在提示中辨认来源。本次不调整方块和 NPC 的提示规则。\n\n原作 HilariousWalnut34。Bunny Loader 移植 GST378。移动版汉化与维护 柠版泰拉启动器。沿用 MIT 许可。"
+  },
+  "localizedChangelogs": {
+    "zh-Hans": "## 这来自哪个模组？ 1.0.0-r.2（2026-12-21）\n\n修正混装时物品归属提示的作用范围，原版物品不再套用模组物品的来源提示。\n\n适用 Terraria 运行库 301720。查看模组物品时可在提示中辨认来源。本次不调整方块和 NPC 的提示规则。\n\n原作 HilariousWalnut34。Bunny Loader 移植 GST378。移动版汉化与维护 柠版泰拉启动器。沿用 MIT 许可。"
   }
 }

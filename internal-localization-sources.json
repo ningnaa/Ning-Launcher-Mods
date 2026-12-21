@@ -6253,6 +6253,51 @@
       "authorVersion": "0.12.0.3-r.5",
       "baseVersion": "0.12.0.3-r.5",
       "originalSha256": "cd30108be9c42d82d566af5683eda46172fe5946b1bcc1b2ba164da6de441ccf"
+    },
+    {
+      "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
+      "id": "ImproveGame",
+      "name": "更好的体验",
+      "version": "1.8.2-r.27",
+      "file": "ImproveGame-1.8.2-r.27.bl",
+      "tag": "mod-ImproveGame-v1.8.2-r.27",
+      "sourceSha256": "5bc9eb03471500260c15c375b5330ad517170747fa8153b42931eac213eb09c0",
+      "change": "调整联机钓鱼机与储存交互，限制过高的堆叠设置。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.27/ImproveGame-1.8.2-r.27.bl",
+      "sha256": "21ae1a9a7397797260c52b9f260696c1bc43354343b50d1a9b73850861714751",
+      "size": 9344456,
+      "baseVersion": "1.8.2-r.26",
+      "originalSha256": "40057217cdd0b28340abecb2489875193eab0ba0c8f67b7401bd079327da4be4"
+    },
+    {
+      "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
+      "id": "MagicStorage",
+      "name": "魔法存储",
+      "version": "0.7.0.11-r.18",
+      "file": "MagicStorage-0.7.0.11-r.18.bl",
+      "tag": "mod-MagicStorage-v0.7.0.11-r.18",
+      "sourceSha256": "06f97770c5c37e65ac71ee8584b1b69a2e044b3b26522fc1fb84ca791a2ea082",
+      "change": "修正旧存档中存储组件分类，并减少单人存入物品时的重复复制。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MagicStorage-v0.7.0.11-r.18/MagicStorage-0.7.0.11-r.18.bl",
+      "sha256": "215d022554247cab81446251941b8b929019a996017851822ef825471f9ee803",
+      "size": 1348498,
+      "baseVersion": "0.7.0.11-r.17",
+      "originalSha256": "e14e60d422fbb21c64f345c14e92e362cc94ec258d45746f640d714cb98da531"
+    },
+    {
+      "uid": "be81ae6a-ac8a-4d23-bcd1-2bb8d056d37d",
+      "id": "wmitf",
+      "name": "这来自哪个模组？",
+      "version": "1.0.0-r.2",
+      "file": "wmitf-1.0.0-r.2.bl",
+      "tag": "mod-wmitf-v1.0.0-r.2",
+      "sourceSha256": "659fcc4193470ad9b5abd9363376ccbc4cf4f0173afa09c03880e32d350e1a83",
+      "change": "仅对模组物品添加物品来源提示。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-wmitf-v1.0.0-r.2/wmitf-1.0.0-r.2.bl",
+      "sha256": "0d7ef7cd8b9eaae1966d59d99bf68e0d181160ef04d56aa0883974b955ced253",
+      "size": 1003041,
+      "baseVersion": "1.0.0-ningzh.1",
+      "originalSha256": "fb56dc5c22da377570a5c99205a10a0b14f93798dbdf73de3d3a7e304b0920b8"
     }
   ]
 }

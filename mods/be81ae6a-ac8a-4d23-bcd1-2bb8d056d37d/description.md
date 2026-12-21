@@ -1,7 +1,9 @@
-﻿When you look at a modded item, block or NPC, WMITF will show you the name of the mod which it came from.
+查看模组物品、方块或 NPC 时显示来源模组名称。
 
-This can be useful if you're playing with lots of mods at once, or if you're a YouTuber and you want your viewers to see which mods you're using.
+## 这来自哪个模组？ 1.0.0-r.2（2026-12-21）
 
-(Inspired by the Minecraft mod WAILA by ProfMobius)
+修正混装时物品归属提示的作用范围，原版物品不再套用模组物品的来源提示。
 
-Also, big thanks to Pop000100 for maintaining the mod.
+适用 Terraria 运行库 301720。查看模组物品时可在提示中辨认来源。本次不调整方块和 NPC 的提示规则。
+
+原作 HilariousWalnut34。Bunny Loader 移植 GST378。移动版汉化与维护 柠版泰拉启动器。沿用 MIT 许可。

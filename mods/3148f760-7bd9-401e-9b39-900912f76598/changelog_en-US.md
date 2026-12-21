@@ -1,3 +1,7 @@
+## LittleWhale 1.1.25 (2026-12-21)
+
+Shared storage now requests a full snapshot on join and synchronizes changes through the server. Requires Terraria build 301763.
+
 # Changelog
 
 ## 1.1.20

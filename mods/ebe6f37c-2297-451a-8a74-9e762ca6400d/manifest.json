@@ -1,0 +1,45 @@
+{
+  "uid": "ebe6f37c-2297-451a-8a74-9e762ca6400d",
+  "id": "keybindbridge",
+  "name": "超级小欢欢键鼠适配",
+  "version": "2.9.1",
+  "blVersion": 3,
+  "entry": "keybindbridge.cs",
+  "gameVersion": [
+    301763,
+    301763
+  ],
+  "category": "工具",
+  "author": "DSH、超级小欢欢",
+  "authors": [
+    {
+      "name": "DSH",
+      "role": "作者"
+    },
+    {
+      "name": "超级小欢欢",
+      "role": "作者",
+      "avatar": "xiaohuanhuan_avatar.png"
+    }
+  ],
+  "license": "MIT",
+  "updated": "2026-12-21",
+  "summary": "把键盘或鼠标按键绑定到模组控件。移除 F8 开关和进世界时的聊天提示，可通过 /kb、/keybridge、/键位桥接、触控按钮或模组配置打开面板。",
+  "description": "![超级小欢欢](xiaohuanhuan.png)\n\n## 超级小欢欢键鼠适配 2.9.1（2026-12-21）\n\n把键盘或鼠标按键绑定到模组控件。移除 F8 开关和进世界时的聊天提示，可通过 /kb、/keybridge、/键位桥接、触控按钮或模组配置打开面板。\n\n适用 Terraria 运行库 301763。\n\n作者 DSH、超级小欢欢。目录维护 柠版泰拉启动器。",
+  "changelog": "## 超级小欢欢键鼠适配 2.9.1（2026-12-21）\n\n把键盘或鼠标按键绑定到模组控件。移除 F8 开关和进世界时的聊天提示，可通过 /kb、/keybridge、/键位桥接、触控按钮或模组配置打开面板。\n\n适用 Terraria 运行库 301763。\n\n作者 DSH、超级小欢欢。目录维护 柠版泰拉启动器。",
+  "dependencies": [],
+  "localizedNames": {
+    "zh-Hans": "超级小欢欢键鼠适配"
+  },
+  "localizedSummaries": {
+    "zh-Hans": "把键盘或鼠标按键绑定到模组控件。移除 F8 开关和进世界时的聊天提示，可通过 /kb、/keybridge、/键位桥接、触控按钮或模组配置打开面板。"
+  },
+  "avatar": "xiaohuanhuan_avatar.png",
+  "credits": "DSH、超级小欢欢",
+  "localizedDescriptions": {
+    "zh-Hans": "![超级小欢欢](xiaohuanhuan.png)\n\n## 超级小欢欢键鼠适配 2.9.1（2026-12-21）\n\n把键盘或鼠标按键绑定到模组控件。移除 F8 开关和进世界时的聊天提示，可通过 /kb、/keybridge、/键位桥接、触控按钮或模组配置打开面板。\n\n适用 Terraria 运行库 301763。\n\n作者 DSH、超级小欢欢。目录维护 柠版泰拉启动器。"
+  },
+  "localizedChangelogs": {
+    "zh-Hans": "## 超级小欢欢键鼠适配 2.9.1（2026-12-21）\n\n把键盘或鼠标按键绑定到模组控件。移除 F8 开关和进世界时的聊天提示，可通过 /kb、/keybridge、/键位桥接、触控按钮或模组配置打开面板。\n\n适用 Terraria 运行库 301763。\n\n作者 DSH、超级小欢欢。目录维护 柠版泰拉启动器。"
+  }
+}

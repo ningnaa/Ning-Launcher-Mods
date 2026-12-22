@@ -6324,6 +6324,19 @@
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.55/ImproveGame-1.8.2-r.55.bl",
       "size": 10210783,
       "sha256": "9efc7fbdce8edee0d2959df4c38c21ce6939ef69c598767da5c7d5db8087ca5d"
+    },
+    {
+      "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
+      "id": "ImproveGame",
+      "name": "更好的体验",
+      "version": "1.8.2-r.55.5",
+      "file": "ImproveGame-1.8.2-r.55.5.bl",
+      "tag": "mod-ImproveGame-v1.8.2-r.55.5",
+      "sourceSha256": "21ae1a9a7397797260c52b9f260696c1bc43354343b50d1a9b73850861714751",
+      "change": "恢复 r.27 的触屏操作和联机钓鱼机逻辑，不含 r.54、r.55 的内置键鼠适配。堆叠上限为 32767。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.55.5/ImproveGame-1.8.2-r.55.5.bl",
+      "size": 9344591,
+      "sha256": "18f544cfe0c7ad3994f648551230c75369e435d40dbbd8afbbb25a44159269be"
     }
   ]
 }

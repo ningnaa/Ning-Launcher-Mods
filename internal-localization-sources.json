@@ -6311,6 +6311,19 @@
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.54/ImproveGame-1.8.2-r.54.bl",
       "size": 10207249,
       "sha256": "42663f5b43b8ccefb463fa0e62199931caa1c5ab03f50c6dc34374cbda404dab"
+    },
+    {
+      "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
+      "id": "ImproveGame",
+      "name": "更好的体验",
+      "version": "1.8.2-r.55",
+      "file": "ImproveGame-1.8.2-r.55.bl",
+      "tag": "mod-ImproveGame-v1.8.2-r.55",
+      "sourceSha256": "e8c692d344d71a175f2bb06c34d9d06fe708222333efe8687198dbe6e8240d4d",
+      "change": "长按增益图标 0.5 秒开关控制器，减少背包误触。快速微光支持滑动列表和拖动进度条。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.55/ImproveGame-1.8.2-r.55.bl",
+      "size": 10210783,
+      "sha256": "9efc7fbdce8edee0d2959df4c38c21ce6939ef69c598767da5c7d5db8087ca5d"
     }
   ]
 }

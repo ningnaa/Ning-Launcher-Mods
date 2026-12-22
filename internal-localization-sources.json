@@ -6298,6 +6298,19 @@
       "size": 1003041,
       "baseVersion": "1.0.0-ningzh.1",
       "originalSha256": "fb56dc5c22da377570a5c99205a10a0b14f93798dbdf73de3d3a7e304b0920b8"
+    },
+    {
+      "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
+      "id": "ImproveGame",
+      "name": "更好的体验",
+      "version": "1.8.2-r.54",
+      "file": "ImproveGame-1.8.2-r.54.bl",
+      "tag": "mod-ImproveGame-v1.8.2-r.54",
+      "sourceSha256": "ea598b6e148f8489307f7f938c6c6ad63372b883255d0249db60d96a6f5e56d7",
+      "change": "内置键鼠绑定面板，支持触屏操作。改进增益控制器、配置搜索、药水袋拖放和快速开袋。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.54/ImproveGame-1.8.2-r.54.bl",
+      "size": 10207249,
+      "sha256": "42663f5b43b8ccefb463fa0e62199931caa1c5ab03f50c6dc34374cbda404dab"
     }
   ]
 }

@@ -5,3 +5,5 @@
 - [Steam 原作](https://steamcommunity.com/sharedfiles/filedetails/?id=2797518634)
 
 - 移动端操作参考《更好的体验》JS 1.2.2。移动端移植：榴莲只吃皮。移动端修改：OOO。
+
+- 键鼠适配 超级小欢欢、DSH

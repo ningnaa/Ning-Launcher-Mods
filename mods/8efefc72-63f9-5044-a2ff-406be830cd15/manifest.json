@@ -2,7 +2,7 @@
   "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
   "id": "MagicStorage",
   "name": "魔法存储",
-  "version": "0.7.0.11-r.18",
+  "version": "0.7.0.11-r.19",
   "blVersion": 3,
   "entry": "MagicStorage.cs",
   "gameVersion": [
@@ -30,28 +30,28 @@
       "role": "JS 版移植与界面参考"
     }
   ],
-  "summary": "修正旧存档中存储组件分类，并减少单人存入物品时的重复复制。",
+  "summary": "连续存入物品时合并重复的配方刷新请求，减少重复计算。",
   "links": [
     {
       "title": "Steam 原作",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2563309347"
     }
   ],
-  "description": "通过存储核心和存储单元集中管理物品，在制作界面查询配方和合成。生态球可放入制作站，点选已安装的生态球可以取回。\n\n## 魔法存储 0.7.0.11-r.18（2026-12-21）\n\n- 修复读取旧存档时普通存储单元被错误列入远程访问和环境访问列表的问题。\n- 单人存入物品时减少不必要的物品复制，保留数量校验。\n\n适用 Terraria 运行库 301763。需要 absoluteAquarian Utilities 1.0.6.2-r.3。更新前请备份角色、世界及模组附档，联机各端请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。移动版汉化与维护 柠版泰拉启动器。沿用 MIT 许可。",
-  "updated": "2026-12-21",
+  "description": "通过存储核心和存储单元集中管理物品，在制作界面查询配方和合成。生态球可放入制作站，点选已安装的生态球可以取回。\n\n## 魔法存储 0.7.0.11-r.19（2026-12-22）\n\n- 修复连续存入物品时同一配方被反复加入刷新列表的问题。涉及多个材料或制作站的同一配方只需刷新一次。\n\n适用于 Terraria 1.4.6（301763），需要 absoluteAquarian Utilities 1.0.6.2-r.3。更新前请备份角色、世界及模组附档，联机各端请使用相同版本。\n\n原作 · absoluteAquarian & Contributors\n\n移动界面参考 · Bloa、Titan camera 的 JS 版移植\n\n移动版汉化与维护 · 柠版泰拉启动器\n\n沿用 MIT 许可。",
+  "updated": "2026-12-22",
   "localizedNames": {
     "zh-Hans": "魔法存储"
   },
   "localizedSummaries": {
-    "zh-Hans": "修正旧存档中存储组件分类，并减少单人存入物品时的重复复制。"
+    "zh-Hans": "连续存入物品时合并重复的配方刷新请求，减少重复计算。"
   },
   "license": "MIT",
-  "changelog": "## 魔法存储 0.7.0.11-r.18（2026-12-21）\n\n- 修复读取旧存档时普通存储单元被错误列入远程访问和环境访问列表的问题。\n- 单人存入物品时减少不必要的物品复制，保留数量校验。\n\n适用 Terraria 运行库 301763。需要 absoluteAquarian Utilities 1.0.6.2-r.3。更新前请备份角色、世界及模组附档，联机各端请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。移动版汉化与维护 柠版泰拉启动器。沿用 MIT 许可。",
+  "changelog": "## 魔法存储 0.7.0.11-r.19（2026-12-22）\n\n- 修复连续存入物品时同一配方被反复加入刷新列表的问题。涉及多个材料或制作站的同一配方只需刷新一次。\n\n适用于 Terraria 1.4.6（301763），需要 absoluteAquarian Utilities 1.0.6.2-r.3。更新前请备份角色、世界及模组附档，联机各端请使用相同版本。\n\n原作 · absoluteAquarian & Contributors\n\n移动界面参考 · Bloa、Titan camera 的 JS 版移植\n\n移动版汉化与维护 · 柠版泰拉启动器\n\n沿用 MIT 许可。\n\n## 魔法存储 0.7.0.11-r.18（2026-12-21）\n\n- 修复读取旧存档时普通存储单元被错误列入远程访问和环境访问列表的问题。\n- 单人存入物品时减少不必要的物品复制，保留数量校验。\n\n适用 Terraria 运行库 301763。需要 absoluteAquarian Utilities 1.0.6.2-r.3。更新前请备份角色、世界及模组附档，联机各端请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。移动版汉化与维护 柠版泰拉启动器。沿用 MIT 许可。",
   "localizedChangelogs": {
-    "zh-Hans": "## 魔法存储 0.7.0.11-r.18（2026-12-21）\n\n- 修复读取旧存档时普通存储单元被错误列入远程访问和环境访问列表的问题。\n- 单人存入物品时减少不必要的物品复制，保留数量校验。\n\n适用 Terraria 运行库 301763。需要 absoluteAquarian Utilities 1.0.6.2-r.3。更新前请备份角色、世界及模组附档，联机各端请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。移动版汉化与维护 柠版泰拉启动器。沿用 MIT 许可。"
+    "zh-Hans": "## 魔法存储 0.7.0.11-r.19（2026-12-22）\n\n- 修复连续存入物品时同一配方被反复加入刷新列表的问题。涉及多个材料或制作站的同一配方只需刷新一次。\n\n适用于 Terraria 1.4.6（301763），需要 absoluteAquarian Utilities 1.0.6.2-r.3。更新前请备份角色、世界及模组附档，联机各端请使用相同版本。\n\n原作 · absoluteAquarian & Contributors\n\n移动界面参考 · Bloa、Titan camera 的 JS 版移植\n\n移动版汉化与维护 · 柠版泰拉启动器\n\n沿用 MIT 许可。\n\n## 魔法存储 0.7.0.11-r.18（2026-12-21）\n\n- 修复读取旧存档时普通存储单元被错误列入远程访问和环境访问列表的问题。\n- 单人存入物品时减少不必要的物品复制，保留数量校验。\n\n适用 Terraria 运行库 301763。需要 absoluteAquarian Utilities 1.0.6.2-r.3。更新前请备份角色、世界及模组附档，联机各端请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。移动版汉化与维护 柠版泰拉启动器。沿用 MIT 许可。"
   },
   "localizedDescriptions": {
-    "zh-Hans": "通过存储核心和存储单元集中管理物品，在制作界面查询配方和合成。生态球可放入制作站，点选已安装的生态球可以取回。\n\n## 魔法存储 0.7.0.11-r.18（2026-12-21）\n\n- 修复读取旧存档时普通存储单元被错误列入远程访问和环境访问列表的问题。\n- 单人存入物品时减少不必要的物品复制，保留数量校验。\n\n适用 Terraria 运行库 301763。需要 absoluteAquarian Utilities 1.0.6.2-r.3。更新前请备份角色、世界及模组附档，联机各端请使用相同版本。\n\n原作 absoluteAquarian & Contributors。移动界面参考 Bloa、Titan camera 的 JS 版移植。移动版汉化与维护 柠版泰拉启动器。沿用 MIT 许可。"
+    "zh-Hans": "通过存储核心和存储单元集中管理物品，在制作界面查询配方和合成。生态球可放入制作站，点选已安装的生态球可以取回。\n\n## 魔法存储 0.7.0.11-r.19（2026-12-22）\n\n- 修复连续存入物品时同一配方被反复加入刷新列表的问题。涉及多个材料或制作站的同一配方只需刷新一次。\n\n适用于 Terraria 1.4.6（301763），需要 absoluteAquarian Utilities 1.0.6.2-r.3。更新前请备份角色、世界及模组附档，联机各端请使用相同版本。\n\n原作 · absoluteAquarian & Contributors\n\n移动界面参考 · Bloa、Titan camera 的 JS 版移植\n\n移动版汉化与维护 · 柠版泰拉启动器\n\n沿用 MIT 许可。"
   },
   "category": "",
   "modRuntime": "csharp"

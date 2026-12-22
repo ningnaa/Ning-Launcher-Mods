@@ -6337,6 +6337,21 @@
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.55.5/ImproveGame-1.8.2-r.55.5.bl",
       "size": 9344591,
       "sha256": "18f544cfe0c7ad3994f648551230c75369e435d40dbbd8afbbb25a44159269be"
+    },
+    {
+      "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
+      "id": "MagicStorage",
+      "name": "魔法存储",
+      "version": "0.7.0.11-r.19",
+      "file": "MagicStorage-0.7.0.11-r.19.bl",
+      "sourceSha256": "f9bb645e1ef64be20a970eab507f92683946fb96bb3cf36e7b7632b59147920c",
+      "change": "连续存入物品时合并重复的配方刷新请求，减少重复计算。",
+      "sha256": "6f88e62d520996cfc62b87554452e81e6dd4484fcf31d2e68ca3a03858f427bd",
+      "size": 1348919,
+      "baseVersion": "0.7.0.11-r.18",
+      "originalSha256": "215d022554247cab81446251941b8b929019a996017851822ef825471f9ee803",
+      "tag": "mod-MagicStorage-v0.7.0.11-r.19",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MagicStorage-v0.7.0.11-r.19/MagicStorage-0.7.0.11-r.19.bl"
     }
   ]
 }

@@ -6352,6 +6352,76 @@
       "originalSha256": "215d022554247cab81446251941b8b929019a996017851822ef825471f9ee803",
       "tag": "mod-MagicStorage-v0.7.0.11-r.19",
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MagicStorage-v0.7.0.11-r.19/MagicStorage-0.7.0.11-r.19.bl"
+    },
+    {
+      "uid": "7c3f9a21-4d8e-4b6a-9f10-2e5c8d7a6b43",
+      "id": "extraaccessoryslots",
+      "name": "额外饰品槽（联机版）",
+      "version": "1.8.2",
+      "file": "extraaccessoryslots-1.8.2.bl",
+      "tag": "mod-extraaccessoryslots-v1.8.2",
+      "sourceSha256": "cefd2a163cc288e6e4de541c0310188b0d78506a15609d9c80bd951b8029a06e",
+      "change": "优化额外饰品槽。按当前世界的首领和事件进度解锁，每页 10 格，饰品随角色保存。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-extraaccessoryslots-v1.8.2/extraaccessoryslots-1.8.2.bl",
+      "size": 615542,
+      "sha256": "780097d17847bc8329c10b2eb286034603d8f0c61311c6bb8936417ba828a84c",
+      "baseVersion": "1.8.0"
+    },
+    {
+      "uid": "3148f760-7bd9-401e-9b39-900912f76598",
+      "id": "LittleWhale",
+      "name": "小肥鱼",
+      "version": "1.1.32",
+      "file": "LittleWhale-1.1.32.bl",
+      "tag": "mod-LittleWhale-v1.1.32",
+      "sourceSha256": "0459356bb7e32288278edb827b4ac4fea9759a8ad53c3f21e938bc8a06e7c9b0",
+      "change": "修复进入世界后打开商店或储物面板可能闪退的问题，调整触屏坐标与界面边界。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-LittleWhale-v1.1.32/LittleWhale-1.1.32.bl",
+      "size": 7546025,
+      "sha256": "febce96d1033772dfc3d867ce56a2f65c0fe4b3caef7976786977fd4a61f66df",
+      "baseVersion": "1.1.31"
+    },
+    {
+      "uid": "3f9a1c62-8d47-4b1e-9a55-7c2e0d41b8f3",
+      "id": "oath",
+      "name": "传说",
+      "version": "10.35.0",
+      "file": "oath-10.35.0.bl",
+      "tag": "mod-oath-v10.35.0",
+      "sourceSha256": "cc4b21c17bee3c14e18620124a73d3cd34954725d0c71ab66ef783829a39e56a",
+      "change": "更新誓约系列饰品与试炼内容。新角色随初始铜短剑获得誓约，击杀记录按角色保存。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-oath-v10.35.0/oath-10.35.0.bl",
+      "size": 6501535,
+      "sha256": "1a6cc34a8fa79b9b27f81b1ecf1e1e1af160b8185f7050e70e4cc4a650b592e5",
+      "baseVersion": "10.34.23"
+    },
+    {
+      "uid": "ebe6f37c-2297-451a-8a74-9e762ca6400d",
+      "id": "keybindbridge",
+      "name": "超级小欢欢键鼠适配",
+      "version": "2.9.4",
+      "file": "keybindbridge-2.9.4.bl",
+      "tag": "mod-keybindbridge-v2.9.4",
+      "sourceSha256": "455941dfea86c994712555c2388c56cfc2a07546e86aaa6c962dfe2a5ab96606",
+      "change": "修复键鼠绑定列表文字变暗和截断，支持触发 JS 模组控件。输入 /kb 打开设置。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-keybindbridge-v2.9.4/keybindbridge-2.9.4.bl",
+      "size": 853291,
+      "sha256": "b2dc70851328c46a86396c587a2cf4d1b43cef26a0655834ab826aeb445b7969",
+      "baseVersion": "2.9.1"
+    },
+    {
+      "uid": "62632ce5-9a7b-4cbf-b56c-cd5aabb86a67",
+      "id": "cultivation-panel",
+      "name": "重生之我在泰拉获得种族系统先行版",
+      "version": "2.0.303",
+      "file": "cultivation-panel-2.0.303.bl",
+      "tag": "mod-cultivation-panel-v2.0.303",
+      "sourceSha256": "14cbdeb5e04c4a6e80d44606247e0c9cc203f31f00eee2f72fa61136b36e41d7",
+      "change": "先行版新增人族科学家职业，提供召唤飞机、人机合一、高爆导弹、聚能炮、天基炮和可成长的电磁塔。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-cultivation-panel-v2.0.303/cultivation-panel-2.0.303.bl",
+      "size": 35974211,
+      "sha256": "d609b29150ef3847a3a4f20b2635ee8782616243fd2820cb824acd69e98c1768",
+      "baseVersion": "2.0.104"
     }
   ]
 }

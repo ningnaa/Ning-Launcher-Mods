@@ -1,3 +1,7 @@
+# Environment Bottle & QoL Suite (fgpt) 0.99.2-r.1 (2026-12-24)
+
+Mounts from missing mods stay in the character save and are excluded from rotation until those mods are restored. Reload the character to recover them. Mobile maintenance by 柠版泰拉启动器.
+
 # Environment Bottle & QoL Suite (fgpt) 0.99.2 (2026-12-18)
 
 Build arenas and blueprints, change biomes, browse Slime Shops and track damage. This version fixes unwanted dirt blocks during platform placement and restores the clear-area commands and touch controls.

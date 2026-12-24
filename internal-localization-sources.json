@@ -6618,6 +6618,34 @@
       "originalSha256": "0d8c4473a2ceb6b19eb86336bc024a86ef23f003ded7e5b6f5dbed41bde893d4",
       "change": "减少仓库物品较多时存入、取出和自动整理造成的停顿。按住存储、制作和材料列表中的物品图标可查看属性。",
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MagicStorage-v0.7.0.11-r.24/MagicStorage-0.7.0.11-r.24.bl"
+    },
+    {
+      "id": "WineFox",
+      "uid": "57ef4ff4-cafb-4e02-99db-9a2e4ae02491",
+      "name": "酒狐 NPC 仆从（C#）",
+      "version": "0.15.1-r.1",
+      "tag": "mod-WineFox-v0.15.1-r.1",
+      "file": "WineFox-0.15.1-r.1.bl",
+      "sha256": "f449f13d8030cfdee7d680364184399575dc2baceb79b9b6d485cea5a53f9557",
+      "size": 10410704,
+      "baseVersion": "0.15.1",
+      "originalSha256": "a59e3610a0fe518ef5c4dcc3c86ff71261d6030ebb224270235cf22458c90db4",
+      "change": "酒狐 NPC 仆从（柠版移植）。酒狐会跟随并保护主人，可使用近战、远程、魔法、鞭类与召唤武器协同作战，覆盖原版常规武器、弓与特殊弹药、火箭、蓄力/引导武器及独立 AI 近战（一般模组武器与常规右键切换模式暂不纳入；本次新增对灾厄模组（CalamityMod）潜行者、投掷类武器及部分护盾装备的可选适配，未安装灾厄模组时不影响原有玩法）；会自动使用召唤杖补满酒狐独立召唤栏，不影响玩家自己召唤，并适配哨兵、星辰守卫套装、帕鲁联动特殊召唤物与小肥鱼宠物联动（可在模组配置中关闭）。酒狐按自身装备计算战斗属性，同时同步主人的玩家 Buff。收回魂符时会立即清除酒狐补召的召唤物、哨兵、小肥鱼与星辰守卫等套装效果，重新召唤后可恢复正常接管。支持摸摸、喂食、好感度、语音台词、战斗中吃蛋糕、照明与弹幕闪避。模组包含酒狐魂符、随身储物、互动面板、支持滑动的任务系统、酒狐图鉴、武器槽与多件饰品。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-WineFox-v0.15.1-r.1/WineFox-0.15.1-r.1.bl"
+    },
+    {
+      "id": "LeafDance",
+      "uid": "ed204230-8fed-5f2e-8bd4-f33f51955e3e",
+      "name": "落叶飞舞（C#）",
+      "version": "0.13145.21.3-r.1",
+      "tag": "mod-LeafDance-v0.13145.21.3-r.1",
+      "file": "LeafDance-0.13145.21.3-r.1.bl",
+      "sha256": "c6644c36654ea4e086d12b324739f055798db51b6caf889e88a4eb3e272859e6",
+      "size": 44256132,
+      "baseVersion": "0.13145.21.3",
+      "originalSha256": "24c18f405231928ff46d30f25436eee7638532c3444b418cbd7ef0b81d95be25",
+      "change": "落叶飞舞（柠版移植）。以欲心能量施放忍术，装备眼类饰品并设置快捷键后可使用其能力，万花筒写轮眼可开启攻防强劲的须佐能乎；每位忍者大师都有专属名字，可接取任务或购买忍术与武器。当前版本保留原模组快捷键与键位配置，不显示自绘触屏按钮。原模组仍在开发中，内容可能继续更新。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-LeafDance-v0.13145.21.3-r.1/LeafDance-0.13145.21.3-r.1.bl"
     }
   ]
 }

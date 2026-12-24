@@ -6422,6 +6422,76 @@
       "size": 35974211,
       "sha256": "d609b29150ef3847a3a4f20b2635ee8782616243fd2820cb824acd69e98c1768",
       "baseVersion": "2.0.104"
+    },
+    {
+      "id": "MagicStorage",
+      "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
+      "name": "魔法存储",
+      "version": "0.7.0.11-r.21",
+      "tag": "mod-MagicStorage-v0.7.0.11-r.21",
+      "file": "MagicStorage-0.7.0.11-r.21.bl",
+      "sha256": "0d8c4473a2ceb6b19eb86336bc024a86ef23f003ded7e5b6f5dbed41bde893d4",
+      "size": 1352491,
+      "sourceSha256": "f36f4943ced2bb466a9823ce5c0e1dd7aba43272bc2191122a3a1d0f4fe1ec1f",
+      "baseVersion": "0.7.0.11-r.19",
+      "change": "背包与存储单元共享制作材料，普通制作成品优先进背包。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MagicStorage-v0.7.0.11-r.21/MagicStorage-0.7.0.11-r.21.bl"
+    },
+    {
+      "id": "AutoReroll",
+      "uid": "d30bf135-6abd-586d-b1be-25212bffb475",
+      "name": "自动重铸",
+      "version": "2024.8.31-r.4",
+      "tag": "mod-AutoReroll-v2024.8.31-r.4",
+      "file": "AutoReroll-2024.8.31-r.4.bl",
+      "sha256": "c966adfd40b15b40d8e979308860b01e56176cf945c6e9be76ae60a4c3f99e9a",
+      "size": 75289,
+      "sourceSha256": "b1f19761c76a981c6f1b9f18a6735988659b7ad3bfcabb6fe0716ec095902315",
+      "baseVersion": "2024.8.31-r.3",
+      "change": "修复连续重铸丢失旧词缀的问题，预览不再触发重铸效果。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AutoReroll-v2024.8.31-r.4/AutoReroll-2024.8.31-r.4.bl"
+    },
+    {
+      "id": "ImproveGame",
+      "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
+      "name": "更好的体验",
+      "version": "1.8.2-r.56",
+      "tag": "mod-ImproveGame-v1.8.2-r.56",
+      "file": "ImproveGame-1.8.2-r.56.bl",
+      "sha256": "d8fba597923db287db282924b0d22900dcff52226ce3ffa902c7dfa85e115467",
+      "size": 9347299,
+      "sourceSha256": "853960a7935e3e46b39185592103c144204506e419b3c23c65c548fa0adee431",
+      "baseVersion": "1.8.2-r.55.5",
+      "change": "修正刷怪倍率和天气控制，改进背包与储物界面的鼠标拖动。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ImproveGame-v1.8.2-r.56/ImproveGame-1.8.2-r.56.bl"
+    },
+    {
+      "id": "AlchemistNPCLite",
+      "uid": "083e57c8-3d2a-5da6-abbc-0cda2f57ad2f",
+      "name": "炼金术师 NPC 精简版（C#）",
+      "version": "1.9.9-r.5",
+      "tag": "mod-AlchemistNPCLite-v1.9.9-r.5",
+      "file": "AlchemistNPCLite-1.9.9-r.5.bl",
+      "sha256": "b357f461b33c43a1d902753fdc60713b399c27445262e954879e72717669bb64",
+      "size": 448468,
+      "sourceSha256": "0d35291991506bde004befa7bf909a9cffda160edd5136a51fdfe51fa897668b",
+      "baseVersion": "1.9.9-r.4",
+      "change": "修正操作员切换到模组宝藏袋商店时的商品显示。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AlchemistNPCLite-v1.9.9-r.5/AlchemistNPCLite-1.9.9-r.5.bl"
+    },
+    {
+      "id": "ProgressionJournal",
+      "uid": "7f4a6c2e-2d53-4b9a-9a57-0a2f6f8e5c31",
+      "name": "进度手册",
+      "version": "2.2.5.20-r.1",
+      "tag": "mod-ProgressionJournal-v2.2.5.20-r.1",
+      "file": "ProgressionJournal-2.2.5.20-r.1.bl",
+      "sha256": "c1a01d226bb3fe301169b1d9e0cb379b2dabd9f505ef125b9abb5935891b09dc",
+      "size": 6457508,
+      "sourceSha256": "a6eb378d69812ffdf3b4917037e95865d4c97675db40b029b409e93282bd65f1",
+      "baseVersion": "2.2.5.20",
+      "change": "修复打开进度手册时缺少滚动条图片导致正文和图标无法显示的问题。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ProgressionJournal-v2.2.5.20-r.1/ProgressionJournal-2.2.5.20-r.1.bl"
     }
   ]
 }

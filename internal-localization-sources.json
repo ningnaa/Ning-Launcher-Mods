@@ -6492,6 +6492,20 @@
       "baseVersion": "2.2.5.20",
       "change": "修复打开进度手册时缺少滚动条图片导致正文和图标无法显示的问题。",
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ProgressionJournal-v2.2.5.20-r.1/ProgressionJournal-2.2.5.20-r.1.bl"
+    },
+    {
+      "uid": "220ee262-bd14-55bf-8877-12b1fbe2474f",
+      "id": "HighFPSSupport",
+      "name": "高帧率支持",
+      "version": "0.6.6.5-r.3",
+      "file": "HighFPSSupport-0.6.6.5-r.3.bl",
+      "tag": "mod-HighFPSSupport-v0.6.6.5-r.3",
+      "sourceSha256": "ae5fae62bc13fcd71129b8259d1499fdaaffc9f9ece48e392ff007bda4ae7bf1",
+      "change": "在高刷新率屏幕上改善移动和动画的流畅度，支持帧率上限、指针刷新、单人变速与图格优化。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-HighFPSSupport-v0.6.6.5-r.3/HighFPSSupport-0.6.6.5-r.3.bl",
+      "size": 89762,
+      "sha256": "18a760658496247defb45b0c3e83b1f083d14b58506781e73516b5a6164ff3b9",
+      "baseVersion": "0.6.6.5"
     }
   ]
 }

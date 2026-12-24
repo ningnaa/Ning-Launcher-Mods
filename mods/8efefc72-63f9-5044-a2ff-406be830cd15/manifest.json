@@ -1,7 +1,7 @@
 {
   "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
   "id": "MagicStorage",
-  "name": "魔法存储",
+  "name": "魔法存储（C#）",
   "version": "0.7.0.11-r.21",
   "blVersion": 3,
   "entry": "MagicStorage.cs",
@@ -40,7 +40,7 @@
   "description": "通过存储核心和存储单元集中管理物品，在制作界面查询配方和合成。\n\n## 魔法存储 0.7.0.11-r.21（2026-12-24）\n\n- 打开以太制作单元时使用包内排序图标，修复界面报错关闭的问题。\n- 制作时优先使用存储单元的材料，再取背包中未收藏的材料。普通制作的成品优先放进背包，装不下的部分掉落在角色旁。\n- 修复递归制作时多份和最多制作只结算一份的问题，减少单件存入时的重复刷新。\n\n适用于柠版泰拉启动器 0.5.6.6 与 Terraria 1.4.6（301763）。需要前置 absoluteAquarian Utilities（SerousCommonLib）。\n\n原模组作者 · absoluteAquarian & Contributors\n\n移动版汉化与维护 · 柠版泰拉启动器\n\nJS 版移动界面参考 · Bloa\n\nJS 版移植与界面参考 · Titan camera",
   "updated": "2026-12-24",
   "localizedNames": {
-    "zh-Hans": "魔法存储"
+    "zh-Hans": "魔法存储（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "背包与存储单元共享制作材料，普通制作成品优先进背包。"

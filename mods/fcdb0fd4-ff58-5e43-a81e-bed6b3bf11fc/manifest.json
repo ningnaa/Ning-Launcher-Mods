@@ -30,7 +30,7 @@
   ],
   "localizedNames": {
     "zh-Hans": "掉落光柱（C#）",
-    "en-US": "Loot Beams (C# port)"
+    "en-US": "Loot Beams (C# port)（C#）"
   },
   "description": "按掉落物稀有度、价值和配置名单显示光柱、光晕与颜色。可关闭叠加绘制。\n\n# 掉落光柱（C#） 1.9.4.5-r.4\n\n日期：2026-12-11\n\n- 改善掉落光柱的物品、配置与显示处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- ChemAtDark（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
   "localizedSummaries": {

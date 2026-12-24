@@ -1,7 +1,7 @@
 {
   "uid": "ff473253-19a9-5430-b822-9cf4ed952608",
   "id": "DPSExtreme",
-  "name": "DPS 统计",
+  "name": "DPS 统计（C#）",
   "version": "0.5.3-r.2",
   "blVersion": 3,
   "entry": "DPSExtreme.cs",
@@ -35,7 +35,7 @@
   },
   "description": "查看每秒伤害、伤害来源、击杀与历史战斗数据。可用 /teamdps 或触控绑定打开面板。\n\n# DPS 统计 0.5.3-r.2\n\n日期：2026-12-11\n\n- 改善伤害统计及统计面板的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- jopojelly（原作者）\n- Hankan（原作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
   "localizedNames": {
-    "zh-Hans": "DPS 统计"
+    "zh-Hans": "DPS 统计（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "查看每秒伤害、伤害来源、击杀与历史战斗数据。可用 /teamdps 或触控绑定打开面板。"

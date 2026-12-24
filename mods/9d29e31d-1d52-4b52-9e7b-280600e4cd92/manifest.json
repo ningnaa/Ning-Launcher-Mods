@@ -1,7 +1,7 @@
 {
   "uid": "9d29e31d-1d52-4b52-9e7b-280600e4cd92",
   "id": "WhipTides",
-  "name": "千绳志 · 原版鞭子拓展",
+  "name": "千绳志 · 原版鞭子拓展（C#）",
   "version": "0.7.2",
   "authors": [
     {
@@ -21,8 +21,8 @@
   "dependencies": [],
   "summary": "八把召唤师鞭子，从孢灯索一路制作到能唤出虹门的天顶鞭。",
   "localizedNames": {
-    "zh-Hans": "千绳志 · 原版鞭子拓展",
-    "en-US": "Whip Tides"
+    "zh-Hans": "千绳志 · 原版鞭子拓展（C#）",
+    "en-US": "Whip Tides（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "八把召唤师鞭子，从孢灯索一路制作到能唤出虹门的天顶鞭。",

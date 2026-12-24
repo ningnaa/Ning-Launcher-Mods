@@ -1,9 +1,9 @@
 {
   "uid": "3148f760-7bd9-401e-9b39-900912f76598",
   "id": "LittleWhale",
-  "name": "小肥鱼",
+  "name": "小肥鱼（C#）",
   "localizedNames": {
-    "zh-Hans": "小肥鱼"
+    "zh-Hans": "小肥鱼（C#）"
   },
   "version": "1.1.32",
   "authors": [

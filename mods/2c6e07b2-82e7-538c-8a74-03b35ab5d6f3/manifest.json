@@ -1,7 +1,7 @@
 {
   "uid": "2c6e07b2-82e7-538c-8a74-03b35ab5d6f3",
   "id": "fgpt",
-  "name": "环境瓶与全能辅助 (fgpt)",
+  "name": "环境瓶与全能辅助 (fgpt)（C#）",
   "type": "mod",
   "version": "0.99.2",
   "authors": [
@@ -28,7 +28,7 @@
   "entry": "fgpt.cs",
   "dependencies": [],
   "localizedNames": {
-    "zh-Hans": "环境瓶与全能辅助 (fgpt)"
+    "zh-Hans": "环境瓶与全能辅助 (fgpt)（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "环境瓶、蓝图建造、史莱姆商店与伤害统计。本版修复平台误铺泥土、清理指令失效和触屏操作问题。"

@@ -1,0 +1,46 @@
+{
+  "uid": "eaa41752-1a43-5371-880a-8dcd6fdfa255",
+  "id": "CalamityModMusic",
+  "name": "灾厄音乐（C#）",
+  "version": "2.1-r.17",
+  "blVersion": 3,
+  "entry": "CalamityModMusic.cs",
+  "gameVersion": [
+    301763,
+    301763
+  ],
+  "dependencies": [],
+  "authors": [
+    {
+      "name": "The Calamity Dev Team",
+      "role": "原模组作者"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
+    }
+  ],
+  "summary": "优化了 62 个灾厄音乐盒的中文名称和物品说明。",
+  "links": [
+    {
+      "title": "Steam 原作",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2824688266"
+    }
+  ],
+  "updated": "2026-12-01",
+  "description": "## 灾厄音乐 2.1-r.17（2026-12-01）\n\n- 优化了灾厄音乐盒的中文显示，补齐 62 个音乐盒的简体中文名称和物品说明。\n- 保留原曲名和音乐作者署名。\n\n适用于 Terraria 1.4.6 系列及兼容的柠版泰拉启动器。与灾厄本体一起启用时，可播放对应首领、群系和事件的音乐。\n\n原作 · The Calamity Dev Team\n\n移动版汉化与维护 · 柠版泰拉启动器\n\n曲目与创作者署名见模组内资料。",
+  "localizedNames": {
+    "zh-Hans": "灾厄音乐（C#）"
+  },
+  "localizedSummaries": {
+    "zh-Hans": "优化了 62 个灾厄音乐盒的中文名称和物品说明。"
+  },
+  "localizedDescriptions": {
+    "zh-Hans": "## 灾厄音乐 2.1-r.17（2026-12-01）\n\n- 优化了灾厄音乐盒的中文显示，补齐 62 个音乐盒的简体中文名称和物品说明。\n- 保留原曲名和音乐作者署名。\n\n适用于 Terraria 1.4.6 系列及兼容的柠版泰拉启动器。与灾厄本体一起启用时，可播放对应首领、群系和事件的音乐。\n\n原作 · The Calamity Dev Team\n\n移动版汉化与维护 · 柠版泰拉启动器\n\n曲目与创作者署名见模组内资料。"
+  },
+  "changelog": "## 灾厄音乐 2.1-r.17（2026-12-01）\n\n- 优化了灾厄音乐盒的中文显示，补齐 62 个音乐盒的简体中文名称和物品说明。\n- 保留原曲名和音乐作者署名。\n\n适用于 Terraria 1.4.6 系列及兼容的柠版泰拉启动器。与灾厄本体一起启用时，可播放对应首领、群系和事件的音乐。\n\n原作 · The Calamity Dev Team\n\n移动版汉化与维护 · 柠版泰拉启动器\n\n曲目与创作者署名见模组内资料。",
+  "localizedChangelogs": {
+    "zh-Hans": "## 灾厄音乐 2.1-r.17（2026-12-01）\n\n- 优化了灾厄音乐盒的中文显示，补齐 62 个音乐盒的简体中文名称和物品说明。\n- 保留原曲名和音乐作者署名。\n\n适用于 Terraria 1.4.6 系列及兼容的柠版泰拉启动器。与灾厄本体一起启用时，可播放对应首领、群系和事件的音乐。\n\n原作 · The Calamity Dev Team\n\n移动版汉化与维护 · 柠版泰拉启动器\n\n曲目与创作者署名见模组内资料。"
+  },
+  "license": "原作由 Azafure, LLC 保留所有权利"
+}

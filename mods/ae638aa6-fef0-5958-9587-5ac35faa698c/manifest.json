@@ -1,7 +1,7 @@
 {
   "uid": "ae638aa6-fef0-5958-9587-5ac35faa698c",
   "id": "CalamityMod",
-  "name": "灾厄（非官方移植）",
+  "name": "灾厄（非官方移植）（C#）",
   "version": "2.2.4-r.29",
   "author": "The Calamity Dev Team",
   "authors": [
@@ -26,7 +26,7 @@
   "entry": "CalamityMod.dll",
   "dependencies": [],
   "localizedNames": {
-    "zh-Hans": "灾厄（非官方移植）"
+    "zh-Hans": "灾厄（非官方移植）（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "包含首领、武器、群系和难度模式，保留摇杆瞄准与特效修复，修正部分 Boss Rush 联机同步问题。"

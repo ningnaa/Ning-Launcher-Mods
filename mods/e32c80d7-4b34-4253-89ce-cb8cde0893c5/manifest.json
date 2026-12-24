@@ -1,9 +1,9 @@
 {
   "uid": "e32c80d7-4b34-4253-89ce-cb8cde0893c5",
   "id": "ntemint",
-  "name": "异环辅助宠物团子",
+  "name": "异环辅助宠物团子（C#）",
   "localizedNames": {
-    "zh-Hans": "异环辅助宠物团子"
+    "zh-Hans": "异环辅助宠物团子（C#）"
   },
   "version": "0.32-r.1",
   "author": "欧阳小枫",

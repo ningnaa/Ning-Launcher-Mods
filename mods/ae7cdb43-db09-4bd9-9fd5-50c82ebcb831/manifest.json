@@ -1,10 +1,10 @@
 {
   "uid": "ae7cdb43-db09-4bd9-9fd5-50c82ebcb831",
   "id": "vanillasentryexpansion",
-  "name": "原版哨兵拓展",
+  "name": "原版哨兵拓展（C#）",
   "localizedNames": {
-    "zh-Hans": "原版哨兵拓展（Vanilla Sentry Expansion）",
-    "en-US": "Vanilla Sentry Expansion"
+    "zh-Hans": "原版哨兵拓展（Vanilla Sentry Expansion）（C#）",
+    "en-US": "Vanilla Sentry Expansion（C#）"
   },
   "version": "0.1.5-r.2",
   "author": "Sanshiki",

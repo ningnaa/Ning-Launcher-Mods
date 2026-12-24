@@ -38,16 +38,16 @@
   "id": "ContinentOfJourney",
   "icon": "icon.png",
   "localizedNames": {
-    "zh-CN": "旅人归途(C#)",
-    "zh-Hans": "旅人归途(C#)",
-    "en-US": "旅人归途(C#)"
+    "zh-CN": "旅人归途（C#）",
+    "zh-Hans": "旅人归途（C#）",
+    "en-US": "旅人归途（C#）"
   },
   "localizedSummaries": {
     "zh-CN": "探索雪地下的迷宫和世纪之花后的深渊，挑战 15 位首领。当前移植版请勿与灾厄同时启用。",
     "zh-Hans": "探索雪地下的迷宫和世纪之花后的深渊，挑战 15 位首领。当前移植版请勿与灾厄同时启用。",
     "en-US": "Explore the maze beneath the snow and the Abyss after Plantera. Face 15 bosses, including 11 with unique AI in Master Mode."
   },
-  "name": "旅人归途(C#)",
+  "name": "旅人归途（C#）",
   "summary": "探索雪地下的迷宫和世纪之花后的深渊，挑战 15 位首领。当前移植版请勿与灾厄同时启用。",
   "type": "mod",
   "uid": "9eaf9b12-c369-57fb-af8a-a8fed97700d8",

@@ -1,10 +1,10 @@
 {
   "uid": "39a69ae6-bf20-485e-a0a7-67c5e1c2844f",
   "id": "SpearToJavelin",
-  "name": "投掷长矛",
+  "name": "投掷长矛（C#）",
   "localizedNames": {
-    "zh-Hans": "投掷长矛",
-    "en-US": "Thrown Spears"
+    "zh-Hans": "投掷长矛（C#）",
+    "en-US": "Thrown Spears（C#）"
   },
   "summary": "把原版所有长矛改成可投掷标枪，并新增大量标枪、饰品、专属矛类武器与两种入侵。移动端移植版。",
   "localizedSummaries": {

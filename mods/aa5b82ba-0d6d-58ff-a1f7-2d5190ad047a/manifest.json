@@ -1,9 +1,9 @@
 {
   "uid": "aa5b82ba-0d6d-58ff-a1f7-2d5190ad047a",
   "id": "VanillaBossRework",
-  "name": "原版boss强化重置",
+  "name": "原版boss强化重置（C#）",
   "localizedNames": {
-    "zh-Hans": "原版boss强化重置"
+    "zh-Hans": "原版boss强化重置（C#）"
   },
   "version": "1.0.3",
   "authors": [

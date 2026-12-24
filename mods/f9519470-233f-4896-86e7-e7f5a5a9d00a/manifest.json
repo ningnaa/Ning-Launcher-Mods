@@ -1,10 +1,10 @@
 {
   "uid": "f9519470-233f-4896-86e7-e7f5a5a9d00a",
   "id": "TerrariaInGameWiki",
-  "name": "TerrariaInGameWiki",
+  "name": "TerrariaInGameWiki（C#）",
   "localizedNames": {
-    "zh-Hans": "游戏内Wiki",
-    "en-US": "Terraria In-Game Wiki"
+    "zh-Hans": "游戏内Wiki（C#）",
+    "en-US": "Terraria In-Game Wiki（C#）"
   },
   "version": "1.0.12.30",
   "authors": [

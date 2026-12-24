@@ -1,10 +1,10 @@
 {
   "uid": "35bcfa01-aa3f-4de9-b179-60994f8059a2",
   "id": "tonglingmod",
-  "name": "遇到问题就通灵",
+  "name": "遇到问题就通灵（C#）",
   "localizedNames": {
-    "zh-Hans": "遇到问题就通灵",
-    "en-US": "Summon When in Trouble"
+    "zh-Hans": "遇到问题就通灵（C#）",
+    "en-US": "Summon When in Trouble（C#）"
   },
   "version": "0.2.16",
   "author": "诺谛卡",

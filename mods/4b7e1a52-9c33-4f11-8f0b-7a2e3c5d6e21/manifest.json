@@ -1,9 +1,9 @@
 {
   "uid": "4b7e1a52-9c33-4f11-8f0b-7a2e3c5d6e21",
   "id": "FiveBosses",
-  "name": "天界使 B 包",
+  "name": "天界使 B 包（C#）",
   "localizedNames": {
-    "zh-Hans": "天界使 B 包"
+    "zh-Hans": "天界使 B 包（C#）"
   },
   "version": "1.0.0-r.1",
   "blVersion": 3,

@@ -1,7 +1,7 @@
 {
   "uid": "88185e1f-b5e9-540a-85d5-03f73ff919aa",
   "id": "GravityDontFlipScreen",
-  "name": "反重力不翻屏",
+  "name": "反重力不翻屏（C#）",
   "version": "1.4-r.2",
   "blVersion": 3,
   "entry": "GravityDontFlipScreen.cs",
@@ -44,7 +44,7 @@
     }
   ],
   "localizedNames": {
-    "zh-Hans": "反重力不翻屏"
+    "zh-Hans": "反重力不翻屏（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "反转重力时保持画面方向，并适配瞄准、智能光标、抓钩与其他互动。"

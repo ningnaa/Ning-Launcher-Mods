@@ -21,9 +21,9 @@
   "id": "SharkWorkshop",
   "license": "闭源 · 保留所有权利",
   "localizedNames": {
-    "en-US": "Twin Shark Workshop Calamity",
-    "zh-CN": "鲨系工坊",
-    "zh-Hans": "鲨系工坊"
+    "en-US": "Twin Shark Workshop Calamity（C#）",
+    "zh-CN": "鲨系工坊（C#）",
+    "zh-Hans": "鲨系工坊（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "改装迷你鲨和巨兽鲨。主下载为灾厄版，普通版请在描述页下载。",
@@ -31,7 +31,7 @@
     "en-US": "Six attachment slots, 18 sets and enemy drops for both sharks. Requires Calamity r27."
   },
   "modRuntime": "csharp",
-  "name": "鲨系工坊",
+  "name": "鲨系工坊（C#）",
   "summary": "改装迷你鲨和巨兽鲨。主下载为灾厄版，普通版请在描述页下载。",
   "type": "mod",
   "uid": "29128443-a03e-497f-9e2d-e2b7f060627b",

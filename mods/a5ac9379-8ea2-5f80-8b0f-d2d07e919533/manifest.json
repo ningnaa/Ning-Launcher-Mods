@@ -1,7 +1,7 @@
 {
   "uid": "a5ac9379-8ea2-5f80-8b0f-d2d07e919533",
   "id": "Luminance",
-  "name": "Luminance 光效前置库",
+  "name": "Luminance 光效前置库（C#）",
   "author": "Lucille Karma",
   "version": "1.0.14-r.2",
   "blVersion": 2,
@@ -12,7 +12,7 @@
   "entry": "Luminance.dll",
   "dependencies": [],
   "localizedNames": {
-    "zh-Hans": "Luminance 光效前置库"
+    "zh-Hans": "Luminance 光效前置库（C#）"
   },
   "authors": [
     {

@@ -1,7 +1,7 @@
 {
   "uid": "d30bf135-6abd-586d-b1be-25212bffb475",
   "id": "AutoReroll",
-  "name": "自动重铸",
+  "name": "自动重铸（C#）",
   "version": "2024.8.31-r.4",
   "blVersion": 3,
   "entry": "AutoReroll.cs",
@@ -41,7 +41,7 @@
   ],
   "license": "MIT",
   "localizedNames": {
-    "zh-Hans": "自动重铸"
+    "zh-Hans": "自动重铸（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "修复连续重铸丢失旧词缀的问题，预览不再触发重铸效果。"

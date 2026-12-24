@@ -1,7 +1,7 @@
 {
   "uid": "9b4f2a1c-3d5e-4b6a-9c8d-1e2f3a4b5c6d",
   "id": "defaultdash",
-  "name": "基础冲刺",
+  "name": "基础冲刺（C#）",
   "type": "mod",
   "version": "1.0.0-ningzh.1.fix.1.release.1",
   "authors": [
@@ -25,7 +25,7 @@
   "entry": "DefaultDash.cs",
   "dependencies": [],
   "localizedNames": {
-    "zh-Hans": "基础冲刺"
+    "zh-Hans": "基础冲刺（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "无需装备冲刺饰品即可使用基础冲刺。"

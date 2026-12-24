@@ -1,10 +1,10 @@
 {
   "uid": "7f4a6c2e-2d53-4b9a-9a57-0a2f6f8e5c31",
   "id": "ProgressionJournal",
-  "name": "ProgressionJournal",
+  "name": "ProgressionJournal（C#）",
   "localizedNames": {
-    "zh-Hans": "进度手册",
-    "en-US": "Progression Journal"
+    "zh-Hans": "进度手册（C#）",
+    "en-US": "Progression Journal（C#）"
   },
   "version": "2.2.5.20-r.1",
   "authors": [

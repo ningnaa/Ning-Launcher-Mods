@@ -1,7 +1,7 @@
 {
   "uid": "9b2f6a41-3c7d-4e58-a1b0-6d2c8f4e7a15",
   "id": "AltSummoner",
-  "name": "另类的召唤师",
+  "name": "另类的召唤师（C#）",
   "version": "1.3-r.2",
   "blVersion": 3,
   "gameVersion": [
@@ -51,6 +51,6 @@
     "zh-Hans": "立下召唤誓约后，同种召唤物与哨兵各保留一只。修复加载及初始化兼容问题。"
   },
   "localizedNames": {
-    "zh-Hans": "另类的召唤师"
+    "zh-Hans": "另类的召唤师（C#）"
   }
 }

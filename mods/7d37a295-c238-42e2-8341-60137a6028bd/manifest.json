@@ -1,7 +1,7 @@
 {
   "uid": "7d37a295-c238-42e2-8341-60137a6028bd",
   "id": "Scythe",
-  "name": "巨镰",
+  "name": "巨镰（C#）",
   "version": "0.4.0-r.1",
   "authors": [
     {
@@ -24,8 +24,8 @@
   "category": "武器",
   "summary": "《死亡细胞》巨镰：蓝刃与橙刃交替挥砍，第二击起必定暴击；刀光、粒子、音效全配齐，手感与 0.1.6 JS 版逐项对齐。",
   "localizedNames": {
-    "zh-Hans": "巨镰",
-    "en-US": "Scythe"
+    "zh-Hans": "巨镰（C#）",
+    "en-US": "Scythe（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "《死亡细胞》巨镰：蓝刃与橙刃交替挥砍，第二击起必定暴击；刀光、粒子、音效全配齐，手感与 0.1.6 JS 版逐项对齐。",

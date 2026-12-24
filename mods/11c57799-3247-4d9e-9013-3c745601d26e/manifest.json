@@ -1,10 +1,10 @@
 {
   "uid": "11c57799-3247-4d9e-9013-3c745601d26e",
   "id": "HattoriKatana",
-  "name": "服部的武士刀",
+  "name": "服部的武士刀（C#）",
   "localizedNames": {
-    "en-US": "Hattori's Katana",
-    "zh-Hans": "服部的武士刀"
+    "en-US": "Hattori's Katana（C#）",
+    "zh-Hans": "服部的武士刀（C#）"
   },
   "version": "1.7.4-r.2",
   "authors": [

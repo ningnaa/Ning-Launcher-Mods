@@ -1,7 +1,7 @@
 {
   "uid": "c6bef8e4-5c3f-47c7-ac5b-9e6b89b4f1ad",
   "id": "ShieldSin",
-  "name": "盾之罪",
+  "name": "盾之罪（C#）",
   "version": "0.7.3",
   "authors": [
     {
@@ -14,8 +14,8 @@
   "category": "装备",
   "summary": "把头盔、胸甲、护腿放进无限容量的寄存仓库即生效，套装走游戏原版逻辑可多套并存；新增七宗罪罪印：按玩法行为积累罪孽升级，五级圆满解锁专属效果，仓库护甲越多罪孽涨得越快。",
   "localizedNames": {
-    "zh-Hans": "盾之罪",
-    "en-US": "ShieldSin"
+    "zh-Hans": "盾之罪（C#）",
+    "en-US": "ShieldSin（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "把头盔、胸甲、护腿放进无限容量的寄存仓库即生效，套装走游戏原版逻辑可多套并存；新增七宗罪罪印：按玩法行为积累罪孽升级，五级圆满解锁专属效果，仓库护甲越多罪孽涨得越快。",

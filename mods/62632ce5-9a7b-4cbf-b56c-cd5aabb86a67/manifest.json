@@ -1,7 +1,7 @@
 {
   "uid": "62632ce5-9a7b-4cbf-b56c-cd5aabb86a67",
   "id": "cultivation-panel",
-  "name": "重生之我在泰拉获得种族系统先行版",
+  "name": "重生之我在泰拉获得种族系统先行版（C#）",
   "type": "mod",
   "version": "2.0.303",
   "authors": [
@@ -22,8 +22,8 @@
   "entry": "CultivationPanelMod.cs",
   "dependencies": [],
   "localizedNames": {
-    "zh-Hans": "重生之我在泰拉获得种族系统先行版",
-    "en-US": "Reborn: I Obtained a Race System in Terraria"
+    "zh-Hans": "重生之我在泰拉获得种族系统先行版（C#）",
+    "en-US": "Reborn: I Obtained a Race System in Terraria（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "先行版新增人族科学家职业，提供召唤飞机、人机合一、高爆导弹、聚能炮、天基炮和可成长的电磁塔。",

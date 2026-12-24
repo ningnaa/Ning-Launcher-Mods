@@ -1,9 +1,9 @@
 {
   "uid": "c8e4a2b7-9f31-4d6e-a185-7b3d9c0f42e1",
   "id": "SoulDevouringClaws",
-  "name": "噬魂魔爪",
+  "name": "噬魂魔爪（C#）",
   "localizedNames": {
-    "zh-Hans": "噬魂魔爪"
+    "zh-Hans": "噬魂魔爪（C#）"
   },
   "version": "4.2.0",
   "authors": [

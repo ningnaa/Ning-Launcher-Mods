@@ -1,10 +1,10 @@
 {
   "uid": "bc7eaf6c-f680-4d0d-830f-a73825f394d5",
   "id": "DancingWithTheDragon",
-  "name": "与龙共舞",
+  "name": "与龙共舞（C#）",
   "localizedNames": {
-    "zh-Hans": "与龙共舞",
-    "en-US": "Dancing With The Dragon"
+    "zh-Hans": "与龙共舞（C#）",
+    "en-US": "Dancing With The Dragon（C#）"
   },
   "version": "0.59.1",
   "authors": [

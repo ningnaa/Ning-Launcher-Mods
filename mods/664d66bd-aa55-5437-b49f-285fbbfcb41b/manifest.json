@@ -5,7 +5,7 @@
   "blVersion": 2,
   "entry": "UnofficialCalamityWhips.dll",
   "type": "mod",
-  "name": "非官方灾厄鞭",
+  "name": "非官方灾厄鞭（C#）",
   "modRuntime": "csharp",
   "author": "Unofficial Calamity Whips Team",
   "authors": [
@@ -35,8 +35,8 @@
     "ae638aa6-fef0-5958-9587-5ac35faa698c"
   ],
   "localizedNames": {
-    "zh-Hans": "非官方灾厄鞭",
-    "en-US": "Unofficial Calamity Whips"
+    "zh-Hans": "非官方灾厄鞭（C#）",
+    "en-US": "Unofficial Calamity Whips（C#）"
   },
   "summary": "修复普通鞭子挥动时轨迹异常的问题，鞭身、鞭梢和命中范围沿同一条弧线移动。",
   "localizedSummaries": {

@@ -1,7 +1,7 @@
 {
   "uid": "ffacb771-9540-5b79-bf9d-f28d8a3e705e",
   "id": "SilkyUIFramework",
-  "name": "SilkyUI",
+  "name": "SilkyUI（C#）",
   "version": "0.3.0-r.6",
   "blVersion": 3,
   "entry": "SilkyUIFramework.cs",
@@ -29,7 +29,7 @@
   ],
   "description": "# SilkyUI\n\n这是 C# 界面前置库。使用「更好的体验」时请与 1.8.2-r.23 配套更新，并保留完整的前置文件。\n\n## SilkyUI 0.3.0-r.6（2026-12-17）\n\n更换不兼容的界面依赖库，修复部分安卓设备无法加载 SilkyUI，导致「更好的体验」和「投掷长矛」等模组不能启用的问题。保留 GIF 图片支持。\n\n适用柠版泰拉启动器 0.5.6.1、Terraria 1.4.6（301763）。\n\n### 制作人员\n\n- 太阳照常升起（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
   "localizedNames": {
-    "zh-Hans": "SilkyUI"
+    "zh-Hans": "SilkyUI（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "为更好的体验等模组提供界面组件，修复部分安卓设备上依赖库加载失败的问题。"

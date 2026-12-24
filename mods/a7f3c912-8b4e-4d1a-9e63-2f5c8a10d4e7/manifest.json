@@ -1,7 +1,7 @@
 {
   "uid": "a7f3c912-8b4e-4d1a-9e63-2f5c8a10d4e7",
   "id": "MythicBows",
-  "name": "神穹之矢 (哈基米的弓类扩展)",
+  "name": "神穹之矢 (哈基米的弓类扩展)（C#）",
   "version": "1.2.0-r.1",
   "blVersion": 3,
   "gameVersion": [
@@ -34,7 +34,7 @@
   "entry": "MythicBows.cs",
   "updated": "2026-12-11",
   "localizedNames": {
-    "zh-Hans": "神穹之矢（哈基米的弓类扩展）"
+    "zh-Hans": "神穹之矢（哈基米的弓类扩展）（C#）"
   },
   "changelog": "# 神穹之矢（哈基米的弓类扩展） 1.2.0-r.1\n\n日期：2026-12-11\n\n- 改善弓类配置、持握绘制与手机按钮的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（统筹设计 & 创意总监）\n- 哈基米（程序开发 & 特效制作）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC-BY-NC-4.0。\n",
   "localizedChangelogs": {

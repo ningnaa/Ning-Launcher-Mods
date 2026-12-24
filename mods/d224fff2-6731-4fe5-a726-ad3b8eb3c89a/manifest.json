@@ -1,9 +1,9 @@
 {
   "uid": "d224fff2-6731-4fe5-a726-ad3b8eb3c89a",
   "id": "MeleeWeaponEffects",
-  "name": "近战特效修改",
+  "name": "近战特效修改（C#）",
   "localizedNames": {
-    "zh-Hans": "近战特效修改"
+    "zh-Hans": "近战特效修改（C#）"
   },
   "summary": "近战特效修改为可挥砍的近战武器增加刀光和打击反馈。",
   "localizedSummaries": {

@@ -1,10 +1,10 @@
 {
   "uid": "8f4c2d61-7a3e-4b95-a1c8-3d6e0f2b9a47",
   "id": "AutoWork",
-  "name": "自动打工",
+  "name": "自动打工（C#）",
   "localizedNames": {
-    "zh-Hans": "自动打工",
-    "en-US": "Auto Work"
+    "zh-Hans": "自动打工（C#）",
+    "en-US": "Auto Work（C#）"
   },
   "version": "0.16.4",
   "authors": [

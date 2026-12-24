@@ -1,7 +1,7 @@
 {
   "uid": "8a7c3d52-6b1e-4f0a-9c2d-3e5b7a1c9d20",
   "id": "BossSummonNoConsume",
-  "name": "召唤boss不消耗的召唤物",
+  "name": "召唤boss不消耗的召唤物（C#）",
   "version": "1.0.0",
   "blVersion": 3,
   "entry": "BossSummonNoConsume.cs",

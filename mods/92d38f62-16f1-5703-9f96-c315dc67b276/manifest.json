@@ -1,9 +1,9 @@
 {
   "uid": "92d38f62-16f1-5703-9f96-c315dc67b276",
   "id": "ADAPTIONWHEEL",
-  "name": "魔虚罗之轮与退魔之剑（咒术回战）",
+  "name": "魔虚罗之轮与退魔之剑（咒术回战）（C#）",
   "localizedNames": {
-    "zh-Hans": "魔虚罗之轮与退魔之剑（咒术回战）"
+    "zh-Hans": "魔虚罗之轮与退魔之剑（咒术回战）（C#）"
   },
   "version": "3.92.13",
   "authors": [

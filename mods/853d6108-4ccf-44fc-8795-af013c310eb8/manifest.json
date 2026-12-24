@@ -1,9 +1,9 @@
 {
   "uid": "853d6108-4ccf-44fc-8795-af013c310eb8",
   "id": "growableultimateweapons",
-  "name": "可成长终极武器",
+  "name": "可成长终极武器（C#）",
   "localizedNames": {
-    "zh-Hans": "可成长终极武器"
+    "zh-Hans": "可成长终极武器（C#）"
   },
   "version": "0.3.198-r.2",
   "author": "Dragon_BOI / 诺谛卡",

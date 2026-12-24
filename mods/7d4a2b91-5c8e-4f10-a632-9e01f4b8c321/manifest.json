@@ -1,7 +1,7 @@
 {
   "uid": "7d4a2b91-5c8e-4f10-a632-9e01f4b8c321",
   "id": "PolaroidMod",
-  "name": "拍立得",
+  "name": "拍立得（C#）",
   "version": "1.0.0",
   "blVersion": 3,
   "gameVersion": [

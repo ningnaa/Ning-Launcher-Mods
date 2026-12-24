@@ -1,7 +1,7 @@
 {
   "uid": "9b2f7c41-3a6d-4e58-b0c2-5d8e1f7a6c34",
   "id": "apexminionai",
-  "name": "Apex Minion AI",
+  "name": "Apex Minion AI（C#）",
   "type": "mod",
   "version": "2.3.5",
   "blVersion": 2,
@@ -12,7 +12,7 @@
   "entry": "ApexMinionAI.cs",
   "dependencies": [],
   "localizedNames": {
-    "zh-Hans": "原版召唤 AI 强化"
+    "zh-Hans": "原版召唤 AI 强化（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "只动 AI，不做武器：所有召唤物共享自动索敌、自动护主和远程半锁定；只把被吐槽的召唤物移动 AI 换成血蝙蝠式追击 + 致命球穿墙冲撞（致命球、矮人、蜘蛛、海盗、双子、乌鸦、黄蜂、小鬼、吸血鬼青蛙、史莱姆、雀、小雪怪）。血红法杖/刃杖/星尘细胞/沙漠虎/UFO 保留原生。"

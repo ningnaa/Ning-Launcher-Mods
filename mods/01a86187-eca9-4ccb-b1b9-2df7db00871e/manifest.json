@@ -1,10 +1,10 @@
 {
   "uid": "01a86187-eca9-4ccb-b1b9-2df7db00871e",
   "id": "MorePetsBar",
-  "name": "更多宠物栏（More Pets Slots）",
+  "name": "更多宠物栏（More Pets Slots）（C#）",
   "localizedNames": {
-    "zh-Hans": "更多宠物栏（More Pets Slots）",
-    "en-US": "More Pets Slots"
+    "zh-Hans": "更多宠物栏（More Pets Slots）（C#）",
+    "en-US": "More Pets Slots（C#）"
   },
   "version": "0.53",
   "authors": [

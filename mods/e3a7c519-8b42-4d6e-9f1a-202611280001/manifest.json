@@ -1,7 +1,7 @@
 {
   "uid": "e3a7c519-8b42-4d6e-9f1a-202611280001",
   "id": "PrismRoseblade",
-  "name": "错位·棱镜圣窗",
+  "name": "错位·棱镜圣窗（C#）",
   "version": "2.3.0-r.1",
   "blVersion": 3,
   "gameVersion": [
@@ -33,7 +33,7 @@
   ],
   "updated": "2026-12-11",
   "localizedNames": {
-    "zh-Hans": "错位·棱镜圣窗"
+    "zh-Hans": "错位·棱镜圣窗（C#）"
   },
   "description": "用 10 个玻璃合成一把棱镜大剑。支持六种镜式、可开关的棱镜领域，以及随 Boss 进度提升的九阶成长。\n\n# 错位·棱镜圣窗 2.3.0-r.1\n\n日期：2026-12-11\n\n- 改善棱镜圣窗持握弹幕与模组加载的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Design & Creative Director）\n- 哈基米（Code & Shader）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC BY-NC 4.0（除商用皆可）。\n",
   "localizedDescriptions": {

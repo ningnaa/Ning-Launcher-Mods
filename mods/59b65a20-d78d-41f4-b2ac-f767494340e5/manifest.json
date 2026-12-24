@@ -2,10 +2,10 @@
   "uid": "59b65a20-d78d-41f4-b2ac-f767494340e5",
   "id": "VanitySlots",
   "type": "mod",
-  "name": "衣甲同效",
+  "name": "衣甲同效（C#）",
   "localizedNames": {
-    "zh-Hans": "衣甲同效",
-    "en-US": "Vanity Slots"
+    "zh-Hans": "衣甲同效（C#）",
+    "en-US": "Vanity Slots（C#）"
   },
   "version": "2.0.0",
   "authors": [

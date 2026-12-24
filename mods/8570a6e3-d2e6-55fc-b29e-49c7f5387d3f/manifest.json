@@ -1,7 +1,7 @@
 {
   "uid": "8570a6e3-d2e6-55fc-b29e-49c7f5387d3f",
   "id": "VervCaves",
-  "name": "更好的洞穴",
+  "name": "更好的洞穴（C#）",
   "version": "1.1.7-r.5",
   "blVersion": 3,
   "entry": "VervCaves.cs",
@@ -43,8 +43,8 @@
     "workshopId": "3158254975"
   },
   "localizedNames": {
-    "zh-Hans": "更好的洞穴",
-    "en-US": "Better Caves"
+    "zh-Hans": "更好的洞穴（C#）",
+    "en-US": "Better Caves（C#）"
   },
   "updated": "2026-12-17",
   "dependencies": [],

@@ -1,7 +1,7 @@
 {
   "uid": "5fe1f7de-4d4d-5d7d-aeac-f59b113bfd37",
   "id": "Autofish",
-  "name": "自动钓鱼",
+  "name": "自动钓鱼（C#）",
   "version": "1.2.3-r.2",
   "blVersion": 3,
   "entry": "Autofish.cs",
@@ -41,7 +41,7 @@
   ],
   "license": "MIT",
   "localizedNames": {
-    "zh-Hans": "自动钓鱼"
+    "zh-Hans": "自动钓鱼（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "咬钩后自动收竿并再次抛竿。可固定抛点、按声呐分类过滤并续用钓鱼药水。首次仍需手动抛竿。"

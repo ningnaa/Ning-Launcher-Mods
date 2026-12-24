@@ -1,7 +1,7 @@
 {
   "uid": "f3c8a1d4-9e27-4b65-a103-202611260004",
   "id": "hakimichunk",
-  "name": "区块大亨 · 结界扩张生存 (Hakimi Chunklock)",
+  "name": "区块大亨 · 结界扩张生存 (Hakimi Chunklock)（C#）",
   "version": "1.0.0-r.1",
   "blVersion": 3,
   "gameVersion": [
@@ -34,7 +34,7 @@
   ],
   "entry": "hakimichunk.cs",
   "localizedNames": {
-    "zh-Hans": "区块大亨 · 结界扩张生存"
+    "zh-Hans": "区块大亨 · 结界扩张生存（C#）"
   },
   "changelog": "# 区块大亨 · 结界扩张生存 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善区块世界与配置处理的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（策划构想与监制）\n- 哈基米（主制作与代码实现）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：CC-BY-NC-4.0。\n",
   "localizedChangelogs": {

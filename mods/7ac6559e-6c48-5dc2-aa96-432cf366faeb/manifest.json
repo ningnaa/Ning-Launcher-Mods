@@ -1,7 +1,7 @@
 {
   "uid": "7ac6559e-6c48-5dc2-aa96-432cf366faeb",
   "id": "ImproveGame",
-  "name": "更好的体验",
+  "name": "更好的体验（C#）",
   "version": "1.8.2-r.56",
   "blVersion": 3,
   "entry": "ImproveGame.cs",
@@ -32,7 +32,7 @@
   "description": "提供背包管理、增益控制、天气调节、刷怪倍率和自动钓鱼等功能。\n\n## 更好的体验 1.8.2-r.56（2026-12-24）\n\n- 调整刷怪倍率时，撒旦军团传送门和史莱姆雨也会响应设置。联机时由房主执行。\n- 天气控制在灾厄酸雨期间保留事件所需的降雨，避免天气设置提前结束事件。\n- 背包、增益和储物面板支持鼠标左键拖动，保留触屏操作和联机钓鱼机逻辑。\n\n适用于柠版泰拉启动器 0.5.6.6 与 Terraria 1.4.6（301763）。需要前置 SilkyUIFramework。物品堆叠上限为 32767。移动操作参考榴莲只吃皮移植、OOO 修改的 JS 版。\n\n原模组作者 · 局长, Cyril, 夜谷紫幽, delete, Kaelis, Lacewing, Lastprismer, 合作一号, Reits, 中学生, 错数螺线, Zavarski, Pengolin\n\n移动版汉化与维护 · 柠版泰拉启动器",
   "updated": "2026-12-24",
   "localizedNames": {
-    "zh-Hans": "更好的体验"
+    "zh-Hans": "更好的体验（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "修正刷怪倍率和天气控制，改进背包与储物界面的鼠标拖动。"

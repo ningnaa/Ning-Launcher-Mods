@@ -1,7 +1,7 @@
 {
   "uid": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
   "id": "gojo",
-  "name": "咒术回战·先行版",
+  "name": "咒术回战·先行版（C#）",
   "type": "mod",
   "version": "1.0.44-r.1",
   "blVersion": 2,
@@ -12,8 +12,8 @@
   "entry": "GojoMod.cs",
   "dependencies": [],
   "localizedNames": {
-    "zh-Hans": "咒术回战·先行版",
-    "en-US": "Jujutsu Kaisen Preview"
+    "zh-Hans": "咒术回战·先行版（C#）",
+    "en-US": "Jujutsu Kaisen Preview（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "加入五条悟 Boss 和咒力系统，可解锁咒力附魔、简易领域和领域展延。"

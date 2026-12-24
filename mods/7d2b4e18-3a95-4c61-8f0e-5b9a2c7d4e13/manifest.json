@@ -1,10 +1,10 @@
 {
   "uid": "7d2b4e18-3a95-4c61-8f0e-5b9a2c7d4e13",
   "id": "AltSummonerTowerDefense",
-  "name": "另类召唤师-塔防联动扩展",
+  "name": "另类召唤师-塔防联动扩展（C#）",
   "localizedNames": {
-    "zh-Hans": "另类召唤师-塔防联动扩展",
-    "en-US": "AltSummoner - Tower Defense Addon"
+    "zh-Hans": "另类召唤师-塔防联动扩展（C#）",
+    "en-US": "AltSummoner - Tower Defense Addon（C#）"
   },
   "version": "1.1-r.1",
   "author": "木木Mokuzai",

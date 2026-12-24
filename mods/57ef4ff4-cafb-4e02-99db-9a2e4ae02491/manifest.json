@@ -1,10 +1,10 @@
 {
   "uid": "57ef4ff4-cafb-4e02-99db-9a2e4ae02491",
   "id": "WineFox",
-  "name": "WineFox",
+  "name": "WineFox（C#）",
   "localizedNames": {
-    "zh-Hans": "酒狐 NPC 仆从",
-    "en-US": "WineFox NPC Companion"
+    "zh-Hans": "酒狐 NPC 仆从（C#）",
+    "en-US": "WineFox NPC Companion（C#）"
   },
   "version": "0.15.1",
   "authors": [

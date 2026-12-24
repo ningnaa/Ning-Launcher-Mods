@@ -1,7 +1,7 @@
 {
   "uid": "220ee262-bd14-55bf-8877-12b1fbe2474f",
   "id": "HighFPSSupport",
-  "name": "高帧率支持",
+  "name": "高帧率支持（C#）",
   "version": "0.6.6.5-r.3",
   "blVersion": 3,
   "entry": "HighFPSSupport.cs",
@@ -46,8 +46,8 @@
   "updated": "2026-12-24",
   "license": "仅限非商业使用",
   "localizedNames": {
-    "zh-Hans": "高帧率支持",
-    "en-US": "High FPS Support"
+    "zh-Hans": "高帧率支持（C#）",
+    "en-US": "High FPS Support（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "在高刷新率屏幕上改善移动和动画的流畅度，支持帧率上限、指针刷新、单人变速与图格优化。"

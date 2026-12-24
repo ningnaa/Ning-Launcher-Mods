@@ -1,7 +1,7 @@
 {
   "uid": "7c1e5a52-3b0d-4c8e-9a41-5f2d6b8e1a93",
   "id": "spawncharm",
-  "name": "刷怪护符",
+  "name": "刷怪护符（C#）",
   "version": "1.0.0-r.1",
   "authors": [
     {
@@ -31,8 +31,8 @@
     "heading": "#FFE0D6"
   },
   "localizedNames": {
-    "en-US": "SpawnCharm",
-    "zh-Hans": "刷怪护符"
+    "en-US": "SpawnCharm（C#）",
+    "zh-Hans": "刷怪护符（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "把护符放入背包即可提高刷怪频率，可在模组配置中调节 1 至 100 倍。"

@@ -1,7 +1,7 @@
 {
   "uid": "58c34cfc-01a3-4c97-92d8-c7c8a4e253c4",
   "id": "StarBell",
-  "name": "星之铃",
+  "name": "星之铃（C#）",
   "version": "1.16.2",
   "author": "Reoarili",
   "authors": [
@@ -29,8 +29,8 @@
   "entry": "StarBell.dll",
   "dependencies": [],
   "localizedNames": {
-    "zh-Hans": "星之铃",
-    "en-US": "StarBell"
+    "zh-Hans": "星之铃（C#）",
+    "en-US": "StarBell（C#）"
   },
   "localizedSummaries": {
     "zh-Hans": "吹响繁星花笛即可召唤繁星少女。1.16.2 补充坠星获取方式、首领成长顺序和制作人员说明。每个世界只能获得一次花笛。",

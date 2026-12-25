@@ -3,16 +3,17 @@
   "id": "MeleeWeaponEffects",
   "name": "近战特效修改（C#）",
   "localizedNames": {
-    "zh-Hans": "近战特效修改（C#）"
+    "zh-Hans": "近战特效修改（C#）",
+    "en-US": "Melee Weapon Effects（C#）"
   },
   "summary": "近战特效修改为可挥砍的近战武器增加刀光和打击反馈。",
   "localizedSummaries": {
     "zh-Hans": "近战特效修改为可挥砍的近战武器增加刀光和打击反馈。",
     "en-US": "Adds classic slash visuals, hit feedback, charge attacks and mobile-friendly settings to melee weapons."
   },
-  "description": "## 近战特效修改 1.9.5（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301720 至 301763。WindMind（原版作者 / Original author）、小绿（手机端移植 / Mobile port）。\n\n近战特效修改为可挥砍的近战武器增加刀光和打击反馈。\n\n主要功能：\n- 经典刀光：为符合条件的近战剑添加序列帧挥砍刀光，并跟随武器颜色。\n- 交替挥砍：连续攻击时刀光方向交替，增强连击节奏。\n- 命中反馈：命中时提供短暂顿帧、方向性闪光、屏幕震动和击退反馈。\n- 蓄力斩：通过蓄力按钮释放更强的蓄力攻击。\n- 可调设置：刀光宽度、透明度、辉光、颜色、命中顿帧、震动和特效质量均可调整。\n- 轻量模式：为性能较弱的手机减少火花、尘土和额外画面反馈。\n- 气浪特效：可选的蓄力气浪效果，默认关闭。\n\n长矛、回旋镖、悠悠球、链球等非普通挥砍武器不会被接管；伤害判定和原版剑气保持独立。\n",
+  "description": "# 近战特效修改（C#） 1.9.7-r.1（2026-12-25）\n\n近战特效修改为可挥砍的近战武器增加刀光和打击反馈。\n\n主要功能：\n- 经典刀光：为符合条件的近战剑添加序列帧挥砍刀光，并跟随武器颜色。\n- 交替挥砍：连续攻击时刀光方向交替，增强连击节奏。\n- 命中反馈：命中时提供短暂顿帧、方向性闪光、屏幕震动和击退反馈。\n- 蓄力斩：通过蓄力按钮释放更强的蓄力攻击。\n- 可调设置：刀光宽度、透明度、辉光、颜色、命中顿帧、震动和特效质量均可调整。\n- 轻量模式：为性能较弱的手机减少火花、尘土和额外画面反馈。\n- 气浪特效：可选的蓄力气浪效果，默认关闭。\n\n长矛、回旋镖、悠悠球、链球等非普通挥砍武器不会被接管；伤害判定和原版剑气保持独立。\n\n原作 WindMind。移动端移植 小绿。移动版汉化与维护：柠版泰拉启动器。",
   "type": "mod",
-  "version": "1.9.5",
+  "version": "1.9.7-r.1",
   "authors": [
     {
       "name": "WindMind",
@@ -24,11 +25,15 @@
       "role": "手机端移植 / Mobile port",
       "color": "#6FE38A",
       "avatar": "authors/xiaolv.png"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
     }
   ],
   "category": "玩法",
   "license": "MIT",
-  "updated": "2026-12-14",
+  "updated": "2026-12-25",
   "blVersion": 3,
   "gameVersion": [
     301720,
@@ -42,12 +47,16 @@
       "url": "https://github.com/JonataOliveiraa/Bunny-Loader"
     }
   ],
+  "icon": "icon.png",
   "localizedDescriptions": {
-    "zh-Hans": "## 近战特效修改 1.9.5（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301720 至 301763。WindMind（原版作者 / Original author）、小绿（手机端移植 / Mobile port）。\n\n近战特效修改为可挥砍的近战武器增加刀光和打击反馈。\n\n主要功能：\n- 经典刀光：为符合条件的近战剑添加序列帧挥砍刀光，并跟随武器颜色。\n- 交替挥砍：连续攻击时刀光方向交替，增强连击节奏。\n- 命中反馈：命中时提供短暂顿帧、方向性闪光、屏幕震动和击退反馈。\n- 蓄力斩：通过蓄力按钮释放更强的蓄力攻击。\n- 可调设置：刀光宽度、透明度、辉光、颜色、命中顿帧、震动和特效质量均可调整。\n- 轻量模式：为性能较弱的手机减少火花、尘土和额外画面反馈。\n- 气浪特效：可选的蓄力气浪效果，默认关闭。\n\n长矛、回旋镖、悠悠球、链球等非普通挥砍武器不会被接管；伤害判定和原版剑气保持独立。\n"
+    "zh-Hans": "# 近战特效修改（C#） 1.9.7-r.1（2026-12-25）\n\n近战特效修改为可挥砍的近战武器增加刀光和打击反馈。\n\n主要功能：\n- 经典刀光：为符合条件的近战剑添加序列帧挥砍刀光，并跟随武器颜色。\n- 交替挥砍：连续攻击时刀光方向交替，增强连击节奏。\n- 命中反馈：命中时提供短暂顿帧、方向性闪光、屏幕震动和击退反馈。\n- 蓄力斩：通过蓄力按钮释放更强的蓄力攻击。\n- 可调设置：刀光宽度、透明度、辉光、颜色、命中顿帧、震动和特效质量均可调整。\n- 轻量模式：为性能较弱的手机减少火花、尘土和额外画面反馈。\n- 气浪特效：可选的蓄力气浪效果，默认关闭。\n\n长矛、回旋镖、悠悠球、链球等非普通挥砍武器不会被接管；伤害判定和原版剑气保持独立。\n\n原作 WindMind。移动端移植 小绿。移动版汉化与维护：柠版泰拉启动器。",
+    "zh-CN": "# 近战特效修改（C#） 1.9.7-r.1（2026-12-25）\n\n近战特效修改为可挥砍的近战武器增加刀光和打击反馈。\n\n主要功能：\n- 经典刀光：为符合条件的近战剑添加序列帧挥砍刀光，并跟随武器颜色。\n- 交替挥砍：连续攻击时刀光方向交替，增强连击节奏。\n- 命中反馈：命中时提供短暂顿帧、方向性闪光、屏幕震动和击退反馈。\n- 蓄力斩：通过蓄力按钮释放更强的蓄力攻击。\n- 可调设置：刀光宽度、透明度、辉光、颜色、命中顿帧、震动和特效质量均可调整。\n- 轻量模式：为性能较弱的手机减少火花、尘土和额外画面反馈。\n- 气浪特效：可选的蓄力气浪效果，默认关闭。\n\n长矛、回旋镖、悠悠球、链球等非普通挥砍武器不会被接管；伤害判定和原版剑气保持独立。\n\n原作 WindMind。移动端移植 小绿。移动版汉化与维护：柠版泰拉启动器。",
+    "en-US": "# Melee Weapon Effects (C#) 1.9.7-r.1 (2026-12-25)\n\nAdds slash visuals and hit feedback to eligible swinging melee weapons.\n\n## Features\n\n- Classic slash frames that follow the weapon's color, with alternating directions during combos.\n- Hit feedback including brief hitstop, directional flashes, screen shake and knockback feedback.\n- Charged attacks through the charge button, with optional charge-wave visuals disabled by default.\n- Adjustable slash width, opacity, glow, color, hitstop, screen shake and effect quality, plus a lightweight mode for lower-end phones.\n- Spears, boomerangs, yoyos, flails and other non-standard swing weapons are not taken over; damage and vanilla projectiles remain independent.\n\nOriginal mod by WindMind. Mobile port by 小绿. Mobile localization and maintenance by 柠版泰拉启动器."
   },
-  "changelog": "## 近战特效修改 1.9.5（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301720 至 301763。WindMind（原版作者 / Original author）、小绿（手机端移植 / Mobile port）。\n\n## 1.9.5\n- 更新模组功能描述。\n- 统一作者头像路径为 authors/xiaolv.png。\n",
+  "changelog": "## 近战特效修改（C#） 1.9.7-r.1（2026-12-25）\n\n本次发布同步上游 1.9.7，并适配柠版启动器 0.5.6.6。\n\n- 适配柠版启动器 0.5.6.6：补齐命中震屏与蓄力震屏支持，命中反馈更完整。\n- 优化蓄力气浪特效的绘制方式，降低大量特效同时出现时的绘制开销；功能仍按特效质量设置显示，不可用时保留原有画法。\n- 刀光数量统计、弹幕拦截和挥砍控制器改为只检查存活弹幕，减轻弹幕较多时的开销。\n- 修复作者头像显示，整理重复代码与过时说明；经典刀光、交替挥砍、命中顿帧、击退、蓄力斩、可调设置和轻量模式均保留，玩法与数值与 1.9.6 相同。\n- 长矛、回旋镖、悠悠球、链球等非普通挥砍武器不会被接管，伤害判定和原版剑气保持独立。\n\n适用 Terraria 1.4.6（301763）。原作 WindMind。移动端移植 小绿。移动版汉化与维护：柠版泰拉启动器。\n",
   "localizedChangelogs": {
-    "zh-Hans": "## 近战特效修改 1.9.5（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301720 至 301763。WindMind（原版作者 / Original author）、小绿（手机端移植 / Mobile port）。\n\n## 1.9.5\n- 更新模组功能描述。\n- 统一作者头像路径为 authors/xiaolv.png。\n"
+    "zh-Hans": "## 近战特效修改（C#） 1.9.7-r.1（2026-12-25）\n\n本次发布同步上游 1.9.7，并适配柠版启动器 0.5.6.6。\n\n- 适配柠版启动器 0.5.6.6：补齐命中震屏与蓄力震屏支持，命中反馈更完整。\n- 优化蓄力气浪特效的绘制方式，降低大量特效同时出现时的绘制开销；功能仍按特效质量设置显示，不可用时保留原有画法。\n- 刀光数量统计、弹幕拦截和挥砍控制器改为只检查存活弹幕，减轻弹幕较多时的开销。\n- 修复作者头像显示，整理重复代码与过时说明；经典刀光、交替挥砍、命中顿帧、击退、蓄力斩、可调设置和轻量模式均保留，玩法与数值与 1.9.6 相同。\n- 长矛、回旋镖、悠悠球、链球等非普通挥砍武器不会被接管，伤害判定和原版剑气保持独立。\n\n适用 Terraria 1.4.6（301763）。原作 WindMind。移动端移植 小绿。移动版汉化与维护：柠版泰拉启动器。\n",
+    "en-US": "## Melee Weapon Effects (C#) 1.9.7-r.1 (2026-12-25)\n\nThis release syncs upstream 1.9.7 and is rebuilt for Bunny Loader 0.5.6.6 on the mobile launcher.\n\n- Rebuilt with Bunny Loader 0.5.6.6 libraries; hit-stop screen shake and charge-attack screen shake now work through the updated screen-position dispatch.\n- Charge-wave effects now use batched GPU primitives, reducing draw overhead while keeping the effect-quality options and the previous fallback path.\n- Slash-cap counting, projectile blocking and swing-controller lookup now inspect live projectiles only, reducing work when many projectiles are active.\n- Fixed the author avatar and removed duplicate code and outdated notes. Classic slashes, alternating combos, hit feedback, charged attacks, settings and lightweight mode remain, with gameplay and values unchanged from 1.9.6.\n- Spears, boomerangs, yoyos, flails and other non-standard swing weapons remain untouched; damage handling and vanilla projectiles stay independent.\n\nFor Terraria 1.4.6 (301763). Original mod by WindMind. Mobile port by 小绿. Mobile localization and maintenance by 柠版泰拉启动器.\n"
   },
-  "icon": "icon.png"
+  "modRuntime": "csharp"
 }

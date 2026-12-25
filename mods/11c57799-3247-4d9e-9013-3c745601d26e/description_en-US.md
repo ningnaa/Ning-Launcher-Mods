@@ -1,9 +1,12 @@
-A single tap no longer starts an extra swing. The unlocked third-strike echo and charged dash are unchanged.
+# Hattori's Katana (C#) 1.8.3-r.1 (2026-12-25)
 
-## Hattori Katana 1.7.4-r.1 (2026-12-15)
+A Dead Cells-inspired melee weapon mod for Terraria.
 
-Rapid taps at low attack speed no longer restart the windup before a slash. Original mod by 小绿. Mobile maintenance by 柠版泰拉启动器.
+## Features
 
-A Dead Cells-inspired katana with combo slashes, iai dash, cell progression and unlockable abilities.
+- Three-hit combo with different slash visuals for each combo stage.
+- Iai slash: charge, then teleport up to 18 tiles toward the cursor and strike enemies along the path. Obstacles stop the dash early. Landing gives a short, invulnerable recovery; attacking again immediately cancels the remaining protection.
+- Cell progression: weapon level rises with boss progress and unlocks extra abilities, including the third combo hit, iai protection, healing on kills and a larger projectile-reflect radius.
+- Keeps the original slash frames, sound effects and melee animation; other weapons are unchanged.
 
-This mod description covers its gameplay features. Please use the in-game configuration where available.
+Original mod by 小绿 (mod author). Mobile localization and maintenance by 柠版泰拉启动器.

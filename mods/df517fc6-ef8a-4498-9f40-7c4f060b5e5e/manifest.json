@@ -1,0 +1,57 @@
+{
+  "uid": "df517fc6-ef8a-4498-9f40-7c4f060b5e5e",
+  "id": "WeaponOutLite",
+  "name": "武器外显精简版（C#）",
+  "localizedNames": {
+    "zh-Hans": "武器外显精简版（C#）",
+    "en-US": "Weapon Out Lite（C#）"
+  },
+  "version": "2.0.3-r.1",
+  "authors": [
+    {
+      "name": "Flashkirby",
+      "role": "原模组作者"
+    },
+    {
+      "name": "Animatak_",
+      "role": "原移动端移植参考"
+    },
+    {
+      "name": "诺谛卡",
+      "role": "柠版移植"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
+    }
+  ],
+  "category": "视觉",
+  "summary": "在角色身上以多种姿势展示当前手持物品，并在攻击后切换战斗姿势。",
+  "localizedSummaries": {
+    "zh-Hans": "在角色身上以多种姿势展示当前手持物品，并在攻击后切换战斗姿势。",
+    "en-US": "Shows the held item on your character in multiple poses and switches to combat stances after attacking."
+  },
+  "description": "# 武器外显精简版（C#） 2.0.3-r.1（2026-12-25）\n\n原模组作者：Flashkirby  \n原移动端移植参考：Animatak_  \n简体中文汉化：武器外显精简版汉化补丁  \n柠版移植：诺谛卡  \n移动版汉化与维护：柠版泰拉启动器\n\n本模组基于武器外显模组的手持物品展示功能，专注于在角色身上展示当前手持物品的视觉效果。\n\n## 功能\n- 显示当前手持物品：背后、腰间、手中、双手、悬浮与环绕等姿势\n- 攻击、受伤后自动切换战斗姿势，并按配置延时恢复待机\n- 弓上显示箭矢、武器发光层、长矛与悠悠球使用弹幕贴图\n- 在模组配置“个人偏好”中调整姿势、显示、缩放与战斗延时\n- 保留原版默认物品覆盖（女皇之刃、三把骑枪）\n- 保留模组调用接口：隐藏玩家手持物品、注册自定义物品样式、注册物品手持姿势、注册物品贴图朝向等\n\n## 适配说明\n- 本版本针对柠版加载器重新编译，绘制改为移动端安全方案，不依赖图形设备动态创建贴图与像素读取。\n- 配置项与数值默认沿用原模组 2.0.2；简体中文本地化沿用武器外显精简版汉化补丁文本，并补齐所有会显示的文本。\n- 未包含原版实验性的近战额外特效与调试测试物品。\n",
+  "localizedDescriptions": {
+    "zh-Hans": "# 武器外显精简版（C#） 2.0.3-r.1（2026-12-25）\n\n原模组作者：Flashkirby  \n原移动端移植参考：Animatak_  \n简体中文汉化：武器外显精简版汉化补丁  \n柠版移植：诺谛卡  \n移动版汉化与维护：柠版泰拉启动器\n\n本模组基于武器外显模组的手持物品展示功能，专注于在角色身上展示当前手持物品的视觉效果。\n\n## 功能\n- 显示当前手持物品：背后、腰间、手中、双手、悬浮与环绕等姿势\n- 攻击、受伤后自动切换战斗姿势，并按配置延时恢复待机\n- 弓上显示箭矢、武器发光层、长矛与悠悠球使用弹幕贴图\n- 在模组配置“个人偏好”中调整姿势、显示、缩放与战斗延时\n- 保留原版默认物品覆盖（女皇之刃、三把骑枪）\n- 保留模组调用接口：隐藏玩家手持物品、注册自定义物品样式、注册物品手持姿势、注册物品贴图朝向等\n\n## 适配说明\n- 本版本针对柠版加载器重新编译，绘制改为移动端安全方案，不依赖图形设备动态创建贴图与像素读取。\n- 配置项与数值默认沿用原模组 2.0.2；简体中文本地化沿用武器外显精简版汉化补丁文本，并补齐所有会显示的文本。\n- 未包含原版实验性的近战额外特效与调试测试物品。\n",
+    "en-US": "# Weapon Out Lite（C#） 2.0.3-r.1 (2026-12-25)\n\nOriginal mod author: Flashkirby  \nJS port reference: Animatak_  \nSimplified Chinese localization: WeaponOutLiteCN patch  \nBunnyLoader C# port: 诺谛卡  \nMobile localization and maintenance: 柠版泰拉启动器\n\nWeaponOut Lite is based on the held-item display feature from WeaponOut, focusing entirely on showing the item you are holding on your character.\n\n## Features\n- Displays the currently held item on your character: on the back, at the waist, in hand, in both hands, floating and orbiting poses\n- Switches to combat stances after attacking or taking damage, and returns to idle after the configured delay\n- Draws arrows on bows, glow layers, and projectile textures for spears and yoyos\n- Adjust poses, visibility, scaling and combat delay in the \"Personal Preferences\" mod config\n- Keeps the original default item overrides (Empress Blade and the three Jousting Lances)\n- Keeps mod call interfaces: HidePlayerHeldItem, RegisterCustomItemStyle, RegisterItemHoldPose, RegisterItemSpriteTurn and more\n\n## Port notes\n- Recompiled in C# for BunnyLoader. Rendering uses a mobile-safe approach without GraphicsDevice texture creation or pixel readback.\n- Config options and default values follow the original mod version 2.0.2. Localization keeps the original en-US and the zh-Hans text from WeaponOutLiteCN.\n- The original experimental melee effects and debug test items are not included.\n"
+  },
+  "blVersion": 3,
+  "entry": "WeaponOutLite.dll",
+  "gameVersion": [
+    301763,
+    301763
+  ],
+  "dependencies": [],
+  "featured": false,
+  "updated": "2026-12-25",
+  "type": "mod",
+  "icon": "icon.png",
+  "modRuntime": "csharp",
+  "license": "仅限非商业使用",
+  "changelog": "# 武器外显精简版（C#） 2.0.3-r.1（2026-12-25）\n\n上架柠版 C# 移植版，基于原模组 2.0.2 的配置项与默认值，并沿用 WeaponOutLiteCN 的简体中文文本。\n\n- 在原版及模组角色身上展示当前手持物品，支持背后、腰间、手中、双手、悬浮与环绕等姿势。\n- 攻击、受伤后自动切换战斗姿势，并按配置延时恢复待机。\n- 支持弓上显示箭矢、武器发光层，以及长矛与悠悠球的弹幕贴图。\n- 可在模组配置“个人偏好”中调整姿势、显示、缩放与战斗延时。\n- 保留原版默认物品覆盖（女皇之刃与三把骑枪）及 HidePlayerHeldItem、RegisterCustomItemStyle 等模组调用接口。\n\n适用于 Terraria 1.4.6（301763）。采用移动端安全的绘制方案，不包含原版实验性的近战额外特效与调试测试物品。\n\n原模组作者 Flashkirby；原移动端移植参考 Animatak_；简体中文文本 WeaponOutLiteCN 汉化补丁；柠版移植 诺谛卡；移动版汉化与维护 · 柠版泰拉启动器。",
+  "localizedChangelogs": {
+    "zh-Hans": "# 武器外显精简版（C#） 2.0.3-r.1（2026-12-25）\n\n上架柠版 C# 移植版，基于原模组 2.0.2 的配置项与默认值，并沿用 WeaponOutLiteCN 的简体中文文本。\n\n- 在原版及模组角色身上展示当前手持物品，支持背后、腰间、手中、双手、悬浮与环绕等姿势。\n- 攻击、受伤后自动切换战斗姿势，并按配置延时恢复待机。\n- 支持弓上显示箭矢、武器发光层，以及长矛与悠悠球的弹幕贴图。\n- 可在模组配置“个人偏好”中调整姿势、显示、缩放与战斗延时。\n- 保留原版默认物品覆盖（女皇之刃与三把骑枪）及 HidePlayerHeldItem、RegisterCustomItemStyle 等模组调用接口。\n\n适用于 Terraria 1.4.6（301763）。采用移动端安全的绘制方案，不包含原版实验性的近战额外特效与调试测试物品。\n\n原模组作者 Flashkirby；原移动端移植参考 Animatak_；简体中文文本 WeaponOutLiteCN 汉化补丁；柠版移植 诺谛卡；移动版汉化与维护 · 柠版泰拉启动器。",
+    "en-US": "# Weapon Out Lite（C#） 2.0.3-r.1 (2026-12-25)\n\nInitial release of the Ning C# port, following the original mod's 2.0.2 configuration and defaults and retaining the Simplified Chinese text from the WeaponOutLiteCN patch.\n\n- Displays the currently held item on vanilla and modded characters: on the back, at the waist, in hand, in both hands, floating and orbiting poses.\n- Switches to combat stances after attacking or taking damage, and returns to idle after the configured delay.\n- Draws arrows on bows, glow layers, and projectile textures for spears and yoyos.\n- Pose, visibility, scaling and combat delay can be adjusted in the mod config \"Personal Preferences\".\n- Retains the original default item overrides (Empress Blade and the three Jousting Lances) and mod call interfaces such as HidePlayerHeldItem and RegisterCustomItemStyle.\n\nRequires Terraria 1.4.6 (301763). Rendering uses a mobile-safe approach without GraphicsDevice dynamic texture creation or pixel readback. The original experimental melee effects and debug test items are not included.\n\nOriginal mod author: Flashkirby. Original mobile port reference: Animatak_. Simplified Chinese localization text: WeaponOutLiteCN patch. Ning C# port: 诺谛卡. Mobile localization and maintenance: 柠版泰拉启动器."
+  }
+}

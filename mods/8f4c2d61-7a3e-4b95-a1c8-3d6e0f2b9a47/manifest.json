@@ -6,23 +6,27 @@
     "zh-Hans": "自动打工（C#）",
     "en-US": "Auto Work（C#）"
   },
-  "version": "0.16.4",
+  "version": "0.17.1-r.1",
   "authors": [
     {
       "name": "小绿",
       "role": "作者",
       "avatar": "authors/xiaolv.png",
       "color": "#7DCB8B"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
     }
   ],
   "category": "工具",
-  "summary": "自动打工是一个移动端泰拉瑞亚便利模组，把重复的采集和建造工作交给角色完成。",
+  "summary": "用游戏自带的可添加按钮打开菜单：自动钓鱼、自动砍树、自动吸附、自动搭 NPC 火柴盒、自动战斗平台、自动喝药、自动火把（自选火把），材料照常扣。",
   "localizedSummaries": {
-    "zh-Hans": "自动打工是一个移动端泰拉瑞亚便利模组，把重复的采集和建造工作交给角色完成。",
-    "en-US": "A mobile convenience mod for fishing, chopping, building, arena platforms, potion use and chest sorting."
+    "zh-Hans": "菜单入口走游戏自带的虚拟按键。七个开关：自动钓鱼、自动砍树、自动吸附、自动搭平台塔火柴盒、自动铺战斗平台、自动喝药、自动火把（可自选用哪种火把）。全部走原版逻辑，真花材料。",
+    "en-US": "Opened from a game-native touch button. Seven toggles: auto fishing, auto tree chopping, item magnet, a platform-tower house builder, an arena platform builder, auto potion drinking, and auto torch (pick which torches to use). All vanilla logic, real materials."
   },
   "license": "MIT",
-  "updated": "2026-12-14",
+  "updated": "2026-12-25",
   "blVersion": 3,
   "gameVersion": [
     301720,
@@ -32,12 +36,16 @@
   "entry": "AutoWork.dll",
   "icon": "icon.png",
   "type": "mod",
-  "description": "## 自动打工 0.16.4（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301720 至 301763。小绿（作者）。\n\n自动打工是一个移动端泰拉瑞亚便利模组，把重复的采集和建造工作交给角色完成。\n\n主要功能：\n- 自动钓鱼：自动寻找水面、瞄准、抛竿、收杆和重抛。\n- 自动砍树：寻找附近树木，自动走位、跳跃和挥砍，并吸附附近掉落物。\n- 自动搭房：消耗背包材料建造 NPC 火柴盒。\n- 自动战斗平台：铺设多层木平台并按设置放置火把。\n- 自动喝药：按设定的生命和魔力比例使用快捷药水。\n- 分类入箱：按物品类型把背包物品整理到附近箱子。\n\n所有功能均从背包消耗真实材料，使用前请确认位置、材料和箱子状态。\n",
+  "description": "# 自动打工（C#） 0.17.1-r.1（2026-12-25）\n\n用游戏自带的可添加按钮打开菜单，把重复跑腿的工作交给角色完成。所有操作都走原版逻辑，不改掉落、不改概率、不刷物品，材料照常从背包扣除。\n\n## 主要功能\n- 自动钓鱼：手持鱼竿即可自动找水面、抛竿，浮标下沉就收杆，收完自动再抛。\n- 自动砍树：在附近寻找树木，走过去用原版挥砍砍倒；开启吸附时，附近的掉落物会被吸向角色，再由原版逻辑拾取。\n- 自动搭火柴盒：在朝向前方搭建带平台立柱、木墙、工作台和椅子的平台塔小屋，没有成品材料时会用木材现做。\n- 自动战斗平台：朝向前方铺设多层木平台，并按配置间隔放置火把；材料不足时只完成能做的部分。\n- 自动喝药：生命或魔力低于设定比例时使用治疗药水或魔力药水，阈值可在模组配置中调整。\n- 自动火把：在周围较暗、能放置且未泡水的格子上补火把，并可在「自选火把」列表中指定优先使用的火把物品。\n- 分类入箱：使用独立按键，把背包后 40 格物品按已有物品和箱子分类收进附近箱子，第一排快捷栏保持不动。\n\n## 用法与配置\n在「设置 → 控件 → 虚拟按键」中添加「自动打工」和「分类入箱」按钮。喝药阈值、吸附半径、分类黑白名单、战斗平台尺寸、自动火把扫描范围及自选火把列表都在「模组配置 → 自动打工设置」中调整。\n\n## 使用限制\n- 联机时功能只在本机玩家身上生效。\n- 自动搭房开工前会先清理工地范围内原有的方块，清理不掉落物品；不会把柱子叠到已有屋顶上，也会跳过其他人的房屋区域。\n- 自动操作依赖背包或附近箱子中已有的材料与火把；没有可用材料时会等待或提示。\n\n原作者 小绿。移动版汉化与维护：柠版泰拉启动器。",
   "localizedDescriptions": {
-    "zh-Hans": "## 自动打工 0.16.4（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301720 至 301763。小绿（作者）。\n\n自动打工是一个移动端泰拉瑞亚便利模组，把重复的采集和建造工作交给角色完成。\n\n主要功能：\n- 自动钓鱼：自动寻找水面、瞄准、抛竿、收杆和重抛。\n- 自动砍树：寻找附近树木，自动走位、跳跃和挥砍，并吸附附近掉落物。\n- 自动搭房：消耗背包材料建造 NPC 火柴盒。\n- 自动战斗平台：铺设多层木平台并按设置放置火把。\n- 自动喝药：按设定的生命和魔力比例使用快捷药水。\n- 分类入箱：按物品类型把背包物品整理到附近箱子。\n\n所有功能均从背包消耗真实材料，使用前请确认位置、材料和箱子状态。\n"
+    "zh-Hans": "# 自动打工（C#） 0.17.1-r.1（2026-12-25）\n\n用游戏自带的可添加按钮打开菜单，把重复跑腿的工作交给角色完成。所有操作都走原版逻辑，不改掉落、不改概率、不刷物品，材料照常从背包扣除。\n\n## 主要功能\n- 自动钓鱼：手持鱼竿即可自动找水面、抛竿，浮标下沉就收杆，收完自动再抛。\n- 自动砍树：在附近寻找树木，走过去用原版挥砍砍倒；开启吸附时，附近的掉落物会被吸向角色，再由原版逻辑拾取。\n- 自动搭火柴盒：在朝向前方搭建带平台立柱、木墙、工作台和椅子的平台塔小屋，没有成品材料时会用木材现做。\n- 自动战斗平台：朝向前方铺设多层木平台，并按配置间隔放置火把；材料不足时只完成能做的部分。\n- 自动喝药：生命或魔力低于设定比例时使用治疗药水或魔力药水，阈值可在模组配置中调整。\n- 自动火把：在周围较暗、能放置且未泡水的格子上补火把，并可在「自选火把」列表中指定优先使用的火把物品。\n- 分类入箱：使用独立按键，把背包后 40 格物品按已有物品和箱子分类收进附近箱子，第一排快捷栏保持不动。\n\n## 用法与配置\n在「设置 → 控件 → 虚拟按键」中添加「自动打工」和「分类入箱」按钮。喝药阈值、吸附半径、分类黑白名单、战斗平台尺寸、自动火把扫描范围及自选火把列表都在「模组配置 → 自动打工设置」中调整。\n\n## 使用限制\n- 联机时功能只在本机玩家身上生效。\n- 自动搭房开工前会先清理工地范围内原有的方块，清理不掉落物品；不会把柱子叠到已有屋顶上，也会跳过其他人的房屋区域。\n- 自动操作依赖背包或附近箱子中已有的材料与火把；没有可用材料时会等待或提示。\n\n原作者 小绿。移动版汉化与维护：柠版泰拉启动器。",
+    "zh-CN": "# 自动打工（C#） 0.17.1-r.1（2026-12-25）\n\n用游戏自带的可添加按钮打开菜单，把重复跑腿的工作交给角色完成。所有操作都走原版逻辑，不改掉落、不改概率、不刷物品，材料照常从背包扣除。\n\n## 主要功能\n- 自动钓鱼：手持鱼竿即可自动找水面、抛竿，浮标下沉就收杆，收完自动再抛。\n- 自动砍树：在附近寻找树木，走过去用原版挥砍砍倒；开启吸附时，附近的掉落物会被吸向角色，再由原版逻辑拾取。\n- 自动搭火柴盒：在朝向前方搭建带平台立柱、木墙、工作台和椅子的平台塔小屋，没有成品材料时会用木材现做。\n- 自动战斗平台：朝向前方铺设多层木平台，并按配置间隔放置火把；材料不足时只完成能做的部分。\n- 自动喝药：生命或魔力低于设定比例时使用治疗药水或魔力药水，阈值可在模组配置中调整。\n- 自动火把：在周围较暗、能放置且未泡水的格子上补火把，并可在「自选火把」列表中指定优先使用的火把物品。\n- 分类入箱：使用独立按键，把背包后 40 格物品按已有物品和箱子分类收进附近箱子，第一排快捷栏保持不动。\n\n## 用法与配置\n在「设置 → 控件 → 虚拟按键」中添加「自动打工」和「分类入箱」按钮。喝药阈值、吸附半径、分类黑白名单、战斗平台尺寸、自动火把扫描范围及自选火把列表都在「模组配置 → 自动打工设置」中调整。\n\n## 使用限制\n- 联机时功能只在本机玩家身上生效。\n- 自动搭房开工前会先清理工地范围内原有的方块，清理不掉落物品；不会把柱子叠到已有屋顶上，也会跳过其他人的房屋区域。\n- 自动操作依赖背包或附近箱子中已有的材料与火把；没有可用材料时会等待或提示。\n\n原作者 小绿。移动版汉化与维护：柠版泰拉启动器。",
+    "en-US": "# Auto Work (C#) 0.17.1-r.1 (2026-12-25)\n\nOpen the menu from a game-native touch button and let your character handle repetitive chores. Everything uses vanilla item handling: drop rates and probabilities are unchanged, items are not duplicated, and materials are consumed from your inventory.\n\n## Features\n\n- Auto fishing: cast toward nearby water, reel when the bobber sinks and cast again.\n- Auto tree chopping: walk to a nearby tree and chop it down; optional item attraction pulls nearby drops toward you for normal pickup.\n- Platform-tower house builder: builds a small framed house with wood walls, a workbench, a chair and a torch, crafting missing pieces from available materials.\n- Arena platform builder and auto potions: lays multi-layer wooden platforms and uses healing or mana potions below configurable thresholds.\n- Auto torch: places torches in dark, valid nearby spots; a configurable list lets you choose which torch items to use first.\n- Categorized storage: a separate button sorts the last 40 inventory slots into nearby chests by existing stacks and chest categories, leaving the hotbar untouched.\n\n## Configuration and limits\n\nAdd the Auto Work and Categorized Storage buttons under Settings → Controls → Touch Controls. Thresholds, attraction radius, storage rules, arena size and torch options are in Mod Configuration → Auto Work Settings. In multiplayer, features affect only the local player. The builders clear blocks in their work area without drops, never build over other people's houses and stop or skip when materials are unavailable.\n\nOriginal mod by 小绿. Mobile localization and maintenance by 柠版泰拉启动器."
   },
-  "changelog": "## 自动打工 0.16.4（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301720 至 301763。小绿（作者）。\n\n## 0.16.4\n- 更新模组功能描述。\n- 统一作者头像路径为 authors/xiaolv.png。\n",
+  "changelog": "## 自动打工（C#） 0.17.1-r.1（2026-12-25）\n\n本次发布同步上游 0.17.1，包含 0.17.0 与 0.17.1 的改动。\n\n- 新增「自选火把」列表：可在模组配置中填写优先使用的火把物品 ID，留空时仍按原有规则使用火把。\n- 自动搭火柴盒、自动战斗平台现在可以与自动钓鱼、自动砍树同时开启；两个搭建功能之间仍优先搭火柴盒。\n- 面板右上角的「运行中」计数现在包含喝药、战斗平台、吸附和火把，点「全部关闭」可以一次关闭面板上的功能。\n- 修复触摸或鼠标拖动面板后，在面板外松手仍继续拖动的问题；修复缩放或窗口尺寸变化后，面板位置与落点瞬间偏移的问题。\n- 分类入箱时，一叠物品装不满一组会继续尝试同一箱子的其他格或下一个箱子；单件物品异常时会跳过，不再打断整趟整理。\n- 自动火把插放失败后只等待 4 秒即可重试，不再长期避开该位置；放置补救也不会覆盖格子里原有的物块。\n- 0.17.1 本身主要是内部整理与行为保持不变。\n\n适用 Terraria 1.4.6（301763）。原作者 小绿。移动版汉化与维护：柠版泰拉启动器。\n",
   "localizedChangelogs": {
-    "zh-Hans": "## 自动打工 0.16.4（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301720 至 301763。小绿（作者）。\n\n## 0.16.4\n- 更新模组功能描述。\n- 统一作者头像路径为 authors/xiaolv.png。\n"
-  }
+    "zh-Hans": "## 自动打工（C#） 0.17.1-r.1（2026-12-25）\n\n本次发布同步上游 0.17.1，包含 0.17.0 与 0.17.1 的改动。\n\n- 新增「自选火把」列表：可在模组配置中填写优先使用的火把物品 ID，留空时仍按原有规则使用火把。\n- 自动搭火柴盒、自动战斗平台现在可以与自动钓鱼、自动砍树同时开启；两个搭建功能之间仍优先搭火柴盒。\n- 面板右上角的「运行中」计数现在包含喝药、战斗平台、吸附和火把，点「全部关闭」可以一次关闭面板上的功能。\n- 修复触摸或鼠标拖动面板后，在面板外松手仍继续拖动的问题；修复缩放或窗口尺寸变化后，面板位置与落点瞬间偏移的问题。\n- 分类入箱时，一叠物品装不满一组会继续尝试同一箱子的其他格或下一个箱子；单件物品异常时会跳过，不再打断整趟整理。\n- 自动火把插放失败后只等待 4 秒即可重试，不再长期避开该位置；放置补救也不会覆盖格子里原有的物块。\n- 0.17.1 本身主要是内部整理与行为保持不变。\n\n适用 Terraria 1.4.6（301763）。原作者 小绿。移动版汉化与维护：柠版泰拉启动器。\n",
+    "en-US": "## Auto Work (C#) 0.17.1-r.1 (2026-12-25)\n\nThis release syncs upstream 0.17.1 and includes the 0.17.0 and 0.17.1 changes.\n\n- Added a selectable torch list: choose which torch item IDs should be used first in Mod Configuration; leaving it empty preserves the previous behavior.\n- The platform-tower house builder and arena platform builder can now run alongside auto fishing and auto tree chopping. The house builder still has priority over the arena builder.\n- The active-feature counter now includes potions, arena platforms, attraction and torches; the Close All row turns off the panel features together.\n- Fixed panels continuing to follow after touch or mouse release outside the panel, and fixed instant position or target offsets after a zoom or window-size change.\n- Categorized storage now keeps filling other stacks or chests when a stack is only partially stored, and skips a problematic item instead of stopping the whole trip.\n- Failed torch placements are retried after four seconds instead of being avoided for the rest of the session, and fallback placement no longer replaces existing blocks.\n- Upstream 0.17.1 itself is an internal cleanup with no behavior changes.\n\nFor Terraria 1.4.6 (301763). Original mod by 小绿. Mobile localization and maintenance by 柠版泰拉启动器.\n"
+  },
+  "modRuntime": "csharp"
 }

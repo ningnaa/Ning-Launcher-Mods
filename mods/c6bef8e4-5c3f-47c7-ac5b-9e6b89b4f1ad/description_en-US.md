@@ -1,4 +1,4 @@
-# ShieldSin
+# ShieldSin (C#) 0.7.12-r.1 (2026-12-25)
 
 The menu is an **unlimited storage vault**: drop **helmets, breastplates and leggings** in, and the piece vanishes from your inventory while its stats apply to your character immediately. Collect all three pieces of a set and the game's own set-bonus logic runs — several sets can be active at once.
 
@@ -53,6 +53,4 @@ Switch the panel title bar to the "Seven Sins" tab to see the seven seals: Pride
 - Random modifiers and special passives on armor are not transferred.
 - The vault is saved with the character; 0.2.x devour records migrate automatically.
 
-## Credits
-
-Author: Xiaolv (art & integration). Avatar: `authors/xiaolv.png`, shown in the credits row on the mod page.
+Original creator: 小绿 (visuals and integration). Mobile localization and maintenance by 柠版泰拉启动器.

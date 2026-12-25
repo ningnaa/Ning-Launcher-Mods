@@ -3,10 +3,10 @@
   "id": "HattoriKatana",
   "name": "服部的武士刀（C#）",
   "localizedNames": {
-    "en-US": "Hattori's Katana（C#）",
-    "zh-Hans": "服部的武士刀（C#）"
+    "zh-Hans": "服部的武士刀（C#）",
+    "en-US": "Hattori's Katana（C#）"
   },
-  "version": "1.7.4-r.2",
+  "version": "1.8.3-r.1",
   "authors": [
     {
       "name": "小绿",
@@ -23,9 +23,9 @@
   "summary": "服部的武士刀是一把来自《死亡细胞》风格的近战武器模组。",
   "localizedSummaries": {
     "zh-Hans": "服部的武士刀是一把来自《死亡细胞》风格的近战武器模组。",
-    "en-US": "A Dead Cells-inspired katana with combo slashes, iai dash, cell progression and unlockable abilities."
+    "en-US": "A Dead Cells-inspired katana with combo slashes, blink iai, cell progression and unlockable abilities."
   },
-  "updated": "2026-12-16",
+  "updated": "2026-12-25",
   "blVersion": 3,
   "gameVersion": [
     301763,
@@ -35,14 +35,17 @@
   "links": [],
   "entry": "HattoriKatana.dll",
   "icon": "icon.png",
-  "description": "## 服部的武士刀 1.7.4-r.2（2026-12-16）\n\n修复点按一次普通攻击可能挥刀两次、对同一个目标重复造成伤害的问题。\n\n保留低攻速连段、长按居合和细胞等级 II 解锁的第三刀追加斩。适用于 Terraria 1.4.6。\n\n原模组作者小绿。移动版汉化与维护 柠版泰拉启动器。原代码和素材授权见包内说明。\n\n## 服部的武士刀 1.7.4-r.1（2026-12-15）\n\n修复攻速较低时快速连按普通攻击会反复重置起手动作、难以出刀的问题。\n\n连按时会等当前一刀挥出后再衔接。保留原有连段与蓄力居合操作。\n\n原模组作者小绿。移动版汉化与维护 柠版泰拉启动器。代码及素材许可见包内授权说明。\n\n## 服部的武士刀 1.7.4（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301763。小绿（模组作者）。\n\n服部的武士刀是一把来自《死亡细胞》风格的近战武器模组。\n\n主要功能：\n- 三段连击：普通挥砍会根据连击阶段使用不同刀光。\n- 居合斩：蓄力后释放快速突进，对路径上的敌人造成攻击。\n- 细胞成长：武器等级会随 Boss 进度提升，并解锁额外能力。\n- 特殊能力：高等级可解锁第三刀、居合保护、击杀回血和弹幕反弹范围提升。\n- 原版资源：保留原有刀光帧图、音效和近战动作表现。\n\n这是玩法与视觉模组，不改变其他武器的行为。",
+  "description": "# 服部的武士刀（C#） 1.8.3-r.1（2026-12-25）\n\n一把来自《死亡细胞》风格的近战武器模组。\n\n## 主要功能\n- 三段连击：普通挥砍会根据连击阶段切换不同刀光。\n- 居合斩：蓄力后向指针方向瞬移最多 18 格，斩击沿途敌人；遇到障碍会提前停下。落地后进入带短暂无敌的收招，期间不能出刀，再次出刀会立即解除残留无敌。\n- 细胞成长：武器等级随 Boss 进度提升，并解锁第三刀、居合保护、击杀回血和更大的弹幕反弹范围等能力。\n- 保留原有刀光帧图、音效和近战动作表现，不改变其他武器的行为。\n\n## 使用提示\n- 居合需要先蓄力；落地收招时不能立刻再次出刀，但主动出刀可以解除残留保护。\n- 物品提示「出刀即解除」对应居合的收招保护。\n\n原作 小绿（模组作者）。移动版汉化与维护：柠版泰拉启动器。",
+  "license": "代码 MIT，素材限自用",
   "localizedDescriptions": {
-    "zh-Hans": "## 服部的武士刀 1.7.4-r.2（2026-12-16）\n\n修复点按一次普通攻击可能挥刀两次、对同一个目标重复造成伤害的问题。\n\n保留低攻速连段、长按居合和细胞等级 II 解锁的第三刀追加斩。适用于 Terraria 1.4.6。\n\n原模组作者小绿。移动版汉化与维护 柠版泰拉启动器。原代码和素材授权见包内说明。\n\n## 服部的武士刀 1.7.4-r.1（2026-12-15）\n\n修复攻速较低时快速连按普通攻击会反复重置起手动作、难以出刀的问题。\n\n连按时会等当前一刀挥出后再衔接。保留原有连段与蓄力居合操作。\n\n原模组作者小绿。移动版汉化与维护 柠版泰拉启动器。代码及素材许可见包内授权说明。\n\n## 服部的武士刀 1.7.4（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301763。小绿（模组作者）。\n\n服部的武士刀是一把来自《死亡细胞》风格的近战武器模组。\n\n主要功能：\n- 三段连击：普通挥砍会根据连击阶段使用不同刀光。\n- 居合斩：蓄力后释放快速突进，对路径上的敌人造成攻击。\n- 细胞成长：武器等级会随 Boss 进度提升，并解锁额外能力。\n- 特殊能力：高等级可解锁第三刀、居合保护、击杀回血和弹幕反弹范围提升。\n- 原版资源：保留原有刀光帧图、音效和近战动作表现。\n\n这是玩法与视觉模组，不改变其他武器的行为。",
-    "en-US": "A single tap no longer starts an extra swing. The unlocked third-strike echo and charged dash are unchanged.\n\n## Hattori Katana 1.7.4-r.1 (2026-12-15)\n\nRapid taps at low attack speed no longer restart the windup before a slash. Original mod by 小绿. Mobile maintenance by 柠版泰拉启动器.\n\nA Dead Cells-inspired katana with combo slashes, iai dash, cell progression and unlockable abilities.\n\nThis mod description covers its gameplay features. Please use the in-game configuration where available."
+    "zh-Hans": "# 服部的武士刀（C#） 1.8.3-r.1（2026-12-25）\n\n一把来自《死亡细胞》风格的近战武器模组。\n\n## 主要功能\n- 三段连击：普通挥砍会根据连击阶段切换不同刀光。\n- 居合斩：蓄力后向指针方向瞬移最多 18 格，斩击沿途敌人；遇到障碍会提前停下。落地后进入带短暂无敌的收招，期间不能出刀，再次出刀会立即解除残留无敌。\n- 细胞成长：武器等级随 Boss 进度提升，并解锁第三刀、居合保护、击杀回血和更大的弹幕反弹范围等能力。\n- 保留原有刀光帧图、音效和近战动作表现，不改变其他武器的行为。\n\n## 使用提示\n- 居合需要先蓄力；落地收招时不能立刻再次出刀，但主动出刀可以解除残留保护。\n- 物品提示「出刀即解除」对应居合的收招保护。\n\n原作 小绿（模组作者）。移动版汉化与维护：柠版泰拉启动器。",
+    "zh-CN": "# 服部的武士刀（C#） 1.8.3-r.1（2026-12-25）\n\n一把来自《死亡细胞》风格的近战武器模组。\n\n## 主要功能\n- 三段连击：普通挥砍会根据连击阶段切换不同刀光。\n- 居合斩：蓄力后向指针方向瞬移最多 18 格，斩击沿途敌人；遇到障碍会提前停下。落地后进入带短暂无敌的收招，期间不能出刀，再次出刀会立即解除残留无敌。\n- 细胞成长：武器等级随 Boss 进度提升，并解锁第三刀、居合保护、击杀回血和更大的弹幕反弹范围等能力。\n- 保留原有刀光帧图、音效和近战动作表现，不改变其他武器的行为。\n\n## 使用提示\n- 居合需要先蓄力；落地收招时不能立刻再次出刀，但主动出刀可以解除残留保护。\n- 物品提示「出刀即解除」对应居合的收招保护。\n\n原作 小绿（模组作者）。移动版汉化与维护：柠版泰拉启动器。",
+    "en-US": "# Hattori's Katana (C#) 1.8.3-r.1 (2026-12-25)\n\nA Dead Cells-inspired melee weapon mod for Terraria.\n\n## Features\n\n- Three-hit combo with different slash visuals for each combo stage.\n- Iai slash: charge, then teleport up to 18 tiles toward the cursor and strike enemies along the path. Obstacles stop the dash early. Landing gives a short, invulnerable recovery; attacking again immediately cancels the remaining protection.\n- Cell progression: weapon level rises with boss progress and unlocks extra abilities, including the third combo hit, iai protection, healing on kills and a larger projectile-reflect radius.\n- Keeps the original slash frames, sound effects and melee animation; other weapons are unchanged.\n\nOriginal mod by 小绿 (mod author). Mobile localization and maintenance by 柠版泰拉启动器."
   },
-  "changelog": "## 服部的武士刀 1.7.4-r.2（2026-12-16）\n\n修复点按一次普通攻击可能挥刀两次、对同一个目标重复造成伤害的问题。\n\n保留低攻速连段、长按居合和细胞等级 II 解锁的第三刀追加斩。适用于 Terraria 1.4.6。\n\n原模组作者小绿。移动版汉化与维护 柠版泰拉启动器。原代码和素材授权见包内说明。\n\n## 服部的武士刀 1.7.4-r.1（2026-12-15）\n\n修复攻速较低时快速连按普通攻击会反复重置起手动作、难以出刀的问题。\n\n连按时会等当前一刀挥出后再衔接。保留原有连段与蓄力居合操作。\n\n原模组作者小绿。移动版汉化与维护 柠版泰拉启动器。代码及素材许可见包内授权说明。\n\n## 服部的武士刀 1.7.4（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301763。小绿（模组作者）。\n\n## 1.7.4\n- 更新模组功能描述。\n- 统一作者头像路径为 authors/xiaolv.png。",
+  "changelog": "## 服部的武士刀（C#） 1.8.3-r.1（2026-12-25）\n\n本次发布基于上游 1.8.3，包含 1.8.0 至 1.8.3 的居合改版与修正。\n\n- 居合改为瞬移斩：蓄力后朝指针方向瞬移最多 18 格，斩击路径上的敌人，并留下刀影与残像。\n- 调整居合手感：落地后进入短暂保护收招，收招期间不能出刀；再次出刀会立即解除残影、后摇和残留无敌，避免连续出刀时白打。\n- 修复手机端居合落地的白色贴图问题，改为更细的银灰色斩痕。\n- 保留三段连击、细胞成长、特殊能力和原版刀光音效，其他武器不受影响。\n\n适用 Terraria 1.4.6（301763）。原作 小绿（模组作者）。移动版汉化与维护：柠版泰拉启动器。\n",
   "localizedChangelogs": {
-    "zh-Hans": "## 服部的武士刀 1.7.4-r.2（2026-12-16）\n\n修复点按一次普通攻击可能挥刀两次、对同一个目标重复造成伤害的问题。\n\n保留低攻速连段、长按居合和细胞等级 II 解锁的第三刀追加斩。适用于 Terraria 1.4.6。\n\n原模组作者小绿。移动版汉化与维护 柠版泰拉启动器。原代码和素材授权见包内说明。\n\n## 服部的武士刀 1.7.4-r.1（2026-12-15）\n\n修复攻速较低时快速连按普通攻击会反复重置起手动作、难以出刀的问题。\n\n连按时会等当前一刀挥出后再衔接。保留原有连段与蓄力居合操作。\n\n原模组作者小绿。移动版汉化与维护 柠版泰拉启动器。代码及素材许可见包内授权说明。\n\n## 服部的武士刀 1.7.4（2026-12-14）\n\n更新功能说明，统一作者头像路径。\n\n适用运行库 301763。小绿（模组作者）。\n\n## 1.7.4\n- 更新模组功能描述。\n- 统一作者头像路径为 authors/xiaolv.png。"
+    "zh-Hans": "## 服部的武士刀（C#） 1.8.3-r.1（2026-12-25）\n\n本次发布基于上游 1.8.3，包含 1.8.0 至 1.8.3 的居合改版与修正。\n\n- 居合改为瞬移斩：蓄力后朝指针方向瞬移最多 18 格，斩击路径上的敌人，并留下刀影与残像。\n- 调整居合手感：落地后进入短暂保护收招，收招期间不能出刀；再次出刀会立即解除残影、后摇和残留无敌，避免连续出刀时白打。\n- 修复手机端居合落地的白色贴图问题，改为更细的银灰色斩痕。\n- 保留三段连击、细胞成长、特殊能力和原版刀光音效，其他武器不受影响。\n\n适用 Terraria 1.4.6（301763）。原作 小绿（模组作者）。移动版汉化与维护：柠版泰拉启动器。\n",
+    "en-US": "## Hattori's Katana (C#) 1.8.3-r.1 (2026-12-25)\n\nThis release is based on upstream 1.8.3 and includes the Iai rework and fixes from 1.8.0 through 1.8.3.\n\n- Iai is now a blink slash: charge to teleport up to 18 tiles toward the cursor, cutting enemies along the path with afterimages.\n- Landing starts a short, protected recovery that prevents another slash. Attacking again immediately clears the remaining protection and recovery, so a follow-up slash cannot waste its damage on invulnerability frames.\n- Fixed the white slash texture after a mobile Iai landing and replaced it with a thinner silver-grey cut mark.\n- The three-hit combo, cell progression, special abilities and original slash sounds remain; other weapons are not changed.\n\nFor Terraria 1.4.6 (301763). Original mod by 小绿. Mobile localization and maintenance by 柠版泰拉启动器.\n"
   },
-  "license": "代码 MIT，素材限自用"
+  "modRuntime": "csharp"
 }

@@ -1,4 +1,4 @@
-## Monster Contract 0.2.5-r.2 (2026-12-27)
+## Monster Contract 0.2.5-r.3 (2026-12-27)
 
 Collect monster essences and refine them into contracts. Transform to use the touch skill buttons. InnoVault is not required.
 

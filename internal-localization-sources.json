@@ -7023,6 +7023,36 @@
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-LeafDance-v0.13145.21.3-r.3/LeafDance-0.13145.21.3-r.3.bl",
       "baseVersion": "0.13145.21.3-r.2",
       "originalSha256": "bbd6e98097c9f2456a638f4a07c3536833ef1fcadb0535bde6596f650a91577c"
+    },
+    {
+      "id": "魔物契约",
+      "uid": "c6b54e20-cffc-540a-b81a-4b978681a47c",
+      "name": "森罗万象：魔物契约（C#）",
+      "version": "0.2.5-r.3",
+      "tag": "mod-MoWuQiYue-v0.2.5-r.3",
+      "file": "MoWuQiYue-0.2.5-r.3.bl",
+      "sha256": "4c743ffeac1657712024a88674d2a7a9f2466ff25349f5cce915c06ab3b2b701",
+      "size": 98748759,
+      "sourceSha256": "0a64dc17a06f68090de8f6cd9d67887844a2257d5369c3136cca12ba7f95131a",
+      "change": "可化身泰拉瑞亚各类魔物的契约战斗模组，包含契约生物、精英/世界Boss、魔精炼化、炼精葫、建筑与扭蛋系统。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MoWuQiYue-v0.2.5-r.3/MoWuQiYue-0.2.5-r.3.bl",
+      "baseVersion": "0.2.5-r.2",
+      "originalSha256": "2a11918af62aae6ce739ac509ec45927728ba49e473709dc0cd53b40fe974c6d"
+    },
+    {
+      "id": "LeafDance",
+      "uid": "ed204230-8fed-5f2e-8bd4-f33f51955e3e",
+      "name": "落叶飞舞（C#）",
+      "version": "0.13145.21.3-r.4",
+      "tag": "mod-LeafDance-v0.13145.21.3-r.4",
+      "file": "LeafDance-0.13145.21.3-r.4.bl",
+      "sha256": "d08383fa6e44b72e25f0f9b40a7c26de0cc05098bfcd2d8c01efaa0767919a0b",
+      "size": 35068663,
+      "sourceSha256": "5a8c8984dbfe234fea22afa523da6427202401fa4a35cf3b8e39ec66d417085f",
+      "change": "保留欲心能量、忍术、写轮眼能力、忍者大师、太刀与融合武器、变身、坐骑及娱乐玩梗内容，并适配柠版移动端。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-LeafDance-v0.13145.21.3-r.4/LeafDance-0.13145.21.3-r.4.bl",
+      "baseVersion": "0.13145.21.3-r.3",
+      "originalSha256": "dd1c270d0a6fddb62b66b43a25ee2ffb04bcf76e16fcf579883ed56ede87c36a"
     }
   ]
 }

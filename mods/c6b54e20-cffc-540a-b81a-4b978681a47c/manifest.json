@@ -5,7 +5,7 @@
   "localizedNames": {
     "zh-Hans": "森罗万象：魔物契约（C#）"
   },
-  "version": "0.2.5-r.2",
+  "version": "0.2.5-r.3",
   "authors": [
     {
       "name": "诡异妖刀团队",
@@ -21,13 +21,15 @@
     }
   ],
   "category": "内容扩展",
-  "summary": "精简契约与变身说明。收集魔物精丹，用炼精葫炼成契约，再使用契约变身。",
+  "summary": "可化身泰拉瑞亚各类魔物的契约战斗模组，包含契约生物、精英/世界Boss、魔精炼化、炼精葫、建筑与扭蛋系统。",
   "localizedSummaries": {
-    "zh-Hans": "精简契约与变身说明。收集魔物精丹，用炼精葫炼成契约，再使用契约变身。"
+    "zh-Hans": "可化身泰拉瑞亚各类魔物的契约战斗模组，包含契约生物、精英/世界Boss、魔精炼化、炼精葫、建筑与扭蛋系统。",
+    "en-US": "Contract-based transformation combat mod: transform into Terraria creatures, fight elite/world bosses, refine magic essence, craft gourds, buildings and gacha systems."
   },
-  "description": "## 森罗万象：魔物契约 0.2.5-r.2（2026-12-27）\n\n精简契约与变身说明。收集魔物精丹，用炼精葫炼成契约，再使用契约变身。\n\n变身后才显示技能按钮。此版本无需另装 InnoVault。\n\n诡异妖刀团队（原模组作者）、诺谛卡（柠版移植）。柠版泰拉启动器（移动版汉化与维护）。\n\n## 使用契约\n\n遇到魔物精丹时，手持炼精葫进行炼化。使用契约后，你可以用对应魔物的方式移动，再点屏幕上的技能按钮施放技能。契约中的魔物倒下时，契约也会损毁。",
+  "description": "可化身泰拉瑞亚各类魔物的契约战斗模组，包含契约生物、精英/世界Boss、魔精炼化、炼精葫、建筑与扭蛋系统。",
   "localizedDescriptions": {
-    "zh-Hans": "## 森罗万象：魔物契约 0.2.5-r.2（2026-12-27）\n\n精简契约与变身说明。收集魔物精丹，用炼精葫炼成契约，再使用契约变身。\n\n变身后才显示技能按钮。此版本无需另装 InnoVault。\n\n诡异妖刀团队（原模组作者）、诺谛卡（柠版移植）。柠版泰拉启动器（移动版汉化与维护）。\n\n## 使用契约\n\n遇到魔物精丹时，手持炼精葫进行炼化。使用契约后，你可以用对应魔物的方式移动，再点屏幕上的技能按钮施放技能。契约中的魔物倒下时，契约也会损毁。"
+    "zh-Hans": "可化身泰拉瑞亚各类魔物的契约战斗模组，包含契约生物、精英/世界Boss、魔精炼化、炼精葫、建筑与扭蛋系统。",
+    "en-US": "Contract-based transformation combat mod: transform into Terraria creatures, fight elite/world bosses, refine magic essence, craft gourds, buildings and gacha systems."
   },
   "blVersion": 3,
   "entry": "魔物契约.dll",
@@ -41,8 +43,8 @@
   "type": "mod",
   "license": "仅限非商业使用",
   "modRuntime": "csharp",
-  "changelog": "## 森罗万象：魔物契约 0.2.5-r.2（2026-12-27）\n\n精简契约与变身说明。收集魔物精丹，用炼精葫炼成契约，再使用契约变身。\n\n变身后才显示技能按钮。此版本无需另装 InnoVault。\n\n诡异妖刀团队（原模组作者）、诺谛卡（柠版移植）。柠版泰拉启动器（移动版汉化与维护）。",
+  "changelog": "## 森罗万象：魔物契约 0.2.5-r.3（2026-12-27）\n\n探索页展示契约玩法简介，安装后可查看完整的炼化、变身、技能与契约等级说明。\n\n变身后才显示技能按钮。此版本无需另装 InnoVault。\n\n诡异妖刀团队（原模组作者）、诺谛卡（柠版移植）。柠版泰拉启动器（移动版汉化与维护）。",
   "localizedChangelogs": {
-    "zh-Hans": "## 森罗万象：魔物契约 0.2.5-r.2（2026-12-27）\n\n精简契约与变身说明。收集魔物精丹，用炼精葫炼成契约，再使用契约变身。\n\n变身后才显示技能按钮。此版本无需另装 InnoVault。\n\n诡异妖刀团队（原模组作者）、诺谛卡（柠版移植）。柠版泰拉启动器（移动版汉化与维护）。"
+    "zh-Hans": "## 森罗万象：魔物契约 0.2.5-r.3（2026-12-27）\n\n探索页展示契约玩法简介，安装后可查看完整的炼化、变身、技能与契约等级说明。\n\n变身后才显示技能按钮。此版本无需另装 InnoVault。\n\n诡异妖刀团队（原模组作者）、诺谛卡（柠版移植）。柠版泰拉启动器（移动版汉化与维护）。"
   }
 }

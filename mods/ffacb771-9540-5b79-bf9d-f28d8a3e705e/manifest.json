@@ -2,7 +2,7 @@
   "uid": "ffacb771-9540-5b79-bf9d-f28d8a3e705e",
   "id": "SilkyUIFramework",
   "name": "SilkyUI（C#）",
-  "version": "0.3.0-r.6",
+  "version": "0.3.0-r.7",
   "blVersion": 3,
   "entry": "SilkyUIFramework.cs",
   "gameVersion": [
@@ -20,34 +20,34 @@
       "role": "移动版汉化与维护"
     }
   ],
-  "summary": "为更好的体验等模组提供界面组件，修复部分安卓设备上依赖库加载失败的问题。",
+  "summary": "更新 SilkyUI 界面前置库，随包提供 GIF 图片显示和依赖注入所需的完整组件。",
   "links": [
     {
       "title": "Steam 原作",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3403460014"
     }
   ],
-  "description": "# SilkyUI\n\n这是 C# 界面前置库。使用「更好的体验」时请与 1.8.2-r.23 配套更新，并保留完整的前置文件。\n\n## SilkyUI 0.3.0-r.6（2026-12-17）\n\n更换不兼容的界面依赖库，修复部分安卓设备无法加载 SilkyUI，导致「更好的体验」和「投掷长矛」等模组不能启用的问题。保留 GIF 图片支持。\n\n适用柠版泰拉启动器 0.5.6.1、Terraria 1.4.6（301763）。\n\n### 制作人员\n\n- 太阳照常升起（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+  "description": "## SilkyUI（C#） 0.3.0-r.7（2026-12-26）\n\n- 提高更新版本号，便于旧版重新获取完整的界面前置库。保留 SixLabors.ImageSharp 和移动端兼容的 Microsoft.Extensions.DependencyInjection 组件。\n\n供更好的体验等模组加载界面和 GIF 图片。请保留前置库内的所有组件。\n\n适用 Terraria 1.4.6（301763）。与更好的体验的 C# 版配套使用。\n\n原模组作者 · 太阳照常升起\n\n移动版汉化与维护 · 柠版泰拉启动器",
   "localizedNames": {
     "zh-Hans": "SilkyUI（C#）"
   },
   "localizedSummaries": {
-    "zh-Hans": "为更好的体验等模组提供界面组件，修复部分安卓设备上依赖库加载失败的问题。"
+    "zh-Hans": "更新 SilkyUI 界面前置库，随包提供 GIF 图片显示和依赖注入所需的完整组件。"
   },
-  "updated": "2026-12-17",
-  "modRuntime": "csharp",
+  "updated": "2026-12-26",
   "localizedDescriptions": {
-    "zh-Hans": "# SilkyUI\n\n这是 C# 界面前置库。使用「更好的体验」时请与 1.8.2-r.23 配套更新，并保留完整的前置文件。\n\n## SilkyUI 0.3.0-r.6（2026-12-17）\n\n更换不兼容的界面依赖库，修复部分安卓设备无法加载 SilkyUI，导致「更好的体验」和「投掷长矛」等模组不能启用的问题。保留 GIF 图片支持。\n\n适用柠版泰拉启动器 0.5.6.1、Terraria 1.4.6（301763）。\n\n### 制作人员\n\n- 太阳照常升起（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+    "zh-Hans": "## SilkyUI（C#） 0.3.0-r.7（2026-12-26）\n\n- 提高更新版本号，便于旧版重新获取完整的界面前置库。保留 SixLabors.ImageSharp 和移动端兼容的 Microsoft.Extensions.DependencyInjection 组件。\n\n供更好的体验等模组加载界面和 GIF 图片。请保留前置库内的所有组件。\n\n适用 Terraria 1.4.6（301763）。与更好的体验的 C# 版配套使用。\n\n原模组作者 · 太阳照常升起\n\n移动版汉化与维护 · 柠版泰拉启动器"
   },
-  "changelog": "## SilkyUI 0.3.0-r.6（2026-12-17）\n\n更换不兼容的界面依赖库，修复部分安卓设备无法加载 SilkyUI，导致「更好的体验」和「投掷长矛」等模组不能启用的问题。保留 GIF 图片支持。\n\n适用柠版泰拉启动器 0.5.6.1、Terraria 1.4.6（301763）。这是 C# 界面前置库。使用「更好的体验」时请与 1.8.2-r.23 配套更新，并保留完整的前置文件。\n\n### 制作人员\n\n- 太阳照常升起（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n",
+  "changelog": "## SilkyUI（C#） 0.3.0-r.7（2026-12-26）\n\n- 提高更新版本号，便于旧版重新获取完整的界面前置库。保留 SixLabors.ImageSharp 和移动端兼容的 Microsoft.Extensions.DependencyInjection 组件。\n\n供更好的体验等模组加载界面和 GIF 图片。请保留前置库内的所有组件。\n\n适用 Terraria 1.4.6（301763）。与更好的体验的 C# 版配套使用。\n\n原模组作者 · 太阳照常升起\n\n移动版汉化与维护 · 柠版泰拉启动器",
   "localizedChangelogs": {
-    "zh-Hans": "## SilkyUI 0.3.0-r.6（2026-12-17）\n\n更换不兼容的界面依赖库，修复部分安卓设备无法加载 SilkyUI，导致「更好的体验」和「投掷长矛」等模组不能启用的问题。保留 GIF 图片支持。\n\n适用柠版泰拉启动器 0.5.6.1、Terraria 1.4.6（301763）。这是 C# 界面前置库。使用「更好的体验」时请与 1.8.2-r.23 配套更新，并保留完整的前置文件。\n\n### 制作人员\n\n- 太阳照常升起（原模组作者）\n- 柠版泰拉启动器（移动版汉化与维护）\n"
+    "zh-Hans": "## SilkyUI（C#） 0.3.0-r.7（2026-12-26）\n\n- 提高更新版本号，便于旧版重新获取完整的界面前置库。保留 SixLabors.ImageSharp 和移动端兼容的 Microsoft.Extensions.DependencyInjection 组件。\n\n供更好的体验等模组加载界面和 GIF 图片。请保留前置库内的所有组件。\n\n适用 Terraria 1.4.6（301763）。与更好的体验的 C# 版配套使用。\n\n原模组作者 · 太阳照常升起\n\n移动版汉化与维护 · 柠版泰拉启动器"
+  },
+  "repairEdition": {
+    "revision": 7,
+    "parentVersion": "0.3.0-r.6",
+    "parentSha256": "6fac8779fb21b1d6bfea1429581f1d87b8a75f990757fc498c9f9b5c04ec10c0"
   },
   "category": "",
-  "repairEdition": {
-    "revision": 6,
-    "parentVersion": "0.3.0-r.5",
-    "parentSha256": "124c8bb45b327f1e76efedf7de34ea0a853e5a4cffeca288b8360766838c562d"
-  },
+  "modRuntime": "csharp",
   "license": "仅限非商业使用"
 }

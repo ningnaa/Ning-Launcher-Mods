@@ -6993,6 +6993,36 @@
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-cultivation-panel-v2.0.437/cultivation-panel-2.0.437.bl",
       "baseVersion": "2.0.303",
       "originalSha256": "d609b29150ef3847a3a4f20b2635ee8782616243fd2820cb824acd69e98c1768"
+    },
+    {
+      "id": "魔物契约",
+      "uid": "c6b54e20-cffc-540a-b81a-4b978681a47c",
+      "name": "森罗万象：魔物契约（C#）",
+      "version": "0.2.5-r.2",
+      "tag": "mod-MoWuQiYue-v0.2.5-r.2",
+      "file": "MoWuQiYue-0.2.5-r.2.bl",
+      "sha256": "2a11918af62aae6ce739ac509ec45927728ba49e473709dc0cd53b40fe974c6d",
+      "size": 98729582,
+      "sourceSha256": "0a64dc17a06f68090de8f6cd9d67887844a2257d5369c3136cca12ba7f95131a",
+      "change": "精简契约与变身说明。收集魔物精丹，用炼精葫炼成契约，再使用契约变身。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MoWuQiYue-v0.2.5-r.2/MoWuQiYue-0.2.5-r.2.bl",
+      "baseVersion": "0.2.5-r.1",
+      "originalSha256": "667b11f70e109c81f4762e1508e4de8bf716d415fe38c59f626aff4195166ee0"
+    },
+    {
+      "id": "LeafDance",
+      "uid": "ed204230-8fed-5f2e-8bd4-f33f51955e3e",
+      "name": "落叶飞舞（C#）",
+      "version": "0.13145.21.3-r.3",
+      "tag": "mod-LeafDance-v0.13145.21.3-r.3",
+      "file": "LeafDance-0.13145.21.3-r.3.bl",
+      "sha256": "dd1c270d0a6fddb62b66b43a25ee2ffb04bcf76e16fcf579883ed56ede87c36a",
+      "size": 35063356,
+      "sourceSha256": "5a8c8984dbfe234fea22afa523da6427202401fa4a35cf3b8e39ec66d417085f",
+      "change": "精简忍术和装备说明。消耗欲心能量施放忍术，向忍者大师接取任务或购买装备。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-LeafDance-v0.13145.21.3-r.3/LeafDance-0.13145.21.3-r.3.bl",
+      "baseVersion": "0.13145.21.3-r.2",
+      "originalSha256": "bbd6e98097c9f2456a638f4a07c3536833ef1fcadb0535bde6596f650a91577c"
     }
   ]
 }

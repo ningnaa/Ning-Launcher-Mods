@@ -1,3 +1,7 @@
+仅限非商业使用
+
+以下保留随包权利说明。
+
 # 开源
 
 本移动版由墨羽制作，附对应源代码。PC 原作为 Gabriel 的 AICompanion / Terramate 1.9.1。

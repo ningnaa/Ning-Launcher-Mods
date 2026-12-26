@@ -1,12 +1,12 @@
 {
   "uid": "ed204230-8fed-5f2e-8bd4-f33f51955e3e",
   "id": "LeafDance",
-  "name": "LeafDance（C#）",
+  "name": "落叶飞舞（C#）",
   "localizedNames": {
     "zh-Hans": "落叶飞舞（C#）",
     "en-US": "LeafDance（C#）"
   },
-  "version": "0.13145.21.3-r.1",
+  "version": "0.13145.21.3-r.2",
   "authors": [
     {
       "name": "诡异妖刀",
@@ -22,15 +22,13 @@
     }
   ],
   "category": "内容扩展",
-  "summary": "落叶飞舞（柠版移植）。以欲心能量施放忍术，装备眼类饰品并设置快捷键后可使用其能力，万花筒写轮眼可开启攻防强劲的须佐能乎；每位忍者大师都有专属名字，可接取任务或购买忍术与武器。当前版本保留原模组快捷键与键位配置，不显示自绘触屏按钮。原模组仍在开发中，内容可能继续更新。",
+  "summary": "补充忍术和增益的中文说明，调整刀光、特效黑底、飞雷神苦无残留和雨云法杖的表现。",
   "localizedSummaries": {
-    "zh-Hans": "落叶飞舞（柠版移植）。以欲心能量施放忍术，装备眼类饰品并设置快捷键后可使用其能力，万花筒写轮眼可开启攻防强劲的须佐能乎；每位忍者大师都有专属名字，可接取任务或购买忍术与武器。当前版本保留原模组快捷键与键位配置，不显示自绘触屏按钮。原模组仍在开发中，内容可能继续更新。",
-    "en-US": "LeafDance (BunnyLoader C# port). Use Desire Energy to cast ninjutsu and equip eye accessories to set hotkeys for their abilities; the Mangekyo Sharingan can awaken the powerful offensive and defensive Susanoo. Each Ninja Master has a unique name and offers quests or sells ninjutsu and weapons. Original registered hotkeys and mod key settings are retained; no custom touch buttons are shown in this version. The original mod is still in development and may receive further content updates."
+    "zh-Hans": "补充忍术和增益的中文说明，调整刀光、特效黑底、飞雷神苦无残留和雨云法杖的表现。"
   },
-  "description": "## 落叶飞舞（C#） 0.13145.21.3-r.1（2026-12-24）\n\n《落叶飞舞》（LeafDance）现由柠版提供 C# 移植与移动版汉化维护。保留欲心能量、忍术道具、眼类饰品的快捷键能力、万花筒写轮眼须佐能乎，以及忍者大师的任务与商店玩法。\n\n当前版本保留原模组快捷键与键位配置，手机端不显示自绘触屏浮动按钮或技能面板。原模组仍在开发中，内容可能继续更新。\n\n适用 Terraria 1.4.6（301763）。原作 诡异妖刀；柠版移植 诺谛卡；移动版汉化与维护 · 柠版泰拉启动器。\n\n# 落叶飞舞（LeafDance）\n\n原模组作者：诡异妖刀  \n柠版移植：诺谛卡\n\n《落叶飞舞》是一款以忍术与瞳术为核心的拓展模组。原模组仍在开发中，后续内容可能继续更新。\n\n## 玩法特色\n\n- 欲心能量：一种类似魔力的机制；发动忍术将消耗欲心能量。\n- 忍术道具：游戏内添加了大量忍术道具。\n- 瞳术饰品：装备眼类饰品并设置快捷键后，可使用其眼睛的能力；万花筒写轮眼可开启攻击和防御极其强劲的须佐能乎。\n- 忍者大师：游戏中会生成名为“忍者大师”的生物，每一位都有专属名字；玩家可以与其进行任务，或在他那里购买强劲的忍术、武器等。\n\n## 操作说明\n\n- 当前版本保留原模组注册的快捷键与模组配置键位。\n- 手机端当前版本不显示自绘触屏浮动按钮或技能面板，请在模组配置中设置并使用快捷键。\n- 适用 Terraria 1.4.6（301763）。",
+  "description": "## 落叶飞舞 0.13145.21.3-r.2（2026-12-27）\n\n补充忍术和增益的中文说明，调整刀光、特效黑底、飞雷神苦无残留和雨云法杖的表现。\n\n模组仍在开发中，部分娱乐道具的强度与常规装备差异较大。\n\n诡异妖刀（原模组作者）、诺谛卡（柠版移植）。柠版泰拉启动器（移动版汉化与维护）。\n\n## 模组简介\n\n《落叶飞舞》是一个以《火影忍者》和动作战斗为核心的大型综合模组，围绕“查克拉 / 欲心能量”、忍术、写轮眼、忍者大师与特色武器构建玩法，同时加入大量太刀、融合武器、变身、坐骑、服装、宠物和娱乐道具。原模组本身仍在开发中，本包按确认范围保留正式内容、测试残留、恶搞道具、成员署名与联动玩梗内容。\n\n## 核心系统\n\n- **欲心能量（查克拉）**：独立于原版法力的能量资源，用于释放忍术、卷轴与部分瞳术；模组提供能量恢复、能量晶气/晶石/晶金、绝灵丹与相关掉落控制。\n- **忍术体系**：包含火遁、手里剑、风遁、治疗、增幅、通灵术、神天斥力之术、范围牵引、螺旋丸系、飞雷神苦无与魔改版等大量忍术；部分忍术带有卷轴、手里剑机关、蓄力或多段连招。\n- **写轮眼与瞳术饰品**：单勾玉、双勾玉、三勾玉、万花筒写轮眼六芒星、半身大骷髅须佐能乎、衣装须佐能乎、炼狱白骨之眼等；开启瞳术可获得移速、伤害、视野等强化，也会带来身体反噬。\n- **忍者大师**：专属 NPC，拥有独立名字与外观，可接取任务、购买忍术与武器，并与模组的成长线联动。\n- **手机端快捷键**：保留原模组注册的技能快捷键，并适配 BunnyLoader 触屏操作；界面与输入按手机端实际显示尺寸适配。\n\n## 武器与装备\n\n- **太刀与刀剑**：妖刀村正月影、妖刀永夜、斩月、血海、雷电锋刃、金岚、波涌镰刀、狂星破晓、紫电锋刃、冰之伤心、猩红大剑等，拥有独立挥砍动作、多段刀光、居合、蓄力与技能。\n- **金箍棒系列**：如意金箍棒、可放置版、四豆劈棍、戳棍、立棍、振刀与棍势 UI，配套连招与重置机制。\n- **融合与特色武器**：融合武器包含妖刀永夜、新生、波涌镰刀、血海合集；另有树武器、法杖、魔法剑杖、弓（暗魂弓、冰与火之弓、烈火之弓、玄冰之弓、钱币风暴弓）、枪械（AK47、激光鱼、外太空霰弹枪、尘沌原子、机枪）、鞭子、长矛、链球、回旋镖与手电筒类道具。\n- **忍术之外的玩法**：变身系列（史莱姆王、克苏鲁之眼等）、坐骑（小车、小蜘蛛、粉狗、筋斗云）、宠物（派蒙）、服装与发型、雪人服、六花套装、井盖头、猪头等外观。\n- **娱乐与玩梗内容**：保留泰拉喷射马桶、冰红茶牢大直升机通灵之术、烤鱼、烤尚方宝剑、烤激光鱼等原模组恶搞与测试道具。",
   "localizedDescriptions": {
-    "zh-Hans": "## 落叶飞舞（C#） 0.13145.21.3-r.1（2026-12-24）\n\n《落叶飞舞》（LeafDance）现由柠版提供 C# 移植与移动版汉化维护。保留欲心能量、忍术道具、眼类饰品的快捷键能力、万花筒写轮眼须佐能乎，以及忍者大师的任务与商店玩法。\n\n当前版本保留原模组快捷键与键位配置，手机端不显示自绘触屏浮动按钮或技能面板。原模组仍在开发中，内容可能继续更新。\n\n适用 Terraria 1.4.6（301763）。原作 诡异妖刀；柠版移植 诺谛卡；移动版汉化与维护 · 柠版泰拉启动器。\n\n# 落叶飞舞（LeafDance）\n\n原模组作者：诡异妖刀  \n柠版移植：诺谛卡\n\n《落叶飞舞》是一款以忍术与瞳术为核心的拓展模组。原模组仍在开发中，后续内容可能继续更新。\n\n## 玩法特色\n\n- 欲心能量：一种类似魔力的机制；发动忍术将消耗欲心能量。\n- 忍术道具：游戏内添加了大量忍术道具。\n- 瞳术饰品：装备眼类饰品并设置快捷键后，可使用其眼睛的能力；万花筒写轮眼可开启攻击和防御极其强劲的须佐能乎。\n- 忍者大师：游戏中会生成名为“忍者大师”的生物，每一位都有专属名字；玩家可以与其进行任务，或在他那里购买强劲的忍术、武器等。\n\n## 操作说明\n\n- 当前版本保留原模组注册的快捷键与模组配置键位。\n- 手机端当前版本不显示自绘触屏浮动按钮或技能面板，请在模组配置中设置并使用快捷键。\n- 适用 Terraria 1.4.6（301763）。",
-    "en-US": "## LeafDance (C#) 0.13145.21.3-r.1 (2026-12-24)\n\nLeafDance is now available as a BunnyLoader C# port with Simplified Chinese localization and maintenance by the Ning edition. Keeps Desire Energy, ninjutsu items, hotkey abilities from eye accessories, the Mangekyo Sharingan Susanoo, and Ninja Master quests and shop.\n\nOriginal registered hotkeys and mod key settings are retained. No custom floating touch button or touch skill panel is shown on mobile in this version. The original mod is still in development and may receive further content updates.\n\nRequires Terraria 1.4.6 (301763). Original author: 诡异妖刀; BunnyLoader port: Nuodika; mobile localization and maintenance: 柠版泰拉启动器.\n\n# LeafDance BunnyLoader C# Port\n\nOriginal mod author: 诡异妖刀  \nBunnyLoader C# port: Nuodika\n\nLeafDance is an expansion centered on ninjutsu and eye techniques. The original mod is still in development and may receive further content updates.\n\n## Features\n\n- Desire Energy: a mana-like mechanic; casting ninjutsu consumes Desire Energy.\n- Ninjutsu items: the mod adds a large number of ninjutsu items.\n- Eye accessories: equip eye accessories and set hotkeys to use their eye abilities; the Mangekyo Sharingan can awaken the extremely powerful offensive and defensive Susanoo.\n- Ninja Masters: uniquely named Ninja Masters appear in the world. Players can undertake quests with them or buy powerful ninjutsu, weapons and other items.\n\n## Controls and compatibility\n\n- This version keeps the original registered hotkeys and mod key settings.\n- No custom floating touch button or touch skill panel is shown on mobile in this version. Configure and use the hotkeys from the mod settings.\n- Requires Terraria 1.4.6 (301763)."
+    "zh-Hans": "## 落叶飞舞 0.13145.21.3-r.2（2026-12-27）\n\n补充忍术和增益的中文说明，调整刀光、特效黑底、飞雷神苦无残留和雨云法杖的表现。\n\n模组仍在开发中，部分娱乐道具的强度与常规装备差异较大。\n\n诡异妖刀（原模组作者）、诺谛卡（柠版移植）。柠版泰拉启动器（移动版汉化与维护）。\n\n## 模组简介\n\n《落叶飞舞》是一个以《火影忍者》和动作战斗为核心的大型综合模组，围绕“查克拉 / 欲心能量”、忍术、写轮眼、忍者大师与特色武器构建玩法，同时加入大量太刀、融合武器、变身、坐骑、服装、宠物和娱乐道具。原模组本身仍在开发中，本包按确认范围保留正式内容、测试残留、恶搞道具、成员署名与联动玩梗内容。\n\n## 核心系统\n\n- **欲心能量（查克拉）**：独立于原版法力的能量资源，用于释放忍术、卷轴与部分瞳术；模组提供能量恢复、能量晶气/晶石/晶金、绝灵丹与相关掉落控制。\n- **忍术体系**：包含火遁、手里剑、风遁、治疗、增幅、通灵术、神天斥力之术、范围牵引、螺旋丸系、飞雷神苦无与魔改版等大量忍术；部分忍术带有卷轴、手里剑机关、蓄力或多段连招。\n- **写轮眼与瞳术饰品**：单勾玉、双勾玉、三勾玉、万花筒写轮眼六芒星、半身大骷髅须佐能乎、衣装须佐能乎、炼狱白骨之眼等；开启瞳术可获得移速、伤害、视野等强化，也会带来身体反噬。\n- **忍者大师**：专属 NPC，拥有独立名字与外观，可接取任务、购买忍术与武器，并与模组的成长线联动。\n- **手机端快捷键**：保留原模组注册的技能快捷键，并适配 BunnyLoader 触屏操作；界面与输入按手机端实际显示尺寸适配。\n\n## 武器与装备\n\n- **太刀与刀剑**：妖刀村正月影、妖刀永夜、斩月、血海、雷电锋刃、金岚、波涌镰刀、狂星破晓、紫电锋刃、冰之伤心、猩红大剑等，拥有独立挥砍动作、多段刀光、居合、蓄力与技能。\n- **金箍棒系列**：如意金箍棒、可放置版、四豆劈棍、戳棍、立棍、振刀与棍势 UI，配套连招与重置机制。\n- **融合与特色武器**：融合武器包含妖刀永夜、新生、波涌镰刀、血海合集；另有树武器、法杖、魔法剑杖、弓（暗魂弓、冰与火之弓、烈火之弓、玄冰之弓、钱币风暴弓）、枪械（AK47、激光鱼、外太空霰弹枪、尘沌原子、机枪）、鞭子、长矛、链球、回旋镖与手电筒类道具。\n- **忍术之外的玩法**：变身系列（史莱姆王、克苏鲁之眼等）、坐骑（小车、小蜘蛛、粉狗、筋斗云）、宠物（派蒙）、服装与发型、雪人服、六花套装、井盖头、猪头等外观。\n- **娱乐与玩梗内容**：保留泰拉喷射马桶、冰红茶牢大直升机通灵之术、烤鱼、烤尚方宝剑、烤激光鱼等原模组恶搞与测试道具。"
   },
   "blVersion": 3,
   "entry": "LeafDance.dll",
@@ -40,12 +38,12 @@
   ],
   "dependencies": [],
   "featured": false,
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "type": "mod",
-  "changelog": "## 落叶飞舞（C#） 0.13145.21.3-r.1（2026-12-24）\n\n《落叶飞舞》（LeafDance）现由柠版提供 C# 移植与移动版汉化维护。保留欲心能量、忍术道具、眼类饰品的快捷键能力、万花筒写轮眼须佐能乎，以及忍者大师的任务与商店玩法。\n\n当前版本保留原模组快捷键与键位配置，手机端不显示自绘触屏浮动按钮或技能面板。原模组仍在开发中，内容可能继续更新。\n\n适用 Terraria 1.4.6（301763）。原作 诡异妖刀；柠版移植 诺谛卡；移动版汉化与维护 · 柠版泰拉启动器。",
+  "license": "仅限非商业使用",
+  "modRuntime": "csharp",
+  "changelog": "## 落叶飞舞 0.13145.21.3-r.2（2026-12-27）\n\n补充忍术和增益的中文说明，调整刀光、特效黑底、飞雷神苦无残留和雨云法杖的表现。\n\n模组仍在开发中，部分娱乐道具的强度与常规装备差异较大。\n\n诡异妖刀（原模组作者）、诺谛卡（柠版移植）。柠版泰拉启动器（移动版汉化与维护）。",
   "localizedChangelogs": {
-    "zh-Hans": "## 落叶飞舞（C#） 0.13145.21.3-r.1（2026-12-24）\n\n《落叶飞舞》（LeafDance）现由柠版提供 C# 移植与移动版汉化维护。保留欲心能量、忍术道具、眼类饰品的快捷键能力、万花筒写轮眼须佐能乎，以及忍者大师的任务与商店玩法。\n\n当前版本保留原模组快捷键与键位配置，手机端不显示自绘触屏浮动按钮或技能面板。原模组仍在开发中，内容可能继续更新。\n\n适用 Terraria 1.4.6（301763）。原作 诡异妖刀；柠版移植 诺谛卡；移动版汉化与维护 · 柠版泰拉启动器。",
-    "en-US": "## LeafDance (C#) 0.13145.21.3-r.1 (2026-12-24)\n\nLeafDance is now available as a BunnyLoader C# port with Simplified Chinese localization and maintenance by the Ning edition. Keeps Desire Energy, ninjutsu items, hotkey abilities from eye accessories, the Mangekyo Sharingan Susanoo, and Ninja Master quests and shop.\n\nOriginal registered hotkeys and mod key settings are retained. No custom floating touch button or touch skill panel is shown on mobile in this version. The original mod is still in development and may receive further content updates.\n\nRequires Terraria 1.4.6 (301763). Original author: 诡异妖刀; BunnyLoader port: Nuodika; mobile localization and maintenance: 柠版泰拉启动器."
-  },
-  "license": "仅限非商业使用"
+    "zh-Hans": "## 落叶飞舞 0.13145.21.3-r.2（2026-12-27）\n\n补充忍术和增益的中文说明，调整刀光、特效黑底、飞雷神苦无残留和雨云法杖的表现。\n\n模组仍在开发中，部分娱乐道具的强度与常规装备差异较大。\n\n诡异妖刀（原模组作者）、诺谛卡（柠版移植）。柠版泰拉启动器（移动版汉化与维护）。"
+  }
 }

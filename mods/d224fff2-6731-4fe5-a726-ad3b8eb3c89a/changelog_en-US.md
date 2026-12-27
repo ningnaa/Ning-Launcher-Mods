@@ -1,11 +1,11 @@
-## Melee Weapon Effects (C#) 1.9.7-r.1 (2026-12-25)
+## Melee Weapon Effects (C#) 1.9.7-r.2 (2026-12-26)
 
-This release syncs upstream 1.9.7 and is rebuilt for Bunny Loader 0.5.6.6 on the mobile launcher.
+- Restored slash effects on the Sickle, Volcano, Copper Broadsword and other melee weapons when Calamity changes their damage class.
+- The trails on Excalibur, the Chlorophyte Claymore and the First Fractal follow the original attack without changing damage or hit detection.
+- Fixed cases where a teammate's slash disappeared or a swing started twice on a remote device.
 
-- Rebuilt with Bunny Loader 0.5.6.6 libraries; hit-stop screen shake and charge-attack screen shake now work through the updated screen-position dispatch.
-- Charge-wave effects now use batched GPU primitives, reducing draw overhead while keeping the effect-quality options and the previous fallback path.
-- Slash-cap counting, projectile blocking and swing-controller lookup now inspect live projectiles only, reducing work when many projectiles are active.
-- Fixed the author avatar and removed duplicate code and outdated notes. Classic slashes, alternating combos, hit feedback, charged attacks, settings and lightweight mode remain, with gameplay and values unchanged from 1.9.6.
-- Spears, boomerangs, yoyos, flails and other non-standard swing weapons remain untouched; damage handling and vanilla projectiles stay independent.
+Swing to see the trail. Hold the charge button for a stronger attack. You can enable charge waves in settings. They are off by default.
 
-For Terraria 1.4.6 (301763). Original mod by WindMind. Mobile port by 小绿. Mobile localization and maintenance by 柠版泰拉启动器.
+For Terraria 1.4.6 (301763). Spears, yoyos, boomerangs, hammers and separate mod weapons keep their own attacks.
+
+Original mod by WindMind. Mobile port by 小绿. Mobile localization and maintenance by 柠版泰拉启动器.

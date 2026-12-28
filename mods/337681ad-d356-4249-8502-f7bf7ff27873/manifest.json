@@ -1,0 +1,52 @@
+{
+  "uid": "337681ad-d356-4249-8502-f7bf7ff27873",
+  "id": "zhashi",
+  "name": "诡秘之主（C#）",
+  "localizedNames": {
+    "zh-Hans": "诡秘之主（C#）",
+    "en-US": "Lord of the Mysteries（C#）"
+  },
+  "version": "0.6.3.7-r.2",
+  "authors": [
+    {
+      "name": "zhou",
+      "role": "原模组作者"
+    },
+    {
+      "name": "诺谛卡",
+      "role": "柠版移植"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
+    }
+  ],
+  "category": "内容扩展",
+  "summary": "选择十一条非凡途径之一，通过魔药与仪式晋升。探索源堡和灵界，收集封印物、挑战首领、建造船只。",
+  "localizedSummaries": {
+    "zh-Hans": "选择十一条非凡途径之一，通过魔药与仪式晋升。探索源堡和灵界，收集封印物、挑战首领、建造船只。",
+    "en-US": "Lord of the Mysteries mod port: Spirituality, potion and ritual advancement, eleven Beyonder pathways, bosses, sealed artifacts and ships."
+  },
+  "description": "## 诡秘之主 0.6.3.7-r.2（2026-12-28）\n\n收录诡秘之主移动版，包含十一条非凡途径、魔药与仪式、封印物、首领战及造船和航行玩法。\n\n在夸克网盘的「模组」文件夹中选择「诡秘之主-0.6.3.7-r.2.bl」。\n\n适用于 Terraria 1.4.6（301763）。暴君序列 2 和黑皇帝序列 3 的晋升仪式尚未实装。瑞尔·比伯战斗使用游戏原版音乐。\n\nzhou（原模组作者）、诺谛卡（柠版移植）、柠版泰拉启动器（移动版汉化与维护）。\n\n## 核心玩法\n\n- **非凡途径与序列晋升**：从序列 9 开始服用魔药、完成对应仪式，逐步晋升至序列 1；不同序列拥有独立能力、仪式进度与晋升条件。\n- **十一条非凡途径**：愚者、魔女、错误、巨人（战士）、红祭司（猎人）、月亮、太阳、命运之轮、门、黑皇帝、暴君。\n- **灵性值与理智**：新增独立灵性条、灵性恢复与消耗；使用非凡能力会消耗灵性，部分封印物与高阶能力还会影响理智或带来副作用。\n- **神话生物形态**：高序列角色可进入对应途径的神话生物形态，获得专属外观、能力与战斗表现。\n- **魔药与仪式系统**：包含各途径魔药配方、晋升仪式、材料收集与仪式判定；魔药、仪式和序列状态均纳入玩家存档。\n\n## 世界内容\n\n- **Boss 与敌人**：瑞尔·比伯、巨人王·奥尔米尔、失控的老尼尔等 Boss 与专属战斗事件，包含对应掉落、Boss 袋与首杀奖励。\n- **封印物**：魔术师礼帽、厄运骰子、命运多面体等封印物拥有独立机制、活跃度与失控风险。\n- **场景与维度**：源堡（灰雾之上）、灵界、镜像世界等特殊区域及进出机制，包含灵界探索、灵性视觉与灵体相关玩法。\n- **城镇与剧情角色**：邓恩·史密斯、老尼尔等角色，以及角色对话、好感度、剧情事件、任务与线索道具。\n- **阅读与收集**：罗塞尔日记、克莱恩日记、亵渎石板、亵渎牌、剧院手稿页、窗帘召唤邀请函等收集与阅读内容。\n\n## 船只与海洋\n\n- **造船系统**：可建造并定制船只，包含船体结构、船帆/船桨、舱室、家具、船上 NPC 与船坞交互。\n- **航行玩法**：支持登船、掌舵、航行、碰撞、船体浮力与水文模拟，以及船员的居住与管理。\n- **太阳海**：太阳海区域、海水涨落、捕鱼、海人鱼与相关海洋事件、天气与探索内容。\n\n## 辅助与适配\n\n- 提供灵性条、序列信息、途径面板、理智条、罗塞尔日记翻页、角色对话/好感度、狗狗伙伴状态界面等 UI。\n- 已适配安卓手机触屏操作，包括面板点击、背包/装备交互与移动端 HUD；狗狗伙伴现直接继承玩家当前穿着的盔甲与饰品加成，不再使用独立狗装备栏。\n- 本地化覆盖物品、Buff、NPC、Boss 对话、UI、配置项与模组简介；保留原模组英文文本，并补齐中文显示。\n\n## 移植说明与已知限制\n\n- 原版依赖 `SubworldLibrary`、`StructureHelper` 的子世界与结构生成，通过本地兼容层接入柠版 `ModSubworld`。\n- 因柠版当前不开放自定义 `Effect`、动态 `Texture2D`、`SoundEffect` 构造接口，以下内容使用等价替代方案：\n  - 源堡天空雾效改为直接绘制源堡背景；\n  - 暴君龙卷风改为预渲染静态图集播放；\n  - 历史场景烟雾、白银虫死亡爆散的动态贴图改为预生成资源或原版贴图；\n  - 瑞尔·比伯 Boss 战专属音乐回退为游戏原版音乐。\n- 原模组未实装的暴君序列 2「天灾」仪式与黑皇帝序列 3「狂乱法师」仪式按原样保留，未额外补做。",
+  "localizedDescriptions": {
+    "zh-Hans": "## 诡秘之主 0.6.3.7-r.2（2026-12-28）\n\n收录诡秘之主移动版，包含十一条非凡途径、魔药与仪式、封印物、首领战及造船和航行玩法。\n\n在夸克网盘的「模组」文件夹中选择「诡秘之主-0.6.3.7-r.2.bl」。\n\n适用于 Terraria 1.4.6（301763）。暴君序列 2 和黑皇帝序列 3 的晋升仪式尚未实装。瑞尔·比伯战斗使用游戏原版音乐。\n\nzhou（原模组作者）、诺谛卡（柠版移植）、柠版泰拉启动器（移动版汉化与维护）。\n\n## 核心玩法\n\n- **非凡途径与序列晋升**：从序列 9 开始服用魔药、完成对应仪式，逐步晋升至序列 1；不同序列拥有独立能力、仪式进度与晋升条件。\n- **十一条非凡途径**：愚者、魔女、错误、巨人（战士）、红祭司（猎人）、月亮、太阳、命运之轮、门、黑皇帝、暴君。\n- **灵性值与理智**：新增独立灵性条、灵性恢复与消耗；使用非凡能力会消耗灵性，部分封印物与高阶能力还会影响理智或带来副作用。\n- **神话生物形态**：高序列角色可进入对应途径的神话生物形态，获得专属外观、能力与战斗表现。\n- **魔药与仪式系统**：包含各途径魔药配方、晋升仪式、材料收集与仪式判定；魔药、仪式和序列状态均纳入玩家存档。\n\n## 世界内容\n\n- **Boss 与敌人**：瑞尔·比伯、巨人王·奥尔米尔、失控的老尼尔等 Boss 与专属战斗事件，包含对应掉落、Boss 袋与首杀奖励。\n- **封印物**：魔术师礼帽、厄运骰子、命运多面体等封印物拥有独立机制、活跃度与失控风险。\n- **场景与维度**：源堡（灰雾之上）、灵界、镜像世界等特殊区域及进出机制，包含灵界探索、灵性视觉与灵体相关玩法。\n- **城镇与剧情角色**：邓恩·史密斯、老尼尔等角色，以及角色对话、好感度、剧情事件、任务与线索道具。\n- **阅读与收集**：罗塞尔日记、克莱恩日记、亵渎石板、亵渎牌、剧院手稿页、窗帘召唤邀请函等收集与阅读内容。\n\n## 船只与海洋\n\n- **造船系统**：可建造并定制船只，包含船体结构、船帆/船桨、舱室、家具、船上 NPC 与船坞交互。\n- **航行玩法**：支持登船、掌舵、航行、碰撞、船体浮力与水文模拟，以及船员的居住与管理。\n- **太阳海**：太阳海区域、海水涨落、捕鱼、海人鱼与相关海洋事件、天气与探索内容。\n\n## 辅助与适配\n\n- 提供灵性条、序列信息、途径面板、理智条、罗塞尔日记翻页、角色对话/好感度、狗狗伙伴状态界面等 UI。\n- 已适配安卓手机触屏操作，包括面板点击、背包/装备交互与移动端 HUD；狗狗伙伴现直接继承玩家当前穿着的盔甲与饰品加成，不再使用独立狗装备栏。\n- 本地化覆盖物品、Buff、NPC、Boss 对话、UI、配置项与模组简介；保留原模组英文文本，并补齐中文显示。\n\n## 移植说明与已知限制\n\n- 原版依赖 `SubworldLibrary`、`StructureHelper` 的子世界与结构生成，通过本地兼容层接入柠版 `ModSubworld`。\n- 因柠版当前不开放自定义 `Effect`、动态 `Texture2D`、`SoundEffect` 构造接口，以下内容使用等价替代方案：\n  - 源堡天空雾效改为直接绘制源堡背景；\n  - 暴君龙卷风改为预渲染静态图集播放；\n  - 历史场景烟雾、白银虫死亡爆散的动态贴图改为预生成资源或原版贴图；\n  - 瑞尔·比伯 Boss 战专属音乐回退为游戏原版音乐。\n- 原模组未实装的暴君序列 2「天灾」仪式与黑皇帝序列 3「狂乱法师」仪式按原样保留，未额外补做。",
+    "en-US": "## Lord of the Mysteries 0.6.3.7-r.2 (2026-12-28)\n\nAdds eleven Beyonder pathways, potion and ritual advancement, bosses, sealed artifacts and sailing. Find the package in the 模组 folder on Quark Drive. Two advancement rituals are still unavailable.\n\nTerraria 1.4.6 (301763).  \nzhou（原模组作者）、诺谛卡（柠版移植）、柠版泰拉启动器（移动版汉化与维护）。\n\n## Core Gameplay\n\n- **Beyonder Pathways & Sequences**: Start at Sequence 9, brew and drink potions, complete each Sequence's ritual and advance all the way to Sequence 1. Every Sequence has its own abilities, ritual progress and advancement requirements.\n- **Eleven Pathways**: Fool, Demoness, Error, Giant (Warrior), Red Priest (Hunter), Moon, Sun, Wheel of Fortune, Door, Black Emperor and Tyrant.\n- **Spirituality & Sanity**: A dedicated Spirituality bar with regeneration and consumption. Beyonder abilities consume Spirituality, while certain Sealed Artifacts and high-Sequence powers can affect Sanity or inflict side effects.\n- **Mythical Creature Forms**: High-Sequence Beyonders can transform into pathway-specific Mythical Creature forms with unique visuals, abilities and combat behavior.\n- **Potions & Rituals**: Potion recipes, advancement rituals, material gathering and ritual checks for every pathway. Potion, ritual and Sequence states are saved with the player.\n\n## World Content\n\n- **Bosses & Enemies**: Ray Bieber, Giant King Aurmir, Uncontrolled Old Neil and their dedicated encounters, loot, Boss Bags and first-defeat rewards.\n- **Sealed Artifacts**: Magician's Top Hat, Die of Misfortune, Polyhedron of Fate and others, each with its own mechanics, activity level and risk of losing control.\n- **Realms & Dimensions**: Origin Castle (above the gray fog), Spirit World and Mirror World, with Spirit World exploration, Spirit Vision and spirit-form gameplay.\n- **Town & Story NPCs**: Dunn Smith, Old Neil and others, with dialogue, favorability, story events, quests and clue items.\n- **Reading & Collectibles**: Roselle's Diary, Klein's Diary, Blasphemy Slate, Blasphemy Cards, Theatre Manuscript Pages, Curtain Call Invitation and more.\n\n## Ships & Ocean\n\n- **Shipbuilding**: Build and customize ships with hull structures, sails/oars, cabins, furniture, onboard NPCs and shipyard interactions.\n- **Sailing**: Boarding, steering, navigation, collisions, buoyancy and hydrodynamics, plus crew housing and management.\n- **Sunia Sea**: The Sunia Sea region, tides/flooding, fishing, Fishmen, marine events, weather and exploration.\n\n## UI & Mobile Support\n\n- Includes the Spirituality bar, Sequence info, pathway panel, Sanity bar, paged Roselle's Diary, dialogue/favorability UI and the dog companion status panel.\n- Adapted for Android touch controls, including panel taps, inventory/equipment interaction and mobile HUD. The dog companion now inherits the player's currently equipped armor and accessories instead of using a separate dog equipment inventory.\n- Localization covers items, buffs, NPCs, boss dialogue, UI, config entries and mod description, with Chinese translations added while preserving the original English text where applicable.\n\n## Port Notes & Known Limitations\n\n- The original mod's `SubworldLibrary` / `StructureHelper` subworld and structure generation is adapted through a local compatibility layer on BunnyLoader's `ModSubworld`.\n- Because BunnyLoader does not currently expose custom `Effect`, dynamic `Texture2D` or `SoundEffect` constructors, the following use equivalent fallbacks:\n  - Origin Castle fog is drawn directly as a background;\n  - Tyrant tornadoes play a pre-rendered static spritesheet;\n  - Dynamic smoke and Silver Worm death particle textures use pre-generated assets or vanilla textures;\n  - Ray Bieber's custom boss music falls back to vanilla music.\n- Tyrant Sequence 2 \"Catastrophe\" ritual and Black Emperor Sequence 3 \"Misfortune Mage\" ritual were left as-is because the original mod did not implement them."
+  },
+  "blVersion": 3,
+  "entry": "zhashi.dll",
+  "gameVersion": [
+    301763,
+    301763
+  ],
+  "dependencies": [],
+  "featured": false,
+  "updated": "2026-12-28",
+  "type": "mod",
+  "modRuntime": "csharp",
+  "license": "仅限非商业使用",
+  "changelog": "## 诡秘之主 0.6.3.7-r.2（2026-12-28）\n\n收录诡秘之主移动版，包含十一条非凡途径、魔药与仪式、封印物、首领战及造船和航行玩法。\n\n在夸克网盘的「模组」文件夹中选择「诡秘之主-0.6.3.7-r.2.bl」。\n\n适用于 Terraria 1.4.6（301763）。暴君序列 2 和黑皇帝序列 3 的晋升仪式尚未实装。瑞尔·比伯战斗使用游戏原版音乐。\n\nzhou（原模组作者）、诺谛卡（柠版移植）、柠版泰拉启动器（移动版汉化与维护）。",
+  "localizedChangelogs": {
+    "zh-Hans": "## 诡秘之主 0.6.3.7-r.2（2026-12-28）\n\n收录诡秘之主移动版，包含十一条非凡途径、魔药与仪式、封印物、首领战及造船和航行玩法。\n\n在夸克网盘的「模组」文件夹中选择「诡秘之主-0.6.3.7-r.2.bl」。\n\n适用于 Terraria 1.4.6（301763）。暴君序列 2 和黑皇帝序列 3 的晋升仪式尚未实装。瑞尔·比伯战斗使用游戏原版音乐。\n\nzhou（原模组作者）、诺谛卡（柠版移植）、柠版泰拉启动器（移动版汉化与维护）。",
+    "en-US": "## Lord of the Mysteries 0.6.3.7-r.2 (2026-12-28)\n\nAdds eleven Beyonder pathways, potion and ritual advancement, bosses, sealed artifacts and sailing. Find the package in the 模组 folder on Quark Drive. Two advancement rituals are still unavailable.\n\nTerraria 1.4.6 (301763).  \nzhou（原模组作者）、诺谛卡（柠版移植）、柠版泰拉启动器（移动版汉化与维护）。"
+  }
+}

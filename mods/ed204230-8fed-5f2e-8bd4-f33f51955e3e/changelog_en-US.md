@@ -1,5 +1,6 @@
-## LeafDance 0.13145.21.3-r.4 (2026-12-27)
+## LeafDance 0.13145.21.3-r.5 (2026-12-28)
 
-Updates Chinese text and adjusts weapon trails, Flying Thunder God Kunai, and Nimbus Rod effects. Some items are still experimental.
+Improves the clarity of outfit and Susanoo textures with lossless compression. Some novelty items in this work in progress have unusual power levels.
 
-诡异妖刀 (原模组作者) / 诺谛卡 (柠版移植) / 柠版泰拉启动器 (移动版汉化与维护)
+Terraria 1.4.6 (301763).  
+诡异妖刀（原模组作者）、诺谛卡（柠版移植）、柠版泰拉启动器（移动版汉化与维护）。

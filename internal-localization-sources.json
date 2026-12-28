@@ -4759,6 +4759,19 @@
       "sourceSha256": "f48bc1f01496532a9018f3d6bd80f0360c874454e59d1c76c00948c8d83bd838",
       "change": "加入 275 件饰品、制作材料与奥尔恩商店，支持触摸穿戴饰品、释放主动技能和升级杰作。",
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-QuinnLeagueItems-v1.5.3-r.1/QuinnLeagueItems-1.5.3-r.1.bl"
+    },
+    {
+      "id": "Zaomeng",
+      "uid": "f330cf0d-babc-58ad-80c8-97662f43abc5",
+      "name": "造梦（C#）",
+      "version": "0.4.31-r.16",
+      "tag": "mod-Zaomeng-v0.4.31-r.16",
+      "file": "Zaomeng-0.4.31-r.16.bl",
+      "size": 80316251,
+      "sha256": "fc8c10526be72186c23bfc8342bfbcf51cf0924daa38b978940dafa7a6b6e136",
+      "sourceSha256": "2544c163045d6ef605a8043035e78608c38ea58dd1895e29c1d067a59c490388",
+      "change": "造梦 Demo 收录 14 位首领、山岭与水族两条关卡路线、悟空与唐僧技能、还魂丹及造梦任务书。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Zaomeng-v0.4.31-r.16/Zaomeng-0.4.31-r.16.bl"
     }
   ],
   "authorChineseSources": {
@@ -7137,6 +7150,81 @@
       "originalSha256": "f027b624a64b239a580569000e62a52264751f0b7e520d3ef6fc0072c99d4d80",
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-RecipeBrowser-v0.12.0.3-r.8/RecipeBrowser-0.12.0.3-r.8.bl",
       "change": "搜索配方时，优先匹配名称，减少重复的材料、制作台和可制作条件检查。"
+    },
+    {
+      "id": "cultivation-panel",
+      "uid": "62632ce5-9a7b-4cbf-b56c-cd5aabb86a67",
+      "name": "重生之我在泰拉获得种族系统先行版（C#）",
+      "version": "2.0.490-r.1",
+      "tag": "mod-cultivation-panel-v2.0.490-r.1",
+      "file": "cultivation-panel-2.0.490-r.1.bl",
+      "size": 66304123,
+      "sha256": "c0ddb5f9da22cc610945e1f4c645094df9c01eeefd66da982f01297a63e05476",
+      "sourceSha256": "48a51c2fe0b2293dfb89373a8123749cf4755dceaea04f6532bb9602d7ae6792",
+      "change": "科学家新增医疗空间站。选择科学家职业后，可在困难模式用秘银砧或山铜砧制作。进入世界时重置职业技能冷却。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-cultivation-panel-v2.0.490-r.1/cultivation-panel-2.0.490-r.1.bl",
+      "baseVersion": "2.0.437-r.1",
+      "originalSha256": "f6be5dc49f1d4f778d2c3a80da8c64edfe8817ea22d622f475c47f9cd3efa40c"
+    },
+    {
+      "id": "森罗万象",
+      "uid": "93ade034-efd1-5214-aab6-5e20fd86c4e9",
+      "name": "森罗万象：森林之息（C#）",
+      "version": "1.2.3.1-r.2",
+      "tag": "mod-SenLuoWanXiang-v1.2.3.1-r.2",
+      "file": "SenLuoWanXiang-1.2.3.1-r.2.bl",
+      "size": 56667636,
+      "sha256": "4550350b7c923e9bc45de658595cb1b2db057f44f3312fde034f295a24a84bf4",
+      "sourceSha256": "3ea65740997d8220a3783c2990abd68cc842df011b6d060a12e81a72d0c4cfe4",
+      "change": "使用太刀、树武器和魔法杖战斗，通过命运交融和天赋加点培养角色。修复强化台点击与背包打开问题。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SenLuoWanXiang-v1.2.3.1-r.2/SenLuoWanXiang-1.2.3.1-r.2.bl",
+      "baseVersion": "1.2.3.1-r.1",
+      "originalSha256": "807ac271313b83f50bd30d9b428c7f35ee3522572696652f15fde24f639133be"
+    },
+    {
+      "id": "Bowmancer",
+      "uid": "f5ecb534-a88d-4e1b-b0f9-a6c9adeff9cc",
+      "name": "远程召唤师（C#）",
+      "version": "1.9.0.0-r.2",
+      "tag": "mod-Bowmancer-v1.9.0.0-r.2",
+      "file": "Bowmancer-1.9.0.0-r.2.bl",
+      "size": 437591,
+      "sha256": "f47ac0749cbe5f561fa1cef90dd14f56ada4790345ac82695cb8c9f7a36acdf1",
+      "sourceSha256": "5041b53b41bc6f0a678591d9ed2d5d14dff503870bb3c78dbc28541402cd203d",
+      "change": "让弓、弩、枪和投掷武器自动作战。修复同时召唤 7 个远程武器时的报错，召唤物会使用背包中的弹药。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Bowmancer-v1.9.0.0-r.2/Bowmancer-1.9.0.0-r.2.bl",
+      "baseVersion": "1.9.0.0-r.1",
+      "originalSha256": "45070d5b97e0ff24a19666463b727fe61b27a0f6b43931a718cf186fdf81d4d6"
+    },
+    {
+      "id": "extraaccessoryslots",
+      "uid": "7c3f9a21-4d8e-4b6a-9f10-2e5c8d7a6b43",
+      "name": "额外饰品槽（联机版）",
+      "version": "1.8.3-r.1",
+      "tag": "mod-extraaccessoryslots-v1.8.3-r.1",
+      "file": "extraaccessoryslots-1.8.3-r.1.bl",
+      "size": 617156,
+      "sha256": "cda6a0c0664feaef6db2365dff21a9add17c3c7aaf04dd7301b738a0a53a3e4d",
+      "sourceSha256": "068f723a5936090dd77e27435c2d1099e2d0dbf82a3e60cb61c452afc3e3c03c",
+      "change": "按当前世界的首领和事件进度解锁额外饰品槽。修复额外槽装备点金石或神话护身符后喝药冷却异常的问题。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-extraaccessoryslots-v1.8.3-r.1/extraaccessoryslots-1.8.3-r.1.bl",
+      "baseVersion": "1.8.2-r.1",
+      "originalSha256": "d52f983ffebac68a46e65ba7f67346840a738f30d88cf720342a6e0bbc5f7d00"
+    },
+    {
+      "id": "LeafDance",
+      "uid": "ed204230-8fed-5f2e-8bd4-f33f51955e3e",
+      "name": "落叶飞舞（C#）",
+      "version": "0.13145.21.3-r.5",
+      "tag": "mod-LeafDance-v0.13145.21.3-r.5",
+      "file": "LeafDance-0.13145.21.3-r.5.bl",
+      "size": 35068953,
+      "sha256": "dd039658ed5a1e3c3758f42bc9042bb977bba09f6a31839176569226ceec85aa",
+      "sourceSha256": "811d8a3c9d8a56dcb30b1a5bc8502229d41d08da8cc5091d6b7ac87269e15ad7",
+      "change": "使用欲心能量施展忍术和瞳术，体验太刀、融合武器、坐骑与变身。改善衣装和须佐的贴图清晰度。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-LeafDance-v0.13145.21.3-r.5/LeafDance-0.13145.21.3-r.5.bl",
+      "baseVersion": "0.13145.21.3-r.4",
+      "originalSha256": "d08383fa6e44b72e25f0f9b40a7c26de0cc05098bfcd2d8c01efaa0767919a0b"
     }
   ]
 }

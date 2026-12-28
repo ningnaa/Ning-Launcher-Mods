@@ -1,5 +1,6 @@
-## Breath of the Forest 1.2.3.1-r.1 (2026-12-27)
+## Senluo Wanxiang: Breath of the Forest 1.2.3.1-r.2 (2026-12-28)
 
-Use the touch button and move the stick within three seconds to activate a directional katana skill. Some full-screen distortion effects are simplified on mobile.
+Fixes interactions with the enhancement station and opening the inventory. The touch controls for directional katana skills are retained.
 
-诡异妖刀团队 (原模组作者) / 诺谛卡 (柠版移植) / 柠版泰拉启动器 (移动版汉化与维护)
+Terraria 1.4.6 (301763).  
+诡异妖刀团队（原模组作者）、诺谛卡（柠版移植）、柠版泰拉启动器（移动版汉化与维护）。

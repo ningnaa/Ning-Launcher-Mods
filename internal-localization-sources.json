@@ -7483,6 +7483,38 @@
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-UiLayoutMove-v1.1.0-r.2/UiLayoutMove-1.1.0-r.2.bl",
       "baseVersion": "1.1.0-r.1",
       "originalSha256": "e1a1897ac402ae785b57edca038ed7500ed52b8ede5e8e00772bb08eb11cab39"
+    },
+    {
+      "id": "Elaina",
+      "uid": "cc66b779-2ec8-49e0-aa78-03093b4eb384",
+      "name": "魔女之旅（C#）",
+      "version": "2.3.2-r.5",
+      "tag": "mod-Elaina-v2.3.2-r.5",
+      "file": "Elaina-2.3.2-r.5.bl",
+      "size": 9685654,
+      "sha256": "b2fefe48685bf1456d60b1a138c5a441a988767e9f73b88f9be2639faa4af0c1",
+      "sourceSha256": "3866612ca1ce6e5bade393c847e584b3fc085a86d9f98745426880d0527652f3",
+      "change": "修复炎爆在房主端无法破坏方块、魔力共享重复扣蓝和蓄力飞弹中断后镜头偏移的问题。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Elaina-v2.3.2-r.5/Elaina-2.3.2-r.5.bl",
+      "baseVersion": "2.3.2-r.4",
+      "originalSha256": "7f178ffc9a6b37b05a9ea7fb9154b5f2b5cf97f27b5b85e64a0c6b2802e92573",
+      "sourceVersion": "2.3.2-r4"
+    },
+    {
+      "id": "cultivation-panel",
+      "uid": "62632ce5-9a7b-4cbf-b56c-cd5aabb86a67",
+      "name": "重生之我在泰拉获得种族系统先行版（C#）",
+      "version": "2.0.527-r.1",
+      "tag": "mod-cultivation-panel-v2.0.527-r.1",
+      "file": "cultivation-panel-2.0.527-r.1.bl",
+      "size": 66586192,
+      "sha256": "62d49bc529718a550f887442f8d0359d3f196f75426497315ff442fc869183d2",
+      "sourceSha256": "83595fa445fd7e0823185ed4960e1163dd58b8bfd6eca595110bc032e0d13f52",
+      "change": "科学家新增电弧弓，可使用箭矢普通射击或蓄力，命中后在敌怪之间传导电弧。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-cultivation-panel-v2.0.527-r.1/cultivation-panel-2.0.527-r.1.bl",
+      "baseVersion": "2.0.490-r.1",
+      "originalSha256": "c0ddb5f9da22cc610945e1f4c645094df9c01eeefd66da982f01297a63e05476",
+      "sourceVersion": "2.0.527"
     }
   ]
 }

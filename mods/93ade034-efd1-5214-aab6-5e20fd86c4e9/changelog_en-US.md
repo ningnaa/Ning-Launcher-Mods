@@ -1,6 +1,5 @@
-## Senluo Wanxiang: Breath of the Forest 1.2.3.1-r.2 (2026-12-28)
+## 1.2.3.1-r.3 (2026-12-29)
 
-Fixes interactions with the enhancement station and opening the inventory. The touch controls for directional katana skills are retained.
+Fixed an error when Ninja Master weapons hit a target. Knockback now uses the starting point of the swing. For game build 301763.
 
-Terraria 1.4.6 (301763).  
-诡异妖刀团队（原模组作者）、诺谛卡（柠版移植）、柠版泰拉启动器（移动版汉化与维护）。
+原模组作者 诡异妖刀团队 · 柠版移植 诺谛卡 · 移动版汉化与维护 柠版泰拉启动器

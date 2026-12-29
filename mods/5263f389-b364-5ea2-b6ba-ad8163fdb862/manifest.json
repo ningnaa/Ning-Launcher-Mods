@@ -1,0 +1,55 @@
+{
+  "uid": "5263f389-b364-5ea2-b6ba-ad8163fdb862",
+  "id": "SwordMastery",
+  "name": "剑之大师（C#）",
+  "localizedNames": {
+    "zh-Hans": "剑之大师（C#）",
+    "zh-CN": "剑之大师（C#）",
+    "en-US": "SwordMastery"
+  },
+  "version": "0.24-r.1",
+  "authors": [
+    {
+      "name": "君倾烟尘",
+      "role": "原模组作者"
+    },
+    {
+      "name": "诺谛卡",
+      "role": "柠版移植"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
+    }
+  ],
+  "category": "内容扩展",
+  "summary": "把剑变成会自动战斗的御剑，配合承载道具、饰品和前缀搭配召唤流派。",
+  "localizedSummaries": {
+    "zh-Hans": "把剑变成会自动战斗的御剑，配合承载道具、饰品和前缀搭配召唤流派。",
+    "zh-CN": "把剑变成会自动战斗的御剑，配合承载道具、饰品和前缀搭配召唤流派。",
+    "en-US": "Turns many vanilla swords into a flying-sword arsenal, with 72 items, Scabbard/Armory/Magic Sachet/Mount Badge, the Swordsmith NPC and configurable prefixes."
+  },
+  "description": "把剑变成会自动战斗的御剑，配合承载道具、饰品和前缀搭配召唤流派。\n\n新增 35 种原版剑的御剑形态、原创御剑、武器承载道具和配套饰品。不同御剑可追加星落、剑气或爆炸等攻击。\n\n按单机操作适配。双击背包里的武器承载道具打开面板，再用加减按钮调整。适用游戏版本 301763。\n\n# 剑之大师\n\n原模组：SwordMastery（0.24）\n原模组作者：君倾烟尘\n柠版移植：诺谛卡\n\n把原版大量剑类近战武器变成会自动作战的御剑召唤物，并围绕它们扩展出武器承载道具、原创御剑、特殊武器、饰品、城镇 NPC 与可配置前缀。\n\n## 主要内容\n\n- **御剑体系**：35 把原版剑类武器的「·御」形态，从铁阔剑、星怒、永夜刃到泰拉刃、天顶剑、彩虹猫之刃；攻击模式参考泰拉棱镜，并按原武器附带星落、剑气、爆炸、吸血等不同追加攻击。\n- **原创与特殊武器**：魔剑、镇妖剑、邪剑、玉霄清雷幻月诛荡魔除恶神剑、天晶剑系列与天晶子剑、星怒鞭、太虚悠悠球、神农尺、神舞、十方俱灭、凤皇、惊邪、天诛、虎魄、炎兽、虚无魔镜、大师之剑、新春精灵等。\n- **武器承载道具**：\n  - **剑鞘**：放入近战武器，化为自动索敌的御剑。\n  - **军火库**：放入远程武器，自动射击并消耗弹药。\n  - **魔法袋**：放入魔法 / 魔法召唤武器，自动施法。\n  - **坐骑徽章**：把放入武器的属性转化为坐骑速度与加速度，并显示武器外观。\n  手机端在背包中双击上述道具打开设置面板，可放入 / 取出符合条件的武器并调整道具设置。\n- **其它道具**：圣焰十字架（武器 / 饰品形态）、箭袋（弓类额外射出一箭）、魔石（魔剑合成材料）、龙葵巫毒娃娃等。\n- **城镇 NPC**：铸剑师，出售铁锤、铅锤、铁砧、铅砧、熔炉、神锤（困难模式）和弹药箱（夜晚）；树妖在困难模式出售神秘火柴。\n- **前缀与词条**：可在配置中开关的模组武器前缀、饰品前缀与额外超模词条。\n- **配置**：模组强度体验（我即神明 / 追求平凡，影响御剑与剑鞘、军火库、魔法袋的伤害转换）、额外超模词条、模组前缀、友方弹幕透明度。\n\n## 说明\n\n- 配方、数值、文案与素材沿用原模组 0.24；贴图与音效转换为柠版可用资源。\n- 按手机端单机体验适配：武器承载道具通过背包内双击打开触屏面板，面板内使用 −/+ 调节。\n\n原模组作者 君倾烟尘 · 柠版移植 诺谛卡 · 移动版汉化与维护 柠版泰拉启动器",
+  "localizedDescriptions": {
+    "zh-Hans": "把剑变成会自动战斗的御剑，配合承载道具、饰品和前缀搭配召唤流派。\n\n新增 35 种原版剑的御剑形态、原创御剑、武器承载道具和配套饰品。不同御剑可追加星落、剑气或爆炸等攻击。\n\n按单机操作适配。双击背包里的武器承载道具打开面板，再用加减按钮调整。适用游戏版本 301763。\n\n# 剑之大师\n\n原模组：SwordMastery（0.24）\n原模组作者：君倾烟尘\n柠版移植：诺谛卡\n\n把原版大量剑类近战武器变成会自动作战的御剑召唤物，并围绕它们扩展出武器承载道具、原创御剑、特殊武器、饰品、城镇 NPC 与可配置前缀。\n\n## 主要内容\n\n- **御剑体系**：35 把原版剑类武器的「·御」形态，从铁阔剑、星怒、永夜刃到泰拉刃、天顶剑、彩虹猫之刃；攻击模式参考泰拉棱镜，并按原武器附带星落、剑气、爆炸、吸血等不同追加攻击。\n- **原创与特殊武器**：魔剑、镇妖剑、邪剑、玉霄清雷幻月诛荡魔除恶神剑、天晶剑系列与天晶子剑、星怒鞭、太虚悠悠球、神农尺、神舞、十方俱灭、凤皇、惊邪、天诛、虎魄、炎兽、虚无魔镜、大师之剑、新春精灵等。\n- **武器承载道具**：\n  - **剑鞘**：放入近战武器，化为自动索敌的御剑。\n  - **军火库**：放入远程武器，自动射击并消耗弹药。\n  - **魔法袋**：放入魔法 / 魔法召唤武器，自动施法。\n  - **坐骑徽章**：把放入武器的属性转化为坐骑速度与加速度，并显示武器外观。\n  手机端在背包中双击上述道具打开设置面板，可放入 / 取出符合条件的武器并调整道具设置。\n- **其它道具**：圣焰十字架（武器 / 饰品形态）、箭袋（弓类额外射出一箭）、魔石（魔剑合成材料）、龙葵巫毒娃娃等。\n- **城镇 NPC**：铸剑师，出售铁锤、铅锤、铁砧、铅砧、熔炉、神锤（困难模式）和弹药箱（夜晚）；树妖在困难模式出售神秘火柴。\n- **前缀与词条**：可在配置中开关的模组武器前缀、饰品前缀与额外超模词条。\n- **配置**：模组强度体验（我即神明 / 追求平凡，影响御剑与剑鞘、军火库、魔法袋的伤害转换）、额外超模词条、模组前缀、友方弹幕透明度。\n\n## 说明\n\n- 配方、数值、文案与素材沿用原模组 0.24；贴图与音效转换为柠版可用资源。\n- 按手机端单机体验适配：武器承载道具通过背包内双击打开触屏面板，面板内使用 −/+ 调节。\n\n原模组作者 君倾烟尘 · 柠版移植 诺谛卡 · 移动版汉化与维护 柠版泰拉启动器",
+    "zh-CN": "把剑变成会自动战斗的御剑，配合承载道具、饰品和前缀搭配召唤流派。\n\n新增 35 种原版剑的御剑形态、原创御剑、武器承载道具和配套饰品。不同御剑可追加星落、剑气或爆炸等攻击。\n\n按单机操作适配。双击背包里的武器承载道具打开面板，再用加减按钮调整。适用游戏版本 301763。\n\n# 剑之大师\n\n原模组：SwordMastery（0.24）\n原模组作者：君倾烟尘\n柠版移植：诺谛卡\n\n把原版大量剑类近战武器变成会自动作战的御剑召唤物，并围绕它们扩展出武器承载道具、原创御剑、特殊武器、饰品、城镇 NPC 与可配置前缀。\n\n## 主要内容\n\n- **御剑体系**：35 把原版剑类武器的「·御」形态，从铁阔剑、星怒、永夜刃到泰拉刃、天顶剑、彩虹猫之刃；攻击模式参考泰拉棱镜，并按原武器附带星落、剑气、爆炸、吸血等不同追加攻击。\n- **原创与特殊武器**：魔剑、镇妖剑、邪剑、玉霄清雷幻月诛荡魔除恶神剑、天晶剑系列与天晶子剑、星怒鞭、太虚悠悠球、神农尺、神舞、十方俱灭、凤皇、惊邪、天诛、虎魄、炎兽、虚无魔镜、大师之剑、新春精灵等。\n- **武器承载道具**：\n  - **剑鞘**：放入近战武器，化为自动索敌的御剑。\n  - **军火库**：放入远程武器，自动射击并消耗弹药。\n  - **魔法袋**：放入魔法 / 魔法召唤武器，自动施法。\n  - **坐骑徽章**：把放入武器的属性转化为坐骑速度与加速度，并显示武器外观。\n  手机端在背包中双击上述道具打开设置面板，可放入 / 取出符合条件的武器并调整道具设置。\n- **其它道具**：圣焰十字架（武器 / 饰品形态）、箭袋（弓类额外射出一箭）、魔石（魔剑合成材料）、龙葵巫毒娃娃等。\n- **城镇 NPC**：铸剑师，出售铁锤、铅锤、铁砧、铅砧、熔炉、神锤（困难模式）和弹药箱（夜晚）；树妖在困难模式出售神秘火柴。\n- **前缀与词条**：可在配置中开关的模组武器前缀、饰品前缀与额外超模词条。\n- **配置**：模组强度体验（我即神明 / 追求平凡，影响御剑与剑鞘、军火库、魔法袋的伤害转换）、额外超模词条、模组前缀、友方弹幕透明度。\n\n## 说明\n\n- 配方、数值、文案与素材沿用原模组 0.24；贴图与音效转换为柠版可用资源。\n- 按手机端单机体验适配：武器承载道具通过背包内双击打开触屏面板，面板内使用 −/+ 调节。\n\n原模组作者 君倾烟尘 · 柠版移植 诺谛卡 · 移动版汉化与维护 柠版泰拉启动器",
+    "en-US": "# SwordMastery\n\nOriginal mod: SwordMastery 0.24\nOriginal author: 君倾烟尘\nBunnyLoader port: 诺谛卡\n\nTurns many vanilla melee swords into summoner flying-sword weapons and expands them with weapon-storage items, original flying swords, special weapons, accessories, a town NPC and configurable prefixes.\n\n## Content\n\n- **Flying-sword arsenal**: 35 vanilla sword variants, from Iron Broadsword and Starfury to Terra Blade, Zenith and Meowmere, with Terraprisma-style attacks and weapon-specific extras.\n- **Original and special weapons**: Demon Blade, Demon Suppressing Sword, Evil Sword, Tianjing Sword series, Starfury Whip, Void Firmament Yoyo, Shennong Ruler, Divine Melody, All Creation Falls, Phoenix Emperor Axe, Ravage Crab, Heavenly Punishment, Tiger Vigor, Divine Fire Beast, Void Mirror, Master Sword, Spring Festival Elf and more.\n- **Weapon-storage items**: Scabbard (melee), Armory (ranged), Magic Sachet (magic) and Mount Badge (turns stored weapon stats into mount speed/acceleration). On mobile, double-tap the item in the inventory to open its touch panel.\n- **Other items**: Flame Cross (weapon/accessory), Quiver, Remove Light Stone, Longkui Voodoo Doll and more.\n- **Town NPC**: Swordsmith sells hammers, anvils, a Furnace, the Pwnhammer in Hardmode and the Ammo Box at night; the Dryad sells the Matchbox in Hardmode.\n- **Prefixes and config**: optional weapon/accessory prefixes, extra affixes, strength mode (God / Ordinary), and friendly projectile transparency.\n\n## Notes\n\n- Recipes, values, text and assets follow the original 0.24 mod; textures and sounds are converted for BunnyLoader.\n- Adapted for single-player mobile use;"
+  },
+  "blVersion": 3,
+  "entry": "SwordMastery.dll",
+  "gameVersion": [
+    301763,
+    301763
+  ],
+  "dependencies": [],
+  "featured": false,
+  "updated": "2026-12-29",
+  "type": "mod",
+  "modRuntime": "csharp",
+  "icon": "icon.png",
+  "changelog": "## 剑之大师（C#） 0.24-r.1（2026-12-29）\n\n新增 35 种原版剑的御剑形态、原创御剑、武器承载道具和配套饰品。不同御剑可追加星落、剑气或爆炸等攻击。\n\n按单机操作适配。双击背包里的武器承载道具打开面板，再用加减按钮调整。适用游戏版本 301763。\n\n原模组作者 君倾烟尘 · 柠版移植 诺谛卡 · 移动版汉化与维护 柠版泰拉启动器",
+  "localizedChangelogs": {
+    "zh-Hans": "## 剑之大师（C#） 0.24-r.1（2026-12-29）\n\n新增 35 种原版剑的御剑形态、原创御剑、武器承载道具和配套饰品。不同御剑可追加星落、剑气或爆炸等攻击。\n\n按单机操作适配。双击背包里的武器承载道具打开面板，再用加减按钮调整。适用游戏版本 301763。\n\n原模组作者 君倾烟尘 · 柠版移植 诺谛卡 · 移动版汉化与维护 柠版泰拉启动器"
+  },
+  "license": "仅限非商业使用"
+}

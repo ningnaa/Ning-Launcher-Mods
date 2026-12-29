@@ -1,3 +1,5 @@
+移植版限个人学习交流，禁止商用
+
 免责声明 / Disclaimer
 
 1. 本模组是《Table For Conversion Pro Max（转化桌 Pro Max）》的玩家自制移植版，原模组及其美术、文本、创意版权归原作者 muyic 所有。

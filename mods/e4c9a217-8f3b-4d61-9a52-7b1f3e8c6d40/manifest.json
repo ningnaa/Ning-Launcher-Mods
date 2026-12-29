@@ -2,18 +2,18 @@
   "uid": "e4c9a217-8f3b-4d61-9a52-7b1f3e8c6d40",
   "id": "AltSummonerPrismDLC",
   "name": "另类的召唤师 DLC（C#）",
-  "version": "1.0.0-r.1",
+  "version": "1.0.0-r.2",
   "blVersion": 3,
   "gameVersion": [
     301763,
     301763
   ],
   "entry": "AltSummonerPrismDLC.cs",
-  "category": "Content",
+  "category": "内容扩展",
   "dependencies": [],
-  "summary": "将白天的光之女皇替换为万色棱镜女皇。支持独立挑战和主模组联动。",
+  "summary": "将白天的光之女皇替换为万色棱镜女皇，支持独立挑战和主模组联动。",
   "localizedSummaries": {
-    "zh-Hans": "将白天的光之女皇替换为万色棱镜女皇。支持独立挑战和主模组联动。",
+    "zh-Hans": "将白天的光之女皇替换为万色棱镜女皇，支持独立挑战和主模组联动。",
     "en-US": "Soft-dependency DLC for AltSummoner: Reworks Daytime Empress of Light into the ultimate Full-Spectrum Prism Sovereign boss fight with true one-hit kill and prism dispersion lasers."
   },
   "license": "BY-NC (非商用署名，仅限柠版启动器内二次分发，未经授权禁外传)",
@@ -38,13 +38,18 @@
       "role": "移动版汉化与维护"
     }
   ],
-  "updated": "2026-12-11",
-  "description": "将白天的光之女皇替换为万色棱镜女皇。支持独立挑战和主模组联动。\n\n# 另类的召唤师 DLC 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善召唤流程、棱镜天空与冲击特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Author & Design）\n- 哈基米（AI Co-Author & Code）\n- Matthew Pablo（Boss Music (Orbital Colossus · CC BY 3.0)）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n",
+  "updated": "2026-12-29",
+  "description": "将白天的光之女皇替换为万色棱镜女皇，支持独立挑战和主模组联动。\n\n改善万色棱镜女皇吸光特效在视角切换时的位置跟随，恢复有效坐标后继续实时更新。\n\n相关特效只在对应战斗阶段显示。适用游戏版本 301763。\n\n将白天的光之女皇替换为万色棱镜女皇。支持独立挑战和主模组联动。\n\n# 另类的召唤师 DLC 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善召唤流程、棱镜天空与冲击特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Author & Design）\n- 哈基米（AI Co-Author & Code）\n- Matthew Pablo（Boss Music (Orbital Colossus · CC BY 3.0)）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。",
   "localizedDescriptions": {
-    "zh-Hans": "将白天的光之女皇替换为万色棱镜女皇。支持独立挑战和主模组联动。\n\n# 另类的召唤师 DLC 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善召唤流程、棱镜天空与冲击特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Author & Design）\n- 哈基米（AI Co-Author & Code）\n- Matthew Pablo（Boss Music (Orbital Colossus · CC BY 3.0)）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n"
+    "zh-Hans": "将白天的光之女皇替换为万色棱镜女皇，支持独立挑战和主模组联动。\n\n改善万色棱镜女皇吸光特效在视角切换时的位置跟随，恢复有效坐标后继续实时更新。\n\n相关特效只在对应战斗阶段显示。适用游戏版本 301763。\n\n将白天的光之女皇替换为万色棱镜女皇。支持独立挑战和主模组联动。\n\n# 另类的召唤师 DLC 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善召唤流程、棱镜天空与冲击特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Author & Design）\n- 哈基米（AI Co-Author & Code）\n- Matthew Pablo（Boss Music (Orbital Colossus · CC BY 3.0)）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。"
   },
-  "changelog": "# 另类的召唤师 DLC 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善召唤流程、棱镜天空与冲击特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Author & Design）\n- 哈基米（AI Co-Author & Code）\n- Matthew Pablo（Boss Music (Orbital Colossus · CC BY 3.0)）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n",
+  "changelog": "## 另类的召唤师 DLC（C#） 1.0.0-r.2（2026-12-29）\n\n改善万色棱镜女皇吸光特效在视角切换时的位置跟随，恢复有效坐标后继续实时更新。\n\n相关特效只在对应战斗阶段显示。适用游戏版本 301763。\n\nAuthor & Design 力力丝 · AI Co-Author & Code 哈基米 · Boss Music (Orbital Colossus · CC BY 3.0) Matthew Pablo · 移动版汉化与维护 柠版泰拉启动器",
   "localizedChangelogs": {
-    "zh-Hans": "# 另类的召唤师 DLC 1.0.0-r.1\n\n日期：2026-12-11\n\n- 改善召唤流程、棱镜天空与冲击特效的移动版兼容性。\n\n兼容：柠版泰拉启动器 0.5.5.1，Terraria 1.4.6（301763）。\n\n## 制作人员\n\n- 力力丝（Author & Design）\n- 哈基米（AI Co-Author & Code）\n- Matthew Pablo（Boss Music (Orbital Colossus · CC BY 3.0)）\n- 柠版泰拉启动器（移动版汉化与维护）\n\n许可：保留原作者许可，正文见包内 LICENSE.md。\n"
+    "zh-Hans": "## 另类的召唤师 DLC（C#） 1.0.0-r.2（2026-12-29）\n\n改善万色棱镜女皇吸光特效在视角切换时的位置跟随，恢复有效坐标后继续实时更新。\n\n相关特效只在对应战斗阶段显示。适用游戏版本 301763。\n\nAuthor & Design 力力丝 · AI Co-Author & Code 哈基米 · Boss Music (Orbital Colossus · CC BY 3.0) Matthew Pablo · 移动版汉化与维护 柠版泰拉启动器"
+  },
+  "modRuntime": "csharp",
+  "icon": "icon.png",
+  "localizedNames": {
+    "zh-Hans": "另类的召唤师 DLC（C#）"
   }
 }

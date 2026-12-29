@@ -1,0 +1,50 @@
+{
+  "uid": "8a7b6c5d-4e3f-4a2b-9c1d-0e5f6a7b8c9d",
+  "id": "renderquality",
+  "name": "渲染减负（C#）",
+  "version": "1.2.0-r.1",
+  "type": "mod",
+  "author": "墨羽",
+  "authors": [
+    {
+      "name": "墨羽",
+      "role": "制作人",
+      "color": "#5FC8FF"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
+    }
+  ],
+  "category": "工具",
+  "localizedNames": {
+    "zh-Hans": "渲染减负（C#）",
+    "en-US": "Render Quality"
+  },
+  "localizedSummaries": {
+    "en-US": "GPU-driven render load reduction for Terraria on Android (Bunny Loader, no root). Detects GPU bottlenecks from frame-time occupancy, kgsl/devfreq busy% and frequency, and GPU temperature, then applies fine-grained Dust/Gore quality tiers plus (after ownership arbitration with PerformanceTuner) dynamic resolution scaling and screen-effect toggling. Consumes PerformanceTuner / CoreScheduler / ExtendedZoom telemetry via soft dependencies only.",
+    "zh-Hans": "根据画面负载动态调节粒子、碎片和画面特效。"
+  },
+  "summary": "根据画面负载动态调节粒子、碎片和画面特效。",
+  "license": "MIT",
+  "featured": false,
+  "blVersion": 2,
+  "gameVersion": [
+    301720,
+    301763
+  ],
+  "entry": "renderquality.cs",
+  "dependencies": [],
+  "links": [],
+  "pages": [],
+  "updated": "2026-12-29",
+  "modRuntime": "csharp",
+  "description": "根据画面负载动态调节粒子、碎片和画面特效。\n\n加入粒子与碎片的分级控制，并可在负载较高时调整渲染分辨率和特效。\n\n开启后画面细节可能随负载变化，实际效果取决于设备和当前场景。适用游戏版本 301720 至 301763。\n\n输入 /rq status 查看当前状态，输入 /rq link 查看联动，输入 /rq reset 重置调节。可以独立运行，也可读取配套性能模组的状态。\n\n制作人 墨羽 · 移动版汉化与维护 柠版泰拉启动器",
+  "changelog": "## 渲染减负（C#） 1.2.0-r.1（2026-12-29）\n\n加入粒子与碎片的分级控制，并可在负载较高时调整渲染分辨率和特效。\n\n开启后画面细节可能随负载变化，实际效果取决于设备和当前场景。适用游戏版本 301720 至 301763。\n\n制作人 墨羽 · 移动版汉化与维护 柠版泰拉启动器",
+  "localizedDescriptions": {
+    "zh-Hans": "根据画面负载动态调节粒子、碎片和画面特效。\n\n加入粒子与碎片的分级控制，并可在负载较高时调整渲染分辨率和特效。\n\n开启后画面细节可能随负载变化，实际效果取决于设备和当前场景。适用游戏版本 301720 至 301763。\n\n输入 /rq status 查看当前状态，输入 /rq link 查看联动，输入 /rq reset 重置调节。可以独立运行，也可读取配套性能模组的状态。\n\n制作人 墨羽 · 移动版汉化与维护 柠版泰拉启动器"
+  },
+  "localizedChangelogs": {
+    "zh-Hans": "## 渲染减负（C#） 1.2.0-r.1（2026-12-29）\n\n加入粒子与碎片的分级控制，并可在负载较高时调整渲染分辨率和特效。\n\n开启后画面细节可能随负载变化，实际效果取决于设备和当前场景。适用游戏版本 301720 至 301763。\n\n制作人 墨羽 · 移动版汉化与维护 柠版泰拉启动器"
+  }
+}

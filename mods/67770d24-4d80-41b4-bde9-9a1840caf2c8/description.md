@@ -1,9 +1,9 @@
-# Extended Zoom Out
+提供普通、远景和极远视角，方便观察大范围地形。
 
-Three toggles:
+新增多档视野缩放、地图平滑和繁忙场景中的缩放保护。
 
-- **Farther Zoom**: on = 125% zoom-out limit, off = normal.
-- **Smooth Zoom**: pinch and slider zoom ease toward the target.
-- **Pinch can't open the map**: pinching out past the limit no longer opens the map, but the map still pinch-zooms once you open it with the map button.
+极限档可缩小到 0.4 倍。视野越广，需要绘制的地形越多，画面不流畅时可调回普通视角。适用游戏版本 301720 至 301763。
 
-- **Smooth Map Zoom**: pinch zoom on the fullscreen map eases toward the target like the player zoom does.
+在模组配置中选择缩放档位，再使用游戏内的缩放按钮调整视野。向远处缩放能看到更大范围的场景。
+
+制作者 墨羽 · 移动版汉化与维护 柠版泰拉启动器

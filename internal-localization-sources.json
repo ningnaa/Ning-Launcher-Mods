@@ -4850,6 +4850,34 @@
       "sourceSha256": "817ad33be75cd069bd7cae630d87d52240a5a8ab1c1e6191f6108657a216bb9f",
       "change": "提供普通、远景和极远视角，方便观察大范围地形。",
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-extendedzoom-v1.2.0-r.1/extendedzoom-1.2.0-r.1.bl"
+    },
+    {
+      "uid": "3cfba03b-1423-49a2-9b06-ef3c7e8fc6ab",
+      "id": "GrowWeapon",
+      "name": "抽卡泰拉（C#）",
+      "version": "0.3.6-r.1",
+      "tag": "mod-GrowWeapon-v0.3.6-r.1",
+      "file": "GrowWeapon-0.3.6-r.1.bl",
+      "size": 44305,
+      "sha256": "51eebb0fc4f437e180d2b4cd15f4740e3f7b996bf75e4beec01a6347bc6a11dd",
+      "sourceSha256": "901b4e29280ba23d198e0b3ba03ef1277a32b57f37515b588fb716b4e0cb6aae",
+      "change": "新增武器和饰品抽取、成长武器及首领掉落配置。成长武器可通过击败敌怪升级，最高 100 级。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-GrowWeapon-v0.3.6-r.1/GrowWeapon-0.3.6-r.1.bl",
+      "sourceVersion": "0.3.6-r1"
+    },
+    {
+      "uid": "fb0f7de2-e49a-4937-b499-4de6d5ec6848",
+      "id": "HugeWings",
+      "name": "更大的翅膀（C#）",
+      "version": "0.2.1-r.1",
+      "tag": "mod-HugeWings-v0.2.1-r.1",
+      "file": "HugeWings-0.2.1-r.1.bl",
+      "size": 3206320,
+      "sha256": "b19a7dba592360aeb966f4ab397d45861cee8fd1e8e6d2ac488551af2d008fa8",
+      "sourceSha256": "c6b5e2d47c21e600de81d314bc45c7c8bb92bd62d02335cedca68b43cb1f810b",
+      "change": "新增强化翅膀和专属飞行效果。击败鸟妖取得宏源之魂后，可与原版翅膀合成强化翅膀。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-HugeWings-v0.2.1-r.1/HugeWings-0.2.1-r.1.bl",
+      "sourceVersion": "0.2.1-r1"
     }
   ],
   "authorChineseSources": {
@@ -7515,6 +7543,22 @@
       "baseVersion": "2.0.490-r.1",
       "originalSha256": "c0ddb5f9da22cc610945e1f4c645094df9c01eeefd66da982f01297a63e05476",
       "sourceVersion": "2.0.527"
+    },
+    {
+      "uid": "3148f760-7bd9-401e-9b39-900912f76598",
+      "id": "LittleWhale",
+      "name": "小肥鱼（C#）",
+      "version": "1.2.0-r.1",
+      "tag": "mod-LittleWhale-v1.2.0-r.1",
+      "file": "LittleWhale-1.2.0-r.1.bl",
+      "size": 15088271,
+      "sha256": "fc460a57b897f5143b53bc9b47362e4cdf5935b5b51a9c84ad30de02b4dbc146",
+      "sourceSha256": "7e7482e743dd09191ff8c2138e09b3b2ff604e0edbb2391c6c1eb420316dedf1",
+      "change": "主菜单改用单张背景并移除重复帧。宠物技能清单可查看解锁和启用状态，背包满时可设置优先拾取到储物区或多人共享区。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-LittleWhale-v1.2.0-r.1/LittleWhale-1.2.0-r.1.bl",
+      "sourceVersion": "1.2.0-r1",
+      "originalSha256": "bfc8a088628e4c986283d8cd825d7a870c338a54d66318fbf11d1044c7231956",
+      "baseVersion": "1.1.32-r.2"
     }
   ]
 }

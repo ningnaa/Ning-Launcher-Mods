@@ -7559,6 +7559,36 @@
       "sourceVersion": "1.2.0-r1",
       "originalSha256": "bfc8a088628e4c986283d8cd825d7a870c338a54d66318fbf11d1044c7231956",
       "baseVersion": "1.1.32-r.2"
+    },
+    {
+      "id": "UiLayoutMove",
+      "uid": "4263c59e-c464-4545-bb9b-550bc02f578c",
+      "name": "移动端UI（C#）",
+      "version": "1.1.0-r.3",
+      "tag": "mod-UiLayoutMove-v1.1.0-r.3",
+      "file": "UiLayoutMove-1.1.0-r.3.bl",
+      "size": 1118225,
+      "sha256": "605e642ba1fa271caea8e840eefb5ac4f785efcb90be56fbd37866bc795f14d9",
+      "sourceSha256": "ba7f4f24d41c7c50c620b4f94d0eeb4d7e5f7de367c2e2d8557ff5158963add2",
+      "change": "修复挖矿、攻击或切换武器时，快捷栏误把原物品丢到地上的问题。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-UiLayoutMove-v1.1.0-r.3/UiLayoutMove-1.1.0-r.3.bl",
+      "baseVersion": "1.1.0-r.2",
+      "originalSha256": "cec3aea13c2818e03df88fc1ffb8a49daede4653f1df0d84a530191b7610cd53"
+    },
+    {
+      "id": "QuinnLeagueItems",
+      "uid": "588ed134-2c19-54b5-b179-0fad9272a810",
+      "name": "符文之地饰品（C#）",
+      "version": "1.5.3-r.3",
+      "tag": "mod-QuinnLeagueItems-v1.5.3-r.3",
+      "file": "QuinnLeagueItems-1.5.3-r.3.bl",
+      "size": 7045022,
+      "sha256": "fe3a61fb4f2ddebb4eacde4e477980add9fff8f56ca02237b124450f7f3cfe46",
+      "sourceSha256": "d8a6af1315cab36062777e21f70c707c0c19d89a7c3270ecf32efffb9f288ed4",
+      "change": "修复苔原巨兽之卵、风行者之卵和灼爪兽卵使用时报错、无法召唤的问题。召唤物归使用者所有，击退按武器实际数值计算。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-QuinnLeagueItems-v1.5.3-r.3/QuinnLeagueItems-1.5.3-r.3.bl",
+      "baseVersion": "1.5.3-r.2",
+      "originalSha256": "ee5be978120e76f88ce2ea53370c5522c5f1d05cd818ed06a800a96c66247756"
     }
   ]
 }

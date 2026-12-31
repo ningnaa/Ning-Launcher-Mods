@@ -7733,6 +7733,21 @@
       "baseVersion": "1.2.0-r.5",
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-LittleWhale-v1.2.0-r.17/LittleWhale-1.2.0-r.17.bl",
       "change": "## 小肥鱼（C#） 1.2.0-r.17（2026-12-31）\n\n修复环形首领血条长按拖动时，血条与手指位置在竖直方向发生偏移的问题，并保留调整后的位置。\n\n开启环形血条和「调整环形血条位置」后，非首领战时会显示一条预览血条。长按中间的头像即可拖动，松手保存位置。进入首领战后会自动隐藏预览，显示实际血条。\n\n适用 Terraria 1.4.6（301763）。联机各方请使用相同版本。\n\n原模组作者 大肥鱼 & 半山口的H · 柠版移植 诺谛卡 · 此前版本移植与维护 玖月酱 · 移动版汉化与维护 柠版泰拉启动器"
+    },
+    {
+      "id": "MagicStorage",
+      "uid": "8efefc72-63f9-5044-a2ff-406be830cd15",
+      "name": "魔法存储（C#）",
+      "file": "MagicStorage-0.7.0.11-r.28.bl",
+      "tag": "mod-MagicStorage-v0.7.0.11-r.28",
+      "version": "0.7.0.11-r.28",
+      "size": 1362525,
+      "sha256": "921a12a08aafe70c37f4f519321808b793fa9a4614a0e5b101db105c7cf33e78",
+      "sourceSha256": "9e1ccf2b145f52dc4fc2852655c51ee9b51975e12c7098d4112d239b7a71bfc8",
+      "originalSha256": "2c9596002d9e9b932a53142291c8fc1a6857c045facfcbf48435ece42a682d57",
+      "baseVersion": "0.7.0.11-r.27",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MagicStorage-v0.7.0.11-r.28/MagicStorage-0.7.0.11-r.28.bl",
+      "change": "集中存取物品，搜索材料并追溯配方。调整制作单元的材料查询，降低打开制作页时闪退的风险。"
     }
   ]
 }

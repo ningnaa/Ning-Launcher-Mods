@@ -4917,6 +4917,51 @@
       "sourceSha256": "df78038bfc9b7217df9b9a355360a164def33df5fb565c362575e35c6452f078",
       "change": "独立版使用原版材料合成，无需灾厄。移除十阶誓约魔剑的单木材测试配方，旧配置也不会再用一块木材合成魔剑。保留正常升级路线和自定义配方。 食谱和故事书采用独立触控面板。持剑时点「魔剑·展开背景」可阅读故事，携带或装备铃铛可打开食谱。终阶演出含闪光，可在配置中调低特效强度。 仅限免费手机版。移动版由移植者维护，相关问题请向移植者反馈。",
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MaomaoOathblades-v1.2.1-r.6/MaomaoOathblades-1.2.1-r.6.bl"
+    },
+    {
+      "id": "texture-9c7e3d52-4a18-4b6f-9e2c-1f7a8b6d4c20",
+      "uid": "9c7e3d52-4a18-4b6f-9e2c-1f7a8b6d4c20",
+      "name": "小马国女孩 V2",
+      "file": "texture-9c7e3d52-4a18-4b6f-9e2c-1f7a8b6d4c20-2.1.bl",
+      "tag": "mod-texture-9c7e3d52-4a18-4b6f-9e2c-1f7a8b6d4c20-v2.1",
+      "version": "2.1",
+      "size": 1378693,
+      "sha256": "2fc0b721c74a18421f1c0736b2e512791f6be8593efb9baaa64ba95db012887c",
+      "originalSha256": "3c539748abf3ab02528f2da3fd7a6e032ccfade4e3896af2008fb647f360d08d",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-texture-9c7e3d52-4a18-4b6f-9e2c-1f7a8b6d4c20-v2.1/texture-9c7e3d52-4a18-4b6f-9e2c-1f7a8b6d4c20-2.1.bl",
+      "baseVersion": "2.1",
+      "change": "小马国女孩主题材质包，包含 542 张贴图，替换城镇 NPC、首领、宠物、装备和部分场景，并附中英文名称。",
+      "sourceSha256": "3c539748abf3ab02528f2da3fd7a6e032ccfade4e3896af2008fb647f360d08d"
+    },
+    {
+      "id": "MyriadShade",
+      "uid": "b8caa477-295b-4b27-b9ca-fe6351d50669",
+      "name": "万相刃影（C#）",
+      "file": "MyriadShade-2.0.1.bl",
+      "tag": "mod-MyriadShade-v2.0.1",
+      "version": "2.0.1",
+      "size": 428990,
+      "sha256": "c60c9a7659dde7be2f58a1c6590dbf2eaf299a314ee233f0aef9d906ebd9666d",
+      "originalSha256": "3bd7e04eac14e37bf6f31cf6399108508a49032b7a9f5a11c43eed1c32cdd9e4",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MyriadShade-v2.0.1/MyriadShade-2.0.1.bl",
+      "baseVersion": "2.0.1",
+      "change": "在工作台制作万相之印，挑战三阶段首领和多组协攻幻影。光之女皇幻影使用原版七彩弹。",
+      "sourceSha256": "3bd7e04eac14e37bf6f31cf6399108508a49032b7a9f5a11c43eed1c32cdd9e4"
+    },
+    {
+      "id": "ThoriumMin",
+      "uid": "0f2c6a4e-1b1d-4a51-9c3e-000000000002",
+      "name": "瑟银（Thorium）· 柠版 432 r1022（C#）",
+      "file": "ThoriumMin-0.0.133.bl",
+      "tag": "mod-ThoriumMin-v0.0.133",
+      "version": "0.0.133",
+      "size": 33143991,
+      "sha256": "a29b4ec4dd26d9a02882fc170c026ca1eafa327784bde764e748bf3210a35335",
+      "originalSha256": "c955c189ef566039f9ce313b450a71a1e3c7aeaaf5b6f980657c093ac66b303a",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ThoriumMin-v0.0.133/ThoriumMin-0.0.133.bl",
+      "baseVersion": "0.0.133",
+      "change": "瑟银非官方、非盈利移植版 r1022。简体中文物品提示优先采用已加载的中文名称，其他语言保持原有显示。",
+      "sourceSha256": "c955c189ef566039f9ce313b450a71a1e3c7aeaaf5b6f980657c093ac66b303a"
     }
   ],
   "authorChineseSources": {

@@ -4878,6 +4878,45 @@
       "change": "新增强化翅膀和专属飞行效果。击败鸟妖取得宏源之魂后，可与原版翅膀合成强化翅膀。",
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-HugeWings-v0.2.1-r.1/HugeWings-0.2.1-r.1.bl",
       "sourceVersion": "0.2.1-r1"
+    },
+    {
+      "id": "NurseAutoHeal",
+      "uid": "d76c17dc-7e30-41e9-a7fe-256fe6ed131c",
+      "name": "护士自动治疗（C#）",
+      "version": "1.0.0-r.1",
+      "tag": "mod-NurseAutoHeal-v1.0.0-r.1",
+      "file": "NurseAutoHeal-1.0.0-r.1.bl",
+      "size": 20897,
+      "sha256": "aefebb4338cadefb3adf33cf9dfdb642cb2c8799704801b0abbf514fe42859d6",
+      "sourceSha256": "5cd9a9fb2273b4e729a39240cac80f17c22e4c99bec3d9fedcb5238d8a3d3a77",
+      "change": "靠近原版护士 5 格以内时，血量不足会自动扣除治疗费并恢复生命，同时清除原版护士可治疗的减益。费用受损失生命值、减益、护士快乐度、游戏进度与难度影响。钱不够时不会治疗。 无需对话确认，请留意身上的钱币。原版护士会保持满血并免受伤害。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-NurseAutoHeal-v1.0.0-r.1/NurseAutoHeal-1.0.0-r.1.bl"
+    },
+    {
+      "id": "SingleClassSurvival",
+      "uid": "d9b92a99-2988-4dbc-a309-107c60cd9e46",
+      "name": "更纯粹的单职业生存（C#）",
+      "version": "1.0.0-r.1",
+      "tag": "mod-SingleClassSurvival-v1.0.0-r.1",
+      "file": "SingleClassSurvival-1.0.0-r.1.bl",
+      "size": 289857,
+      "sha256": "bb18b59fb33d68d3baa113819e256eb1d66a204908c8ec3b41d0ba6a329c103f",
+      "sourceSha256": "45276a762b0b7f2714e659a5c01cd1daba3fb4a57eef82d14bf8198112fddb73",
+      "change": "首次进入世界可获得选职业凭证，也可用铁矿石或铅矿石 1 个和坠落之星 1 个徒手制作。点职业卡片后确认选择，选定职业随角色保存。用书 1 本和坠落之星 52 个可徒手制作转职书。 可在配置中分别调整武器、盔甲、购买、制作、哨兵与投掷规则。加载对应模组后才会出现联动职业。联机时由服务器校验职业限制。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SingleClassSurvival-v1.0.0-r.1/SingleClassSurvival-1.0.0-r.1.bl"
+    },
+    {
+      "id": "MaomaoOathblades",
+      "uid": "dbc601f3-e940-5310-8c2a-6e162c031558",
+      "name": "猫猫的誓约魔剑（独立版）（C#）",
+      "version": "1.2.1-r.6",
+      "tag": "mod-MaomaoOathblades-v1.2.1-r.6",
+      "file": "MaomaoOathblades-1.2.1-r.6.bl",
+      "size": 8423229,
+      "sha256": "441702d2decf01c0f286269abbe9411112ecf59f6060024f2de89f7705d67fe2",
+      "sourceSha256": "df78038bfc9b7217df9b9a355360a164def33df5fb565c362575e35c6452f078",
+      "change": "独立版使用原版材料合成，无需灾厄。移除十阶誓约魔剑的单木材测试配方，旧配置也不会再用一块木材合成魔剑。保留正常升级路线和自定义配方。 食谱和故事书采用独立触控面板。持剑时点「魔剑·展开背景」可阅读故事，携带或装备铃铛可打开食谱。终阶演出含闪光，可在配置中调低特效强度。 仅限免费手机版。移动版由移植者维护，相关问题请向移植者反馈。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MaomaoOathblades-v1.2.1-r.6/MaomaoOathblades-1.2.1-r.6.bl"
     }
   ],
   "authorChineseSources": {
@@ -7589,6 +7628,51 @@
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-QuinnLeagueItems-v1.5.3-r.3/QuinnLeagueItems-1.5.3-r.3.bl",
       "baseVersion": "1.5.3-r.2",
       "originalSha256": "ee5be978120e76f88ce2ea53370c5522c5f1d05cd818ed06a800a96c66247756"
+    },
+    {
+      "id": "Elaina",
+      "uid": "cc66b779-2ec8-49e0-aa78-03093b4eb384",
+      "name": "魔女之旅（C#）",
+      "version": "2.3.2-r.6",
+      "tag": "mod-Elaina-v2.3.2-r.6",
+      "file": "Elaina-2.3.2-r.6.bl",
+      "size": 9694663,
+      "sha256": "40e7434c5ea48d1a32916886173930dc1c6e7bbf20c94f10586e0a6b9ed20e55",
+      "sourceSha256": "77cf21759196ee9e7c8a708e37ec7ca54d6a43ef126248c52249b7cf8361df7d",
+      "change": "优化蓄力魔力飞弹的摇杆前瞻，减轻连射时的镜头抖动。补齐多形态蓄力、技能切换时的重置和各系魔法冷却。 切到治疗魔法后点「控物」，可以选择背包中的物块或武器，点「收回」结束操纵。修复联机治疗彩虹只治疗自己、火焰射线蒸发水的同步和部分投掷问题，调整大锅退料、炸锅预警、扫帚冲刺和变身控件。 这是非官方移植版，移动版问题请向移植团队反馈。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Elaina-v2.3.2-r.6/Elaina-2.3.2-r.6.bl",
+      "baseVersion": "2.3.2-r.5",
+      "originalSha256": "b2fefe48685bf1456d60b1a138c5a441a988767e9f73b88f9be2639faa4af0c1"
+    },
+    {
+      "id": "LittleWhale",
+      "uid": "3148f760-7bd9-401e-9b39-900912f76598",
+      "name": "小肥鱼（C#）",
+      "version": "1.2.0-r.5",
+      "tag": "mod-LittleWhale-v1.2.0-r.5",
+      "file": "LittleWhale-1.2.0-r.5.bl",
+      "size": 15090556,
+      "sha256": "b377298acbd176b32a3290b03c1ad38fb7ea010e8e8f8e2b9a9a0a48103b399f",
+      "sourceSha256": "09d5a40687f136246fd4a6f7659d0b45bd700327cce14b2a606d996e57c2e5da",
+      "change": "环形首领血条拖动后会留在屏幕内。超出原版显示距离的首领和四柱不再一直显示血条。 修正合成树遮不住快捷栏数量数字、商店无法识别摸彩袋等问题。支持多合成站家具。战斗场地的平台间隔须超过 10 格才可铺设环境。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-LittleWhale-v1.2.0-r.5/LittleWhale-1.2.0-r.5.bl",
+      "baseVersion": "1.2.0-r.1",
+      "originalSha256": "fc460a57b897f5143b53bc9b47362e4cdf5935b5b51a9c84ad30de02b4dbc146"
+    },
+    {
+      "id": "TerrariaInGameWiki",
+      "uid": "f9519470-233f-4896-86e7-e7f5a5a9d00a",
+      "name": "游戏内Wiki（C#）",
+      "version": "1.2.2-r.1",
+      "tag": "mod-TerrariaInGameWiki-v1.2.2-r.1",
+      "file": "TerrariaInGameWiki-1.2.2-r.1.bl",
+      "size": 31440865,
+      "sha256": "6a766e5ae088a3dbe8c83a32f0f8e812a20f71e561cc6a0a53e8d39a9a036dcc",
+      "sourceSha256": "141ecbf6ad0dd1d7fa15c124324168f9ef03526e3a6ee55fb630265f4100b2a1",
+      "change": "整理移动版版本号与词条说明。相比先前目录版本，补充离线词条、实时模组索引、合成规划与目标浮窗。长按约 0.35 秒可拖动百科按钮和目标提示，松开时保存位置，减少拖动后误开百科的情况。 可选 AI 向导默认关闭，不附带 API 密钥。启用时请自行设置服务地址、模型和密钥，并留意服务商的用量和费用。",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-TerrariaInGameWiki-v1.2.2-r.1/TerrariaInGameWiki-1.2.2-r.1.bl",
+      "baseVersion": "1.0.12.30-r.2",
+      "originalSha256": "fa0953d2f7c36bc2c06c74893013f0128b2651d9e6c627ee193fae97b76618d0"
     }
   ]
 }

@@ -1,0 +1,47 @@
+{
+  "uid": "d76c17dc-7e30-41e9-a7fe-256fe6ed131c",
+  "id": "NurseAutoHeal",
+  "name": "护士自动治疗（C#）",
+  "localizedNames": {
+    "zh-Hans": "护士自动治疗（C#）",
+    "en-US": "Auto Nurse Heal"
+  },
+  "version": "1.0.0-r.1",
+  "authors": [
+    {
+      "name": "诺谛卡",
+      "role": "作者"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
+    }
+  ],
+  "category": "内容扩展",
+  "summary": "靠近原版护士 5 格以内自动付费治疗并清除可治疗的减益。费用按原版规则计算，钱不够时不治疗，护士保持无敌。",
+  "localizedSummaries": {
+    "zh-Hans": "靠近原版护士 5 格以内自动付费治疗并清除可治疗的减益。费用按原版规则计算，钱不够时不治疗，护士保持无敌。",
+    "en-US": "Automatically heals at the vanilla Nurse within 5 tiles using vanilla pricing, and makes the Nurse invincible."
+  },
+  "description": "# 护士自动治疗\n\n原创柠版模组：靠近原版护士即可自动治疗。\n\n- 玩家损失生命后，只要距离原版护士 5 格以内，就会自动按原版护士规则收费并回满生命，无需点击对话或确认。\n- 收费沿用原版护士标准：按缺失生命值计费，可移除减益按原版规则计入并清除，同时受护士快乐度、游戏进度与专家/大师难度倍率影响。钱不够时不会治疗。\n- 原版护士获得无敌效果，不会受到敌怪、玩家或弹幕伤害，并始终保持满血。\n\n作者：诺谛卡\n\n作者 诺谛卡 · 移动版汉化与维护 柠版泰拉启动器",
+  "localizedDescriptions": {
+    "zh-Hans": "# 护士自动治疗\n\n原创柠版模组：靠近原版护士即可自动治疗。\n\n- 玩家损失生命后，只要距离原版护士 5 格以内，就会自动按原版护士规则收费并回满生命，无需点击对话或确认。\n- 收费沿用原版护士标准：按缺失生命值计费，可移除减益按原版规则计入并清除，同时受护士快乐度、游戏进度与专家/大师难度倍率影响。钱不够时不会治疗。\n- 原版护士获得无敌效果，不会受到敌怪、玩家或弹幕伤害，并始终保持满血。\n\n作者：诺谛卡\n\n作者 诺谛卡 · 移动版汉化与维护 柠版泰拉启动器",
+    "en-US": "# Auto Nurse Heal\n\nAn original BunnyLoader mod: automatic healing near the vanilla Nurse.\n\n- Whenever the player has missing health and is within 5 tiles of the vanilla Nurse, the Nurse automatically charges the vanilla fee and fully heals the player without opening dialogue or confirmation.\n- Uses vanilla Nurse pricing: charges by missing health and removable debuffs, adjusted by the Nurse's happiness, game progression, and Expert/Master multipliers; no healing if the player cannot afford it.\n- The vanilla Nurse is invincible and always kept at full health.\n\nAuthor: 诺谛卡\n"
+  },
+  "blVersion": 3,
+  "entry": "NurseAutoHeal.dll",
+  "gameVersion": [
+    301763,
+    301763
+  ],
+  "dependencies": [],
+  "featured": false,
+  "updated": "2026-12-31",
+  "type": "mod",
+  "license": "仅限非商业使用",
+  "modRuntime": "csharp",
+  "changelog": "## 护士自动治疗（C#） 1.0.0-r.1（2026-12-31）\n\n靠近原版护士 5 格以内时，血量不足会自动扣除治疗费并恢复生命，同时清除原版护士可治疗的减益。费用受损失生命值、减益、护士快乐度、游戏进度与难度影响。钱不够时不会治疗。\n\n无需对话确认，请留意身上的钱币。原版护士会保持满血并免受伤害。\n\n适用 Terraria 1.4.6（301763）。\n\n作者 诺谛卡 · 移动版汉化与维护 柠版泰拉启动器",
+  "localizedChangelogs": {
+    "zh-Hans": "## 护士自动治疗（C#） 1.0.0-r.1（2026-12-31）\n\n靠近原版护士 5 格以内时，血量不足会自动扣除治疗费并恢复生命，同时清除原版护士可治疗的减益。费用受损失生命值、减益、护士快乐度、游戏进度与难度影响。钱不够时不会治疗。\n\n无需对话确认，请留意身上的钱币。原版护士会保持满血并免受伤害。\n\n适用 Terraria 1.4.6（301763）。\n\n作者 诺谛卡 · 移动版汉化与维护 柠版泰拉启动器"
+  }
+}

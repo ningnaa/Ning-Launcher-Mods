@@ -7703,6 +7703,36 @@
       "change": "## 1.4.6-r.2 · 2026-12-29\n\n将模组入口从 JS 迁移到 C#。保留原有 37 条译文、启动时自动切换简体中文和重新切回中文时恢复译文的功能。\n\n适用于 Terraria 1.4.6（301763），需要支持 C# 模组的柠版泰拉启动器。请避免同时启用多个修改原版中文的模组。\n\n柠娜（汉化与修订）、柠版泰拉启动器（移动版汉化与维护）。",
       "previousRuntime": "js",
       "runtime": "csharp"
+    },
+    {
+      "id": "Elaina",
+      "uid": "cc66b779-2ec8-49e0-aa78-03093b4eb384",
+      "name": "魔女之旅（C#）",
+      "file": "Elaina-2.3.2-r.7.bl",
+      "tag": "mod-Elaina-v2.3.2-r.7",
+      "version": "2.3.2-r.7",
+      "size": 9694582,
+      "sha256": "5cf9712855a876ff55c6bc1978f979e6a3162972cf5f9090c6c3e356fb9adcfe",
+      "sourceSha256": "2c99f6089962d246ec46ce14c873cd718be2ac455aebb2deec0ccce44e237403",
+      "originalSha256": "40e7434c5ea48d1a32916886173930dc1c6e7bbf20c94f10586e0a6b9ed20e55",
+      "baseVersion": "2.3.2-r.6",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-Elaina-v2.3.2-r.7/Elaina-2.3.2-r.7.bl",
+      "change": "## 魔女之旅（C#） 2.3.2-r.7（2026-12-31）\n\n修复启用《魔女之旅》后，普通木箱打开时箱盖仍显示关闭、斜坡和半砖出现多余矩形贴图的问题。现在由游戏正常绘制箱盖和地形。\n\n保留炼金大锅炸锅前的红色闪烁预警。只有正在倒计时的那口锅会变色，相邻的锅和其他方块不受影响。\n\n适用 Terraria 1.4.6（301763）。联机各方请使用相同版本。本作由移植团队维护，移动版问题请向移植团队反馈。\n\n原模组作者（B站：Korate_QwQ） Korate · 首个版本移植 大肥龙 · 授权沟通与联络 新年快乐 · 后续维护与优化 哈基米 · 监督与测试验收 力力丝 · 协同优化与调校 木木Mokuzai · 移动版汉化与维护 柠版泰拉启动器"
+    },
+    {
+      "id": "LittleWhale",
+      "uid": "3148f760-7bd9-401e-9b39-900912f76598",
+      "name": "小肥鱼（C#）",
+      "file": "LittleWhale-1.2.0-r.17.bl",
+      "tag": "mod-LittleWhale-v1.2.0-r.17",
+      "version": "1.2.0-r.17",
+      "size": 15091380,
+      "sha256": "0d9ba8c4796d05419bd3c6d8293226e0b0e4e2f74c75dedcfc60a95f76ef0c58",
+      "sourceSha256": "a7454aa9b240d1a3c65f559272f02e3c95101e29a63bf45d97dc050896bcdd39",
+      "originalSha256": "b377298acbd176b32a3290b03c1ad38fb7ea010e8e8f8e2b9a9a0a48103b399f",
+      "baseVersion": "1.2.0-r.5",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-LittleWhale-v1.2.0-r.17/LittleWhale-1.2.0-r.17.bl",
+      "change": "## 小肥鱼（C#） 1.2.0-r.17（2026-12-31）\n\n修复环形首领血条长按拖动时，血条与手指位置在竖直方向发生偏移的问题，并保留调整后的位置。\n\n开启环形血条和「调整环形血条位置」后，非首领战时会显示一条预览血条。长按中间的头像即可拖动，松手保存位置。进入首领战后会自动隐藏预览，显示实际血条。\n\n适用 Terraria 1.4.6（301763）。联机各方请使用相同版本。\n\n原模组作者 大肥鱼 & 半山口的H · 柠版移植 诺谛卡 · 此前版本移植与维护 玖月酱 · 移动版汉化与维护 柠版泰拉启动器"
     }
   ]
 }

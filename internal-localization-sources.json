@@ -7673,6 +7673,36 @@
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-TerrariaInGameWiki-v1.2.2-r.1/TerrariaInGameWiki-1.2.2-r.1.bl",
       "baseVersion": "1.0.12.30-r.2",
       "originalSha256": "fa0953d2f7c36bc2c06c74893013f0128b2651d9e6c627ee193fae97b76618d0"
+    },
+    {
+      "id": "extraaccessoryslots",
+      "uid": "7c3f9a21-4d8e-4b6a-9f10-2e5c8d7a6b43",
+      "name": "额外饰品槽（联机版）",
+      "file": "extraaccessoryslots-1.8.3-r.2.bl",
+      "tag": "mod-extraaccessoryslots-v1.8.3-r.2",
+      "version": "1.8.3-r.2",
+      "size": 618197,
+      "sha256": "4ce27e1017529984ea4a08a5370d4d5706225607390a4a9bbf434f7aeb35c5e5",
+      "originalSha256": "cda6a0c0664feaef6db2365dff21a9add17c3c7aaf04dd7301b738a0a53a3e4d",
+      "baseVersion": "1.8.3-r.1",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-extraaccessoryslots-v1.8.3-r.2/extraaccessoryslots-1.8.3-r.2.bl",
+      "change": "## 额外饰品槽（联机版） 1.8.3-r.2（2026-12-29）\n\n修复额外装扮格只显示饰品外观、没有结算属性的问题。与「时装栏生效」搭配时，请在它的设置中开启模组饰品栏生效。与「衣甲同效」搭配时，按它的时装饰品和词缀设置生效。\n\n未解锁的格子不会提供加成。联机时各方请使用相同的模组和版本。支持 Terraria 1.4.6（301763），保留 301720 入口。\n\n镜心（作者）、柠版泰拉启动器（移动版修订与维护）。"
+    },
+    {
+      "id": "terraria-chinese-ningna",
+      "uid": "5dacec98-de76-53a0-9d39-ce61c761e3aa",
+      "name": "柠娜汉化",
+      "file": "terraria-chinese-ningna-1.4.6-r.2.bl",
+      "tag": "mod-terraria-chinese-ningna-v1.4.6-r.2",
+      "version": "1.4.6-r.2",
+      "size": 6504,
+      "sha256": "02fc465096ef9ed609255d6d8e6d0e937bec7124fbcb9d744b50efda15dd0424",
+      "originalSha256": "3a8146dd80606f59402917c66aec6577100a6eb45535684807ba264f08d631c4",
+      "baseVersion": "1.4.6-r.1",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-terraria-chinese-ningna-v1.4.6-r.2/terraria-chinese-ningna-1.4.6-r.2.bl",
+      "change": "## 1.4.6-r.2 · 2026-12-29\n\n将模组入口从 JS 迁移到 C#。保留原有 37 条译文、启动时自动切换简体中文和重新切回中文时恢复译文的功能。\n\n适用于 Terraria 1.4.6（301763），需要支持 C# 模组的柠版泰拉启动器。请避免同时启用多个修改原版中文的模组。\n\n柠娜（汉化与修订）、柠版泰拉启动器（移动版汉化与维护）。",
+      "previousRuntime": "js",
+      "runtime": "csharp"
     }
   ]
 }

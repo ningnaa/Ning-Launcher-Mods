@@ -7913,6 +7913,36 @@
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ProgressionJournal-v2.2.6-r.3/ProgressionJournal-2.2.6-r.3.bl",
       "updatedAt": "2027-01-01T17:10:48Z",
       "summary": "按职业和进度查询装备与获取方式，规划配装。修复山铜盔甲效果在配装预览中缺失的问题。"
+    },
+    {
+      "id": "performancetuner",
+      "uid": "c7f3d2e1-9a4b-4c5d-8e6f-2b1a3c4d5e6f",
+      "name": "性能优化（C#）",
+      "file": "performancetuner-1.4.0-r.3.bl",
+      "tag": "mod-performancetuner-v1.4.0-r.3",
+      "version": "1.4.0-r.3",
+      "size": 186641,
+      "sha256": "75e149f833fb141c30d0ab39ac423ca525b30ad61b4cae25cf0f648784390f1d",
+      "originalSha256": "54484ff20e1cc80270ad75e2697c54c2f9b36dc34fa56cd02313df283ed37dc7",
+      "baseVersion": "1.4.0-r.2",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-performancetuner-v1.4.0-r.3/performancetuner-1.4.0-r.3.bl",
+      "updatedAt": "2027-01-01T18:29:32Z",
+      "summary": "按画面负载调节帧率目标与部分特效。开启弹幕裁剪后，夜间坠星也能正常落地。"
+    },
+    {
+      "id": "universalmap",
+      "uid": "35117929-e61f-42bc-97c5-773228761b99",
+      "name": "通用地图",
+      "file": "universalmap-1.1.2-r.2.bl",
+      "tag": "mod-universalmap-v1.1.2-r.2",
+      "version": "1.1.2-r.2",
+      "size": 77590,
+      "sha256": "42b4f0751cbb67e934b0dd1aa2bcd1786e242113f08c5a0661086d987c18fcbd",
+      "originalSha256": "a9fadfbcf84a39a7d40865db9583830f1e52a82d81c643155206c22a6f6a7249",
+      "baseVersion": "1.1.2-ningzh.1",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-universalmap-v1.1.2-r.2/universalmap-1.1.2-r.2.bl",
+      "updatedAt": "2027-01-01T18:29:32Z",
+      "summary": "联机时共享队友探索过的区域。漏图时可用「立即共享」双向补图。"
     }
   ]
 }

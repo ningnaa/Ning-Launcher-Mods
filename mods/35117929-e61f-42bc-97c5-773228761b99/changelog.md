@@ -1,3 +1,9 @@
+## Universal Map 1.1.2-r.2 (2027-01-02)
+
+Share Now resends explored areas and requests missing areas from the host. Clients also request a map when joining or reconnecting. Failed sends are retried. All players should use the same version. Only map exploration is shared.
+
+Original mod by Animatak_ · Mobile localization and maintenance by 柠版泰拉启动器
+
 # Changelog
 
 ## 1.1.2

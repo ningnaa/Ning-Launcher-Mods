@@ -7853,6 +7853,51 @@
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ProgressionJournal-v2.2.6-r.2/ProgressionJournal-2.2.6-r.2.bl",
       "updatedAt": "2027-01-01T05:17:32Z",
       "summary": "修复点开配装页时找不到按钮图标的报错。"
+    },
+    {
+      "id": "StarBell",
+      "uid": "58c34cfc-01a3-4c97-92d8-c7c8a4e253c4",
+      "name": "星之铃（C#）",
+      "file": "StarBell-1.16.2-r.1.bl",
+      "tag": "mod-StarBell-v1.16.2-r.1",
+      "version": "1.16.2-r.1",
+      "size": 84224,
+      "sha256": "f19daca06b5614deb762e228ace28e4f8f2b75eb32152672f9627b3e1696eda7",
+      "originalSha256": "67e5eada63eda58d68092d184c8e7e9256164e4448ed0dd7e54affb6ab6999fe",
+      "baseVersion": "1.16.2",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-StarBell-v1.16.2-r.1/StarBell-1.16.2-r.1.bl",
+      "updatedAt": "2027-01-01T16:02:32Z",
+      "summary": "吹响繁星花笛，召唤随首领进度成长的繁星少女。每个世界可通过坠星获得一次花笛。"
+    },
+    {
+      "id": "SharkWorkshop",
+      "uid": "29128443-a03e-497f-9e2d-e2b7f060627b",
+      "name": "鲨系工坊（C#）",
+      "file": "SharkWorkshop-1.13.4-r.2.bl",
+      "tag": "mod-SharkWorkshop-v1.13.4-r.2",
+      "version": "1.13.4-r.2",
+      "size": 3790670,
+      "sha256": "c3c6aa3b3af285ec185ebf709c8c1b5c63c3083ab64f042c94a11275afd40765",
+      "originalSha256": "14c5bcc1c96930b6adebf0b52687265f941f741d63f8155d2538cf8197a4944b",
+      "baseVersion": "1.13.4-r.1",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SharkWorkshop-v1.13.4-r.2/SharkWorkshop-1.13.4-r.2.bl",
+      "updatedAt": "2027-01-01T16:02:32Z",
+      "summary": "为迷你鲨和巨兽鲨装配六个部位的配件，搭配 18 套组合。此版本需要灾厄。"
+    },
+    {
+      "id": "performancetuner",
+      "uid": "c7f3d2e1-9a4b-4c5d-8e6f-2b1a3c4d5e6f",
+      "name": "性能优化（C#）",
+      "file": "performancetuner-1.4.0-r.2.bl",
+      "tag": "mod-performancetuner-v1.4.0-r.2",
+      "version": "1.4.0-r.2",
+      "size": 185992,
+      "sha256": "54484ff20e1cc80270ad75e2697c54c2f9b36dc34fa56cd02313df283ed37dc7",
+      "originalSha256": "88c2b8c892b6129f124571007306b9dfa288d829fade3de7f1463f3b4324e346",
+      "baseVersion": "1.4.0-r.1",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-performancetuner-v1.4.0-r.2/performancetuner-1.4.0-r.2.bl",
+      "updatedAt": "2027-01-01T16:02:32Z",
+      "summary": "按画面负载调节帧率目标与部分特效。使用 /pt score 查看稳帧报告。"
     }
   ]
 }

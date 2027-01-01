@@ -7898,6 +7898,21 @@
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-performancetuner-v1.4.0-r.2/performancetuner-1.4.0-r.2.bl",
       "updatedAt": "2027-01-01T16:02:32Z",
       "summary": "按画面负载调节帧率目标与部分特效。使用 /pt score 查看稳帧报告。"
+    },
+    {
+      "id": "ProgressionJournal",
+      "uid": "7f4a6c2e-2d53-4b9a-9a57-0a2f6f8e5c31",
+      "name": "进度手册（C#）",
+      "file": "ProgressionJournal-2.2.6-r.3.bl",
+      "tag": "mod-ProgressionJournal-v2.2.6-r.3",
+      "version": "2.2.6-r.3",
+      "size": 7471026,
+      "sha256": "714c5c428cbb19bf84655d79733bba21bcc9b4656683e821769f8b7a346c5546",
+      "originalSha256": "da7a0ff080cc64cc6d0b3a97cb3206cf76badc8534415fd81f8e7468e8410dfa",
+      "baseVersion": "2.2.6-r.2",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ProgressionJournal-v2.2.6-r.3/ProgressionJournal-2.2.6-r.3.bl",
+      "updatedAt": "2027-01-01T17:10:48Z",
+      "summary": "按职业和进度查询装备与获取方式，规划配装。修复山铜盔甲效果在配装预览中缺失的问题。"
     }
   ]
 }

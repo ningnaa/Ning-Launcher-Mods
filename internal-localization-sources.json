@@ -7943,6 +7943,23 @@
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-universalmap-v1.1.2-r.2/universalmap-1.1.2-r.2.bl",
       "updatedAt": "2027-01-01T18:29:32Z",
       "summary": "联机时共享队友探索过的区域。漏图时可用「立即共享」双向补图。"
+    },
+    {
+      "id": "GrowWeapon",
+      "uid": "3cfba03b-1423-49a2-9b06-ef3c7e8fc6ab",
+      "name": "抽卡泰拉（C#）",
+      "file": "GrowWeapon-0.3.6-r.3.bl",
+      "tag": "mod-GrowWeapon-v0.3.6-r.3",
+      "version": "0.3.6-r.3",
+      "size": 46333,
+      "sha256": "229e367f2735a30b32f691943ef9fadddb8958e7ac23c34e1a4e68f251e4efbd",
+      "originalSha256": "51eebb0fc4f437e180d2b4cd15f4740e3f7b996bf75e4beec01a6347bc6a11dd",
+      "baseVersion": "0.3.6-r.1",
+      "sourceVersion": "0.3.6-r3",
+      "sourceSha256": "5f7704f39067a5fab839da8f2afb4b82e34453a034b17aa5fe32f21cdd6ce454",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-GrowWeapon-v0.3.6-r.3/GrowWeapon-0.3.6-r.3.bl",
+      "updatedAt": "2027-01-01T18:43:38Z",
+      "summary": "抽取武器和饰品，通过击败敌怪培养成长武器。十连抽可从十件物品中选一件，额外奖励另计。"
     }
   ]
 }

@@ -7793,6 +7793,66 @@
       "baseVersion": "0.7.0.11-r.27",
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-MagicStorage-v0.7.0.11-r.28/MagicStorage-0.7.0.11-r.28.bl",
       "change": "集中存取物品，搜索材料并追溯配方。调整制作单元的材料查询，降低打开制作页时闪退的风险。"
+    },
+    {
+      "id": "RecipeBrowser",
+      "uid": "ee508d07-bbc9-564c-9c43-b842b9bdc1fc",
+      "name": "合成表（C#）",
+      "file": "RecipeBrowser-0.12.0.3-r.9.bl",
+      "tag": "mod-RecipeBrowser-v0.12.0.3-r.9",
+      "version": "0.12.0.3-r.9",
+      "size": 599824,
+      "sha256": "2027831bd5dac5ed147bc4c85b09672c2d996ca90604ee61633fee75c8bf66f8",
+      "originalSha256": "0df245d75f36fe76ff7f34ccb86423faabfccce45190d67b4954f90e905a7e6e",
+      "baseVersion": "0.12.0.3-r.8",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-RecipeBrowser-v0.12.0.3-r.9/RecipeBrowser-0.12.0.3-r.9.bl",
+      "updatedAt": "2027-01-01T05:17:32Z",
+      "summary": "缺少模组物品时，合成表会保留相关收藏，其他收藏仍可查看。"
+    },
+    {
+      "id": "BossChecklist",
+      "uid": "cf82a986-79be-5c89-a675-35c056690591",
+      "name": "Boss 清单（C#）",
+      "file": "BossChecklist-2.2.4-r.8.bl",
+      "tag": "mod-BossChecklist-v2.2.4-r.8",
+      "version": "2.2.4-r.8",
+      "size": 1262183,
+      "sha256": "38b6b29bcc0807f6f4d8544aeae18ee2ec493e3f4dc12993eb79f847bb8112f8",
+      "originalSha256": "77ca7f4f02c61816402b4a7b07d1a8f019e9ab75cade41bd4fb3fd8cd2941635",
+      "baseVersion": "2.2.4-r.7",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-BossChecklist-v2.2.4-r.8/BossChecklist-2.2.4-r.8.bl",
+      "updatedAt": "2027-01-01T05:17:32Z",
+      "summary": "修复部分模组一次登记多个首领或物品时导致的加载报错。"
+    },
+    {
+      "id": "SilkyUIFramework",
+      "uid": "ffacb771-9540-5b79-bf9d-f28d8a3e705e",
+      "name": "SilkyUI（C#）",
+      "file": "SilkyUIFramework-0.3.0-r.8.bl",
+      "tag": "mod-SilkyUIFramework-v0.3.0-r.8",
+      "version": "0.3.0-r.8",
+      "size": 1328457,
+      "sha256": "ed8391ebbd0d83da66d46daa5d8745f15f920d02e8cabf38d27a38583ecbbe60",
+      "originalSha256": "6771cb6c7a1f9e35b6588bc17ce3a206d3c72065d79b4b0d57a9099600f1596b",
+      "baseVersion": "0.3.0-r.7",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SilkyUIFramework-v0.3.0-r.8/SilkyUIFramework-0.3.0-r.8.bl",
+      "updatedAt": "2027-01-01T05:17:32Z",
+      "summary": "补齐界面前置库的图片组件，修复加载报错和 GIF 图片无法显示的问题。"
+    },
+    {
+      "id": "ProgressionJournal",
+      "uid": "7f4a6c2e-2d53-4b9a-9a57-0a2f6f8e5c31",
+      "name": "进度手册（C#）",
+      "file": "ProgressionJournal-2.2.6-r.2.bl",
+      "tag": "mod-ProgressionJournal-v2.2.6-r.2",
+      "version": "2.2.6-r.2",
+      "size": 7470675,
+      "sha256": "da7a0ff080cc64cc6d0b3a97cb3206cf76badc8534415fd81f8e7468e8410dfa",
+      "originalSha256": "df74e7eb93d1580ef878d2dfbbb963691eeb08bb2f22a7dad86973507f9afb7f",
+      "baseVersion": "2.2.6-r.1",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-ProgressionJournal-v2.2.6-r.2/ProgressionJournal-2.2.6-r.2.bl",
+      "updatedAt": "2027-01-01T05:17:32Z",
+      "summary": "修复点开配装页时找不到按钮图标的报错。"
     }
   ]
 }

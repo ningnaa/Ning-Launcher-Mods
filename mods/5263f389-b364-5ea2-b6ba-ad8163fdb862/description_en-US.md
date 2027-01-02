@@ -18,4 +18,8 @@ Turns many vanilla melee swords into summoner flying-sword weapons and expands t
 ## Notes
 
 - Recipes, values, text and assets follow the original 0.24 mod; textures and sounds are converted for BunnyLoader.
-- Adapted for single-player mobile use;
+- Adapted for single-player mobile use.
+
+The Armory now uses matching ammunition from the ammo slots first. Spare weapons are preserved. Endless ammunition is reusable and thrown knives are still consumed. Weapon carriers retain stored item data when its source mod is missing. Previously lost items cannot be recovered.
+
+Mobile localization and maintenance by 柠版泰拉启动器.

@@ -7960,6 +7960,36 @@
       "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-GrowWeapon-v0.3.6-r.3/GrowWeapon-0.3.6-r.3.bl",
       "updatedAt": "2027-01-01T18:43:38Z",
       "summary": "抽取武器和饰品，通过击败敌怪培养成长武器。十连抽可从十件物品中选一件，额外奖励另计。"
+    },
+    {
+      "id": "SwordMastery",
+      "uid": "5263f389-b364-5ea2-b6ba-ad8163fdb862",
+      "name": "剑之大师（C#）",
+      "file": "SwordMastery-0.24-r.2.bl",
+      "tag": "mod-SwordMastery-v0.24-r.2",
+      "version": "0.24-r.2",
+      "size": 1300168,
+      "sha256": "bafc74cdd8355d0f3fc00495e84fb4ab5536f7ac77324c4636308dfbf1f1b023",
+      "originalSha256": "108355a451bac4ca95f70125ea92e02727a34545789bfbced0305dfdf993baab",
+      "baseVersion": "0.24-r.1",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-SwordMastery-v0.24-r.2/SwordMastery-0.24-r.2.bl",
+      "updatedAt": "2027-01-02T09:56:38Z",
+      "summary": "御剑自动作战，军火库优先使用弹药栏中的匹配弹药。"
+    },
+    {
+      "id": "AltSummoner",
+      "uid": "9b2f6a41-3c7d-4e58-a1b0-6d2c8f4e7a15",
+      "name": "另类的召唤师（C#）",
+      "file": "AltSummoner-1.3-r.3.bl",
+      "tag": "mod-AltSummoner-v1.3-r.3",
+      "version": "1.3-r.3",
+      "size": 1140045,
+      "sha256": "07868325c73b8ef6599343d8a8545228614a515b76d0170314a4bed55087eef1",
+      "originalSha256": "ff67ae50681ee09c9b2752df7a22de1c0b6593ad1d173d9c85177e4065220c62",
+      "baseVersion": "1.3-r.2",
+      "url": "https://github.com/ningnaa/Ning-Launcher-Mods/releases/download/mod-AltSummoner-v1.3-r.3/AltSummoner-1.3-r.3.bl",
+      "updatedAt": "2027-01-02T09:56:38Z",
+      "summary": "立下召唤誓约后，同种召唤物与哨兵各保留一只，两种火绒狐都可手持喷火。"
     }
   ]
 }

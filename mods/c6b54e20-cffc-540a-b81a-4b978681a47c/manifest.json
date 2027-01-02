@@ -26,10 +26,10 @@
     "zh-Hans": "可化身泰拉瑞亚各类魔物的契约战斗模组，包含契约生物、精英/世界Boss、魔精炼化、炼精葫、建筑与扭蛋系统。",
     "en-US": "Contract-based transformation combat mod: transform into Terraria creatures, fight elite/world bosses, refine magic essence, craft gourds, buildings and gacha systems."
   },
-  "description": "可化身泰拉瑞亚各类魔物的契约战斗模组，包含契约生物、精英/世界Boss、魔精炼化、炼精葫、建筑与扭蛋系统。",
+  "description": "可化身泰拉瑞亚各类魔物的契约战斗模组，包含契约生物、精英/世界Boss、魔精炼化、炼精葫、建筑与扭蛋系统。\n\n下载模组后，可在本地详情页查看完整介绍。",
   "localizedDescriptions": {
-    "zh-Hans": "可化身泰拉瑞亚各类魔物的契约战斗模组，包含契约生物、精英/世界Boss、魔精炼化、炼精葫、建筑与扭蛋系统。",
-    "en-US": "Contract-based transformation combat mod: transform into Terraria creatures, fight elite/world bosses, refine magic essence, craft gourds, buildings and gacha systems."
+    "zh-Hans": "可化身泰拉瑞亚各类魔物的契约战斗模组，包含契约生物、精英/世界Boss、魔精炼化、炼精葫、建筑与扭蛋系统。\n\n下载模组后，可在本地详情页查看完整介绍。",
+    "en-US": "Contract-based transformation combat mod: transform into Terraria creatures, fight elite/world bosses, refine magic essence, craft gourds, buildings and gacha systems.\n\nDownload the mod to read the full description on its local details page."
   },
   "blVersion": 3,
   "entry": "魔物契约.dll",

@@ -27,10 +27,10 @@
     "zh-Hans": "使用欲心能量施展忍术和瞳术，体验太刀、融合武器、坐骑与变身。改善衣装和须佐的贴图清晰度。",
     "en-US": "LeafDance content port with a mobile touch fallback for the original keybinds."
   },
-  "description": "使用欲心能量施展忍术和瞳术，体验太刀、融合武器、坐骑与变身。改善衣装和须佐的贴图清晰度。",
+  "description": "使用欲心能量施展忍术和瞳术，体验太刀、融合武器、坐骑与变身。改善衣装和须佐的贴图清晰度。\n\n下载模组后，可在本地详情页查看完整介绍。",
   "localizedDescriptions": {
-    "zh-Hans": "使用欲心能量施展忍术和瞳术，体验太刀、融合武器、坐骑与变身。改善衣装和须佐的贴图清晰度。",
-    "en-US": "LeafDance content port with a mobile touch fallback for the original keybinds."
+    "zh-Hans": "使用欲心能量施展忍术和瞳术，体验太刀、融合武器、坐骑与变身。改善衣装和须佐的贴图清晰度。\n\n下载模组后，可在本地详情页查看完整介绍。",
+    "en-US": "LeafDance content port with a mobile touch fallback for the original keybinds.\n\nDownload the mod to read the full description on its local details page."
   },
   "blVersion": 3,
   "entry": "LeafDance.dll",

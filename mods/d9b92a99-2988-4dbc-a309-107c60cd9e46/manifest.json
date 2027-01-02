@@ -23,10 +23,10 @@
     "zh-Hans": "为角色选择职业，按职业管理装备、制作和购买。各职业均可使用采矿工具，战斗用的投掷物仍遵循职业设置。",
     "en-US": "Choose a class for each character. Mining tools are available to all classes. Combat items, equipment, crafting and purchases follow the class settings."
   },
-  "description": "为角色选择职业，按职业管理装备、制作和购买。各职业均可使用采矿工具，战斗用的投掷物仍遵循职业设置。",
+  "description": "为角色选择职业，按职业管理装备、制作和购买。各职业均可使用采矿工具，战斗用的投掷物仍遵循职业设置。\n\n下载模组后，可在本地详情页查看完整介绍。",
   "localizedDescriptions": {
-    "zh-Hans": "为角色选择职业，按职业管理装备、制作和购买。各职业均可使用采矿工具，战斗用的投掷物仍遵循职业设置。",
-    "en-US": "Choose a class for each character. Mining tools are available to all classes. Combat items, equipment, crafting and purchases follow the class settings."
+    "zh-Hans": "为角色选择职业，按职业管理装备、制作和购买。各职业均可使用采矿工具，战斗用的投掷物仍遵循职业设置。\n\n下载模组后，可在本地详情页查看完整介绍。",
+    "en-US": "Choose a class for each character. Mining tools are available to all classes. Combat items, equipment, crafting and purchases follow the class settings.\n\nDownload the mod to read the full description on its local details page."
   },
   "blVersion": 3,
   "entry": "SingleClassSurvival.dll",

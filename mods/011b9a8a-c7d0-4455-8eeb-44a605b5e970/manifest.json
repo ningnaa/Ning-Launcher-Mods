@@ -1,0 +1,51 @@
+{
+  "uid": "011b9a8a-c7d0-4455-8eeb-44a605b5e970",
+  "id": "SickleArsenal",
+  "name": "万千镰刃（C#）",
+  "localizedNames": {
+    "zh-Hans": "万千镰刃（C#）",
+    "en-US": "Myriad Sickles"
+  },
+  "version": "1.0.1-r.1",
+  "entry": "SickleArsenal.cs",
+  "authors": [
+    {
+      "name": "祖宗minVSzom（上学）",
+      "role": "原作者"
+    },
+    {
+      "name": "workbuddy",
+      "role": "原包署名"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
+    }
+  ],
+  "author": "祖宗minVSzom（上学）",
+  "type": "mod",
+  "category": "内容扩展",
+  "summary": "在工作台制作 51 把镰刀和 16 种材料，挥动镰刀发射刃气，对高生命目标追加斩杀伤害。",
+  "localizedSummaries": {
+    "zh-Hans": "在工作台制作 51 把镰刀和 16 种材料，挥动镰刀发射刃气，对高生命目标追加斩杀伤害。",
+    "en-US": "Craft 51 sickles and 16 materials at a Work Bench. Launch colored blades and deal extra damage to high-health enemies."
+  },
+  "license": "MIT",
+  "updated": "2027-01-02",
+  "blVersion": 3,
+  "gameVersion": [
+    301763,
+    301763
+  ],
+  "dependencies": [],
+  "localizedDescriptions": {
+    "en-US": "# Myriad Sickles\n\nCraft 51 sickles and 16 new materials at a Work Bench. Sickles launch colored blades. The extra damage against bosses and foes with at least 1,000 maximum life can greatly shorten fights. Native boss phases and loot rules still apply.\n\n原作者 祖宗minVSzom（上学） · 原包署名 workbuddy · 原许可 MIT · 移动版汉化与维护 柠版泰拉启动器",
+    "zh-Hans": "# 万千镰刃\n\n加入 51 把镰刀、51 种刃气和 16 种新材料。普通镰刀对首领或最大生命达到 1000 的目标追加半血伤害，终极镰刀能发出八向追踪刃气。\n\n在工作台合成。斩杀和爆炸击杀会进入游戏的死亡结算，首领转阶段和掉落仍按目标自身的规则处理。这套武器伤害很高，会明显改变战斗难度。\n\n原作者 祖宗minVSzom（上学） · 原包署名 workbuddy · 原许可 MIT · 移动版汉化与维护 柠版泰拉启动器"
+  },
+  "description": "# 万千镰刃\n\n加入 51 把镰刀、51 种刃气和 16 种新材料。普通镰刀对首领或最大生命达到 1000 的目标追加半血伤害，终极镰刀能发出八向追踪刃气。\n\n在工作台合成。斩杀和爆炸击杀会进入游戏的死亡结算，首领转阶段和掉落仍按目标自身的规则处理。这套武器伤害很高，会明显改变战斗难度。\n\n原作者 祖宗minVSzom（上学） · 原包署名 workbuddy · 原许可 MIT · 移动版汉化与维护 柠版泰拉启动器",
+  "changelog": "## 万千镰刃（C#） 1.0.1-r.1（2027-01-02）\n\n加入 51 把镰刀、51 种刃气和 16 种新材料。普通镰刀对首领或最大生命达到 1000 的目标追加半血伤害，终极镰刀能发出八向追踪刃气。\n\n在工作台合成。斩杀和爆炸击杀会进入游戏的死亡结算，首领转阶段和掉落仍按目标自身的规则处理。这套武器伤害很高，会明显改变战斗难度。\n\n适用于柠版泰拉启动器 0.5.7.1 与 Terraria 1.4.6（301763）。\n\n原作者 祖宗minVSzom（上学） · 原包署名 workbuddy · 原许可 MIT · 移动版汉化与维护 柠版泰拉启动器",
+  "localizedChangelogs": {
+    "zh-Hans": "## 万千镰刃（C#） 1.0.1-r.1（2027-01-02）\n\n加入 51 把镰刀、51 种刃气和 16 种新材料。普通镰刀对首领或最大生命达到 1000 的目标追加半血伤害，终极镰刀能发出八向追踪刃气。\n\n在工作台合成。斩杀和爆炸击杀会进入游戏的死亡结算，首领转阶段和掉落仍按目标自身的规则处理。这套武器伤害很高，会明显改变战斗难度。\n\n适用于柠版泰拉启动器 0.5.7.1 与 Terraria 1.4.6（301763）。\n\n原作者 祖宗minVSzom（上学） · 原包署名 workbuddy · 原许可 MIT · 移动版汉化与维护 柠版泰拉启动器"
+  },
+  "modRuntime": "csharp"
+}

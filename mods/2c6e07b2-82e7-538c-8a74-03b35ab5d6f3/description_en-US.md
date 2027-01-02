@@ -9,3 +9,5 @@ Build arenas and blueprints, change biomes, browse Slime Shops and track damage.
 Back up your world first. After selecting two points, enter p or /p in chat to confirm clearing, or c or /c to cancel. Game builds 301720 through 301763.
 
 Original mod by 水星嗷. Mobile port by 杨间. See license.md.
+
+Quick reforging only offers eligible modifiers. Previewing the list no longer rerolls the item.

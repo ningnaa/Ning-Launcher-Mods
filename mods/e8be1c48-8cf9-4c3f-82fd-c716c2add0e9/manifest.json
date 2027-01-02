@@ -1,0 +1,47 @@
+{
+  "uid": "e8be1c48-8cf9-4c3f-82fd-c716c2add0e9",
+  "id": "PlayableInstruments",
+  "name": "可演奏的乐器（C#）",
+  "localizedNames": {
+    "zh-Hans": "可演奏的乐器（C#）",
+    "en-US": "Playable Instruments"
+  },
+  "version": "1.1.20-r.1",
+  "authors": [
+    {
+      "name": "诺谛卡",
+      "role": "作者"
+    },
+    {
+      "name": "柠版泰拉启动器",
+      "role": "移动版汉化与维护"
+    }
+  ],
+  "category": "内容扩展",
+  "summary": "用竖琴、常春藤、雨歌、铃铛和放置的鼓组或钢琴演奏，可切换按键布局。",
+  "localizedSummaries": {
+    "zh-Hans": "用竖琴、常春藤、雨歌、铃铛和放置的鼓组或钢琴演奏，可切换按键布局。",
+    "en-US": "Turns vanilla harps, ivy/carbon guitars and bells into instruments with a transparent performance overlay; drum sets and all 65 vanilla pianos stay placeable, and a fresh click on a placed drum set or piano opens its overlay (piano sitting keeps the vanilla outfit and is centered on the piano) (only a new press landing on the instrument itself triggers it; hovering the cursor or switching hotbar items does not open it), featuring 3x5/8-key layouts, a 3x7 numbered layout and a piano keyboard with pre-rendered glyph textures for all labels, plus area-based key and spatial reverb driven by the player's surroundings; in multiplayer, notes and pressed-key highlights sync between players, each placed piano can be used by only one player at a time, and hearing a teammate ducks background music instead of muting it, muting only when you open your own overlay."
+  },
+  "description": "# 可演奏的乐器\n\n原创柠版模组：为泰拉瑞亚原版乐器加入可自由弹奏的透明界面。\n\n- **旋律类**（竖琴、常春藤、雨歌）：手持物品点击使用，直接呼出透明弹奏界面；可在3×5（15 键）与 3×7 简谱圆键之间切换，左上角布局名称显示为「15键」「21键」。3×5 带单键 ＋/－ 按钮，可在 100% 与 120% 大小间切换；3×7 带「关闭黑键/显示黑键」开关。\n- **打击类**（铃铛、鼓组）：铃铛手持点击使用直接呼出界面；鼓组保留原版放置，将鼓组放在地上后点击已放置的鼓组呼出界面。均为8 键（2×4）布局，同样带单键 ＋/－ 大小切换。\n- **钢琴**（全部 65 款原版钢琴）：保留原版放置功能；将钢琴放在地上后，只有新的一次明确点击落在已放置的钢琴上，角色才会保持原版坐姿与角色套装时装外观、水平居中坐在钢琴正中并呼出演奏界面，取消后起身；光标停留、切换快捷栏物品、按住滑过或刚摆放完都不会自动打开。同一架已放置钢琴同一时间只能由一名玩家使用，其他玩家点击会被拦截，联机抢占时由服务端拒绝并自动起身关闭界面。界面除 3×5、3×7 外，还可切换为黑白键布局（3 个八度，21 个白键与 15 个黑键，贴屏幕底部与左右边缘）。\n- **场景音色**：按所在环境自动切换调性与空间混响：开阔地表、沙漠、海滩、空岛为云野（D 调、短混响），丛林、腐化、猩红、墓地、陨石与雨天为雨林（G 调、暗混响），雪原与神圣为霞谷（F 调、明亮长混响），地下、洞穴、地牢、神庙、发光蘑菇、花岗岩、大理石与地狱为禁阁（A 调、强混响），其余地表为遇境（C 调、干声）。旋律乐器与铃铛随区域移调，鼓组不移调；所有乐器均切换对应区域的混响音源，音源响度统一。\n- **触屏操作**：直接读取安卓原生多点触控，支持多指同时按、按住滑到相邻琴键连奏；按钮按下后需要抬手才能再次触发，避免误触。\n- **联机**（双方需使用相同模组且为同一版本）：演奏者的琴声会经服务端同步给其他队友，队友客户端在收到数据后由游戏主线程立即按演奏者所在区域的调性与混响播放；未打开演奏界面、只是在听队友演奏时，背景音乐只会压低到 40%，不会关掉，队友停止演奏约 2 秒后恢复；只有自己打开演奏界面时才会关闭背景音乐。联机队友打开演奏界面时，还会在自己的琴键上同步高亮对方正在按下的按键（21 键与钢琴黑白键按音高互通，其余布局相同才显示；快速点击也会短暂闪亮）。同一架已放置钢琴同一时间只登记一名占用者，后到者由服务端拒绝并自动起身，离开、取消或超时后自动释放。\n- **界面**：透明按键、原版 HUD 全部隐藏，只保留角色与场景；打开的当帧会屏蔽原版触摸流，关闭后等所有手指抬起再恢复，避免误点到底部 HUD。全部界面文字（数字、唱名、黑键标记与顶部/行标签）改为预绘制透明字形贴图，不依赖游戏字体，避免部分设备缺字。\n\n作者：诺谛卡\n\n手持竖琴、常春藤、雨歌或铃铛即可打开演奏界面。修正音高补偿方向，将移调限制在上下一个八度内。\n\n原作者 诺谛卡 · 移动版汉化与维护 柠版泰拉启动器",
+  "localizedDescriptions": {
+    "zh-Hans": "# 可演奏的乐器\n\n原创柠版模组：为泰拉瑞亚原版乐器加入可自由弹奏的透明界面。\n\n- **旋律类**（竖琴、常春藤、雨歌）：手持物品点击使用，直接呼出透明弹奏界面；可在3×5（15 键）与 3×7 简谱圆键之间切换，左上角布局名称显示为「15键」「21键」。3×5 带单键 ＋/－ 按钮，可在 100% 与 120% 大小间切换；3×7 带「关闭黑键/显示黑键」开关。\n- **打击类**（铃铛、鼓组）：铃铛手持点击使用直接呼出界面；鼓组保留原版放置，将鼓组放在地上后点击已放置的鼓组呼出界面。均为8 键（2×4）布局，同样带单键 ＋/－ 大小切换。\n- **钢琴**（全部 65 款原版钢琴）：保留原版放置功能；将钢琴放在地上后，只有新的一次明确点击落在已放置的钢琴上，角色才会保持原版坐姿与角色套装时装外观、水平居中坐在钢琴正中并呼出演奏界面，取消后起身；光标停留、切换快捷栏物品、按住滑过或刚摆放完都不会自动打开。同一架已放置钢琴同一时间只能由一名玩家使用，其他玩家点击会被拦截，联机抢占时由服务端拒绝并自动起身关闭界面。界面除 3×5、3×7 外，还可切换为黑白键布局（3 个八度，21 个白键与 15 个黑键，贴屏幕底部与左右边缘）。\n- **场景音色**：按所在环境自动切换调性与空间混响：开阔地表、沙漠、海滩、空岛为云野（D 调、短混响），丛林、腐化、猩红、墓地、陨石与雨天为雨林（G 调、暗混响），雪原与神圣为霞谷（F 调、明亮长混响），地下、洞穴、地牢、神庙、发光蘑菇、花岗岩、大理石与地狱为禁阁（A 调、强混响），其余地表为遇境（C 调、干声）。旋律乐器与铃铛随区域移调，鼓组不移调；所有乐器均切换对应区域的混响音源，音源响度统一。\n- **触屏操作**：直接读取安卓原生多点触控，支持多指同时按、按住滑到相邻琴键连奏；按钮按下后需要抬手才能再次触发，避免误触。\n- **联机**（双方需使用相同模组且为同一版本）：演奏者的琴声会经服务端同步给其他队友，队友客户端在收到数据后由游戏主线程立即按演奏者所在区域的调性与混响播放；未打开演奏界面、只是在听队友演奏时，背景音乐只会压低到 40%，不会关掉，队友停止演奏约 2 秒后恢复；只有自己打开演奏界面时才会关闭背景音乐。联机队友打开演奏界面时，还会在自己的琴键上同步高亮对方正在按下的按键（21 键与钢琴黑白键按音高互通，其余布局相同才显示；快速点击也会短暂闪亮）。同一架已放置钢琴同一时间只登记一名占用者，后到者由服务端拒绝并自动起身，离开、取消或超时后自动释放。\n- **界面**：透明按键、原版 HUD 全部隐藏，只保留角色与场景；打开的当帧会屏蔽原版触摸流，关闭后等所有手指抬起再恢复，避免误点到底部 HUD。全部界面文字（数字、唱名、黑键标记与顶部/行标签）改为预绘制透明字形贴图，不依赖游戏字体，避免部分设备缺字。\n\n作者：诺谛卡\n\n手持竖琴、常春藤、雨歌或铃铛即可打开演奏界面。修正音高补偿方向，将移调限制在上下一个八度内。\n\n原作者 诺谛卡 · 移动版汉化与维护 柠版泰拉启动器",
+    "en-US": "# Playable Instruments\n\nAn original BunnyLoader mod that adds a transparent performance overlay to vanilla Terraria instruments.\n\n- **Melodic instruments** (Harp, Ivy Guitar, Carbon Guitar): hold the item and tap Use to open the overlay directly; switch between 3x5 (15 keys) and a 3x7 numbered round-key layout (the top-left switcher reads 15键 / 21键). The 3x5 layout has a single +/- size button toggling 100% and 120%; the 3x7 layout has a show/hide black-key toggle.\n- **Percussion** (Bell, Drum Set): Bell opens the 8-key (2x4) layout directly when used from the hand; Drum Set stays placeable, and tapping a placed Drum Set opens the same 8-key layout; both have the single +/- size toggle.\n- **Pianos** (all 65 vanilla pianos): stay placeable; after placing a piano, only a fresh click on the placed piano sits the player centered on the piano with the vanilla sitting pose and outfit unchanged and opens the performance overlay, and Cancel stands the player up. Hovering the cursor, switching hotbar items, dragging across the piano, or the placement tap itself will not open it. Each placed piano can be used by only one player at a time: other players are blocked from opening it, and a multiplayer race is rejected by the server with the later player automatically standing up and closing the overlay. Besides 3x5 and 3x7, the overlay can switch to a piano keyboard layout (3 octaves, 21 white keys and 15 black keys, docked to the bottom and side edges).\n- **Area-based timbre and reverb**: the key and spatial reverb switch automatically with the surroundings: open surface, desert, beach and floating islands use Prairie (D, short reverb); jungle, corruption, crimson, graveyard, meteor and rain use Forest (G, dark reverb); snow and hallow use Valley (F, bright long reverb); underground, caverns, dungeon, temple, glowing mushroom, granite, marble and underworld use Vault (A, strong reverb); other surface areas use Home (C, dry). Melodic instruments and the Bell transpose by area while Drum Set keeps its original pitch; every instrument switches to the matching area reverb source with unified loudness.\n- **Touch controls**: reads Android native multi-touch directly, supporting multiple simultaneous fingers and sliding across adjacent keys; buttons require lifting the finger before triggering again.\n- **Multiplayer** (both players need the same mod version): played notes are relayed through the server to other players and played on the receiving client's main game thread with the player's area key and reverb preserved; while only listening to a teammate without opening your own overlay, background music is ducked to 40% instead of muted and returns after about 2 seconds without notes; background music is muted only when you open your own performance overlay. When a teammate has their overlay open, keys they press are highlighted on your keys too (21-key and piano-keyboard layouts share pitch key codes, other layouts sync when identical; quick taps flash briefly). Each placed piano registers only one occupant at a time; later players are rejected by the server and automatically stand up, and the seat is released on leaving, cancelling, or timeout.\n- **Overlay**: transparent keys with all vanilla HUD hidden; vanilla touch input is shielded on the opening frame and restored once all fingers are lifted. All overlay text (digits, solfège, sharp-key labels, and top/row captions) is drawn from a pre-rendered transparent glyph atlas instead of the game font, avoiding missing characters on some devices.\n\nAuthor: 诺谛卡\n"
+  },
+  "blVersion": 3,
+  "entry": "PlayableInstruments.dll",
+  "gameVersion": [
+    301763,
+    301763
+  ],
+  "dependencies": [],
+  "featured": false,
+  "updated": "2027-01-02",
+  "type": "mod",
+  "license": "仅限非商业使用",
+  "changelog": "## 可演奏的乐器（C#） 1.1.20-r.1（2027-01-02）\n\n手持竖琴、常春藤、雨歌或铃铛即可打开演奏界面。修正音高补偿方向，将移调限制在上下一个八度内。\n\n鼓组和钢琴放置后点击乐器本体演奏。旋律乐器可以切换 15 键和 21 键布局。联机各方请使用相同版本。\n\n适用于柠版泰拉启动器 0.5.7.1 与 Terraria 1.4.6（301763）。\n\n原作者 诺谛卡 · 移动版汉化与维护 柠版泰拉启动器",
+  "localizedChangelogs": {
+    "zh-Hans": "## 可演奏的乐器（C#） 1.1.20-r.1（2027-01-02）\n\n手持竖琴、常春藤、雨歌或铃铛即可打开演奏界面。修正音高补偿方向，将移调限制在上下一个八度内。\n\n鼓组和钢琴放置后点击乐器本体演奏。旋律乐器可以切换 15 键和 21 键布局。联机各方请使用相同版本。\n\n适用于柠版泰拉启动器 0.5.7.1 与 Terraria 1.4.6（301763）。\n\n原作者 诺谛卡 · 移动版汉化与维护 柠版泰拉启动器"
+  },
+  "modRuntime": "csharp"
+}
